@@ -1,247 +1,411 @@
+
+
 ```html
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ELIAS SPIRIT – توقعات إلياس الشخصية 2027</title>
+<title>ELIAS SPIRIT — توقعات 2027</title>
 <style>
-:root{--gold:#d8b45a;--dark:#08090d;--panel:#14151c;--muted:#b7b2a5}
 *{box-sizing:border-box}
-body{margin:0;background:var(--dark);color:#f5f0e5;font-family:Tahoma,Arial,sans-serif}
-button,input,select{font:inherit}
+:root{--gold:#dfbd75;--black:#070707}
+body{margin:0;background:var(--black);color:#eee;font-family:Tahoma,Arial,sans-serif}
+button,input{font:inherit}
 button{cursor:pointer}
-#stars{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 10% 20%,#fff,transparent),radial-gradient(2px 2px at 70% 30%,#d8b45a,transparent),radial-gradient(1px 1px at 45% 80%,#fff,transparent);background-size:190px 190px;animation:sky 18s linear infinite;opacity:.55}
-@keyframes sky{to{background-position:190px 190px}}
-header,.screen{position:relative;z-index:1}
-header{text-align:center;padding:35px 15px 20px;border-bottom:1px solid #6b5425}
-.logo{font-size:clamp(28px,5vw,54px);color:var(--gold);letter-spacing:3px;text-shadow:0 0 25px #9c762b}
-.subtitle{color:var(--muted);font-size:18px;margin-top:8px}
-.screen{max-width:1100px;margin:auto;padding:25px 18px}
-.panel{background:linear-gradient(145deg,#191a22,#0e0f14);border:1px solid #68532c;border-radius:18px;padding:25px;margin:18px 0;box-shadow:0 15px 50px #0008}
-h1,h2,h3{color:var(--gold)}
-h1{font-size:32px}
-h2{font-size:27px}
-p{font-size:21px;line-height:2.05;color:#eee9dd}
-label{display:block;color:var(--gold);font-size:19px;margin:15px 0 8px}
-input,select{width:100%;padding:15px;border-radius:10px;border:1px solid #756039;background:#090a0f;color:white;font-size:19px}
-button{border:1px solid var(--gold);background:linear-gradient(120deg,#8b6828,#d8b45a);color:#17130a;border-radius:10px;padding:13px 22px;font-weight:bold;font-size:18px}
-button.secondary{background:#171820;color:var(--gold)}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.hidden{display:none!important}
-#curtain{position:fixed;inset:0;z-index:5;background:radial-gradient(circle,#29202a,#050507 70%);display:flex;align-items:center;justify-content:center;text-align:center;transition:opacity 1.5s}
-#curtain h1{font-size:clamp(32px,7vw,70px);animation:glow 2s infinite alternate}
-@keyframes glow{to{text-shadow:0 0 35px #d8b45a}}
-#waitScreen{position:fixed;inset:0;z-index:4;background:linear-gradient(#081226,#171b29,#07080c);display:flex;align-items:center;justify-content:center;text-align:center}
-.weather{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-.cloud{position:absolute;font-size:75px;opacity:.25;animation:cloud 18s linear infinite}
-.cloud:nth-child(1){top:15%;left:-100px}.cloud:nth-child(2){top:48%;left:-180px;animation-delay:5s}
-@keyframes cloud{to{transform:translateX(120vw)}}
-.rain{position:absolute;inset:0;background-image:repeating-linear-gradient(105deg,transparent 0 28px,#b6d9ff44 29px,#b6d9ff44 30px,transparent 31px);animation:rain .35s linear infinite;opacity:0}
-@keyframes rain{to{background-position:0 35px}}
-.snow{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 2px);background-size:35px 35px;animation:snow 8s linear infinite;opacity:0}
-@keyframes snow{to{background-position:0 300px}}
-#progress{height:12px;background:#282832;border-radius:20px;overflow:hidden;margin:22px 0}
-#bar{height:100%;width:0;background:var(--gold);transition:width 1s}
-.country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.country-card{padding:17px;background:#191a22;border:1px solid #594725;border-radius:12px;text-align:right;color:white}
-.country-card strong{display:block;color:var(--gold);font-size:21px}
-.country-card span{color:#aaa;font-size:15px}
-.article{background:#111219;border:1px solid #3c3320;border-radius:15px;padding:clamp(18px,4vw,38px);margin-top:20px}
-.article h2{border-bottom:1px solid #5b4926;padding-bottom:14px}
-.article h3{margin-top:30px;font-size:24px}
-.article p{font-size:21px;line-height:2.15}
-.meta{color:#b6a77e;font-size:15px}
-footer{text-align:center;padding:30px 12px;color:#c5b88e;font-size:17px}
-#search{margin-bottom:20px}
-@media(max-width:600px){p,.article p{font-size:18px}h1{font-size:27px}.panel{padding:18px}}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.dark{background:radial-gradient(ellipse at center,#282014,#050505 72%)}
+.panel{width:min(520px,100%);padding:30px;background:#100f0c;border:1px solid #806337;box-shadow:0 0 45px #000}
+.gold{color:var(--gold)}
+.kicker{font-size:11px;letter-spacing:4px;color:#b99a5c}
+h1{font-size:clamp(34px,7vw,58px);letter-spacing:3px;color:#ecd49b}
+p{line-height:2}
+.btn{background:linear-gradient(110deg,#8b652e,#efd28a,#8b652e);border:0;color:#100d08;padding:14px 28px;font-weight:bold;margin:12px}
+.lang{display:flex;justify-content:center;gap:10px;margin:20px}
+.lang button,.nav button{background:#17140f;color:#e5c77f;border:1px solid #66502d;padding:10px}
+input{width:100%;padding:14px;margin:10px 0;background:#080808;border:1px solid #6b542d;color:white}
+#register,#loading,#storm,#site{display:none}
+#count{font-size:65px;color:var(--gold)}
+.curtain{position:fixed;inset:0;z-index:10;display:flex;pointer-events:none}
+.curtain:before,.curtain:after{content:"";width:50%;background:linear-gradient(90deg,#030303,#30210d,#030303)}
+.curtain:before{animation:leftOpen 2s forwards}
+.curtain:after{animation:rightOpen 2s forwards}
+@keyframes leftOpen{to{transform:translateX(-100%)}}
+@keyframes rightOpen{to{transform:translateX(100%)}}
+
+/* شاشة العاصفة */
+#storm{
+ position:fixed;inset:0;z-index:20;overflow:hidden;
+ align-items:center;justify-content:center;text-align:center;
+ background:linear-gradient(180deg,#02040b,#101b30 42%,#050609);
+ animation:skyAppear 1.2s ease-out;
+}
+#storm:before{
+ content:"";position:absolute;inset:-20%;
+ background:
+ radial-gradient(ellipse at 30% 35%,#34465b66,transparent 35%),
+ radial-gradient(ellipse at 75% 45%,#202e4566,transparent 40%),
+ linear-gradient(160deg,#080b16,#26384b,#050609);
+ animation:clouds 9s ease-in-out infinite alternate;
+}
+@keyframes skyAppear{0%{opacity:0;background:#000}100%{opacity:1}}
+@keyframes clouds{from{transform:translateX(-3%) scale(1)}to{transform:translateX(3%) scale(1.1)}}
+.lightning{
+ position:absolute;inset:0;background:#d9eaff;
+ opacity:0;pointer-events:none;
+ animation:flash 5s infinite;
+}
+@keyframes flash{
+ 0%,8%,10%,35%,37%,100%{opacity:0}
+ 9%{opacity:.9}
+ 36%{opacity:.65}
+}
+.storm-content{position:relative;z-index:2;padding:25px;max-width:700px}
+.storm-content h1{font-size:clamp(29px,7vw,55px);text-shadow:0 0 22px #b8d7ff}
+.storm-content p{font-size:21px;color:#f1f3f8}
+.storm-content .btn{font-size:17px;padding:17px 38px;box-shadow:0 0 25px #d8b86b55}
+#site{max-width:1100px;margin:auto;padding:16px}
+header{text-align:center;padding:45px 10px 25px;border-bottom:1px solid #574426}
+header p{color:#c6b58e}
+.nav{position:sticky;top:0;background:#080807ed;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:7px;padding:14px 0}
+.nav button{font-size:12px}
+section{margin:20px 0;padding:27px;background:linear-gradient(135deg,#17140f,#0c0c0b);border:1px solid #40331e;border-right:3px solid #c09a51;scroll-margin-top:100px}
+section h2{color:#e6c77e;font-size:25px}
+section h3{color:#c7a75f;margin-top:27px}
+section p{font-size:16px;line-height:2.1;color:#e1dbcf}
+.num{color:#9e8046;letter-spacing:3px;font-size:11px}
+footer{text-align:center;padding:40px 10px;color:#d4b979;border-top:1px solid #574426;line-height:2}
+@media(max-width:600px){section{padding:20px 16px}.nav{position:static}.nav button{flex:1 1 40%}}
 </style>
 </head>
 <body>
-<div id="stars"></div>
 
-<div id="curtain">
- <div>
-  <div style="font-size:65px">✦</div>
+<div class="curtain" id="curtain"></div>
+
+<!-- الترحيب -->
+<div id="intro" class="screen dark">
+ <div class="panel">
+  <div class="kicker">THE ELIAS SPIRIT EXPERIENCE</div>
+  <div style="font-size:80px;margin:18px">♛</div>
   <h1>ELIAS SPIRIT</h1>
-  <p>توقعات إلياس الشخصية 2027</p>
-  <button onclick="openCurtain()">افتحوا الستارة</button>
+  <h2 class="gold" id="introTitle">توقعات إلياس الشخصية 2027</h2>
+  <p id="welcome">أهلا فيكن بعالمي. هون رح تقرأوا توقعاتي عن سنة 2027: السياسة، الحروب، الانفجارات، المسيّرات، الحدود والممرات البحرية. أنا إلياس، وهيدي نظرتي للسنة الجاية.</p>
+  <div class="lang">
+   <button onclick="setLang('ar')">العربية</button>
+   <button onclick="setLang('de')">Deutsch</button>
+  </div>
+  <button class="btn" id="enter" onclick="showRegister()">ادخلوا إلى عالم التوقعات</button>
  </div>
 </div>
 
+<!-- التسجيل -->
+<div id="register" class="screen dark">
+ <div class="panel">
+  <div class="kicker">ELIAS SPIRIT — 2027</div>
+  <h2 class="gold" id="regTitle">قبل الدخول إلى التوقعات</h2>
+  <p id="regText">اكتبوا الاسم اللي بتحبوا يظهر، وعمركم.</p>
+  <input id="nickname" placeholder="الاسم أو اللقب">
+  <input id="age" type="number" min="1" max="120" placeholder="العمر">
+  <button class="btn" id="start" onclick="beginLoading()">تابعوا</button>
+  <div class="lang">
+   <button onclick="setLang('ar')">العربية</button>
+   <button onclick="setLang('de')">Deutsch</button>
+  </div>
+ </div>
+</div>
+
+<!-- العد التنازلي -->
+<div id="loading" class="screen dark">
+ <div class="panel">
+  <div class="kicker">ELIAS IS PREPARING</div>
+  <h2 class="gold" id="loadText">انتظروا، إلياس عم يجهّز التوقعات</h2>
+  <div id="count">20</div>
+ </div>
+</div>
+
+<!-- العاصفة والبرق بعد انتهاء العشرين ثانية -->
+<div id="storm">
+ <div class="lightning"></div>
+ <div class="storm-content">
+  <div class="kicker">ELIAS SPIRIT — 2027</div>
+  <h1 id="stormTitle">هلق تقدر تقرأ التوقعات</h1>
+  <p id="stormText">تفضل... عالم إلياس ناطرك</p>
+  <button class="btn" id="stormButton" onclick="openPredictions()">تفضل، افتح التوقعات</button>
+ </div>
+</div>
+
+<!-- الموقع -->
+<div id="site" dir="rtl">
 <header>
- <div class="logo">ELIAS SPIRIT</div>
- <div class="subtitle">توقعات إلياس الشخصية – 2027</div>
+ <div class="kicker">THE PERSONAL OUTLOOK</div>
+ <h1>ELIAS SPIRIT</h1>
+ <h2 class="gold" id="siteTitle">توقعات إلياس الشخصية لعام 2027</h2>
+ <p id="siteSubtitle">سنة التوترات والحدود والممرات البحرية والأحداث الكبيرة</p>
+ <div class="lang">
+  <button onclick="setLang('ar')">العربية</button>
+  <button onclick="setLang('de')">Deutsch</button>
+ </div>
 </header>
 
-<section id="register" class="screen hidden">
- <div class="panel">
-  <h1>أهلا وسهلا فيكن</h1>
-  <p>قبل ما تفوتوا على ملفات الدول، اكتبوا الاسم المستعار والعمر واختاروا لغة الموقع.</p>
-  <label>الاسم المستعار</label>
-  <input id="nickname" maxlength="30" placeholder="شو بتحبوا نناديكن؟">
-  <label>العمر</label>
-  <input id="age" type="number" min="10" max="120" placeholder="العمر">
-  <label>لغة الموقع</label>
-  <select id="language"><option value="ar">العربية</option><option value="de">Deutsch</option></select>
-  <div class="actions"><button onclick="beginWaiting()">دخول</button></div>
- </div>
+<nav class="nav" id="navigation"></nav>
+
+<main id="arabic">
+
+<section id="global">
+<div class="num">01 — WORLD OUTLOOK</div>
+<h2>العالم: سنة أعصاب مشدودة</h2>
+<p>أنا إلياس، وبشوف إن 2027 رح تكون سنة مليانة أحداث بتشد انتباه العالم. في دول رح تتبدل مواقفها، وحكومات رح تواجه ضغط كبير، وملفات كانت مجمدة رح ترجع تنفتح. السياسة رح تكون مرتبطة بالأمن والطاقة والتجارة والحدود.</p>
+<p>شايف اجتماعات طارئة بين قادة، استدعاء سفراء، بيانات عسكرية، تحذيرات سفر، وقرارات رح تطلع بشكل مفاجئ. بعض الأزمات رح تنحل مؤقتا، بس جذور الخلاف رح تضل موجودة.</p>
+<p>الولايات المتحدة وروسيا والصين وأوروبا رح يضلوا بمواجهة مصالح متضاربة. المنافسة رح تكون سياسية واقتصادية وعسكرية وتقنية. ورح نشوف كيف قرار واحد بعاصمة كبيرة بيأثر على دول بعيدة عنها.</p>
 </section>
 
-<section id="waitScreen" class="hidden">
- <div class="weather">
-  <div class="cloud">☁</div><div class="cloud">☁</div>
-  <div class="rain" id="rain"></div><div class="snow" id="snow"></div>
- </div>
- <div style="position:relative;z-index:2;max-width:650px;padding:20px">
-  <div style="font-size:65px">✧ ☾ ✧</div>
-  <h1 id="waitTitle">انتظروا، إلياس عم يجهّز التوقعات</h1>
-  <p id="waitText">السماء هادئة والنجوم عم تلمع...</p>
-  <div id="progress"><div id="bar"></div></div>
-  <div style="font-size:28px;color:var(--gold)" id="countdown">30</div>
- </div>
+<section id="explosions">
+<div class="num">02 — EXPLOSIONS & SECURITY</div>
+<h2>الانفجارات والحوادث الأمنية</h2>
+<p>هيدا ملف أساسي بتوقعاتي. بشوف إن أخبار انفجارات وحرائق كبيرة وحوادث بمنشآت صناعية ومرافق عامة رح تثير قلق بمناطق مختلفة من العالم. بعض الحوادث رح تفتح تحقيقات أمنية واسعة، وبعضها رح يرتبط بأعطال أو إهمال أو تخريب مشتبه فيه.</p>
+<p>بعد هالحوادث رح نشوف استنفار، تشديد إجراءات، إغلاق مؤقت لبعض المرافق، وتحقيقات رح تطول. وفي حكومات رح تنحط تحت ضغط لتشرح شو صار وكيف تعاملت مع الإنذارات.</p>
+<p>بشوف إن كل حادث أمني بمناطق التوتر رح يفتح باب اتهامات سياسية متبادلة. رح تظهر روايات مختلفة، وتسريبات، وتصريحات قبل اكتمال التحقيقات. وهون رح يصير صعب على الناس تميز بين المعلومة المؤكدة والكلام السياسي.</p>
+<p>الموانئ والمطارات والمنشآت الحيوية رح تكون ضمن دائرة الاهتمام الأمني. ورح تتأثر حركة السفر والشحن والتأمين ببعض المناطق بسبب المخاوف والإجراءات الاحترازية.</p>
 </section>
 
-<main id="main" class="screen hidden">
- <div class="panel">
-  <h1 id="welcome">أهلا فيكن</h1>
-  <p>اختاروا الدولة لقراءة ملفها. كل ملف بيتناول ظروف البلد الخاصة، من السياسة والاقتصاد للعلاقات الدولية والأمن والمناخ.</p>
-  <input id="search" placeholder="فتشوا عن دولة..." oninput="renderCountries()">
-  <div class="country-grid" id="countryGrid"></div>
- </div>
- <div id="articleArea"></div>
+<section id="drones">
+<div class="num">03 — DRONES & AIRSPACE</div>
+<h2>المسيّرات والأجواء</h2>
+<p>إلياس بشوف إن المسيّرات رح تكون من أبرز عناوين 2027. رح نسمع عن رصد أجسام طائرة، اعتراضات، إنذارات، وتحذيرات مرتبطة بالمجال الجوي. ورح يصير في خلافات بين دول حول مصدر بعض الحوادث والجهات المسؤولة عنها.</p>
+<p>البحر الأسود وشرق المتوسط والخليج والبحر الأحمر رح يضلوا تحت المراقبة. الدول رح تزيد اهتمامها بحماية الأجواء، ورح نشوف بيانات عسكرية واجتماعات أمنية بعد حوادث بتثير القلق.</p>
+<p>كمان رح تزيد المخاوف حول سلامة المطارات والمنشآت الحيوية. بعض المطارات رح تشدد إجراءاتها بعد إنذارات أمنية، ورح يصير في اهتمام أكبر بأنظمة الرصد والحماية.</p>
+</section>
+
+<section id="sea">
+<div class="num">04 — STRATEGIC SEA ROUTES</div>
+<h2>الممرات البحرية: البحر رح يصير ورقة ضغط</h2>
+<h3>مضيق هرمز والخليج</h3>
+<p>بشوف إن مضيق هرمز رح يبقى من أهم نقاط التوتر بالعالم. أي خلاف بين إيران والولايات المتحدة ودول الخليج رح ينعكس على حركة السفن وأسعار الطاقة والتأمين البحري. رح نسمع عن تحذيرات ورفع جهوزية وتحركات دبلوماسية مكثفة.</p>
+<h3>البحر الأحمر وباب المندب</h3>
+<p>البحر الأحمر وباب المندب رح يضلوا تحت ضغط أمني وسياسي. رح يكون في اهتمام دولي بحماية الملاحة التجارية، ورح تعيد شركات الشحن حساباتها مع كل تصعيد. بعض الرحلات البحرية رح تتأثر، وكلفة النقل ممكن ترتفع.</p>
+<h3>خليج عدن والقرن الأفريقي</h3>
+<p>شايف إن خليج عدن رح يبقى ساحة اهتمام دولي بسبب الموانئ والملاحة والتنافس على النفوذ. رح تزيد الاتصالات بين الدول المعنية، ورح يكون في ضغط لحماية خطوط التجارة البحرية.</p>
+<h3>البحر الأسود</h3>
+<p>الحرب الروسية الأوكرانية رح تضل مرتبطة بأمن البحر الأسود والموانئ وتصدير الحبوب والطاقة. أي تصعيد رح يثير مخاوف على السفن التجارية، ورح تستمر المحاولات لتثبيت ضمانات للملاحة.</p>
+<h3>مضيق تايوان وبحر الصين الجنوبي</h3>
+<p>شرق آسيا رح يشهد توتر بحري واضح. الصين وتايوان والولايات المتحدة ودول المنطقة رح يضلوا أمام اختبار حساس. رح نشوف مناورات وتصريحات واعتراضات دبلوماسية، مع محاولات لمنع أي حادث من التحول لأزمة دولية كبيرة.</p>
+</section>
+
+<section id="borders">
+<div class="num">05 — BORDERS & FRONTLINES</div>
+<h2>الحدود: خطوط مشتعلة سياسيا</h2>
+<h3>روسيا وأوكرانيا</h3>
+<p>بشوف إن الحدود والجبهات بين روسيا وأوكرانيا رح تضل من أثقل الملفات الأوروبية. رح تستمر الضغوط السياسية والعسكرية، ورح يكون في خلافات حول وقف النار والضمانات الأمنية ومستقبل المناطق المتنازع عليها.</p>
+<h3>لبنان وسوريا وإسرائيل</h3>
+<p>الحدود بين لبنان وإسرائيل رح تضل حساسة، والجنوب رح يبقى تحت متابعة دولية. أي توتر ميداني رح يعيد التحذيرات الدبلوماسية إلى الواجهة. سوريا كمان رح تواجه تحديات أمنية وسياسية بالمناطق اللي فيها نفوذ متداخل.</p>
+<h3>العراق وإيران والخليج</h3>
+<p>العراق رح يبقى أمام توازن صعب بين علاقاته الإقليمية والدولية. ورح يكون في ضغط حول النفوذ الأمني والطاقة والحدود. دول الخليج رح تركز على حماية الاستقرار ومراقبة أي تصعيد إقليمي.</p>
+<h3>الهند وباكستان</h3>
+<p>التوتر بين الهند وباكستان رح يضل قابل للارتفاع بعد أي أزمة سياسية أو أمنية. رح نشوف بيانات متبادلة وتشديد أمني وتحركات دبلوماسية لاحتواء الخلاف.</p>
+<h3>أفريقيا</h3>
+<p>منطقة الساحل والقرن الأفريقي رح تضل أمام تحديات أمنية وحدودية. رح تتداخل النزاعات الداخلية مع مصالح دولية، ورح يكون في اهتمام أكبر بالموانئ والطرق الحدودية والاستقرار المحلي.</p>
+</section>
+
+<section id="middleeast">
+<div class="num">06 — MIDDLE EAST</div>
+<h2>الشرق الأوسط: توتر من أكتر من جهة</h2>
+<p>أنا بشوف إن المنطقة رح تضل أمام مرحلة حساسة. إيران وإسرائيل والولايات المتحدة رح يكونوا ضمن دائرة التوتر، والعراق وسوريا ولبنان ودول الخليج رح يتأثروا بأي تبدل كبير بالعلاقات بينهم.</p>
+<p>رح نشوف وساطات واتصالات سياسية، وبالمقابل تصريحات عالية السقف وتحذيرات أمنية. بعض الدول رح تحاول تبعد حالها عن المواجهة، وبعضها رح تضغط لتثبيت نفوذها.</p>
+<p>ملف غزة رح يضل حاضر سياسيا وإنسانيا، ورح يستمر الضغط الدولي حول المساعدات وإعادة الإعمار والترتيبات الأمنية ومستقبل الحكم.</p>
+<p>السعودية والإمارات وقطر ومصر والأردن رح يكون إلهم دور مهم بالوساطات والاتصالات. ورح يكون في اهتمام كبير بأمن السفر والحج والعمرة وسلامة حركة الزوار.</p>
+</section>
+
+<section id="europe">
+<div class="num">07 — EUROPE</div>
+<h2>أوروبا: إنذارات سياسية وأمن داخلي</h2>
+<p>أوروبا رح تكون أمام سنة ضغط. بشوف خلافات بين الحكومات حول الإنفاق العسكري والهجرة والطاقة وأمن الحدود. ألمانيا وفرنسا وبريطانيا وبولندا ودول البلطيق رح يكون إلها حضور أساسي بملف الأمن الأوروبي.</p>
+<p>رح يزيد الكلام عن الدفاع المشترك وحماية البنية التحتية وأمن الاتصالات. وفي دول رح تواجه احتجاجات وضغط شعبي بسبب الاقتصاد والقرارات الحكومية.</p>
+<p>كمان رح نشوف اهتمام أكبر بالمطارات ومحطات القطارات والموانئ والمنشآت الحيوية. وأي إنذار أمني رح يفتح أسئلة عن الجهوزية وطريقة تعامل السلطات معه.</p>
+</section>
+
+<section id="embassies">
+<div class="num">08 — EMBASSIES & CONSULATES</div>
+<h2>السفارات والقنصليات</h2>
+<p>إلياس بشوف إن السفارات رح تكون تحت ضغط كبير خلال 2027. رح نشوف تحذيرات سفر، تحديثات أمنية، تشديد إجراءات، وتغييرات بالخدمات القنصلية ببعض المناطق.</p>
+<p>بعض الدول رح تستدعي سفراءها للتشاور، وبعضها رح تطلب توضيحات رسمية بعد تصريحات أو حوادث سياسية. وفي ملفات تجسس وتسريب معلومات رح تزيد التوتر بين حكومات.</p>
+<p>شايف كمان إن إجلاء رعايا من مناطق توتر رح يرجع للواجهة. رح يكون في عائلات وطلاب ومسافرين بحاجة لمعلومات قنصلية سريعة، ورح تصير السفارات بمواجهة ضغط كبير.</p>
+</section>
+
+<section id="armies">
+<div class="num">09 — ARMIES & MILITARY READINESS</div>
+<h2>الجيوش والعساكر والجهوزية</h2>
+<p>بشوف إن عدة دول رح ترفع مستوى الجهوزية العسكرية خلال السنة. رح نشوف مناورات معلنة وتدريبات دفاع مدني ومراجعة خطط الطوارئ واهتمام أكبر بالاحتياط وحماية الحدود.</p>
+<p>حلف شمال الأطلسي رح يركز على أمن الجناح الشرقي، والدول الأوروبية رح تتابع موضوع التجنيد والاحتياط والإنفاق الدفاعي.</p>
+<p>بالشرق الأوسط، رح تضل الجهوزية مرتبطة بالتوتر الإقليمي وحماية المجال الجوي والمياه الإقليمية. دول الخليج رح تركز على أمن المنشآت والطاقة والملاحة.</p>
+<p>ورح يكون في ضغط شعبي حول ميزانيات الدفاع والخدمات الاجتماعية، خصوصا بالدول اللي عندها أزمات اقتصادية.</p>
+</section>
+
+<section id="politics">
+<div class="num">10 — POLITICS & POWER</div>
+<h2>السياسة والشخصيات والملفات السرية</h2>
+<p>2027 بنظري رح تكون سنة حسابات سياسية صعبة. شخصيات بارزة رح تواجه ضغط من خصومها ومن داخل أحزابها، ورح نشوف استقالات وتغييرات حكومية ومعارك انتخابية وخلافات على النفوذ.</p>
+<p>أسماء مثل دونالد ترامب وفلاديمير بوتين وفولوديمير زيلينسكي وبنيامين نتنياهو رح تضل مرتبطة بملفات سياسية كبيرة وبضغط داخلي وخارجي. هيدا توقعي عن أدوارهم السياسية، مش توقع باستهداف أي شخص.</p>
+<p>رح يرجع ملف العنف السياسي والاغتيالات السياسية كموضوع أمني كبير. بشوف ارتفاع الاهتمام بحماية الشخصيات العامة والمسؤولين والصحافيين، ورح تفتح الحوادث والتحقيقات أسئلة حول الاستقطاب والتحريض وأمن الحياة السياسية.</p>
+<h3>الوثائق والتسريبات</h3>
+<p>شايف سنة مليانة تسريبات ووثائق وتحقيقات صحافية. ملفات قديمة رح ترجع للواجهة، ومن ضمنها وثائق مرتبطة بقضية جيفري إبستين، مع مطالبات بكشف سجلات إضافية واهتمام بالأسماء الواردة فيها. ذكر اسم بأي وثيقة ما بيعني إدانة.</p>
+<p>رح نشوف كمان قضايا تجسس واختراقات إلكترونية وتسريب مراسلات حكومية وتجارية. بعض الفضائح رح تهز مؤسسات، وبعضها رح يتحول لمعركة سياسية وإعلامية.</p>
+</section>
+
+<section id="surprises">
+<div class="num">11 — UNEXPECTED EVENTS</div>
+<h2>المفاجآت والأحداث غير المتوقعة</h2>
+<p>إلياس بشوف إن المفاجآت مش كلها سياسية. في مناطق رح تواجه فيضانات وسيول قوية، وحرائق واسعة بفترات الجفاف، وهزات أرضية بتعيد ملف الاستعداد للكوارث إلى الواجهة.</p>
+<p>في ملفات اقتصادية رح تفاجئ الأسواق، خصوصا الطاقة والشحن والتأمين والغذاء. قرار سياسي واحد بممر بحري حساس رح يترك أثر يتجاوز المنطقة نفسها.</p>
+<p>كمان بشوف تغييرات مفاجئة بمواقف دول كانت متشددة، ووساطات من دول ما كانت بالواجهة، واتفاقات صغيرة تفتح باب لتفاهمات أكبر. بس بعض الهدن رح تضل هشة.</p>
+<p>توقعي إن 2027 رح تكون سنة ما فيها ملف واحد بيحكم العالم. الحدود والبحر والسياسة والأمن والاقتصاد رح يكونوا مربوطين ببعض، وأي أزمة رح يكون إلها صدى أبعد من مكانها.</p>
+</section>
+
 </main>
 
-<footer>التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</footer>
+<main id="german" style="display:none" dir="ltr">
+<section id="de-global"><div class="num">01 — WELTLAGE</div><h2>Die Welt: Ein Jahr unter Hochspannung</h2>
+<p>Ich sehe 2027 als ein Jahr großer Herausforderungen. Grenzen, Sicherheit, Energie und internationale Machtpolitik werden eng miteinander verbunden sein. Regierungen werden unter Druck geraten, und eingefrorene Konflikte können wieder in den Mittelpunkt rücken.</p>
+<p>Wir werden Krisentreffen, diplomatische Proteste, Reisewarnungen und neue politische Entscheidungen erleben. Die USA, Russland, China und Europa werden weiterhin um Einfluss ringen.</p></section>
+
+<section id="de-explosions"><div class="num">02 — EXPLOSIONEN</div><h2>Explosionen und Sicherheitsvorfälle</h2>
+<p>Ich erwarte Berichte über Explosionen, größere Brände und Schäden an Industrieanlagen oder öffentlichen Einrichtungen in verschiedenen Regionen. Untersuchungen werden technische Defekte, Fahrlässigkeit und mögliche Sabotage prüfen.</p>
+<p>Nach solchen Vorfällen werden Sicherheitsmaßnahmen verschärft. Behörden geraten unter Druck, widersprüchliche Darstellungen und politische Schuldzuweisungen können die Lage zusätzlich belasten.</p>
+<p>Häfen, Flughäfen und wichtige Infrastruktur werden stärker geschützt. Reise- und Transportabläufe können durch Warnungen und Vorsichtsmaßnahmen beeinträchtigt werden.</p></section>
+
+<section id="de-drones"><div class="num">03 — DROHNEN</div><h2>Drohnen und Luftraum</h2>
+<p>Drohnen werden 2027 ein großes Thema sein. Meldungen über gesichtete Flugobjekte, Abfangmaßnahmen und Warnungen werden die Sicherheitsdebatte prägen.</p>
+<p>Das Schwarze Meer, das östliche Mittelmeer, der Golf und das Rote Meer bleiben sensible Regionen. Staaten werden den Schutz ihres Luftraums verstärken.</p></section>
+
+<section id="de-sea"><div class="num">04 — SEEWEGE</div><h2>Strategische Seewege</h2>
+<h3>Straße von Hormus</h3><p>Die Straße von Hormus bleibt ein zentraler Risikopunkt. Spannungen zwischen Iran, den USA und den Golfstaaten können Schifffahrt, Energiepreise und Versicherungen beeinflussen.</p>
+<h3>Rotes Meer und Bab al-Mandab</h3><p>Die Sicherheit der Handelsschifffahrt bleibt ein internationales Thema. Reedereien werden Risiken neu bewerten.</p>
+<h3>Golf von Aden</h3><p>Häfen, maritime Interessen und internationale Sicherheitskooperation werden stärker in den Mittelpunkt rücken.</p>
+<h3>Schwarzes Meer</h3><p>Der Krieg zwischen Russland und der Ukraine wird weiterhin Auswirkungen auf Häfen, Getreideexporte und maritime Sicherheit haben.</p>
+<h3>Meerenge von Taiwan</h3><p>China, Taiwan und die USA werden mit diplomatischen Spannungen und erhöhter militärischer Aufmerksamkeit konfrontiert sein.</p></section>
+
+<section id="de-borders"><div class="num">05 — GRENZEN</div><h2>Grenzen und Konfliktregionen</h2>
+<p>Die Grenze zwischen Russland und der Ukraine bleibt ein zentrales europäisches Thema. Verhandlungen über Waffenstillstand und Sicherheitsgarantien werden schwierig bleiben.</p>
+<p>Die Grenze zwischen Libanon und Israel bleibt sensibel. Auch Syrien wird mit komplexen Sicherheitsfragen konfrontiert sein.</p>
+<p>Irak und Golfstaaten werden regionale Stabilität und Energiesicherheit schützen wollen. Indien und Pakistan bleiben anfällig für neue politische Spannungen. Im Sahel und am Horn von Afrika bleiben Grenzsicherheit und innere Konflikte wichtige Herausforderungen.</p></section>
+
+<section id="de-middleeast"><div class="num">06 — NAHER OSTEN</div><h2>Der Nahe Osten: Mehrere Spannungsfelder</h2>
+<p>Ich sehe weiterhin eine angespannte Lage zwischen Iran, Israel und den USA. Irak, Syrien, Libanon und die Golfstaaten werden von größeren Veränderungen betroffen sein.</p>
+<p>Vermittlungsversuche werden neben scharfen Erklärungen und Sicherheitswarnungen stehen. Die Lage in Gaza wird politisch und humanitär weiterhin internationale Aufmerksamkeit erhalten.</p>
+<p>Saudi-Arabien, die Vereinigten Arabischen Emirate, Katar, Ägypten und Jordanien werden wichtige Rollen in regionalen Gesprächen spielen. Auch die Sicherheit der Hadsch- und Umra-Reisen wird wichtig bleiben.</p></section>
+
+<section id="de-europe"><div class="num">07 — EUROPA</div><h2>Europa: Politischer Druck und innere Sicherheit</h2>
+<p>Europa wird über Verteidigungsausgaben, Migration, Energie und Grenzsicherheit streiten. Deutschland, Frankreich, Großbritannien und Polen werden wichtige Akteure bleiben.</p>
+<p>Flughäfen, Bahnhöfe, Häfen und kritische Infrastruktur werden stärker geschützt. Proteste und politische Skandale können Regierungen herausfordern.</p></section>
+
+<section id="de-embassies"><div class="num">08 — BOTSCHAFTEN</div><h2>Botschaften und Konsulate</h2>
+<p>Ich erwarte mehr Reisewarnungen, zusätzliche Sicherheitsmaßnahmen und Änderungen bei konsularischen Dienstleistungen. Einige Staaten könnten Botschafter zu Konsultationen zurückrufen.</p>
+<p>Spionagevorwürfe, Informationslecks und diplomatische Konflikte werden Beziehungen belasten. Auch die Evakuierung von Staatsbürgern aus Krisengebieten könnte wieder stärker in den Mittelpunkt rücken.</p></section>
+
+<section id="de-armies"><div class="num">09 — STREITKRÄFTE</div><h2>Armeen und militärische Bereitschaft</h2>
+<p>Mehrere Staaten werden ihre militärische Bereitschaft erhöhen. Übungen, Zivilschutz, Reserveplanung und Investitionen in Verteidigung werden politische Themen bleiben.</p>
+<p>Die NATO wird sich auf die Sicherheit ihrer Ostflanke konzentrieren. Im Nahen Osten wird die Bereitschaft eng mit regionalen Spannungen verbunden sein.</p></section>
+
+<section id="de-politics"><div class="num">10 — POLITIK</div><h2>Politik, Persönlichkeiten und geheime Akten</h2>
+<p>2027 wird für mehrere Regierungen ein schwieriges politisches Jahr. Rücktritte, Koalitionskonflikte und Machtkämpfe können die Schlagzeilen bestimmen.</p>
+<p>Donald Trump, Wladimir Putin, Wolodymyr Selenskyj und Benjamin Netanjahu werden mit wichtigen internationalen Fragen und erheblichem politischen Druck verbunden bleiben. Dies ist eine Einschätzung ihrer politischen Rolle, keine Aussage über persönliche Gefährdung.</p>
+<p>Politische Gewalt und die Sicherheit öffentlicher Persönlichkeiten werden erneut stärker diskutiert werden.</p>
+<h3>Dokumente und Enthüllungen</h3>
+<p>Auch Unterlagen im Zusammenhang mit Jeffrey Epstein könnten erneut öffentliche Debatten auslösen. Die Erwähnung eines Namens in Dokumenten bedeutet für sich allein keine Schuld.</p>
+<p>Cyberangriffe, Spionagevorwürfe und veröffentlichte Korrespondenz können Behörden und Unternehmen unter Druck setzen.</p></section>
+
+<section id="de-surprises"><div class="num">11 — ÜBERRASCHUNGEN</div><h2>Unerwartete Ereignisse</h2>
+<p>Auch Naturereignisse werden 2027 eine Rolle spielen. Überschwemmungen, Sturzfluten, Waldbrände und Erdbeben können die Krisenvorsorge vieler Städte auf die Probe stellen.</p>
+<p>Wirtschaftliche Überraschungen im Energie- und Transportsektor können internationale Märkte beeinflussen. Eine Krise an einem wichtigen Seeweg kann weit über die betroffene Region hinaus Folgen haben.</p>
+<p>Mein Eindruck: 2027 wird zeigen, wie eng Politik, Sicherheit, Wirtschaft und internationale Beziehungen miteinander verbunden sind.</p></section>
+</main>
+
+<footer>
+ <div id="disclaimer">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</div>
+</footer>
+</div>
 
 <script>
-const countries = [
-{
-id:"lb",name:"لبنان",flag:"🇱🇧",region:"المشرق العربي",
-sections:[
-["السياسة والحكم","إلياس بشوف إن لبنان بيفوت على 2027 وهو بعده عم يواجه امتحان بناء الدولة من جديد. السؤال الأساسي مش بس مين بيكون بالحكومة، بل قديش مؤسسات الدولة قادرة تفرض قراراتها وتستعيد ثقة الناس. الخلافات السياسية رح تضل مرتبطة بملفات السلاح والسيادة والإصلاح المالي والعلاقة مع الخارج. أي حكومة رح تكون مطالبة توازن بين القوى الداخلية وبين مطالب الدول الداعمة، وهيدا بيخلي القرارات الكبيرة بطيئة ومليانة ضغوط. إلياس بشوف إن النقاش السياسي رح يتركز على صلاحيات الدولة، ضبط الحدود، وإعادة بناء المؤسسات، مع تصاعد مطالبة الناس بمحاسبة المسؤولين عن الانهيار."],
-["الاقتصاد والمال","الاقتصاد اللبناني رح يضل حساس لأي تطور أمني أو إقليمي. المصارف وإعادة الودائع رح يبقوا من أكبر الملفات اللي بتحدد علاقة المواطن بالدولة. إلياس بشوف إن أي تحسن اقتصادي رح يكون متفاوت: قطاعات السياحة والخدمات والمطاعم قادرة تتحرك بسرعة أكبر من الصناعة والزراعة، بس هالقطاعات كمان بتتأثر بالخوف من التصعيد. حركة المغتربين والتحويلات رح تضل عنصر دعم أساسي، بينما أصحاب الأعمال رح يراقبوا سعر الصرف وكلفة الطاقة والضرائب. الإصلاح المصرفي والقضائي مش تفصيل تقني؛ هني أساس رجوع الثقة والاستثمار."],
-["الأمن والحدود","الجنوب رح يضل من أكثر المناطق حساسية، وأي خرق للتفاهمات الأمنية رح ينعكس بسرعة على حياة السكان والاقتصاد. إلياس بشوف إن ملف الحدود رح يفرض نفسه على الحكومة وعلى العلاقات مع الأمم المتحدة والدول المؤثرة. التوتر الإقليمي ممكن يرفع المخاوف من ضربات متبادلة أو توسع المواجهات، من دون ما يعني إن كل تهديد رح يتحول لحرب شاملة. كمان ضبط الحدود الشرقية والشمالية رح يضل مرتبط بالتهريب والاستقرار السوري وحركة السكان. الأولوية اللبنانية رح تكون حماية المدنيين ومنع تحول البلد لساحة تصفية حسابات إقليمية."],
-["العلاقات الخارجية","لبنان رح يحتاج دعم عربي ودولي، بس الدعم رح يرتبط بشروط واضحة: إصلاحات مالية، مؤسسات قادرة، وسياسة أمنية مستقرة. العلاقة مع فرنسا والولايات المتحدة ودول الخليج رح تكون مؤثرة بملفات المساعدات والاستثمار وإعادة الإعمار. إلياس بشوف إن الدول العربية رح تراقب قدرة لبنان على استعادة قراره الاقتصادي والسياسي قبل ضخ استثمارات كبيرة. العلاقة مع سوريا كمان رح تكون عملية وحساسة، خصوصا بملفات الحدود واللاجئين والتجارة والطاقة."],
-["المجتمع والخدمات","الناس رح تضل تقيس أي تغيير من خلال الكهرباء والمياه والمدارس والمستشفيات وفرص العمل. هجرة الشباب والكفاءات رح تضل تحدي كبير، لأن البلد بحاجة لخبرات حتى يعيد بناء اقتصاده. إلياس بشوف إن المبادرات المحلية والبلديات والجمعيات رح تلعب دور مهم بتعويض ضعف الخدمات الرسمية بمناطق كثيرة. التعليم والطبابة رح يواجهوا ضغط بسبب الكلفة وهجرة العاملين، بينما رح تزيد أهمية العمل عن بعد والوظائف المرتبطة بالخارج."],
-["الطقس والزراعة","لبنان معرض لمواسم متقلبة بين فترات جفاف وأمطار غزيرة. الأمطار المركزة ممكن تسبب سيول وانجراف تربة بالمناطق الجبلية والساحلية، بينما نقص المياه بالصيف بيضغط على الزراعة والبلدات. إلياس بشوف إن إدارة السدود والينابيع وشبكات الري رح تصير قضية معيشية أساسية. المزارعون رح يحتاجوا خطط أفضل للتعامل مع تغير مواعيد الأمطار وارتفاع كلفة الأسمدة والطاقة."]
-]},
-{
-id:"sy",name:"سوريا",flag:"🇸🇾",region:"المشرق العربي",
-sections:[
-["المرحلة السياسية","إلياس بشوف إن 2027 رح تكون سنة اختبار لقدرة سوريا على الانتقال من مرحلة الصراع الطويل لمرحلة بناء مؤسسات مستقرة. التحدي مش بس تشكيل إدارة سياسية، بل توحيد القرار الإداري والأمني بين المناطق، وإيجاد صيغة تضمن مشاركة المكونات المختلفة. ملف الدستور والتمثيل المحلي والعدالة الانتقالية رح يكون حاضر بقوة. أي تسوية ما بتعالج مخاوف المجتمعات المحلية رح تضل هشة. كمان ملف المعتقلين والمفقودين وحقوق المتضررين رح يضل معيار أساسي لثقة السوريين بأي مرحلة جديدة."],
-["الاقتصاد وإعادة الإعمار","الاقتصاد السوري رح يواجه فجوة ضخمة بين حجم الحاجات والموارد المتاحة. الكهرباء والوقود والمياه والنقل والسكن والبنية التحتية رح يكونوا أساس أي خطة تعاف. إلياس بشوف إن عودة النشاط التجاري رح تبدأ بالمناطق اللي فيها استقرار وخدمات، بينما المناطق المتضررة بشكل كبير رح تحتاج تمويل طويل الأمد. العقوبات والتحويلات المصرفية والاستثمار الخارجي رح يحددوا سرعة التعافي. عودة اللاجئين مرتبطة بوجود سكن وفرص عمل ومدارس وضمانات أمنية، مش بمجرد إعلان سياسي."],
-["الأمن والمناطق","ملف السلاح وتعدد القوى المحلية رح يضل من أصعب الملفات. إلياس بشوف إن تثبيت الأمن بحاجة لترتيبات واضحة تمنع الانتقام وتضمن حماية المدنيين وتوحيد المؤسسات. شمال البلاد وشرقها والجنوب رح يواجهوا تحديات مختلفة، من إدارة الموارد للحدود والعلاقات مع القوى الإقليمية. أي توتر بين المكونات أو بين السلطات المحلية رح ينعكس على حركة التجارة وعودة السكان. الأولوية رح تكون منع تجدد المواجهات وحماية الطرق والمرافق العامة."],
-["العلاقات الإقليمية","تركيا والعراق والأردن ولبنان ودول الخليج رح يكون إلهم دور مباشر بمستقبل سوريا. ملف الحدود والتجارة والطاقة واللاجئين رح يحكم العلاقات. إلياس بشوف إن دمشق رح تحاول تنوع علاقاتها الخارجية وتفتح قنوات اقتصادية واسعة، بس الثقة رح تحتاج خطوات عملية. العلاقة مع إسرائيل رح تضل مرتبطة بأمن الجنوب والجولان والتحركات الإقليمية، وأي تصعيد بالمنطقة رح يرفع الضغط على الأراضي السورية."],
-["المجتمع والخدمات","عودة العائلات رح ترفع الطلب على المدارس والمستشفيات والمساكن والمياه. الفجوة بين المدن والأرياف رح تكون واضحة، وكذلك الفرق بين المناطق اللي حافظت على مؤسسات خدمية والمناطق اللي تضررت بشكل واسع. إلياس بشوف إن جيل الشباب رح يكون أمام قرار صعب بين البقاء والمغادرة، خصوصا مع محدودية فرص العمل. إعادة فتح الجامعات وتطوير التدريب المهني رح يكونوا ضروريين لتأمين كوادر لمرحلة إعادة البناء."],
-["المناخ والموارد","المياه رح تكون من أهم ملفات الأمن الوطني السوري. الجفاف وتراجع الأمطار والضغط على الأنهار وشبكات الري رح يؤثروا على الزراعة وأسعار الغذاء. موجات الحر والحرائق بالمناطق الحرجية والسيول بالمناطق المنخفضة رح تفرض تحسين الإنذار المبكر وإدارة السدود. إلياس بشوف إن ملف المياه مع تركيا والعراق رح يكتسب أهمية أكبر، لأن الأمن المائي مرتبط بالاستقرار الاقتصادي والاجتماعي."]
-]},
-{
-id:"ps",name:"فلسطين",flag:"🇵🇸",region:"المشرق العربي",
-sections:[
-["المشهد السياسي","إلياس بشوف إن القضية الفلسطينية رح تبقى في قلب السياسة الدولية خلال 2027، لكن التحدي الأكبر رح يكون تحويل الاهتمام الدولي إلى مسار سياسي قابل للحياة. الانقسام الداخلي والتمثيل السياسي ومستقبل إدارة غزة والضفة رح يحددوا شكل المرحلة. أي ترتيبات انتقالية رح تواجه أسئلة عن الشرعية والتمويل والأمن وإعادة الإعمار. الضغوط الشعبية رح تتركز على حماية المدنيين ووقف التهجير وتحسين الحياة اليومية، بينما رح تستمر الخلافات حول شكل الدولة والضمانات الدولية."],
-["غزة وإعادة الإعمار","إعادة إعمار غزة رح تكون من أعقد عمليات إعادة البناء بالمنطقة بسبب حجم الدمار والحاجة للمساكن والمستشفيات والمدارس والمياه والكهرباء. التمويل وحده مش كافي؛ المطلوب إدارة شفافة، مواد بناء، ضمانات وصول، وبيئة أمنية تسمح باستمرار العمل. إلياس بشوف إن الدول المانحة رح تربط مساهماتها بترتيبات سياسية وأمنية، بينما السكان رح يواجهوا تحدي العودة للحياة الطبيعية وسط نقص الخدمات وفرص العمل. ملف المفقودين والجرحى والعائلات النازحة رح يظل إنساني وأساسي."],
-["الضفة الغربية والقدس","الضفة الغربية رح تواجه ضغوط مرتبطة بالتوسع الاستيطاني والحركة الاقتصادية والاقتحامات والتوترات المحلية. القدس رح تظل مركز حساس بسبب الأماكن المقدسة والوضع القانوني والسياسي. إلياس بشوف إن أي تغيير على الأرض رح ينعكس على المواقف العربية والدولية، وقد يرفع التوتر الشعبي. الاقتصاد الفلسطيني رح يتأثر بقيود الحركة والعمل والتجارة، وباعتماد قطاعات واسعة على التصاريح والتحويلات والمساعدات."],
-["العلاقات الدولية","الاعترافات الدولية بالدولة الفلسطينية والضغوط القانونية والدبلوماسية رح تظل أدوات أساسية. مواقف الولايات المتحدة والاتحاد الأوروبي والدول العربية رح تؤثر على فرص التسوية وعلى التمويل. إلياس بشوف إن الحكومات رح تواجه ضغط من شعوبها ومؤسساتها لاتخاذ مواقف أوضح تجاه حماية المدنيين والقانون الدولي. دور الأمم المتحدة والمحاكم الدولية رح يظل حاضر، لكن التحدي هو تحويل القرارات إلى إجراءات ملموسة."],
-["الاقتصاد والمجتمع","البطالة والفقر وتعطل التعليم والصحة رح يكونوا من أكبر التحديات. المؤسسات الصغيرة والمزارعون والتجار رح يحتاجوا دعم لإعادة تشغيل أعمالهم. إلياس بشوف إن التعليم عن بعد والتدريب المهني والمبادرات المحلية رح يساعدوا بعض المجتمعات على الصمود، لكن الفجوة بالخدمات رح تظل كبيرة. الشباب رح يواجهوا ضغوط نفسية واجتماعية واقتصادية، ورح يكون دور العائلات والمؤسسات الأهلية أساسي."],
-["المياه والمناخ","شح المياه وارتفاع الحرارة وتراجع الأراضي الزراعية رح يزيدوا الضغط على الأمن الغذائي. شبكات المياه والصرف الصحي بحاجة لإصلاح واسع، خصوصا بالمناطق المتضررة. إلياس بشوف إن أي خطة تعاف لازم تشمل الطاقة الشمسية وإدارة المياه والزراعة الملائمة للمناخ، لأن إعادة بناء المباني من دون بنية مائية وكهربائية مستقرة ما بتكفي."]
-]},
-{
-id:"ir",name:"إيران",flag:"🇮🇷",region:"غرب آسيا",
-sections:[
-["القيادة والسياسة","إلياس بشوف إن إيران رح تدخل 2027 تحت ضغط سياسي وأمني واقتصادي متداخل. العلاقة بين المؤسسات السياسية والأمنية رح تكون محورية، خصوصا مع استمرار آثار المواجهة الإقليمية والعقوبات. القيادة رح تواجه سؤالين متلازمين: كيف تحافظ على نفوذها الإقليمي، وكيف تخفف الضغط على الاقتصاد والمجتمع. أي تغيير بالسياسة الخارجية رح يحتاج توازن بين مطالب الداخل ومخاوف المؤسسات الأمنية. الاحتجاجات المعيشية والضغوط على العملة والخدمات رح تظل مؤشرات مهمة على المزاج الشعبي."],
-["الاقتصاد والطاقة","النفط والغاز رح يظلوا أهم مصادر القوة الاقتصادية الإيرانية، لكن العقوبات وصعوبة التحويلات والاستثمار رح تحد من الاستفادة الكاملة من الموارد. إلياس بشوف إن الاقتصاد رح يواجه تحديات بالتضخم وسعر العملة والقدرة الشرائية، مع تفاوت بين القطاعات المرتبطة بالطاقة والقطاعات الاستهلاكية. تطوير البنية التحتية للطاقة والمصافي والنقل بحاجة إلى تمويل وتقنيات وشراكات. أي اضطراب بالممرات البحرية أو صادرات الطاقة رح ينعكس على الموازنة وعلى الأسواق العالمية."],
-["الأمن الإقليمي","العلاقة مع الولايات المتحدة وإسرائيل ودول الخليج رح تكون العامل الأكثر تأثيرا على المشهد الأمني. آثار المواجهة السابقة رح تترك أسئلة حول الردع والضمانات والرقابة النووية. إلياس بشوف إن خطر التصعيد رح يظل قائما، لكن كلفة المواجهة الواسعة رح تدفع أطراف كثيرة للبحث عن قنوات تفاوض. أمن الملاحة بمضيق هرمز رح يبقى ملف عالمي، لأن أي اضطراب فيه بيأثر على النفط والشحن والتأمين وأسعار الغذاء."],
-["الدبلوماسية والجوار","إيران رح تحتاج علاقات عملية مع العراق وتركيا ودول الخليج وباكستان وأفغانستان، حتى مع استمرار الخلافات السياسية. التجارة البرية والطاقة والحدود رح تفرض تعاون يومي. إلياس بشوف إن دول الخليج رح توازن بين حماية أمنها والحفاظ على قنوات اتصال مع طهران. الصين وروسيا رح تظلا شريكين مهمين، لكنهما رح تتصرفان وفق مصالحهما، وما رح يكون الدعم الخارجي بديلا عن تسوية الملفات الأساسية."],
-["المجتمع والتكنولوجيا","الشباب والجامعات والشركات التقنية رح يواجهوا قيود مرتبطة بالعقوبات والإنترنت وفرص العمل. إلياس بشوف إن الفجوة بين طموحات الجيل الجديد والسياسات الرسمية رح تظل مؤثرة. هجرة الكفاءات رح تضغط على قطاعات الطب والهندسة والتكنولوجيا. وفي المقابل، الخبرات المحلية بمجالات البرمجيات والطاقة والطب ممكن تظل مصدر قدرة داخلية، بشرط توفر بيئة اقتصادية تسمح بالنمو."],
-["المياه والمناخ","إيران من الدول المعرضة لضغط مائي كبير، خصوصا بالمناطق اللي عانت من الجفاف واستنزاف المياه الجوفية. موجات الحر رح تزيد استهلاك الكهرباء والمياه، وقد تؤثر على الزراعة والمدن. إلياس بشوف إن إدارة السدود والري وإصلاح الشبكات رح تصير قضايا أمن اقتصادي واجتماعي. العواصف الترابية وتراجع الأراضي الزراعية رح يفرضوا تعاون إقليمي، لأن آثار التصحر ما بتوقف عند الحدود."]
-]},
-{
-id:"de",name:"ألمانيا",flag:"🇩🇪",region:"أوروبا",
-sections:[
-["السياسة والانتخابات","إلياس بشوف إن ألمانيا رح تركز خلال 2027 على استعادة الثقة بالقدرة الحكومية على اتخاذ قرارات طويلة الأمد. الهجرة والطاقة والضرائب والإنفاق الدفاعي رح يظلوا ملفات حساسة بين الأحزاب. صعود التيارات الشعبوية رح يضغط على الأحزاب التقليدية ويغير لغة الحملات السياسية، خصوصا بالمناطق اللي بتحس إن النمو الاقتصادي وفرص العمل ما عم يوصلوا إلها بالتساوي. الحكومة رح تواجه اختبار التوفيق بين الانضباط المالي والاستثمار بالبنية التحتية والتعليم والدفاع."],
-["الصناعة والاقتصاد","الصناعة الألمانية رح تواجه منافسة قوية من الولايات المتحدة والصين، خصوصا بالسيارات والبطاريات والآلات والمواد الكيميائية. التحول للسيارات الكهربائية والبرمجيات والذكاء الاصطناعي رح يفرض استثمارات كبيرة وتغيير بمهارات العمال. إلياس بشوف إن الشركات اللي بتنجح بدمج التكنولوجيا مع التصنيع رح تحافظ على قدرتها التنافسية، بينما الشركات اللي بتتأخر بالتحديث رح تواجه ضغط على الأرباح والوظائف. كلفة الطاقة والتمويل والعمالة رح تظل عوامل حاسمة."],
-["الطاقة والبنية التحتية","ألمانيا رح تواصل تنويع مصادر الطاقة وتوسيع الشبكات والتخزين والطاقة المتجددة. التحدي مش بس إنتاج الكهرباء، بل نقلها وتوفيرها بسعر تنافسي للصناعة. إلياس بشوف إن النقاش حول الغاز ومحطات الطاقة والشبكات رح يبقى سياسيا واقتصاديا بنفس الوقت. تحديث السكك الحديدية والجسور والطرق والاتصالات رح يكون ضروري لتقليل الاختناقات وتحسين الإنتاجية."],
-["أوروبا والأمن","ألمانيا رح تتحمل دور أكبر بأمن أوروبا ودعم أوكرانيا وتطوير الصناعات الدفاعية الأوروبية. العلاقة مع الولايات المتحدة رح تظل مهمة، لكن أوروبا رح تسعى لزيادة استقلالها الدفاعي. إلياس بشوف إن أي تطور بالحرب الروسية الأوكرانية رح ينعكس على الإنفاق الدفاعي والطاقة واللاجئين والسياسة الداخلية الألمانية. كمان العلاقة التجارية مع الصين رح تتأرجح بين الحاجة للسوق الصينية والرغبة بتقليل الاعتماد على مورد واحد."],
-["المجتمع والهجرة","سوق العمل بحاجة إلى عمال مهرة، بينما النقاش حول الهجرة والاندماج رح يظل محتدم. إلياس بشوف إن نجاح ألمانيا رح يعتمد على تسهيل الاعتراف بالشهادات، وتعليم اللغة، وتسريع الإجراءات الإدارية، وتحسين السكن والنقل. كبار السن رح يزيدوا الضغط على أنظمة التقاعد والصحة، ورح تحتاج الشركات إلى تدريب مستمر حتى تواكب التحول الرقمي."],
-["المناخ والطقس","ألمانيا رح تواجه تحديات من موجات الحر والجفاف بالمناطق الداخلية، ومن الأمطار الغزيرة والفيضانات بالمناطق القريبة من الأنهار. إلياس بشوف إن حماية المدن والبنية التحتية من الطقس القاسي رح تصير جزء من التخطيط الاقتصادي، مش ملف بيئي منفصل. التوسع بالطاقة المتجددة والعزل الحراري والنقل العام رح يخلق فرص عمل، لكنه رح يفرض كلفة انتقالية على الأسر والشركات."]
-]},
-{
-id:"us",name:"الولايات المتحدة",flag:"🇺🇸",region:"أميركا الشمالية",
-sections:[
-["السلطة والسياسة","إلياس بشوف إن 2027 رح تكون سنة سياسية صاخبة بالولايات المتحدة، مع تأثير نتائج انتخابات الكونغرس النصفية على قدرة الإدارة على تمرير سياساتها. الاستقطاب بين الحزبين رح ينعكس على الموازنة والهجرة والضرائب والسياسة الخارجية. المحاكم والولايات والكونغرس رح يكون إلهم دور أكبر بتحديد حدود السلطة التنفيذية. ملف الخلافة السياسية والتحضير للانتخابات الرئاسية التالية رح يبدأ يفرض نفسه على المشهد العام."],
-["الاقتصاد والأسواق","الاقتصاد الأميركي رح يستفيد من الاستثمار بالتكنولوجيا والذكاء الاصطناعي والطاقة، لكن ارتفاع كلفة الاقتراض والديون الحكومية ممكن يضغط على الموازنة والأسواق. إلياس بشوف إن سوق الأسهم رح يظل حساس لتوقعات أرباح شركات التكنولوجيا، خصوصا مع تضخم الاستثمارات بمراكز البيانات والرقائق. أي تصحيح قوي بالتقييمات رح ينعكس على ثروة الأسر وصناديق التقاعد، بينما الشركات اللي عندها إنتاجية فعلية من الذكاء الاصطناعي رح تكون بوضع أفضل."],
-["الذكاء الاصطناعي والتكنولوجيا","المنافسة على الرقائق والحوسبة ومراكز البيانات رح تظل جزء من الأمن القومي الأميركي. إلياس بشوف إن الشركات رح تواجه مطالب أكبر بالشفافية وحماية البيانات وسلامة الأنظمة، مع تصاعد مخاوف الوظائف والأمن السيبراني. الحكومة رح تحاول الموازنة بين الابتكار والرقابة، وبين حماية السوق المحلي والتجارة الدولية. الجامعات والشركات الناشئة رح تظل محركات أساسية، لكن الوصول للطاقة والمياه والعمالة المتخصصة رح يحدد سرعة التوسع."],
-["العالم والتحالفات","العلاقة مع الصين رح تظل خليط من المنافسة والتفاوض، خصوصا بالتجارة والتكنولوجيا وتايوان. أوروبا رح تطالب واشنطن بتوضيح التزاماتها الأمنية، بينما دول الخليج رح تركز على أمن الطاقة والدفاع والتكنولوجيا. إلياس بشوف إن تداعيات الحرب مع إيران رح تترك أثرا طويل على ثقة الحلفاء وعلى طرق التجارة والطاقة. السياسة الأميركية رح تواجه تحدي الحفاظ على الردع من دون الانجرار لمواجهات طويلة ومكلفة."],
-["الطاقة والمناخ","الولايات المتحدة رح تواصل الاستفادة من النفط والغاز والطاقة المتجددة، لكن الخلاف السياسي حول المناخ والتنظيم رح يبقى واضح. موجات الحر والحرائق والفيضانات والأعاصير رح تفرض كلفة على شركات التأمين والبلديات والبنية التحتية. إلياس بشوف إن الاستثمار بالشبكات والتخزين والطاقة المحلية رح يرتبط بالأمن الاقتصادي، خصوصا مع الطلب الكبير من مراكز البيانات والصناعة."],
-["المجتمع والعمل","تكلفة السكن والرعاية الصحية والتعليم رح تظل من أبرز مصادر القلق لدى الأسر. الذكاء الاصطناعي رح يغير طبيعة وظائف مكتبية كثيرة، بينما رح تزيد الحاجة للمهارات التقنية والصحية والحرفية. إلياس بشوف إن التفاوت بين المدن والمناطق الريفية رح يظل مؤثرا على السياسة، وإن قدرة الاقتصاد على خلق وظائف مستقرة رح تكون أهم من أرقام النمو وحدها."]
-]}
-];
+let language='ar';
 
-function openCurtain(){
- document.getElementById("curtain").style.opacity="0";
- setTimeout(()=>{
-  document.getElementById("curtain").classList.add("hidden");
-  document.getElementById("register").classList.remove("hidden");
- },1300);
+const labels={
+ar:['العالم','الانفجارات','المسيّرات','الممرات البحرية','الحدود','الشرق الأوسط','أوروبا','السفارات','الجيوش','السياسة','المفاجآت'],
+de:['Welt','Explosionen','Drohnen','Seewege','Grenzen','Naher Osten','Europa','Botschaften','Armeen','Politik','Überraschungen']
+};
+const ids=['global','explosions','drones','sea','borders','middleeast','europe','embassies','armies','politics','surprises'];
+
+function setLang(l){
+ language=l;
+ const ar=l==='ar';
+ document.documentElement.lang=l;
+ document.getElementById('welcome').textContent=ar?
+ 'أهلا فيكن بعالمي. هون رح تقرأوا توقعاتي عن سنة 2027: السياسة، الحروب، الانفجارات، المسيّرات، الحدود والممرات البحرية. أنا إلياس، وهيدي نظرتي للسنة الجاية.':
+ 'Willkommen in meiner Welt. Hier lesen Sie meine persönlichen Einschätzungen für 2027: Politik, Konflikte, Explosionen, Drohnen, Grenzen und Seewege.';
+ document.getElementById('introTitle').textContent=ar?'توقعات إلياس الشخصية 2027':'Elias’ persönliche Prognosen 2027';
+ document.getElementById('enter').textContent=ar?'ادخلوا إلى عالم التوقعات':'Zu den Prognosen';
+ document.getElementById('regTitle').textContent=ar?'قبل الدخول إلى التوقعات':'Vor dem Eintritt';
+ document.getElementById('regText').textContent=ar?'اكتبوا الاسم اللي بتحبوا يظهر، وعمركم.':'Bitte geben Sie Ihren gewünschten Namen und Ihr Alter ein.';
+ document.getElementById('nickname').placeholder=ar?'الاسم أو اللقب':'Name oder Spitzname';
+ document.getElementById('age').placeholder=ar?'العمر':'Alter';
+ document.getElementById('start').textContent=ar?'تابعوا':'Weiter';
+ document.getElementById('loadText').textContent=ar?'انتظروا، إلياس عم يجهّز التوقعات':'Bitte warten, Elias bereitet die Prognosen vor';
+ document.getElementById('stormTitle').textContent=ar?'هلق تقدر تقرأ التوقعات':'Jetzt kannst du die Prognosen lesen';
+ document.getElementById('stormText').textContent=ar?'تفضل... عالم إلياس ناطرك':'Willkommen... Elias’ Welt wartet auf dich';
+ document.getElementById('stormButton').textContent=ar?'تفضل، افتح التوقعات':'Weiter zu den Prognosen';
+ document.getElementById('siteTitle').textContent=ar?'توقعات إلياس الشخصية لعام 2027':'Elias’ persönliche Prognosen für 2027';
+ document.getElementById('siteSubtitle').textContent=ar?'سنة التوترات والحدود والممرات البحرية والأحداث الكبيرة':'Ein Jahr der Spannungen, Grenzen, Seewege und großen Ereignisse';
+ document.getElementById('disclaimer').textContent=ar?'التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل':'Dies sind Elias’ persönliche Einschätzungen und keine Garantie, dass diese Ereignisse eintreten.';
+ document.getElementById('arabic').style.display=ar?'block':'none';
+ document.getElementById('german').style.display=ar?'none':'block';
+ document.getElementById('site').dir=ar?'rtl':'ltr';
+ const nav=document.getElementById('navigation');
+ nav.innerHTML='';
+ ids.forEach((id,i)=>{
+  const b=document.createElement('button');
+  b.textContent=labels[l][i];
+  b.onclick=()=>go(id);
+  nav.appendChild(b);
+ });
 }
-function beginWaiting(){
- const nick=document.getElementById("nickname").value.trim();
- const age=Number(document.getElementById("age").value);
- if(!nick||!age||age<10||age>120){alert("اكتبوا الاسم المستعار والعمر بشكل صحيح.");return}
- window.userNick=nick;
- window.lang=document.getElementById("language").value;
- document.getElementById("register").classList.add("hidden");
- document.getElementById("waitScreen").classList.remove("hidden");
- const phases=[
- ["السماء هادئة والنجوم عم تلمع...","0%"],
- ["الغيوم عم تتجمع فوق الأفق...","25%"],
- ["الرياح عم تقوى والعاصفة تقترب...","50%"],
- ["المطر عم ينزل والبرق عم يضوي السما...","75%"],
- ["الثلج عم يغطي المشهد...","100%"]
- ];
- let sec=30;
- const rain=document.getElementById("rain"),snow=document.getElementById("snow");
+function showRegister(){
+ document.getElementById('intro').style.display='none';
+ document.getElementById('register').style.display='flex';
+}
+function beginLoading(){
+ const name=document.getElementById('nickname').value.trim();
+ const age=Number(document.getElementById('age').value);
+ if(!name||!age||age<1||age>120){
+  alert(language==='ar'?'اكتبوا الاسم والعمر بشكل صحيح.':'Bitte geben Sie einen Namen und ein gültiges Alter ein.');
+  return;
+ }
+ document.getElementById('register').style.display='none';
+ document.getElementById('loading').style.display='flex';
+ let seconds=20;
+ document.getElementById('count').textContent=seconds;
  const timer=setInterval(()=>{
-  sec--;
-  document.getElementById("countdown").textContent=sec;
-  document.getElementById("bar").style.width=((30-sec)/30*100)+"%";
-  const phase=Math.min(4,Math.floor((30-sec)/6));
-  document.getElementById("waitText").textContent=phases[phase][0];
-  rain.style.opacity=phase>=3?".65":"0";
-  snow.style.opacity=phase>=4?".7":"0";
-  if(sec<=0){
+  seconds--;
+  document.getElementById('count').textContent=seconds;
+  if(seconds<=0){
    clearInterval(timer);
-   document.getElementById("waitScreen").classList.add("hidden");
-   document.getElementById("main").classList.remove("hidden");
-   document.getElementById("welcome").textContent=window.lang==="de"?"Willkommen, "+nick:"أهلا "+nick;
-   renderCountries();
+   document.getElementById('loading').style.display='none';
+   // عتمة مفاجئة ثم ظهور السماء والبرق
+   document.getElementById('storm').style.display='flex';
   }
  },1000);
 }
-function renderCountries(){
- const q=document.getElementById("search").value.trim().toLowerCase();
- const grid=document.getElementById("countryGrid");
- grid.innerHTML="";
- countries.filter(c=>c.name.toLowerCase().includes(q)||c.region.toLowerCase().includes(q)).forEach(c=>{
-  const b=document.createElement("button");
-  b.className="country-card";
-  b.innerHTML="<strong>"+c.flag+" "+c.name+"</strong><span>"+c.region+"</span>";
-  b.onclick=()=>showCountry(c.id);
-  grid.appendChild(b);
- });
+function openPredictions(){
+ document.getElementById('storm').style.display='none';
+ document.getElementById('site').style.display='block';
+ window.scrollTo(0,0);
 }
-function showCountry(id){
- const c=countries.find(x=>x.id===id);
- const area=document.getElementById("articleArea");
- let html='<article class="article"><div class="meta">'+c.region+' · 2027</div><h2>'+c.flag+' توقعات إلياس الشخصية: '+c.name+'</h2>';
- html+='<p>هيدا الملف بيقدم قراءة شخصية لمسارات البلد خلال سنة 2027، وبيفصل بين التحديات الداخلية والعوامل الإقليمية والدولية اللي بتأثر على مستقبله.</p>';
- c.sections.forEach(s=>{html+='<h3>'+s[0]+'</h3><p>'+s[1]+'</p>'});
- html+='<div class="meta">ملف توقعات شخصي – 2027</div></article>';
- area.innerHTML=html;
- area.scrollIntoView({behavior:"smooth"});
+function go(id){
+ const prefix=language==='de'?'de-':'';
+ const target=document.getElementById(prefix+id);
+ if(target)target.scrollIntoView({behavior:'smooth'});
 }
+setLang('ar');
+setTimeout(()=>{document.getElementById('curtain').style.display='none'},2200);
 </script>
 </body>
 </html>
 ```
+
