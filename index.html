@@ -4,708 +4,402 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ELIAS SPIRIT | توقعات 2027</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
-
-:root{
- --gold:#d8b45b;
- --gold2:#f6dfa0;
- --black:#070707;
- --panel:#11100e;
- --muted:#aaa18d;
-}
-*{box-sizing:border-box}
-body{
- margin:0;background:var(--black);color:#eee;
- font-family:'Cairo',sans-serif;overflow-x:hidden;
-}
-button,input,select{font-family:inherit}
-header{
- position:sticky;top:0;z-index:10;
- background:rgba(5,5,5,.94);
- border-bottom:1px solid #6d5425;
- padding:13px 20px;display:flex;
- align-items:center;justify-content:space-between;
- backdrop-filter:blur(12px);
-}
-.logo{color:var(--gold);font-size:21px;font-weight:900;letter-spacing:2px}
-.header-small{font-size:11px;color:#aaa}
-.hero{
- min-height:75vh;display:flex;align-items:center;
- justify-content:center;text-align:center;padding:40px 20px;
- background:radial-gradient(ellipse at center,#282014 0%,#100e0b 40%,#050505 80%);
- position:relative;overflow:hidden;
-}
-.hero:before,.hero:after{
- content:"";position:absolute;top:0;bottom:0;width:50%;
- background:linear-gradient(90deg,#090504,#351d12,#090504);
- z-index:2;transition:transform 2.4s ease;
- box-shadow:0 0 50px #000;
-}
-.hero:before{right:0;border-left:2px solid #8e682c}
-.hero:after{left:0;border-right:2px solid #8e682c}
-.hero.open:before{transform:translateX(100%)}
-.hero.open:after{transform:translateX(-100%)}
-.hero-content{position:relative;z-index:1}
-.hero h1{font-size:clamp(36px,7vw,75px);color:var(--gold2);margin:0}
-.hero p{color:#c8b994;font-size:16px}
-.elias{
- width:145px;height:145px;border-radius:50%;
- margin:22px auto;background:radial-gradient(circle,#5a4831,#17120c 65%);
- border:2px solid var(--gold);display:flex;
- align-items:center;justify-content:center;
- font-size:70px;box-shadow:0 0 40px #b58a3944;
-}
-.gold{color:var(--gold)}
-.section{max-width:1050px;margin:35px auto;padding:0 18px}
-.panel{
- background:linear-gradient(145deg,#17140f,#0d0c0a);
- border:1px solid #5b4725;border-radius:15px;
- padding:25px;margin:20px 0;
- box-shadow:0 12px 40px #0008;
-}
-h2{color:var(--gold2);font-size:25px}
-h3{color:var(--gold);font-size:19px}
-p{line-height:2.1;color:#d4d0c7}
-input,select{
- width:100%;padding:13px;margin:8px 0 16px;
- background:#080808;border:1px solid #65502c;
- color:white;border-radius:8px;font-size:15px;
-}
-label{color:#d8c69b;font-size:14px}
-.gold-btn{
- background:linear-gradient(120deg,#9c762e,#f0d58b,#9c762e);
- color:#100d08;border:0;border-radius:8px;
- padding:13px 25px;font-weight:900;font-size:15px;
- cursor:pointer;width:100%;
-}
-.gold-btn:hover{filter:brightness(1.15)}
-#loading{display:none;text-align:center;padding:50px 15px}
-.loader{
- width:65px;height:65px;border:3px solid #3b3020;
- border-top-color:var(--gold);border-radius:50%;
- animation:spin 1s linear infinite;margin:25px auto;
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-#main{display:none}
-.nav{
- display:flex;flex-wrap:wrap;gap:8px;margin:20px 0;
-}
-.nav button{
- background:#17140f;color:#d9c18a;border:1px solid #66502b;
- padding:9px 13px;border-radius:7px;cursor:pointer;
-}
-.nav button.active{background:#b18a3d;color:#080705}
-.prediction{display:none}
-.prediction.active{display:block;animation:fade .5s}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.prediction p{font-size:15px;text-align:justify}
-.quote{
- border-right:3px solid var(--gold);padding:12px 17px;
- background:#17130d;margin:20px 0;color:#e8d5a5;
- line-height:2.1;
-}
-footer{text-align:center;color:#81775f;padding:35px 15px;font-size:12px}
-.smallnote{font-size:12px;color:#8f8778}
-@media(max-width:600px){
- header{padding:10px}.logo{font-size:17px}
- .panel{padding:17px}.hero{min-height:65vh}
-}
-</style>
-</head>
-<body>
-
-<header>
- <div class="logo">ELIAS SPIRIT</div>
- <div class="header-small">رؤية إلياس الشخصية • 2027</div>
-</header>
-
-<section class="hero" id="hero">
- <div class="hero-content">
-  <div class="elias">♟</div>
-  <h1>ELIAS SPIRIT</h1>
-  <p>وراء كل سنة حكاية... ووراء كل رؤية أسئلة.</p>
-  <p class="gold">توقعات إلياس الشخصية لعام 2027</p>
-  <button class="gold-btn" style="max-width:240px" onclick="openCurtain()">ادخل إلى عالم إلياس</button>
- </div>
-</section>
-
-<section class="section" id="registration">
- <div class="panel">
-  <h2>مرحباً بك في عالم إلياس</h2>
-  <p>قبل أن تبدأ جولتك، عرّفنا عن نفسك.</p>
-  <label>الاسم أو اللقب</label>
-  <input id="nickname" placeholder="اكتب اسمك أو لقبك">
-  <label>العمر</label>
-  <input id="age" type="number" min="1" max="120" placeholder="عمرك">
-  <label>برجك</label>
-  <select id="zodiac">
-   <option>اختر برجك</option>
-   <option>الحمل</option><option>الثور</option><option>الجوزاء</option>
-   <option>السرطان</option><option>الأسد</option><option>العذراء</option>
-   <option>الميزان</option><option>العقرب</option><option>القوس</option>
-   <option>الجدي</option><option>الدلو</option><option>الحوت</option>
-  </select>
-  <label>اللغة</label>
-  <select id="language">
-   <option value="ar">العربية</option>
-   <option value="de">Deutsch</option>
-  </select>
-  <button class="gold-btn" onclick="startJourney()">ابدأ رحلتك</button>
- </div>
-</section>
-
-<section id="loading" class="section">
- <div class="panel">
-  <div class="elias">♟</div>
-  <h2>انتظروا... إلياس عم يجهّز التوقعات</h2>
-  <p>عم يتم تحضير صفحات الرؤية لعام 2027...</p>
-  <div class="loader"></div>
-  <h2 id="timer" class="gold">30</h2>
-  <p class="smallnote">لحظات وبتبدأ جولتك بعالم ELIAS SPIRIT</p>
- </div>
-</section>
-
-<main id="main" class="section">
- <div class="panel" style="text-align:center">
-  <div class="elias">♟</div>
-  <h2>أهلاً <span id="welcome"></span></h2>
-  <p class="quote">«أنا إلياس... وهيدي رؤيتي الشخصية لعام 2027. بشوف أحداث وتغيّرات بملفات العالم، من السياسة والاقتصاد للأمن والطبيعة والتكنولوجيا. أهلاً فيكن بعالمي.»</p>
- </div>
-
- <h2>صفحات رؤية إلياس لعام 2027</h2>
- <p>اختار الموضوع لتقرأ الرؤية الخاصة فيه.</p>
- <div class="nav" id="navigation"></div>
-
- <div id="pages">
-
- <article class="prediction active" id="world">
- <div class="panel">
- <h2>العالم في 2027 – سنة التحوّلات الكبرى</h2>
- <p>إلياس بشوف إنّ عام 2027 رح يكون سنة مليانة تغيّرات على مستوى العالم، وإنّ المشهد الدولي رح يشهد تبدلات سياسية واقتصادية وأمنية بتشدّ اهتمام الناس. بشوف دول عم تعيد حساباتها، وتحالفات عم تتغيّر، وعلاقات بين حكومات رح تمرّ بمراحل صعبة قبل ما توصل لتفاهمات جديدة.</p>
- <p>إلياس بيتوقّع إنّ اجتماعات دولية كبيرة رح تحمل ملفات حساسة، وإنّ بعض القرارات رح تعمل ردود فعل واسعة بين الشعوب. بشوف إنّ الخلافات السياسية رح تكون حاضرة، وإنّ قضايا الحدود والطاقة والتجارة والهجرة رح ترجع بقوة إلى واجهة النقاشات.</p>
- <p>وبشوف كمان إنّ عام 2027 رح يحمل أخباراً أمنية من مناطق مختلفة، من حوادث انفجار وحرائق إلى تهديدات إرهابية وتحقيقات واسعة. إلياس بيتوقّع تشديد إجراءات الحماية حول شخصيات سياسية بارزة، وظهور أخبار عن محاولات اغتيال واستهداف من دون تحديد هويات أو جهات. وبشوف إنّ بعض الحكومات رح تتجه إلى إجراءات استثنائية لحماية المؤسسات والمرافق العامة.</p>
- <p>إلياس بشوف إنّ الاقتصاد والتكنولوجيا رح يكونوا جزءاً أساسياً من هالتغيّرات، وإنّ العالم رح يواجه تحديات جديدة بموضوع البنوك والاختراقات الإلكترونية والذكاء الاصطناعي. وبالنهاية، بشوف إنّ 2027 رح تترك وراءها أسئلة كبيرة وتغيّرات رح يضل تأثيرها واضحاً بالسنوات التالية.</p>
- </div></article>
-
- <article class="prediction" id="usa">
- <div class="panel">
- <h2>الولايات المتحدة الأميركية</h2>
- <p>إلياس بشوف إنّ الولايات المتحدة بتدخل سنة 2027 بمرحلة سياسية حساسة، وبتكون الخلافات الداخلية بين القوى السياسية من أبرز عناوين السنة. بشوف إنّ قرارات الإدارة الأميركية رح تفتح نقاشات واسعة حول الاقتصاد والهجرة والضرائب والعلاقات الخارجية، وإنّ اسم دونالد ترامب رح يضل حاضراً بقوة في المشهد السياسي والإعلامي.</p>
- <p>إلياس بيتوقّع إنّ العلاقة بين واشنطن وعدد من الدول رح تمرّ بمحطات صعبة، خصوصاً بملفات الصين وروسيا وإيران والتجارة الدولية. وبشوف إنّ الأسواق الأميركية رح تتأثر بقرارات اقتصادية جديدة، وإنّ موضوع الأسعار والديون وفرص العمل رح يشغل اهتمام الناس.</p>
- <p>أمنياً، إلياس بشوف تشديداً بالإجراءات حول المؤسسات والشخصيات العامة، وبيتوقّع أخباراً عن تهديدات ومحاولات استهداف لشخصيات سياسية بارزة، إلى جانب حوادث أمنية وانفجارات متفرقة تفتح تحقيقات واسعة. وبشوف إنّ الأمن الإلكتروني رح يكون من أكبر التحديات، مع أخبار عن اختراقات وتسريبات بيانات تطال مؤسسات وشركات.</p>
- <p>إلياس بشوف كمان إنّ الولايات المتحدة رح تواجه نقاشات حول الحرائق والعواصف والفيضانات، وإنّ بعض الولايات رح تكون أمام تحديات مناخية صعبة. وبيتوقّع إنّ سنة 2027 تكون مليانة قرارات داخلية وخارجية رح تترك أثرها على المشهد الأميركي.</p>
- </div></article>
-
- <article class="prediction" id="russia">
- <div class="panel">
- <h2>روسيا</h2>
- <p>إلياس بشوف إنّ روسيا رح تكون أمام سنة حساسة سياسياً ودبلوماسياً، وإنّ علاقتها مع الدول الغربية رح تضل من الملفات الأساسية. بشوف إنّ موسكو رح تدخل بمفاوضات واجتماعات جديدة حول ملفات دولية عالقة، وإنّ الملف الأوكراني رح يبقى حاضراً بكل التحركات السياسية.</p>
- <p>إلياس بيتوقّع ضغوطاً اقتصادية وتغيّرات بالتجارة والطاقة، ومحاولات لتوسيع العلاقات مع دول آسيوية. وبشوف إنّ القرارات المتعلقة بالعقوبات والأسواق رح تترك تأثيراً على المؤسسات والشركات والمواطنين.</p>
- <p>أمنياً، إلياس بشوف اهتماماً أكبر بحماية المنشآت والمرافق العامة، وبيتوقّع حوادث أمنية وتحقيقات واسعة وأخباراً عن تهديدات لشخصيات عامة. وبشوف إنّ التطورات العسكرية والتوترات الحدودية رح تضل من الملفات اللي بتشغل العالم.</p>
- </div></article>
-
- <article class="prediction" id="ukraine">
- <div class="panel">
- <h2>أوكرانيا</h2>
- <p>إلياس بشوف إنّ أوكرانيا رح تضل بواجهة الأحداث الدولية خلال 2027، وإنّ المفاوضات السياسية رح تكون محور اهتمام كبير. بشوف إنّ الضغوط الدولية رح تستمر للوصول إلى تفاهمات، وإنّ ملف إعادة الإعمار رح ياخد مساحة أوسع بالنقاشات والاجتماعات.</p>
- <p>إلياس بيتوقّع استمرار الاهتمام بالوضع الحدودي والدفاعات الجوية، وبشوف إنّ المساعدات المالية والعسكرية رح تشهد نقاشات وقرارات جديدة. كما بيتوقّع تطورات بملف اللاجئين والبنية التحتية والطاقة.</p>
- <p>وبشوف إنّ الغارات والقصف والتوترات العسكرية رح تضل من المخاوف الأساسية، وإنّ أي تطور ميداني رح ينعكس بسرعة على المفاوضات والعلاقات الأوروبية والدولية.</p>
- </div></article>
-
- <article class="prediction" id="middleeast">
- <div class="panel">
- <h2>الشرق الأوسط – لبنان وسوريا والعراق وفلسطين وإيران</h2>
- <p>إلياس بشوف إنّ الشرق الأوسط رح يكون من أكثر المناطق اللي بتشهد تغيّرات خلال 2027. بشوف إنّ العلاقات بين دول المنطقة رح تمرّ بمراحل من التوتر والتهدئة، وإنّ الاجتماعات الدبلوماسية رح تكون أساسية بمحاولة احتواء الخلافات.</p>
- <p>بالنسبة للبنان، إلياس بشوف إنّ الوضع السياسي والاقتصادي رح يضل حساس، وإنّ ملف إعادة الإعمار والكهرباء والمصارف والخدمات رح يرجع بقوة إلى الواجهة. وبيتوقّع نقاشات سياسية وتحركات شعبية واجتماعات خارجية حول الاستقرار.</p>
- <p>وبسوريا، إلياس بشوف إنّ المرحلة المقبلة رح تحمل تغيّرات سياسية وأمنية وإدارية، وإنّ ملفات الحدود والعودة والإعمار رح تكون حاضرة. وبالعراق، بشوف استمرار النقاشات حول الاقتصاد والطاقة والأمن والعلاقات الإقليمية، مع اهتمام كبير بحماية المؤسسات والمرافق الحيوية.</p>
- <p>أما إيران وفلسطين وإسرائيل، إلياس بشوف إنّ ملفات المفاوضات والعقوبات والأوضاع الإنسانية والتوترات العسكرية رح تضل من أبرز العناوين. وبيتوقّع أخباراً عن قصف وغارات وتوترات أمنية، إلى جانب تحركات دبلوماسية ومحاولات لاحتواء التصعيد.</p>
- <p>إلياس بشوف إنّ المنطقة رح تكون أمام سنة صعبة ومليانة تحولات، وإنّ أي تطور فيها رح يكون إله تأثير على دول الجوار وعلى الاقتصاد العالمي.</p>
- </div></article>
-
- <article class="prediction" id="asia">
- <div class="panel">
- <h2>الصين وتايوان وتركيا وكوريا الشمالية</h2>
- <p>إلياس بشوف إنّ آسيا رح تكون ساحة مهمة للتنافس السياسي والاقتصادي خلال 2027. بالصين، بشوف استمرار الاهتمام بالتجارة والتكنولوجيا والعلاقات مع الولايات المتحدة، وبيتوقّع تطورات جديدة بملف تايوان والتوازنات الإقليمية.</p>
- <p>وبتركيا، إلياس بشوف ملفات اقتصادية وسياسية مهمة، ونقاشات حول العلاقات مع أوروبا والشرق الأوسط. وبيتوقّع اهتماماً أكبر بملفات الحدود والطاقة والتجارة.</p>
- <p>أما كوريا الشمالية، إلياس بشوف إنّ الملف العسكري والتجارب والتصريحات السياسية رح يضلوا تحت متابعة دولية، وإنّ دول المنطقة رح تواصل الاهتمام بالدفاعات والإنذار المبكر.</p>
- </div></article>
-
- <article class="prediction" id="europe">
- <div class="panel">
- <h2>أوروبا – ألمانيا وفرنسا وبريطانيا وإيطاليا وإسبانيا</h2>
- <p>إلياس بشوف إنّ أوروبا رح تواجه سنة مليانة تحديات سياسية واقتصادية. بألمانيا، بشوف نقاشات حول الاقتصاد والصناعة والطاقة والهجرة، وإنّ الشركات والمؤسسات رح تكون أمام تغيّرات وضغوط جديدة.</p>
- <p>وبفرنسا، إلياس بيتوقّع استمرار الخلافات السياسية والاحتجاجات المرتبطة بالقرارات الاقتصادية والاجتماعية. وببريطانيا، بشوف اهتماماً بملفات المعيشة والخدمات والعلاقات التجارية.</p>
- <p>أما إيطاليا وإسبانيا واليونان، إلياس بشوف إنّ السياحة والطاقة والطقس والاقتصاد رح يكونوا من أبرز الملفات. وبيتوقّع عواصف وفيضانات وحرائق بمناطق أوروبية، مع إجراءات احترازية وتحديات للبنية التحتية.</p>
- </div></article>
-
- <article class="prediction" id="economy">
- <div class="panel">
- <h2>الاقتصاد العالمي والأسواق والبنوك</h2>
- <p>إلياس بشوف إنّ الاقتصاد العالمي رح يمرّ بتغيّرات واضحة خلال 2027، وإنّ الأسواق رح تتأثر بالقرارات السياسية وأسعار الطاقة والتجارة الدولية. بشوف إنّ الذهب والفضة والعملات رح يكونوا محور اهتمام المستثمرين، وإنّ حركة الدولار واليورو رح تفتح نقاشات واسعة حول مستقبل الأسواق.</p>
- <p>وبشوف إنّ بعض البنوك والمؤسسات المالية رح تواجه ضغوطاً ومشاكل إدارية وتقنية، وإنّ أخبار التحقيقات والتدقيق المالي رح تشغل الرأي العام. وبيتوقّع اضطرابات بأنظمة الدفع الإلكتروني وخدمات مصرفية ببعض المناطق، مع تشديد الرقابة على العمليات الرقمية.</p>
- <p>إلياس بشوف كمان إنّ شركات كبيرة رح تعلن تغييرات بخططها أو بإداراتها، وإنّ بعض القطاعات رح تواجه خسائر بينما قطاعات تانية رح تستفيد من التحولات التكنولوجية. وبشوف إنّ أسعار الغذاء والسكن والطاقة رح تضل من أبرز اهتمامات الناس.</p>
- </div></article>
-
- <article class="prediction" id="cyber">
- <div class="panel">
- <h2>الاختراقات والتكنولوجيا والدفاعات الإلكترونية</h2>
- <p>إلياس بشوف إنّ عام 2027 رح يكون سنة مفصلية بعالم التكنولوجيا والذكاء الاصطناعي. بشوف توسّعاً باستخدام الأنظمة الذكية بالمؤسسات والمستشفيات والبنوك والمدارس، وبيتوقّع إنّ التكنولوجيا رح تغيّر طريقة العمل والتواصل والخدمات اليومية.</p>
- <p>وبالمقابل، إلياس بشوف إنّ الاختراقات الإلكترونية وتسريب البيانات رح يكونوا من أبرز التحديات. بيتوقّع أخباراً عن هجمات رقمية تطال شركات ومؤسسات ومواقع عامة، وعن أعطال بخدمات إلكترونية وأنظمة دفع واتصالات. وبشوف إنّ الحكومات رح تزيد استثماراتها بالدفاعات الإلكترونية وحماية المعلومات.</p>
- <p>إلياس بيتوقّع كمان تطورات بأنظمة الإنذار والمراقبة والدفاع الجوي، وبشوف إنّ حماية البنية التحتية الرقمية رح تتحول إلى أولوية عالمية. وبيشوف إنّ النقاش حول الخصوصية والذكاء الاصطناعي رح يكبر خلال السنة.</p>
- </div></article>
-
- <article class="prediction" id="security">
- <div class="panel">
- <h2>الأمن والإرهاب والاغتيالات والانفجارات</h2>
- <p>إلياس بشوف إنّ الملف الأمني رح يكون من أكثر الملفات حضوراً بعام 2027. بشوف أخباراً عن محاولات اغتيال واستهداف شخصيات سياسية بارزة وشخصيات عامة بعدد من الدول، وإنّ هالأخبار رح تفتح نقاشات واسعة حول الحماية الأمنية والتحقيقات.</p>
- <p>إلياس بيتوقّع وقوع انفجارات وحوادث أمنية متفرقة بمناطق مختلفة، وبيشوف إنّ بعض هالحوادث رح تؤدي إلى إخلاءات احترازية وتشديد الإجراءات حول المرافق العامة. كما بشوف إنّ الإرهاب والتطرف رح يضلوا مصدر قلق، وإنّ اسم داعش رح يرجع إلى التداول مع أخبار عن ملاحقات أمنية وتحقيقات تتعلق بخلايا ومجموعات متطرفة.</p>
- <p>وبشوف إنّ بعض الدول رح تعلن رفع مستوى التأهب، وإنّ حماية المطارات ومحطات النقل والسفارات والمراكز التجارية رح تكون موضع اهتمام. وبيتوقّع إغلاقاً مؤقتاً لبعض المرافق أو تعليق خدمات دبلوماسية بسبب مخاوف أمنية.</p>
- <p>إلياس بشوف إنّ القصف والغارات والتوترات الحدودية رح تضل حاضرة ببعض المناطق، وإنّ الدفاعات الجوية وأنظمة الإنذار رح تكون جزءاً أساسياً من الأخبار. وبيتوقّع اجتماعات أمنية طارئة وتحقيقات دولية بعد حوادث بارزة.</p>
- </div></article>
-
- <article class="prediction" id="fires">
- <div class="panel">
- <h2>الحرائق والحوادث الصناعية</h2>
- <p>إلياس بشوف إنّ الحرائق رح تكون من الملفات اللي بتتكرر أخبارها خلال 2027. بشوف حرائق بمناطق سكنية وتجارية وصناعية، وحرائق غابات بمناطق بتشهد ارتفاعاً بدرجات الحرارة أو جفافاً لفترات طويلة.</p>
- <p>وبشوف حوادث بمصانع ومستودعات ومنشآت للطاقة، وإنّ بعض هالحوادث رح تفتح تحقيقات حول إجراءات السلامة والصيانة. وبيتوقّع إخلاء مبانٍ ومناطق محيطة ببعض المنشآت كإجراء احترازي، مع اهتمام أكبر بالدفاع المدني والاستجابة السريعة.</p>
- <p>إلياس بشوف إنّ بعض الدول رح تراجع قوانين السلامة والوقاية من الحرائق، وإنّ موضوع حماية الغابات والمرافق الصناعية رح ياخد اهتماماً أكبر.</p>
- </div></article>
-
- <article class="prediction" id="weather">
- <div class="panel">
- <h2>السماء والطقس والسيول والفيضانات</h2>
- <p>إلياس بشوف إنّ عام 2027 رح يحمل ظواهر جوية لافتة بمناطق مختلفة من العالم. بشوف سماء بألوان غير معتادة ببعض المناطق، وسحباً بأشكال لافتة، وظواهر ضوئية وجوية رح تثير فضول الناس وتنتشر صورها على وسائل التواصل.</p>
- <p>إلياس بيتوقّع عواصف قوية وأمطاراً غزيرة وسيولاً وفيضانات بمناطق مختلفة، وبيشوف إنّ بعض المدن رح تواجه تحديات بتصريف المياه وحماية الطرق والمباني. وبشوف موجات حر وجفاف بمناطق، وموجات برد وتساقط ثلوج بمناطق تانية.</p>
- <p>كمان إلياس بشوف إنّ حرائق الغابات والعواصف الترابية رح تكون من الملفات المهمة، وإنّ بعض الدول رح تعلن حالات طوارئ بسبب الأحوال الجوية. وبيتوقّع اهتماماً أكبر بالتغير المناخي وبحماية مصادر المياه والمحاصيل الزراعية.</p>
- <p>أما الظواهر الغريبة بالسماء، فإلياس بشوف إنّ بعض المشاهد رح تثير تساؤلات الناس، لكن تفسيرها العلمي رح يكون أساسياً قبل ربطها بأي أمر غير مألوف.</p>
- </div></article>
-
- <article class="prediction" id="health">
- <div class="panel">
- <h2>الصحة والطب والمستشفيات</h2>
- <p>إلياس بشوف إنّ سنة 2027 رح تحمل تطورات طبية وتكنولوجية مهمة. بشوف توسعاً باستخدام الذكاء الاصطناعي بالمستشفيات، وتحسيناً ببعض طرق التشخيص والعلاج، واهتماماً أكبر بالأبحاث والأدوية الجديدة.</p>
- <p>وبشوف إنّ بعض الدول رح تواجه تحديات صحية مرتبطة بالأمراض الموسمية والضغط على المستشفيات، وإنّ حملات الوقاية والتوعية رح تكون حاضرة. وبيتوقّع نقاشات حول أسعار الأدوية والتأمين الصحي وإمكانية الوصول إلى العلاج.</p>
- </div></article>
-
- <article class="prediction" id="travel">
- <div class="panel">
- <h2>السفر والمطارات والسفن والقطارات</h2>
- <p>إلياس بشوف إنّ حركة السفر العالمية رح تشهد تغيّرات خلال 2027. بشوف مطارات بتواجه ضغطاً كبيراً، ورحلات بتتأخر أو تتلغى بسبب الطقس أو الإجراءات الأمنية أو اضطرابات تشغيلية.</p>
- <p>إلياس بيتوقّع تشديد التفتيش ببعض المطارات، وصدور تحذيرات سفر مرتبطة بتطورات سياسية وأمنية. وبشوف إنّ بعض السفارات والقنصليات رح تعلّق خدماتها لفترات مؤقتة، وإنّ شركات الطيران رح تعدّل بعض خطوطها بحسب الظروف.</p>
- <p>وبشوف حوادث نقل بحرية وبرية وسكك حديدية تفتح نقاشات حول السلامة والصيانة، إلى جانب استثمارات جديدة بوسائل النقل الحديثة.</p>
- </div></article>
-
- <article class="prediction" id="energy">
- <div class="panel">
- <h2>الطاقة والغذاء والمياه</h2>
- <p>إلياس بشوف إنّ الطاقة رح تكون من أهم الملفات الاقتصادية بعام 2027. بشوف نقاشات حول النفط والغاز والطاقة النووية والطاقة الشمسية والرياح، وإنّ بعض الدول رح تعيد النظر بخططها لتأمين الكهرباء.</p>
- <p>وبشوف إنّ نقص المياه والجفاف رح يشكلوا تحدياً بمناطق مختلفة، وإنّ أسعار بعض المواد الغذائية رح تتأثر بالمواسم الزراعية والطقس والنقل. وبيتوقّع اهتماماً أكبر بمشاريع تخزين المياه وتحلية مياه البحر وحماية المحاصيل.</p>
- <p>إلياس بشوف إنّ الأمن الغذائي رح يكون موضوعاً أساسياً بالاجتماعات الدولية، وإنّ التعاون بين الدول رح يصير مهماً لتأمين الإمدادات والموارد.</p>
- </div></article>
-
- <article class="prediction" id="society">
- <div class="panel">
- <h2>المجتمع والتعليم والحياة اليومية</h2>
- <p>إلياس بشوف إنّ حياة الناس رح تتغير مع توسع التكنولوجيا وارتفاع الاهتمام بالذكاء الاصطناعي والعمل الرقمي. بشوف إنّ المدارس والجامعات رح تدخل بتغييرات جديدة بأساليب التعليم، وإنّ بعض المهن رح تتبدل طبيعتها مع تطور الأدوات الذكية.</p>
- <p>وبشوف إنّ قضايا السكن والبطالة والهجرة وتكاليف المعيشة رح تضل من أبرز هموم العائلات. وبيتوقّع احتجاجات وتحركات شعبية ببعض الدول بسبب قرارات اقتصادية أو اجتماعية.</p>
- <p>إلياس بشوف إنّ سنة 2027 رح تحمل تغيّرات بالعادات اليومية والتواصل والعمل، وإنّ الناس رح تكون أمام واقع جديد عم يتشكل بسرعة.</p>
- </div></article>
-
- <article class="prediction" id="africa">
- <div class="panel">
- <h2>أفريقيا – مصر والسودان وليبيا ودول القارة</h2>
- <p>إلياس بشوف إنّ أفريقيا رح تكون أمام ملفات سياسية واقتصادية وإنسانية مهمة خلال 2027. بمصر، بشوف اهتماماً بالاقتصاد والاستثمار والطاقة والمياه، وبيتوقّع استمرار النقاشات حول الأسعار والمشاريع والخدمات.</p>
- <p>وبالسودان، إلياس بشوف إنّ الاستقرار والأوضاع الإنسانية وإعادة بناء المؤسسات رح يضلوا من أبرز الملفات. وبليبيا، بشوف إنّ الحوار السياسي والموارد النفطية والملف الأمني رح يكونوا حاضرين بقوة.</p>
- <p>وبباقي دول القارة، إلياس بيتوقّع اهتماماً بملفات الغذاء والمياه والطاقة والانتخابات والتنمية، مع تحديات مناخية وأمنية بمناطق مختلفة.</p>
- </div></article>
-
- <article class="prediction" id="americas">
- <div class="panel">
- <h2>أميركا اللاتينية – البرازيل وفنزويلا ودول أخرى</h2>
- <p>إلياس بشوف إنّ أميركا اللاتينية رح تشهد نقاشات سياسية واقتصادية مهمة. بالبرازيل، بشوف اهتماماً بالاقتصاد والزراعة والبيئة والغابات، وبيتوقّع قرارات جديدة بملفات الاستثمار والطاقة.</p>
- <p>وبفنزويلا، إلياس بشوف استمرار الاهتمام بالأوضاع الاقتصادية والعلاقات الدولية والطاقة، وإنّ أي تغيّر سياسي رح يكون إله انعكاس على الأسواق الإقليمية.</p>
- <p>وبدول تانية بالمنطقة، بشوف ملفات الهجرة والأمن والتجارة والانتخابات حاضرة، إلى جانب تحديات مرتبطة بالأمطار الغزيرة والفيضانات وحرائق الغابات.</p>
- </div></article>
-
- <article class="prediction" id="closing">
- <div class="panel">
- <h2>الخاتمة – ماذا يرى إلياس في نهاية 2027؟</h2>
- <p>إلياس بشوف إنّ عام 2027 رح يكون سنة مليانة أحداث وتغيّرات على مستويات مختلفة. بشوف عالماً عم يتبدل بسرعة، ودول عم تعيد ترتيب علاقاتها، واقتصادات عم تواجه اختبارات جديدة، وتكنولوجيا عم تفتح أبواباً ما كانت موجودة من قبل.</p>
- <p>وبشوف إنّ ملفات الأمن والطبيعة والاقتصاد رح تضل من أبرز المواضيع اللي بتشغل الناس، وإنّ العالم رح يكون بحاجة إلى تعاون أكبر لمواجهة الأزمات وحماية المجتمعات.</p>
- <p>إلياس بيترك هالرؤية كقراءة شخصية للمستقبل، وبيذكّر إنّ الأيام وحدها بتكشف شو رح يتحقق وشو رح يبقى مجرد توقّع.</p>
- <div class="quote">«أنا إلياس... هيدي رؤيتي، وهيدا اللي بشوفه بعام 2027. المستقبل بيضل مفتوح، والحقيقة بتكشفها الأيام.»</div>
- </div></article>
-
- </div>
- <div class="panel">
-  <p class="smallnote">تنويه: جميع النصوص الواردة هي توقعات شخصية وتخيّلية منسوبة إلى إلياس لأغراض الترفيه، وليست أخباراً أو معلومات مؤكدة أو تحذيرات أمنية موثّقة. لا يمكن اعتبارها تنبؤات مضمونة بالمستقبل.</p>
- </div>
-</main>
-
-<footer>
- ELIAS SPIRIT © 2027<br>
- رؤية شخصية • توقعات • العالم
-</footer>
-
-<script>
-const pageNames=[
- ['world','العالم'],
- ['usa','أميركا'],
- ['russia','روسيا'],
- ['ukraine','أوكرانيا'],
- ['middleeast','الشرق الأوسط'],
- ['asia','آسيا'],
- ['europe','أوروبا'],
- ['economy','الاقتصاد والبنوك'],
- ['cyber','الاختراقات والتكنولوجيا'],
- ['security','الأمن والإرهاب'],
- ['fires','الحرائق'],
- ['weather','السماء والطقس'],
- ['health','الصحة والطب'],
- ['travel','السفر والمطارات'],
- ['energy','الطاقة والمياه'],
- ['society','المجتمع والتعليم'],
- ['africa','أفريقيا'],
- ['americas','أميركا اللاتينية'],
- ['closing','الخاتمة']
-];
-
-function openCurtain(){
- document.getElementById('hero').classList.add('open');
- setTimeout(()=>{
-  document.getElementById('registration').scrollIntoView({behavior:'smooth'});
- },500);
-}
-
-function startJourney(){
- const name=document.getElementById('nickname').value.trim();
- const age=document.getElementById('age').value;
- if(!name){alert('اكتب اسمك أو لقبك أولاً');return;}
- if(!age || age<1 || age>120){alert('اكتب عمرك بشكل صحيح');return;}
- document.getElementById('registration').style.display='none';
- document.getElementById('hero').style.display='none';
- document.getElementById('loading').style.display='block';
- let n=30;
- document.getElementById('timer').textContent=n;
- const interval=setInterval(()=>{
-  n--;
-  document.getElementById('timer').textContent=n;
-  if(n<=0){
-   clearInterval(interval);
-   document.getElementById('loading').style.display='none';
-   document.getElementById('main').style.display='block';
-   document.getElementById('welcome').textContent=name;
-   buildNavigation();
-   document.getElementById('main').scrollIntoView({behavior:'smooth'});
-  }
- },1000);
-}
-
-function buildNavigation(){
- const nav=document.getElementById('navigation');
- pageNames.forEach(([id,name],index)=>{
-  const b=document.createElement('button');
-  b.textContent=name;
-  if(index===0)b.classList.add('active');
-  b.onclick=()=>showPage(id,b);
-  nav.appendChild(b);
- });
-}
-function showPage(id,button){
- document.querySelectorAll('.prediction').forEach(p=>p.classList.remove('active'));
- document.getElementById(id).classList.add('active');
- document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- document.getElementById('pages').scrollIntoView({behavior:'smooth',block:'start'});
-}
-</script>
-</body>
-</html>
-```
-```html
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ELIAS SPIRIT – توقعات إلياس الشخصية 2027</title>
 <style>
+:root{--gold:#d8b45b;--dark:#080808;--panel:#151515;--muted:#aaa}
 *{box-sizing:border-box}
-body{margin:0;background:#080808;color:#eee;font-family:Tahoma,Arial,sans-serif;line-height:2}
-header{padding:35px 15px;text-align:center;background:radial-gradient(ellipse,#38270e,#080808 70%);border-bottom:1px solid #a7833e}
-.logo{font: bold clamp(28px,6vw,48px) Georgia,serif;color:#d9b45d;letter-spacing:3px}
-header p{color:#c9b47e;margin:5px}
-nav{position:sticky;top:0;z-index:5;background:#111;border-bottom:1px solid #493817;padding:12px;display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
-button{background:#17130b;border:1px solid #82652e;color:#e3c477;padding:9px 13px;border-radius:5px;cursor:pointer}
-button:hover{background:#604719;color:white}
-main{max-width:1100px;margin:25px auto;padding:0 15px}
-article{background:linear-gradient(145deg,#151515,#0b0b0b);border:1px solid #493817;border-radius:9px;padding:clamp(18px,4vw,38px)}
-h1,h2{color:#d8b45d;line-height:1.5}
-h1{font-size:clamp(23px,4vw,34px);margin-top:0}
-h2{font-size:21px;border-bottom:1px solid #493817;padding-bottom:8px}
-p{font-size:16px;text-align:justify;color:#ddd;margin:0 0 20px}
-#countryButtons{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
-#search{width:100%;padding:13px;background:#151515;color:white;border:1px solid #82652e;border-radius:5px;margin:15px 0}
-.section{color:#c5a75f;margin-top:25px}
-footer{text-align:center;border-top:1px solid #493817;padding:25px;color:#c5a75f;margin-top:35px}
-#intro{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse,#30220d,#050505 70%);display:flex;align-items:center;justify-content:center;padding:18px;transition:opacity 1.5s}
-.introbox{max-width:460px;width:100%;text-align:center;border:1px solid #a17b36;padding:25px;background:#0b0b0b;box-shadow:0 0 45px #7c561d55}
-.person{width:100px;height:100px;border-radius:50%;margin:0 auto 15px;background:radial-gradient(circle at 50% 30%,#c99b70 0 20%,transparent 21%),radial-gradient(ellipse at 50% 100%,#292929 0 45%,transparent 46%),#17120c;border:2px solid #bd984e}
-input,select{width:100%;padding:12px;margin:6px 0;background:#171717;color:white;border:1px solid #725728;border-radius:4px}
-.start{width:100%;padding:13px;background:#a47a2c;color:#090909;font-weight:bold;margin-top:10px}
-#loading{display:none;color:#d6b45e;margin-top:18px}
-.bar{height:5px;background:#292929;margin-top:10px}
-.bar span{display:block;width:0;height:5px;background:#d6b45e;transition:width 30s linear}
-@media(max-width:600px){nav{position:relative}p{font-size:15px}}
+body{margin:0;background:radial-gradient(circle at top,#242019,#080808 55%);color:#eee;font-family:Tahoma,Arial,sans-serif;line-height:2}
+header{text-align:center;padding:35px 15px 20px;border-bottom:1px solid #6f5727}
+h1,h2,h3{color:var(--gold)}
+h1{font-size:clamp(25px,5vw,43px);letter-spacing:2px;margin:0}
+.subtitle{color:#c6b68c}
+main{max-width:1150px;margin:auto;padding:20px}
+.panel{background:rgba(20,20,20,.96);border:1px solid #5b4926;border-radius:14px;padding:22px;margin:20px 0;box-shadow:0 10px 35px #0008}
+input,select,button{font:inherit;border-radius:8px;padding:12px;border:1px solid #79612e;background:#0b0b0b;color:#fff}
+input,select{width:100%;margin:7px 0 15px}
+button{background:linear-gradient(120deg,#8b6a28,#d8b45b);color:#100d07;font-weight:bold;cursor:pointer}
+button:hover{filter:brightness(1.15)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+nav button{font-size:14px;padding:8px 12px}
+.article{display:none;white-space:normal}
+.article.active{display:block}
+.article p{margin:0 0 18px;text-align:justify}
+.article h2{border-bottom:1px solid #59451e;padding-bottom:10px}
+.small{color:var(--muted);font-size:13px}
+#curtain{position:fixed;inset:0;z-index:10;background:#080604;display:flex;align-items:center;justify-content:center;text-align:center;transition:opacity 1.5s}
+.curtain-inner{padding:25px}
+.curtain-inner h1{font-size:clamp(30px,7vw,65px)}
+#loading{display:none;position:fixed;inset:0;z-index:9;background:#080808;align-items:center;justify-content:center;text-align:center}
+#site{display:none}
+#count{font-size:48px;color:var(--gold)}
+#search{max-width:100%;margin:10px 0}
+footer{text-align:center;color:#c5b27d;padding:25px 10px;border-top:1px solid #4b3b20;margin-top:35px}
+.hidden{display:none!important}
 </style>
 </head>
 <body>
 
-<div id="intro">
- <div class="introbox">
-  <div class="person"></div>
-  <div class="logo">ELIAS SPIRIT</div>
-  <p style="text-align:center;color:#cdb16c">أهلاً بكم… أنا إلياس، وعم حضّرلكم رؤيتي الخاصة لسنة 2027.</p>
-  <input id="nickname" placeholder="الاسم أو اللقب">
-  <input id="age" type="number" placeholder="العمر">
-  <select id="zodiac">
-   <option value="">اختار برجك</option>
-   <option>الحمل</option><option>الثور</option><option>الجوزاء</option>
-   <option>السرطان</option><option>الأسد</option><option>العذراء</option>
-   <option>الميزان</option><option>العقرب</option><option>القوس</option>
-   <option>الجدي</option><option>الدلو</option><option>الحوت</option>
-  </select>
-  <select id="language"><option>العربية</option><option>Deutsch</option></select>
-  <button class="start" onclick="begin()">الدخول إلى توقعات إلياس</button>
-  <div id="loading">انتظروا، إلياس عم يجهّز التوقعات… 30
-   <div class="bar"><span id="progress"></span></div>
-  </div>
+<div id="curtain">
+ <div class="curtain-inner">
+  <p class="subtitle">رؤية شخصية للسنة الجديدة</p>
+  <h1>ELIAS SPIRIT</h1>
+  <h2>توقعات إلياس الشخصية 2027</h2>
+  <p>افتحوا الستار وادخلوا إلى عالم إلياس</p>
+  <button onclick="openCurtain()">افتحوا الستار</button>
  </div>
 </div>
 
+<div id="loading">
+ <div>
+  <h1>ELIAS SPIRIT</h1>
+  <h2>انتظروا، إلياس عم يجهّز التوقعات</h2>
+  <p>عم يتم تحضير الصفحات...</p>
+  <div id="count">30</div>
+ </div>
+</div>
+
+<div id="site">
 <header>
- <div class="logo">ELIAS SPIRIT</div>
- <p>توقعات إلياس الشخصية – 2027</p>
+ <h1>ELIAS SPIRIT</h1>
+ <div class="subtitle">توقعات إلياس الشخصية لعام 2027</div>
 </header>
-
-<nav>
- <button onclick="showPage('home')">الرئيسية</button>
- <button onclick="showGroup('arab')">الدول العربية</button>
- <button onclick="showGroup('foreign')">الدول الأجنبية</button>
- <button onclick="showGroup('topics')">مواضيع العالم</button>
-</nav>
-
 <main>
- <input id="search" placeholder="ابحث عن دولة أو موضوع..." oninput="filterCountries()">
- <div id="countryButtons"></div>
- <article id="content">
-  <h1>أهلاً بكم في عالم إلياس</h1>
-  <p>اختاروا البلد أو الموضوع لتقرؤوا رؤية إلياس الخاصة لسنة 2027.</p>
- </article>
-</main>
+<section class="panel" id="registration">
+ <h2>أهلاً وسهلاً في عالم إلياس</h2>
+ <p>قبل ما تبلّشوا القراءة، عرّفونا عن حالكن.</p>
+ <label>الاسم أو اللقب</label>
+ <input id="nickname" placeholder="اكتبوا الاسم أو اللقب">
+ <label>العمر</label>
+ <input id="age" type="number" min="1" max="120" placeholder="العمر">
+ <label>البرج</label>
+ <select id="zodiac">
+  <option>الحمل</option><option>الثور</option><option>الجوزاء</option>
+  <option>السرطان</option><option>الأسد</option><option>العذراء</option>
+  <option>الميزان</option><option>العقرب</option><option>القوس</option>
+  <option>الجدي</option><option>الدلو</option><option>الحوت</option>
+  <option>لا أرغب بالإجابة</option>
+ </select>
+ <label>اللغة</label>
+ <select id="language"><option value="ar">العربية</option><option value="de">Deutsch</option></select>
+ <button onclick="enterSite()">ادخلوا إلى التوقعات</button>
+</section>
 
-<footer>التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</footer>
+<section class="panel hidden" id="welcome"></section>
+
+<section class="panel hidden" id="content">
+ <h2>أرشيف توقعات 2027</h2>
+ <input id="search" placeholder="ابحثوا عن دولة أو موضوع..." oninput="filterNav()">
+ <nav id="navigation"></nav>
+ <div id="articles"></div>
+</section>
+</main>
+<footer>
+التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل
+</footer>
+</div>
 
 <script>
-const countries=[
-/* الدول العربية */
-["لبنان","arab","بيروت والجنوب والبقاع والشمال"],
-["سوريا","arab","دمشق وحلب والساحل والمناطق الحدودية"],
-["الأردن","arab","عمّان وإربد والعقبة والمناطق الحدودية"],
-["فلسطين","arab","القدس وغزة والضفة الغربية"],
-["العراق","arab","بغداد والبصرة والموصل وأربيل والحدود"],
-["السعودية","arab","الرياض وجدة ومكة والمدينة والمنطقة الشرقية"],
-["الكويت","arab","مدينة الكويت والموانئ والمنشآت النفطية"],
-["البحرين","arab","المنامة والمرافق المالية والموانئ"],
-["قطر","arab","الدوحة والمطار ومرافق الطاقة"],
-["الإمارات","arab","أبوظبي ودبي والشارقة والموانئ"],
-["عُمان","arab","مسقط وصلالة والموانئ والمناطق الجبلية"],
-["اليمن","arab","صنعاء وعدن والحديدة والمناطق الساحلية"],
-["مصر","arab","القاهرة والإسكندرية وسيناء والصعيد"],
-["السودان","arab","الخرطوم ودارفور والشرق والمناطق الزراعية"],
-["ليبيا","arab","طرابلس وبنغازي وسرت والموانئ النفطية"],
-["تونس","arab","تونس العاصمة وصفاقس وسوسة والمناطق الداخلية"],
-["الجزائر","arab","الجزائر العاصمة ووهران والصحراء والمناطق الساحلية"],
-["المغرب","arab","الرباط والدار البيضاء ومراكش وطنجة"],
-["موريتانيا","arab","نواكشوط ونواذيبو والمناطق الصحراوية"],
-["الصومال","arab","مقديشو وبوصاصو والموانئ والمناطق الداخلية"],
-["جيبوتي","arab","مدينة جيبوتي والموانئ والممرات البحرية"],
-["جزر القمر","arab","موروني والجزر والمناطق الساحلية"],
-
-/* الدول الأجنبية */
-["الولايات المتحدة","foreign","واشنطن ونيويورك وولايات الجنوب والساحل الغربي"],
-["روسيا","foreign","موسكو وسان بطرسبرغ والمناطق الحدودية"],
-["الصين","foreign","بكين وشنغهاي والمناطق الصناعية والساحلية"],
-["أوكرانيا","foreign","كييف وخاركيف والمناطق الشرقية والجنوبية"],
-["ألمانيا","foreign","برلين وفرانكفورت وميونخ وهامبورغ"],
-["فرنسا","foreign","باريس وليون ومرسيليا والمناطق الحدودية"],
-["بريطانيا","foreign","لندن ومانشستر وليفربول واسكتلندا"],
-["إيطاليا","foreign","روما وميلانو ونابولي والمناطق الساحلية"],
-["إسبانيا","foreign","مدريد وبرشلونة وفالنسيا والأندلس"],
-["تركيا","foreign","أنقرة وإسطنبول وإزمير والمناطق الحدودية"],
-["إيران","foreign","طهران وأصفهان ومشهد والمناطق الحدودية"],
-["إسرائيل","foreign","تل أبيب والقدس والمناطق الحدودية"],
-["الهند","foreign","نيودلهي ومومباي وبنغالور والمناطق الزراعية"],
-["باكستان","foreign","إسلام آباد وكراتشي ولاهور والمناطق الحدودية"],
-["اليابان","foreign","طوكيو وأوساكا والمناطق الساحلية"],
-["كوريا الشمالية","foreign","بيونغ يانغ والمناطق الحدودية"],
-["كوريا الجنوبية","foreign","سيول وبوسان والمناطق الصناعية"],
-["البرازيل","foreign","برازيليا وريو دي جانيرو وساو باولو والأمازون"],
-["فنزويلا","foreign","كاراكاس والمناطق النفطية والموانئ"],
-["جنوب أفريقيا","foreign","جوهانسبرغ وكيب تاون وديربان"],
-["أستراليا","foreign","سيدني وملبورن وبيرث والمناطق الداخلية"],
-["كندا","foreign","أوتاوا وتورونتو ومونتريال والمناطق الغربية"],
-["المكسيك","foreign","مكسيكو سيتي ومونتيري والمناطق الحدودية"],
-["الأرجنتين","foreign","بوينس آيرس وقرطبة والمناطق الزراعية"],
-["إندونيسيا","foreign","جاكرتا وبالي والجزر والمناطق البركانية"],
-["تايلاند","foreign","بانكوك وفوكيت والمناطق السياحية"],
-["نيجيريا","foreign","أبوجا ولاغوس والمناطق الشمالية"],
-["كينيا","foreign","نيروبي ومومباسا والمناطق الزراعية"],
-["إثيوبيا","foreign","أديس أبابا والمناطق الحدودية"],
-["سويسرا","foreign","جنيف وزيورخ وبازل والمراكز المالية"]
+const articles = [
+{
+name:"لبنان",
+body:[
+"إلياس بشوف إنّ سنة 2027 بلبنان بتكون سنة تحوّلات سياسية متلاحقة، مع استمرار النقاش حول شكل الدولة ودور المؤسسات وقدرتها على استعادة ثقة الناس. إلياس بيتوقع حركة اتصالات داخلية وخارجية، واجتماعات سياسية بتفتح ملفات قديمة وبتعيد طرح أسئلة الإصلاح والانتخابات والعلاقات بين القوى المختلفة. المشهد السياسي بيضلّ حساس، والقرارات الاقتصادية والاجتماعية بتكون تحت مراقبة الشارع.",
+"اقتصادياً، إلياس بشوف إنّ ملف المصارف والودائع والعملة بيضلّ من أكبر الملفات اللي بتشغل اللبنانيين. بتظهر نقاشات جديدة حول إعادة تنظيم القطاع المصرفي، وتوزيع المسؤوليات، وحماية حقوق المودعين، وبتكون التحويلات والأسعار والقدرة الشرائية مواضيع يومية. إلياس بيتوقع إنّ قطاعات السياحة والخدمات والمشاريع الصغيرة تحاول تتحرك، لكن الثقة والاستقرار بيضلّوا عنصرين أساسيين لأي تحسّن.",
+"أمنياً، إلياس بيتوقع بقاء التوترات الحدودية ضمن دائرة الاهتمام، مع تحذيرات سفر ورفع جهوزية أمنية في فترات مختلفة. وبيشوف إنّ الأخبار الأمنية ممكن تتضمن تفجيرات أو حوادث انفجار غامضة، وتحقيقات واسعة، وتشديد إجراءات الحماية حول مؤسسات ومرافق عامة. كما بتبقى مخاوف الإرهاب وعودة نشاط خلايا متطرفة حاضرة في الخطاب الأمني، مع متابعة أي إشارات مرتبطة بتنظيم داعش.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال لشخصيات سياسية أو شخصيات عامة بارزة بيعود إلى الواجهة خلال السنة، من دون أن يربط هالتوقع بأي اسم محدد. وبيتوقع إنّ هالأخبار ترفع مستوى الحماية والمرافقة الأمنية وتزيد النقاش حول أمن الشخصيات العامة. كما بتظهر ملفات قضائية وتحقيقات مرتبطة بالفساد والمال العام، وبتكون الشفافية والمحاسبة مطلبين أساسيين بالشارع.",
+"على مستوى الحياة اليومية، إلياس بيتوقع استمرار التحديات المتعلقة بالكهرباء والمياه والنفايات والطرقات والاتصالات. وبيشوف إنّ الأعطال والانقطاعات بتدفع الناس للاعتماد على حلول خاصة، فيما تتقدم مشاريع الطاقة الشمسية والإنترنت والخدمات الرقمية. وبالطقس، بتظهر فترات من الأمطار الغزيرة والفيضانات المحلية والحر الشديد، مع ضرورة الاهتمام بالبنية التحتية ومجاري المياه.",
+"السياحة والسفر بيضلّوا مرتبطين بالمناخ الأمني والاقتصادي. إلياس بشوف حركة سفر موسمية ونشاطاً في بعض المناطق، مقابل فترات بتظهر فيها تحذيرات سفر أو تغييرات ببرامج الرحلات. وبالمجتمع، بتضلّ الهجرة وفرص العمل والتعليم والطبابة من أهم الأسئلة المطروحة، بينما بتحاول مبادرات شبابية ومشاريع محلية تخلق مساحات جديدة للأمل والعمل."
+]},
+{
+name:"سوريا",
+body:[
+"إلياس بشوف إنّ سوريا خلال 2027 بتواجه سنة مفصلية على مستوى إعادة ترتيب المؤسسات والعلاقات السياسية الداخلية والخارجية. بتبرز ملفات الإدارة والتمثيل المحلي وعودة الخدمات وإعادة الإعمار، وبتتحرك اتصالات إقليمية ودولية حول مستقبل البلاد. إلياس بيتوقع إنّ النقاش حول العقوبات والعلاقات الدبلوماسية والاستثمارات وإعادة بناء المؤسسات يضلّ حاضراً بقوة.",
+"اقتصادياً، إلياس بيتوقع استمرار صعوبة المعيشة وتفاوت الوضع بين منطقة وأخرى، مع اهتمام كبير بالعملة والأسعار والرواتب والمصارف والتحويلات. وبيشوف إنّ إعادة تشغيل المصانع والأسواق والطرق ومرافق النقل بتكون جزءاً من محاولات تحريك الاقتصاد. ملف الكهرباء والمحروقات والمياه بيضلّ أساسياً، وبتظهر مشاريع صغيرة للطاقة البديلة والخدمات المحلية.",
+"أمنياً، إلياس بشوف إنّ التحديات المرتبطة بالسلاح والمجموعات المسلحة والمناطق الحدودية بتضلّ من أبرز الملفات. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية، إلى جانب عمليات ملاحقة لخلايا متطرفة ومخاوف من نشاط داعش في بعض المناطق. كما بيضلّ احتمال القصف الجوي والتوترات الحدودية حاضراً في المشهد العام، مع إجراءات حماية وتشديد على المعابر.",
+"إلياس بيتوقع أن تتكرر التحذيرات الأمنية المتعلقة بالتجمعات والمرافق العامة، وأن تظهر أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون تسمية أي شخص. هالأجواء بتدفع إلى رفع الحماية وإعادة تقييم الإجراءات الأمنية. وبيشوف إنّ ملف المفقودين والعدالة والمحاسبة بيضلّ من الملفات الحساسة التي تطالب بها عائلات ومجموعات مدنية.",
+"بالنسبة للناس، إلياس بشوف إنّ العودة وإعادة الاستقرار بتضلّ مرتبطة بتوفر السكن والعمل والمدارس والطبابة والمياه والكهرباء. وبيتوقع نشاطاً في مبادرات إعادة التأهيل، مع تحديات كبيرة أمام العائلات النازحة واللاجئين. أما الطقس، فبيشهد تفاوتاً بين موجات حر وجفاف وفترات أمطار غزيرة وسيول محلية، ما بيزيد الضغط على الزراعة والموارد المائية."
+]},
+{
+name:"الأردن",
+body:[
+"إلياس بشوف إنّ الأردن في 2027 بيحافظ على دور سياسي ودبلوماسي نشط بالمنطقة، وبتكون ملفات الحدود والتطورات الإقليمية والقضية الفلسطينية من أبرز محاور الاهتمام. بيتوقع اجتماعات واتصالات سياسية متكررة، مع تركيز على الاستقرار الداخلي والتنسيق الأمني والاقتصادي. وبتضلّ الموازنة والإصلاح الإداري وفرص العمل من الملفات اللي بتاخد مساحة كبيرة بالنقاش العام.",
+"اقتصادياً، إلياس بيتوقع استمرار الضغط على الأسر بسبب الأسعار وكلفة السكن والطاقة، مقابل محاولات لتوسيع الاستثمار والسياحة والخدمات الرقمية. المصارف والتمويل والمشاريع الصغيرة بتكون حاضرة في النقاش، وبتظهر مبادرات لدعم الشركات الناشئة والتشغيل. وبيشوف إنّ ملف المياه بيضلّ من أكثر الملفات حساسية، مع استمرار البحث عن حلول للتزويد والتخزين وتقليل الهدر.",
+"أمنياً، إلياس بشوف إنّ حماية الحدود ومكافحة التهريب والتطرف بتضلّ من أولويات الدولة. وبيتوقع أخباراً عن إحباط مخططات أمنية وتحقيقات مرتبطة بخلايا متشددة، مع بقاء اسم داعش ضمن الملفات التي تتابعها الأجهزة المختصة. كما بيشوف إنّ السنة بتشهد نقاشات حول أمن المعابر وحركة الطيران وتحذيرات السفر المرتبطة بالتطورات الإقليمية.",
+"إلياس بيتوقع أن تتناول الأخبار حوادث انفجار أو تفجيرات محدودة يجري التحقيق بملابساتها، إلى جانب تشديد الحماية حول بعض المؤسسات والمرافق. كما بتظهر تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون تحديد أسماء، وبتنعكس هالمخاوف على إجراءات الحماية والمتابعة الأمنية.",
+"اجتماعياً، إلياس بشوف إنّ التعليم والتوظيف والرعاية الصحية والنقل العام بيضلّوا من أبرز مطالب الناس. وبيتوقع توسعاً تدريجياً بالخدمات الإلكترونية ومشاريع الطاقة المتجددة، مع اهتمام أكبر بالتقنيات الحديثة والأمن السيبراني. مناخياً، بتظهر فترات جفاف وحر شديد، إلى جانب أمطار قوية وسيول محلية بتختبر جاهزية البنية التحتية."
+]},
+{
+name:"فلسطين",
+body:[
+"إلياس بشوف إنّ فلسطين في 2027 بتبقى في قلب الاهتمام السياسي والدبلوماسي الدولي، مع استمرار النقاش حول الحقوق الوطنية ومستقبل المؤسسات والوضع الإنساني وإعادة الإعمار. بيتوقع تحركات دبلوماسية واجتماعات دولية ومواقف متباينة، فيما بتضلّ حياة الناس اليومية مرتبطة بالوصول إلى الخدمات والعمل والتعليم والتنقل.",
+"إلياس بيتوقع استمرار الضغوط الاقتصادية والإنسانية، مع اهتمام كبير بملفات المساعدات وإعادة الإعمار والمستشفيات والمدارس والمياه والكهرباء. وبيشوف إنّ المؤسسات المحلية والمنظمات الإنسانية بتواجه تحديات كبيرة لتأمين الاحتياجات الأساسية، بينما بتضلّ فرص العمل والأسعار والتحويلات من أهم هموم العائلات.",
+"أمنياً، إلياس بشوف إنّ التوترات الميدانية والإجراءات الأمنية والقيود على الحركة بتضلّ مؤثرة على الحياة اليومية. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية، إلى جانب تحذيرات من تصاعد التوتر في مناطق مختلفة. كما بيضلّ الحديث عن الإرهاب والتطرف ومخاطر استهداف المدنيين والمرافق العامة جزءاً من النقاش الأمني.",
+"إلياس بيتوقع تداول أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات عامة بارزة من دون ذكر أسماء، مع تشديد إجراءات الحماية وارتفاع الاهتمام بأمن المؤسسات والقيادات. وبيشوف إنّ أي تصعيد أمني بيترك أثره على المعابر والمستشفيات والمدارس وحركة السفر، وبيزيد الدعوات إلى حماية المدنيين وتسهيل وصول المساعدات.",
+"على المستوى الاجتماعي، إلياس بشوف إنّ التعليم والصحة والدعم النفسي وإعادة بناء المنازل بتكون عناوين أساسية. وبيتوقع مبادرات شبابية وتعليمية ورقمية تساعد الناس على التواصل والعمل والتعلم، رغم الصعوبات. أما الطقس، فبيشهد موجات حر وجفاف وفترات أمطار غزيرة قد تسبب تجمعات مياه وسيولاً محلية، ما بيزيد الحاجة إلى بنية تحتية وخدمات طوارئ فعالة."
+]},
+{
+name:"العراق",
+body:[
+"إلياس بشوف إنّ العراق في 2027 بيشهد سنة سياسية مليانة مفاوضات وتغييرات بالمواقف والتحالفات، وبتكون العلاقة بين الحكومة والبرلمان والقوى السياسية تحت المجهر. بيتوقع نقاشات حول الإصلاح الإداري والانتخابات واللامركزية وإدارة الموارد، مع استمرار تأثير ملفات النفط والموازنة والخدمات على القرارات السياسية.",
+"اقتصادياً، إلياس بيتوقع بقاء النفط والميزانية وسعر الصرف والمصارف والتحويلات في صدارة الاهتمام. وبيشوف إنّ الحكومة بتواجه مطالب بتحسين الخدمات وتوفير فرص العمل وضبط الإنفاق، بينما بتظهر ملفات فساد مالي وتحقيقات مرتبطة بعقود ومشاريع عامة. قطاع الاستثمار والتكنولوجيا والطاقة بيشهد محاولات توسع، لكن الثقة والحوكمة بتضلّ أساس أي تقدم.",
+"أمنياً، إلياس بشوف إنّ حماية الحدود وملاحقة الخلايا المتطرفة بتضلّ من الأولويات، وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية في مناطق مختلفة. كما بيضلّ خطر الإرهاب وعودة نشاط خلايا داعش حاضراً في المتابعة الأمنية، مع تنسيق بين المؤسسات وتشديد إجراءات الحماية حول المرافق العامة والمعابر.",
+"إلياس بيتوقع استمرار التوترات المرتبطة بالمناطق الحدودية، وظهور أخبار عن قصف جوي أو ضربات على مناطق حدودية ضمن موجات التصعيد الإقليمي. وبيشوف إنّ هالتطورات بترافقها تحذيرات سفر ومراجعة إجراءات المطارات والمعابر وإجراءات حماية إضافية. كما بتظهر أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون ذكر أسماء، وبتفتح نقاشاً حول أمن الشخصيات العامة.",
+"الخدمات اليومية بتضلّ من أكبر التحديات. إلياس بشوف إنّ الكهرباء والمياه والصرف الصحي والطرقات والنقل العام بتكون ملفات أساسية، مع استمرار مشاريع الربط الكهربائي والطاقة الشمسية وتطوير شبكات التوزيع. وبيتوقع حوادث حرائق في منشآت وأسواق ومبانٍ، إلى جانب حملات تفتيش وسلامة عامة وتحقيقات لمعرفة أسبابها.",
+"مناخياً، إلياس بيتوقع موجات حر قوية وعواصف غبارية وفترات أمطار غزيرة وسيول في بعض المناطق، مع ضغط على الزراعة والموارد المائية. اجتماعياً، بتبرز مطالب الشباب بالتوظيف والتعليم والصحة، وبتنشط المشاريع الرقمية والشركات الناشئة. السفر والمطارات بيشهدوا حركة متغيرة مرتبطة بالموسم والوضع الأمني والاقتصادي."
+]},
+{
+name:"السعودية",
+body:[
+"إلياس بشوف إنّ السعودية في 2027 بتكمل مسار التحول الاقتصادي وتوسيع القطاعات غير النفطية، وبتكون المشاريع الكبرى والسياحة والرياضة والتقنية والاستثمار في صدارة المشهد. بيتوقع نشاطاً دبلوماسياً إقليمياً ودولياً، واجتماعات اقتصادية وسياسية حول الطاقة والتجارة والاستقرار الإقليمي.",
+"اقتصادياً، إلياس بيتوقع اهتماماً مستمراً بأسواق المال والمصارف والتمويل والاستثمار، مع توسع الخدمات الرقمية والمدفوعات الإلكترونية. وبيشوف إنّ قطاعات السياحة والترفيه والنقل والخدمات اللوجستية بتشهد منافسة وتوسعاً، بينما بتضلّ أسعار الطاقة والتجارة العالمية من العوامل المؤثرة على القرارات الاقتصادية.",
+"أمنياً، إلياس بشوف إنّ حماية المنشآت الحيوية والمطارات والمرافق العامة والأمن السيبراني بتضلّ من الأولويات. وبيتوقع رفع الجهوزية أمام التهديدات الرقمية ومحاولات الاختراق، إلى جانب متابعة مخاطر الإرهاب والتطرف. وبتظهر أخبار عن تفجيرات أو حوادث انفجار يجري التعامل معها أمنياً والتحقيق في أسبابها، من دون تفاصيل عن أهداف أو وسائل.",
+"إلياس بيتوقع تداول تحذيرات بشأن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص، ما بيزيد الاهتمام بأمن الفعاليات والزيارات الرسمية. كما بيشوف إنّ التنسيق الأمني الإقليمي وحماية الحدود والملاحة الجوية والبحرية بيضلّوا ضمن الملفات المهمة خلال السنة.",
+"اجتماعياً، إلياس بشوف توسعاً في فرص العمل والفعاليات الثقافية والرياضية، مع اهتمام أكبر بالتعليم التقني والذكاء الاصطناعي والصحة الرقمية. وبيتوقع تحديات مرتبطة بكلفة المعيشة والسكن والتوازن بين سرعة التطور واحتياجات المجتمع. مناخياً، بتظهر موجات حر شديدة وعواصف غبارية وأمطار غزيرة في بعض المناطق، مع اهتمام بإدارة المياه والطاقة."
+]},
+{
+name:"الكويت",
+body:[
+"إلياس بشوف إنّ الكويت في 2027 بتشهد نقاشات سياسية حول تطوير المؤسسات والإصلاح الإداري والعلاقة بين السلطتين التنفيذية والتشريعية. بيتوقع استمرار التركيز على تنويع الاقتصاد وتقليل الاعتماد على النفط، مع مشاريع مرتبطة بالموانئ والخدمات المالية والبنية التحتية.",
+"اقتصادياً، إلياس بيتوقع أن تظلّ المصارف والاستثمارات والصناديق المالية وأسعار النفط عناصر أساسية في المشهد. وبيشوف إنّ التحول الرقمي وتحديث الخدمات الحكومية بيخلق فرصاً جديدة، بينما بتضلّ ملفات الإسكان والوظائف والأسعار من أولويات المواطنين.",
+"أمنياً، إلياس بيتوقع اهتماماً بحماية المنشآت الحيوية والمطارات والمرافق النفطية، وبالأمن السيبراني ومكافحة الاحتيال الإلكتروني. وبتظهر أخبار عن حوادث انفجار أو تفجيرات يجري التحقيق بملابساتها، مع تشديد إجراءات السلامة العامة ومراجعة خطط الطوارئ. كما بيضلّ ملف الإرهاب والتطرف تحت متابعة الأجهزة المختصة.",
+"إلياس بشوف إنّ الأخبار الأمنية بتتضمن تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون ذكر أسماء، وبتنعكس هالمخاوف على ترتيبات الحماية والفعاليات الرسمية. وبيتوقع استمرار التنسيق الإقليمي لحماية الحدود والمياه الإقليمية وحركة الطيران.",
+"اجتماعياً وخدماتياً، إلياس بيتوقع مشاريع لتحسين الطرق والمواصلات والخدمات الصحية والتعليمية، مع اهتمام بالطاقة النظيفة وإدارة المياه. مناخياً، بتظهر فترات حر شديد وغبار ورطوبة مرتفعة، إلى جانب أمطار قوية في بعض المواسم، وبتكون السلامة المرورية والاستعداد للأحوال الجوية من المواضيع المتكررة."
+]},
+{
+name:"البحرين",
+body:[
+"إلياس بشوف إنّ البحرين في 2027 بتواصل التركيز على الخدمات المالية والسياحة والتجارة والتقنيات الحديثة، مع حضور للملفات السياسية والإقليمية في النقاش العام. وبيتوقع اجتماعات اقتصادية ودبلوماسية، ومبادرات لتطوير بيئة الاستثمار وجذب الشركات.",
+"اقتصادياً، إلياس بيتوقع أن يظلّ القطاع المصرفي والخدمات المالية والتكنولوجيا المالية من أبرز نقاط القوة، مع اهتمام بالتمويل الرقمي والأمن المصرفي. وبيشوف إنّ فرص العمل والسكن والأسعار بتضلّ من القضايا الاجتماعية المهمة، إلى جانب محاولات توسيع المشاريع الصغيرة والمتوسطة.",
+"أمنياً، إلياس بيتوقع تشديد إجراءات حماية المنشآت العامة والمالية والمطارات، مع متابعة التهديدات الإلكترونية والاحتيال الرقمي. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات أمنية، كما بيضلّ ملف مكافحة الإرهاب والتطرف ضمن أولويات المتابعة.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون تسمية أشخاص بيزيد الاهتمام بأمن الفعاليات والزيارات الرسمية. وبيتوقع استمرار التنسيق الأمني الإقليمي وحماية الملاحة والمرافق الحيوية.",
+"بالنسبة للحياة اليومية، إلياس بيتوقع تطوراً بالخدمات الرقمية والتعليم والتدريب التقني والرعاية الصحية. وبيشوف إنّ إدارة المياه والطاقة والازدحام المروري بتكون ملفات مهمة، مع اهتمام بمشاريع الاستدامة. مناخياً، بتظهر موجات حر ورطوبة عالية وغبار وأمطار موسمية."
+]},
+{
+name:"قطر",
+body:[
+"إلياس بشوف إنّ قطر في 2027 بتكمل حضورها الدبلوماسي والاقتصادي الدولي، وبتكون الوساطات والعلاقات الخارجية والاستثمارات والطاقة من أبرز محاور السنة. بيتوقع نشاطاً في المؤتمرات والفعاليات الدولية ومشاريع النقل والخدمات، مع استمرار الاهتمام بتنويع الاقتصاد.",
+"اقتصادياً، إلياس بيتوقع بقاء الغاز والطاقة والاستثمارات الخارجية والمصارف ضمن الملفات الأساسية. وبيشوف إنّ التكنولوجيا المالية والذكاء الاصطناعي والخدمات اللوجستية بتشهد توسعاً، مع اهتمام بتطوير التعليم والبحث العلمي وفرص العمل.",
+"أمنياً، إلياس بيتوقع تعزيز الأمن السيبراني وحماية المطارات والمنشآت الحيوية والفعاليات الكبرى. وبتظهر أخبار عن حوادث انفجار أو تفجيرات يجري التحقيق فيها، مع رفع مستوى إجراءات السلامة ومراجعة خطط الاستجابة. كما بيضلّ ملف الإرهاب والتطرف جزءاً من التعاون الأمني الدولي.",
+"إلياس بشوف إنّ التحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بتزيد الاهتمام بإجراءات حماية الوفود والفعاليات. وبيتوقع استمرار التنسيق الدبلوماسي والأمني حول الأزمات الإقليمية وحركة الطيران والملاحة.",
+"اجتماعياً، إلياس بيتوقع توسعاً في التعليم والطبابة والرياضة والسياحة، مع تحديات مرتبطة بكلفة المعيشة والسكن والعمالة. وبيشوف إنّ الاستدامة وإدارة المياه والطاقة والتبريد بتضلّ من الملفات المهمة. مناخياً، بتظهر موجات حر ورطوبة وغبار، مع أمطار موسمية متفرقة."
+]},
+{
+name:"الإمارات",
+body:[
+"إلياس بشوف إنّ الإمارات في 2027 بتواصل تعزيز موقعها كمركز للتجارة والاستثمار والطيران والتكنولوجيا، وبتكون المشاريع الاقتصادية والذكاء الاصطناعي والطاقة المتجددة من أبرز العناوين. بيتوقع نشاطاً دبلوماسياً واسعاً وشراكات اقتصادية جديدة مع دول مختلفة.",
+"اقتصادياً، إلياس بيتوقع حركة قوية في المصارف والعقارات والأسواق المالية والسياحة والخدمات اللوجستية. وبيشوف إنّ الشركات الناشئة والتكنولوجيا المالية بتجذب استثمارات، مع اهتمام أكبر بتنظيم الأسواق وحماية المستهلك ومكافحة الاحتيال الرقمي.",
+"أمنياً، إلياس بيتوقع تركيزاً كبيراً على حماية المطارات والموانئ والمنشآت الحيوية والبيانات الرقمية. وبتظهر أخبار عن تفجيرات أو حوادث انفجار يجري التحقيق بملابساتها، مع إجراءات سلامة مشددة. كما بتضلّ مخاطر الإرهاب والهجمات الإلكترونية ضمن الملفات التي تتابعها الجهات المختصة.",
+"إلياس بشوف إنّ التحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون تسمية أي شخص بتدفع إلى مراجعة ترتيبات حماية الوفود والفعاليات. وبيتوقع استمرار التنسيق الدولي في ملفات الأمن السيبراني ومكافحة الجرائم المالية وحماية حركة السفر.",
+"اجتماعياً، إلياس بيتوقع تطوراً في التعليم والصحة والنقل والخدمات الذكية، مع استمرار النقاش حول السكن وكلفة المعيشة وفرص العمل. وبيشوف إنّ الطاقة النظيفة وتحلية المياه وإدارة النفايات بتكون محاور أساسية. مناخياً، بتظهر موجات حر وغبار وأمطار غزيرة متفرقة قد تسبب تجمعات مياه."
+]},
+{
+name:"سلطنة عُمان",
+body:[
+"إلياس بشوف إنّ عُمان في 2027 بتحافظ على نهج دبلوماسي نشط وهادئ، وبتكون العلاقات الإقليمية والوساطات والتجارة البحرية من أبرز الملفات. بيتوقع استمرار مشاريع التنويع الاقتصادي وتطوير الموانئ والسياحة والخدمات اللوجستية.",
+"اقتصادياً، إلياس بيتوقع اهتماماً بالاستثمار والطاقة والغاز والتعدين والمشاريع الصغيرة، مع تطوير الخدمات المصرفية والرقمية. وبيشوف إنّ فرص العمل والسكن والأسعار بتضلّ من القضايا المهمة، فيما بتسعى المشاريع الجديدة إلى توسيع مصادر الدخل.",
+"أمنياً، إلياس بيتوقع استمرار الاهتمام بحماية الحدود والسواحل والموانئ والممرات البحرية، مع متابعة التهريب والجرائم العابرة للحدود. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات متفرقة، إلى جانب تعزيز خطط الطوارئ والسلامة في المنشآت.",
+"إلياس بشوف إنّ التحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بتزيد الاهتمام بحماية الزيارات والفعاليات الرسمية. كما بيتوقع استمرار التعاون الأمني ومتابعة التهديدات الإلكترونية ومخاطر الإرهاب والتطرف.",
+"بالطقس والبيئة، إلياس بيتوقع أمطاراً غزيرة في بعض المواسم، واحتمال حدوث أودية وسيول محلية، إلى جانب موجات حر وجفاف في فترات أخرى. وبيشوف إنّ إدارة المياه والسدود والطرق الجبلية والسلامة السياحية بتكون مواضيع أساسية. اجتماعياً، بتتقدم مشاريع التعليم والصحة والطاقة المتجددة."
+]},
+{
+name:"اليمن",
+body:[
+"إلياس بشوف إنّ اليمن في 2027 بيضلّ أمام تحديات سياسية كبيرة مرتبطة بمستقبل التسوية وتوحيد المؤسسات وتحسين الأوضاع الإنسانية. بيتوقع استمرار الاتصالات الإقليمية والدولية حول التهدئة والموانئ والطرق والرواتب، مع بقاء الانقسام السياسي والإداري من أبرز العقبات.",
+"اقتصادياً، إلياس بيتوقع استمرار صعوبة المعيشة وتراجع القدرة الشرائية وتحديات العملة والتحويلات والمصارف. وبيشوف إنّ الموانئ والتجارة والمساعدات وإعادة تشغيل الخدمات الأساسية بتكون ملفات مصيرية، مع حاجة كبيرة إلى دعم الكهرباء والمياه والصحة والتعليم.",
+"أمنياً، إلياس بشوف إنّ التوترات المحلية والحدودية والبحرية بتضلّ مؤثرة على حركة الناس والتجارة والسفر. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية، إلى جانب مخاوف من الإرهاب ونشاط جماعات متطرفة بينها خلايا مرتبطة بداعش والقاعدة. كما بيضلّ القصف الجوي والتصعيد الإقليمي من مصادر القلق.",
+"إلياس بيتوقع تداول تحذيرات عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء، مع تشديد إجراءات الحماية وارتفاع المخاوف الأمنية. وبيشوف إنّ أي تصعيد بيأثر على الموانئ والمطارات وخطوط الإمداد، وبيزيد الحاجة إلى ضمانات لحماية المدنيين والعاملين في المجال الإنساني.",
+"إنسانياً، إلياس بشوف إنّ المياه والغذاء والدواء والنزوح بتضلّ من أكبر التحديات. وبيتوقع استمرار جهود الإغاثة ومبادرات محلية لتأمين التعليم والرعاية الصحية. مناخياً، بتظهر أمطار موسمية قوية وسيول وفيضانات محلية، إلى جانب موجات حر وجفاف، وبتكون إدارة المياه والطرق من الملفات الملحّة."
+]},
+{
+name:"مصر",
+body:[
+"إلياس بشوف إنّ مصر في 2027 بتشهد سنة سياسية واقتصادية محورها الإصلاحات والاستثمار وإدارة الملفات الإقليمية. بيتوقع نشاطاً دبلوماسياً في قضايا المنطقة، مع اهتمام بملفات الأمن المائي والتجارة والطاقة والعلاقات الدولية. وبتضلّ المؤسسات الحكومية والبرلمان والاقتصاد تحت متابعة الرأي العام.",
+"اقتصادياً، إلياس بيتوقع استمرار الاهتمام بسعر العملة والتضخم والمصارف والديون والاستثمار الأجنبي. وبيشوف إنّ السياحة وقناة السويس والصناعة والزراعة والطاقة بتكون قطاعات أساسية، مع محاولات لتوسيع فرص العمل ودعم المشاريع الصغيرة. الأسعار والقدرة الشرائية بتضلّ من أبرز هموم العائلات.",
+"أمنياً، إلياس بيتوقع استمرار التركيز على مكافحة الإرهاب وحماية المنشآت السياحية والدينية والحكومية. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات أمنية، مع متابعة أي نشاط لخلايا متطرفة أو عناصر مرتبطة بداعش. كما بيضلّ أمن الحدود والمناطق الصحراوية والطرق الحيوية ضمن أولويات الدولة.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات عامة بارزة من دون ذكر أسماء بيظهر ضمن الأخبار والتحليلات الأمنية، وبيتوقع تشديد الحماية حول بعض الفعاليات والمؤسسات. كما بتكون حرائق المنشآت والأسواق والمباني موضوعاً متكرراً للتحقيقات وإجراءات السلامة.",
+"اجتماعياً، إلياس بيتوقع استمرار مشاريع النقل والطرق والمدن الجديدة والخدمات الصحية والتعليمية، مع تحديات مرتبطة بالكثافة السكانية وكلفة المعيشة. مناخياً، بتظهر موجات حر شديدة وعواصف ترابية وأمطار غزيرة في بعض المناطق، مع اهتمام بإدارة المياه وحماية الزراعة والسواحل."
+]},
+{
+name:"السودان",
+body:[
+"إلياس بشوف إنّ السودان في 2027 بيضلّ أمام تحديات سياسية وإنسانية كبيرة، وبتكون الأولوية لوقف التوترات وإعادة تشغيل المؤسسات وتسهيل وصول المساعدات. بيتوقع تحركات دبلوماسية إقليمية ودولية واجتماعات حول مستقبل الحكم وإعادة الاستقرار، مع استمرار صعوبة الأوضاع في مناطق مختلفة.",
+"اقتصادياً، إلياس بيتوقع ضغوطاً على العملة والأسعار والمصارف والتجارة، مع تراجع فرص العمل وصعوبة وصول السلع والخدمات. وبيشوف إنّ الزراعة والذهب والموانئ والتحويلات بتضلّ مصادر مهمة، لكن إعادة تشغيل الأسواق والطرق والبنية التحتية بتحتاج جهوداً كبيرة.",
+"أمنياً، إلياس بشوف إنّ التوترات المسلحة والنزوح وحماية المدنيين بتضلّ من أبرز الملفات. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وقصف جوي في سياق التوترات، مع مخاوف من انتشار السلاح ونشاط جماعات متطرفة. كما بتظهر تحذيرات سفر وإجراءات إضافية حول المطارات والمعابر.",
+"إلياس بيتوقع تداول أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص، وبيشوف إنّ هالمخاوف بتزيد الانقسام وتدفع إلى تشديد الحماية. كما بتكون ملفات التحقيقات والانتهاكات وحماية المستشفيات والمدارس ومراكز الإغاثة من أهم القضايا المطروحة.",
+"إنسانياً، إلياس بشوف إنّ الغذاء والمياه والدواء والتعليم والسكن بتضلّ احتياجات عاجلة. وبيتوقع جهوداً محلية ودولية لإعادة تشغيل المرافق الصحية وتأمين المساعدات. مناخياً، بتظهر أمطار غزيرة وسيول وفيضانات في مناطق مختلفة، إلى جانب موجات حر وجفاف، ما بيزيد الضغط على الزراعة والنازحين."
+]},
+{
+name:"ليبيا",
+body:[
+"إلياس بشوف إنّ ليبيا في 2027 بتواجه سنة سياسية حساسة حول توحيد المؤسسات وإدارة الموارد وترتيبات الحكم. بيتوقع استمرار الاجتماعات والوساطات الدولية والداخلية، مع نقاشات حول الانتخابات والميزانية والشفافية وتوزيع عائدات النفط.",
+"اقتصادياً، إلياس بيتوقع أن يبقى النفط والغاز والمصارف والعملة والإنفاق العام في قلب المشهد. وبيشوف إنّ مشاريع إعادة الإعمار والطرق والموانئ والخدمات بتفتح فرصاً، لكن الانقسام الإداري والفساد وتأخر المشاريع بيضلّوا من العقبات الأساسية.",
+"أمنياً، إلياس بشوف إنّ انتشار السلاح والتوترات المحلية وحماية المنشآت النفطية والحدود بتضلّ من الملفات المهمة. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وحرائق في منشآت أو مرافق، مع تحقيقات أمنية وتشديد الحماية. كما بيضلّ خطر الإرهاب والخلايا المتطرفة ضمن المتابعة.",
+"إلياس بيتوقع ظهور أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء، وبيشوف إنّها بتزيد المخاوف من تعطيل المسار السياسي. وبيتوقع استمرار التحذيرات المتعلقة بالسفر والمطارات والمعابر، مع اهتمام دولي بأمن العاملين والمنشآت.",
+"اجتماعياً، إلياس بشوف إنّ الكهرباء والمياه والصحة والتعليم والسكن بتضلّ من أبرز مطالب الناس. وبيتوقع مشاريع لإعادة تأهيل المدن والطرق وشبكات الخدمات، مع تحديات في إدارة النفايات والسيول. مناخياً، بتظهر موجات حر وعواصف غبارية وأمطار قوية قد تسبب فيضانات محلية."
+]},
+{
+name:"تونس",
+body:[
+"إلياس بشوف إنّ تونس في 2027 بتشهد نقاشات سياسية حول المؤسسات والإصلاحات والحريات والاقتصاد، وبتكون العلاقة بين الحكومة والمجتمع المدني من الملفات التي تحظى بمتابعة. بيتوقع تحركات دبلوماسية واتصالات مع الشركاء الأوروبيين والعرب حول الاستثمار والهجرة والتجارة.",
+"اقتصادياً، إلياس بيتوقع استمرار الضغط على الأسعار والمالية العامة والعملة والتمويل، مع اهتمام بالمصارف والسياحة والصناعات الغذائية والزراعة. وبيشوف إنّ فرص العمل ومشاريع الشباب والتحول الرقمي بتكون محاور أساسية، بينما بتضلّ كلفة المعيشة من أكبر التحديات.",
+"أمنياً، إلياس بيتوقع استمرار اليقظة ضد الإرهاب والتطرف، مع متابعة أي نشاط لخلايا متشددة أو مجموعات مرتبطة بداعش. وبتظهر أخبار عن حوادث انفجار أو تفجيرات يجري التحقيق فيها، إلى جانب تشديد إجراءات الحماية حول المرافق العامة والمناطق السياحية.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون ذكر أسماء بيعود إلى النقاش الأمني، وبيتوقع اهتماماً بحماية المؤسسات والفعاليات العامة. كما بتظهر تحقيقات حول الجرائم المالية والفساد والتهريب، مع مطالبات بالشفافية والمحاسبة.",
+"مناخياً، إلياس بيتوقع موجات جفاف وحر شديد وضغطاً على الموارد المائية، إلى جانب أمطار غزيرة وسيول في بعض الفترات. وبيشوف إنّ الزراعة والسياحة والشواطئ بتتأثر بتقلبات الطقس، بينما بتبرز مشاريع الطاقة المتجددة وتحسين النقل والصحة والتعليم."
+]},
+{
+name:"الجزائر",
+body:[
+"إلياس بشوف إنّ الجزائر في 2027 بتواصل التركيز على الاستقرار السياسي وتطوير المؤسسات وتنويع الاقتصاد، مع حضور قوي لملفات الطاقة والعلاقات الخارجية والأمن الإقليمي. بيتوقع نشاطاً دبلوماسياً في القضايا المغاربية والأفريقية والمتوسطية، ومفاوضات اقتصادية حول التجارة والاستثمار.",
+"اقتصادياً، إلياس بيتوقع استمرار أهمية النفط والغاز، مع محاولات لتوسيع الصناعة والزراعة والطاقة الشمسية. وبيشوف إنّ المصارف والتمويل والعملة وفرص العمل بتكون ملفات أساسية، إلى جانب دعم المؤسسات الصغيرة وتطوير الصادرات خارج قطاع المحروقات.",
+"أمنياً، إلياس بيتوقع استمرار الاهتمام بحماية الحدود الواسعة ومكافحة التهريب والتطرف. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات، مع متابعة نشاط الجماعات المتشددة وخلايا داعش في المنطقة الأوسع. كما بيضلّ أمن المنشآت النفطية والغازية والموانئ من الأولويات.",
+"إلياس بشوف إنّ الأخبار المتعلقة بمحاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بتزيد النقاش حول أمن المؤسسات والفعاليات العامة. وبيتوقع رفع الجهوزية في بعض الفترات، مع استمرار التعاون الأمني وتطوير أنظمة المراقبة والحماية الرقمية.",
+"اجتماعياً، إلياس بيتوقع اهتماماً بالسكن والتعليم والصحة والنقل وفرص الشباب، مع توسع الخدمات الإلكترونية والاتصالات. مناخياً، بتظهر موجات حر وجفاف وعواصف رملية في الجنوب، وأمطار غزيرة وسيول في بعض المناطق الشمالية. وبيشوف إنّ إدارة المياه والحرائق الزراعية وحماية الغابات بتكون ملفات مهمة."
+]},
+{
+name:"المغرب",
+body:[
+"إلياس بشوف إنّ المغرب في 2027 بيواصل تعزيز حضوره الاقتصادي والدبلوماسي، مع تركيز على الاستثمارات والبنية التحتية والسياحة والطاقة المتجددة. بيتوقع نشاطاً سياسياً حول الإصلاحات الاجتماعية والاقتصادية والعلاقات الأفريقية والأوروبية، إلى جانب متابعة الملفات الإقليمية.",
+"اقتصادياً، إلياس بيتوقع استمرار نمو قطاعات السيارات والصناعة والسياحة والخدمات، مع اهتمام بالأسواق المالية والمصارف والاستثمار. وبيشوف إنّ البطالة والأسعار والسكن وفرص الشباب بتضلّ تحديات مهمة، فيما بتتوسع مشاريع الموانئ والسكك الحديدية والطاقة النظيفة.",
+"أمنياً، إلياس بيتوقع استمرار متابعة مخاطر الإرهاب والتطرف وحماية المواقع السياحية والمرافق العامة. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات أمنية، مع متابعة أي نشاط لخلايا متشددة. كما بيضلّ أمن الحدود ومكافحة التهريب والجريمة المنظمة ضمن الأولويات.",
+"إلياس بشوف إنّ التحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بتظهر في النقاشات الأمنية، وبيتوقع تشديد حماية بعض الفعاليات والزيارات الرسمية. كما بتكون الجرائم الإلكترونية والاحتيال المالي وتسريب البيانات من الملفات التي تستدعي تحديث أنظمة الحماية.",
+"مناخياً، إلياس بيتوقع استمرار التحديات المرتبطة بالجفاف والمياه والزراعة، مع فترات أمطار غزيرة وسيول في بعض المناطق. وبيشوف إنّ الحرائق الزراعية والغابات بتكون من الملفات التي تحتاج إلى استعداد أكبر. اجتماعياً، بتبرز مطالب تحسين التعليم والصحة والنقل والخدمات في المدن والأرياف."
+]},
+{
+name:"موريتانيا",
+body:[
+"إلياس بشوف إنّ موريتانيا في 2027 بتواصل التركيز على الاستقرار السياسي وتطوير المؤسسات وتعزيز العلاقات الأفريقية والعربية. بيتوقع اهتماماً متزايداً بملفات التعدين والطاقة والاقتصاد البحري والهجرة، مع تحركات دبلوماسية حول الأمن والتنمية في منطقة الساحل.",
+"اقتصادياً، إلياس بيتوقع أن تظلّ المعادن والصيد البحري والطاقة والاستثمارات من أبرز محركات الاقتصاد. وبيشوف إنّ المصارف والتمويل وفرص العمل والبنية التحتية بتكون ملفات أساسية، مع حاجة لتوسيع الخدمات الصحية والتعليمية وتحسين الطرق والمياه.",
+"أمنياً، إلياس بيتوقع استمرار التركيز على حماية الحدود ومواجهة التهديدات العابرة للحدود والتطرف في منطقة الساحل. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات أمنية، مع متابعة نشاط الجماعات المتشددة ومخاطر انتقال التوترات الإقليمية.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بيظهر ضمن التحذيرات الأمنية العامة، وبيتوقع اهتماماً بحماية المؤسسات والفعاليات. كما بتتطور إجراءات مكافحة التهريب والجرائم المالية والاختراقات الإلكترونية.",
+"مناخياً، إلياس بيتوقع موجات جفاف وحر شديد وتحديات في توفير المياه، إلى جانب أمطار موسمية قد تسبب سيولاً محلية. وبيشوف إنّ الأمن الغذائي والزراعة والرعي والتعليم والصحة بتكون من أهم الملفات الاجتماعية، مع توسع مشاريع الطاقة الشمسية والاتصالات."
+]},
+{
+name:"الصومال",
+body:[
+"إلياس بشوف إنّ الصومال في 2027 بيواجه تحديات سياسية مرتبطة ببناء المؤسسات وتطوير الإدارة المحلية وتعزيز التعاون بين السلطات. بيتوقع استمرار الاتصالات الدولية حول الأمن والتنمية والمساعدات، مع اهتمام بملفات الانتخابات والخدمات وإعادة بناء الثقة.",
+"اقتصادياً، إلياس بيتوقع استمرار أهمية الموانئ والتجارة والثروة الحيوانية والتحويلات المالية، مع حاجة كبيرة لتطوير المصارف والبنية التحتية والطرق. وبيشوف إنّ البطالة والأسعار والأمن الغذائي بتضلّ من أبرز هموم السكان، بينما بتنشط مبادرات محلية في التعليم والاتصالات.",
+"أمنياً، إلياس بشوف إنّ مواجهة الإرهاب وحماية المدن والطرق والمرافق العامة بتضلّ من أكبر التحديات. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وهجمات إرهابية، مع استمرار متابعة حركة الشباب وخلايا متطرفة أخرى. كما بيضلّ اسم داعش حاضراً ضمن المتابعة الأمنية في بعض المناطق.",
+"إلياس بيتوقع تداول أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء، وبيشوف إنّ هالمخاوف بتزيد إجراءات الحماية حول المؤسسات والوفود. كما بتظهر تحذيرات سفر وتشديد إجراءات المطارات والموانئ، مع اهتمام بحماية العاملين في الإغاثة.",
+"إنسانياً، إلياس بشوف إنّ الجفاف والنزوح والغذاء والمياه والطبابة والتعليم بتضلّ ملفات أساسية. وبيتوقع أمطاراً موسمية قوية وسيولاً في بعض المناطق، مقابل فترات جفاف طويلة. وبيشوف إنّ إدارة المياه ودعم الزراعة والرعي وإعادة تأهيل المدارس والمراكز الصحية بتكون ضرورية."
+]},
+{
+name:"جيبوتي",
+body:[
+"إلياس بشوف إنّ جيبوتي في 2027 بتواصل تعزيز دورها كمركز للموانئ والخدمات اللوجستية والتجارة البحرية. بيتوقع نشاطاً دبلوماسياً وأمنياً مرتبطاً بالبحر الأحمر والقرن الأفريقي، مع اهتمام بتطوير الموانئ والطرق والربط التجاري الإقليمي.",
+"اقتصادياً، إلياس بيتوقع استمرار أهمية الموانئ والخدمات والنقل والاستثمارات الأجنبية، مع تطوير المصارف والخدمات الرقمية. وبيشوف إنّ فرص العمل والسكن والمياه والطاقة بتضلّ من القضايا الأساسية، فيما بتتوسع مشاريع البنية التحتية والاتصالات.",
+"أمنياً، إلياس بيتوقع تركيزاً على حماية الموانئ والممرات البحرية والمنشآت الحيوية، ومتابعة التوترات الإقليمية والتهديدات العابرة للحدود. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات أمنية، مع اهتمام بمكافحة الإرهاب وحماية حركة الملاحة.",
+"إلياس بشوف إنّ التحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص بتزيد الاهتمام بأمن الزيارات والمؤسسات. كما بيتوقع تعزيز الأمن السيبراني ومراقبة محاولات الاحتيال والهجمات على الأنظمة المالية واللوجستية.",
+"مناخياً، إلياس بيتوقع موجات حر وجفاف وضغطاً على المياه، إلى جانب أمطار موسمية قد تسبب سيولاً محلية. وبيشوف إنّ تحلية المياه والطاقة المتجددة والنقل والتعليم والصحة بتكون من أهم الملفات التنموية."
+]},
+{
+name:"جزر القمر",
+body:[
+"إلياس بشوف إنّ جزر القمر في 2027 بتشهد اهتماماً بالاستقرار السياسي وتطوير المؤسسات والعلاقات الإقليمية، مع استمرار التركيز على التنمية والخدمات العامة. بيتوقع تحركات دبلوماسية وشراكات في مجالات التعليم والصحة والسياحة والبنية التحتية.",
+"اقتصادياً، إلياس بيتوقع أن تظلّ السياحة والزراعة والصيد والتحويلات المالية من أهم مصادر الدخل، مع حاجة لتطوير المصارف والطرق والموانئ والطاقة. وبيشوف إنّ فرص الشباب والأسعار وتوفر السلع بتضلّ من التحديات اليومية.",
+"أمنياً، إلياس بيتوقع اهتماماً بحماية المرافق العامة والموانئ والمطارات ومواجهة التهريب والجرائم العابرة للحدود. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات، مع تشديد إجراءات السلامة ومتابعة مخاطر التطرف والإرهاب.",
+"إلياس بشوف إنّ الحديث عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بيظهر ضمن التحذيرات الأمنية، وبيتوقع اهتماماً أكبر بحماية المسؤولين والمؤسسات. كما بتتطور إجراءات الأمن الرقمي وحماية الخدمات المصرفية والبيانات الحكومية.",
+"مناخياً، إلياس بيتوقع أمطاراً غزيرة وعواصف بحرية ورياحاً قوية في بعض الفترات، مع مخاطر فيضانات محلية وتأثر السواحل. وبيشوف إنّ حماية الشواطئ والمياه والزراعة والصحة والتعليم بتكون من أبرز الأولويات، مع اهتمام بتطوير السياحة المستدامة."
+]}
 ];
 
-const topics=[
-["الأمن والتفجيرات والاغتيالات","security"],
-["الاقتصاد والمصارف والمال","economy"],
-["الطقس والكوارث الطبيعية","weather"],
-["التكنولوجيا والاختراقات والدفاعات","technology"],
-["الصحة والتعليم والمجتمع","health"],
-["السفر والمطارات والسفارات","travel"],
-["الطاقة والغذاء والمياه","energy"],
-["السياسة والعلاقات الدولية","politics"]
+const foreign = [
+["الولايات المتحدة","إلياس بشوف إنّ الولايات المتحدة في 2027 بتشهد نقاشاً سياسياً واسعاً حول الاقتصاد والانتخابات والسياسة الخارجية والهجرة. وبيتوقع استمرار الجدل حول دور المؤسسات الفدرالية والعلاقات بين الولايات والحكومة، مع تحركات دبلوماسية مرتبطة بأوروبا وآسيا والشرق الأوسط. اقتصادياً، بتضلّ الأسواق المالية والدولار والمصارف والذكاء الاصطناعي والطاقة من الملفات الأساسية، بينما بتظهر نقاشات حول الأسعار والوظائف والديون. أمنياً، إلياس بيتوقع استمرار الاهتمام بالإرهاب والأمن السيبراني وحماية المنشآت العامة، وظهور أخبار عن تفجيرات أو حوادث انفجار وتحقيقات، إضافة إلى تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون تسمية أشخاص. وبتكون حرائق الغابات والعواصف والفيضانات والطقس القاسي من أبرز التحديات، إلى جانب قضايا الصحة والتعليم والسكن والهجرة."],
+["روسيا","إلياس بشوف إنّ روسيا في 2027 بتبقى تحت تأثير الملفات الأمنية والعسكرية والعلاقات مع أوروبا والولايات المتحدة وآسيا. بيتوقع استمرار المفاوضات والتوترات السياسية حول الأمن الإقليمي والعقوبات والتجارة. اقتصادياً، بتضلّ الطاقة والروبل والمصارف والتجارة الخارجية من أهم الملفات، مع اهتمام بتطوير الصناعات والتقنيات المحلية. أمنياً، بيتوقع استمرار التحذيرات من الإرهاب والهجمات الإلكترونية والتفجيرات وحوادث الانفجار، ومتابعة أمن المنشآت والنقل. كما بيشوف إنّ الأخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء بتزيد الاهتمام بإجراءات الحماية. الطقس القاسي والحرائق والفيضانات ومشاريع الطاقة والبنية التحتية بتكون حاضرة بقوة."],
+["الصين","إلياس بشوف إنّ الصين في 2027 بتواصل تعزيز دورها الاقتصادي والتكنولوجي والدبلوماسي، مع استمرار الاهتمام بالتجارة وسلاسل التوريد والعلاقات مع الولايات المتحدة ودول آسيا. اقتصادياً، بتكون المصارف والعقارات والصناعة والتصدير والعملة من الملفات الأساسية، بينما بتتوسع تقنيات الذكاء الاصطناعي والروبوتات والاتصالات. أمنياً، بيتوقع اهتماماً كبيراً بالأمن السيبراني وحماية البيانات والبنية الرقمية، مع أخبار عن حوادث انفجار أو تفجيرات وتحقيقات في منشآت أو مرافق عامة. وبتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. مناخياً، بتواجه مناطق مختلفة موجات حر وأمطاراً غزيرة وفيضانات، فيما بتتقدم ملفات الطاقة النظيفة والمياه والصحة والتعليم."],
+["أوكرانيا","إلياس بشوف إنّ أوكرانيا في 2027 بتبقى ملفات الأمن وإعادة الإعمار والعلاقات الأوروبية في صدارة المشهد. بيتوقع تحركات دبلوماسية ومفاوضات حول الضمانات الأمنية وإعادة بناء المدن والبنية التحتية. اقتصادياً، بتكون الزراعة والطاقة والمصارف والمساعدات والاستثمارات من أبرز الملفات. أمنياً، بيتوقع استمرار المخاوف من القصف الجوي والتفجيرات وحوادث الانفجار، مع تحذيرات سفر وتغييرات في حركة المطارات والقطارات. وبتظهر أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء، مع تعزيز الحماية. وبتضلّ الكهرباء والمياه والمستشفيات والمدارس وإزالة آثار الدمار من أبرز التحديات الاجتماعية."],
+["ألمانيا","إلياس بشوف إنّ ألمانيا في 2027 بتشهد نقاشات سياسية حول الاقتصاد والطاقة والهجرة والأمن الأوروبي. وبيتوقع اهتماماً بالصناعة والسيارات والتكنولوجيا والمصارف وأسعار الطاقة، مع استمرار البحث عن حلول لنقص العمالة وتطوير البنية التحتية. أمنياً، بتكون مكافحة الإرهاب والتطرف وحماية محطات النقل والمنشآت العامة والأمن السيبراني من الأولويات. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات أمنية، إلى جانب تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. وبيتوقع اهتماماً أكبر بحرائق المصانع والمباني والسلامة الصناعية، وبالفيضانات والعواصف والحرارة. اجتماعياً، بتضلّ الصحة والتعليم والسكن والنقل والهجرة ملفات أساسية."],
+["فرنسا","إلياس بشوف إنّ فرنسا في 2027 بتشهد نقاشاً سياسياً واسعاً حول الحكومة والاقتصاد والهوية الاجتماعية ودور البلاد في أوروبا. اقتصادياً، بتضلّ المصارف والديون والأسعار والطاقة والسياحة من الملفات المهمة. أمنياً، بيتوقع تشديد الإجراءات حول الفعاليات العامة والمطارات والمرافق السياحية، مع استمرار متابعة الإرهاب والتطرف والهجمات الإلكترونية. وبتظهر أخبار عن تفجيرات وحوادث انفجار وتحقيقات، إضافة إلى تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو عامة بارزة من دون ذكر أسماء. كما بتكون حرائق الغابات والفيضانات وموجات الحر من تحديات السنة، مع اهتمام بالصحة والتعليم والنقل العام."],
+["المملكة المتحدة","إلياس بشوف إنّ المملكة المتحدة في 2027 بتواجه نقاشات حول الاقتصاد والخدمات العامة والعلاقات الأوروبية والدور الدولي. بيتوقع اهتماماً بسعر العملة والمصارف والأسواق المالية والإسكان وفرص العمل. أمنياً، بتضلّ حماية البرلمان والمطارات ومحطات النقل والفعاليات العامة من الأولويات، مع متابعة الإرهاب والتطرف والجرائم الإلكترونية. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات، وتحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. مناخياً، بتظهر أمطار غزيرة وفيضانات وعواصف ورياح قوية، بينما بتضلّ الصحة والتعليم والطاقة والنقل من الملفات التي تشغل الناس."],
+["إيطاليا","إلياس بشوف إنّ إيطاليا في 2027 بتشهد اهتماماً بالاقتصاد والسياحة والصناعة والديون والعلاقات الأوروبية. وبيتوقع استمرار النقاش حول المصارف والوظائف والأسعار والهجرة وتطوير المناطق. أمنياً، بتكون حماية المواقع السياحية ومحطات النقل والمرافق العامة من الأولويات، مع متابعة الإرهاب والتطرف والتهديدات الإلكترونية. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات، إلى جانب تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. وبتكون الزلازل والحرائق والفيضانات والانهيارات الأرضية والطقس القاسي من الملفات البيئية المهمة، مع اهتمام بالبنية التحتية والصحة."],
+["إسبانيا","إلياس بشوف إنّ إسبانيا في 2027 بتواصل التركيز على السياحة والطاقة المتجددة والصناعة والخدمات، مع نقاشات حول السكن والأسعار والهجرة وفرص العمل. اقتصادياً، بتبرز المصارف والاستثمارات والعقارات والنقل. أمنياً، بيتوقع متابعة الإرهاب والتهديدات الرقمية وحماية المطارات والمواقع السياحية، مع أخبار عن تفجيرات أو حوادث انفجار وتحقيقات. وبتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. مناخياً، بتكون موجات الحر والجفاف وحرائق الغابات والفيضانات المفاجئة من أبرز التحديات، مع اهتمام بالمياه والزراعة والصحة والتعليم."],
+["تركيا","إلياس بشوف إنّ تركيا في 2027 بتشهد تفاعلاً بين السياسة الداخلية والاقتصاد والعلاقات الإقليمية. بيتوقع استمرار الاهتمام بالعملة والتضخم والمصارف والعقارات والسياحة والصناعة. أمنياً، بتبقى الحدود ومكافحة الإرهاب والتطرف وحماية المدن والمرافق العامة من الملفات الأساسية، مع متابعة أي نشاط لخلايا متشددة بينها داعش. وبتظهر أخبار عن تفجيرات وحوادث انفجار وتحقيقات، إلى جانب تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. وبتكون الزلازل والحرائق والفيضانات والبنية التحتية والاستعداد للطوارئ من أبرز الملفات."],
+["إيران","إلياس بشوف إنّ إيران في 2027 بتبقى تحت تأثير الملفات الاقتصادية والعقوبات والعلاقات الإقليمية والطاقة. وبيتوقع نقاشات حول العملة والمصارف والتجارة والقدرة الشرائية، مع اهتمام بالتكنولوجيا والصناعة. أمنياً، بتضلّ التوترات الإقليمية وحماية المنشآت والطاقة والمطارات من الملفات الحساسة، وبتظهر أخبار عن تفجيرات وحوادث انفجار وتحقيقات، إضافة إلى مخاوف من القصف الجوي والتصعيد الإقليمي. كما بتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. وبتكون المياه والجفاف والتلوث والحرائق والصحة والتعليم من القضايا المهمة."],
+["إسرائيل","إلياس بشوف إنّ إسرائيل في 2027 بتواجه نقاشات سياسية وأمنية داخلية مرتبطة بالحكومة والاقتصاد والعلاقات الدولية. بيتوقع استمرار الاهتمام بالمصارف والعملة والتجارة والطاقة والاستثمار. أمنياً، بتضلّ التوترات الإقليمية والحدود والمطارات والمرافق العامة من أبرز الملفات، مع أخبار عن تفجيرات وحوادث انفجار وقصف جوي وتحقيقات أمنية. وبتظهر تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء، مع نقاشات حول الحماية والجهوزية. اجتماعياً، بتبرز قضايا التعليم والصحة والسكن والانقسام السياسي، إلى جانب تحديات الطقس والمياه والطاقة."],
+["الهند","إلياس بشوف إنّ الهند في 2027 بتواصل نموها الاقتصادي والتكنولوجي، مع اهتمام بالتصنيع والذكاء الاصطناعي والاتصالات والطاقة. وبيتوقع توسعاً في الأسواق والمصارف والاستثمار، مقابل تحديات مرتبطة بالوظائف والأسعار والفوارق الاجتماعية. أمنياً، بتضلّ حماية المدن والمرافق والنقل والأمن السيبراني من الأولويات، مع متابعة الإرهاب والتطرف وظهور أخبار عن تفجيرات أو حوادث انفجار وتحقيقات. كما بتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. مناخياً، بتواجه البلاد موجات حر وأمطاراً موسمية وفيضانات، مع اهتمام بالمياه والصحة والتعليم."],
+["باكستان","إلياس بشوف إنّ باكستان في 2027 بتواجه ملفات سياسية واقتصادية وأمنية مترابطة، مع استمرار الاهتمام بالعملة والديون والمصارف والطاقة والتجارة. وبيتوقع تحركات دبلوماسية مرتبطة بالعلاقات الإقليمية. أمنياً، بتضلّ مكافحة الإرهاب والتطرف وحماية المدن والحدود من الأولويات، وبتظهر أخبار عن تفجيرات وحوادث انفجار وتحقيقات، مع متابعة الجماعات المسلحة. وبتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. مناخياً، بتكون الفيضانات الموسمية وموجات الحر والجفاف من التحديات، إلى جانب ضغط على الغذاء والمياه والصحة والتعليم."],
+["اليابان","إلياس بشوف إنّ اليابان في 2027 بتواصل التركيز على التكنولوجيا والصناعة والروبوتات والذكاء الاصطناعي، مع اهتمام بالعملة والمصارف والتجارة والطاقة. وبيتوقع نقاشات حول الشيخوخة السكانية والعمالة وتطوير الخدمات الصحية. أمنياً، بتكون حماية البنية التحتية الرقمية والمواصلات والمنشآت الحيوية من الأولويات، مع متابعة حوادث الانفجار والحرائق والتحقيقات الأمنية. وبتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. وبتضلّ الزلازل والتسونامي والأعاصير والاستعداد للكوارث من أهم الملفات، مع تطوير أنظمة الإنذار والطوارئ."],
+["كوريا الشمالية","إلياس بشوف إنّ كوريا الشمالية في 2027 بتبقى محط متابعة دولية بسبب السياسة والأمن والعلاقات مع الدول المجاورة. وبيتوقع استمرار التوتر الدبلوماسي والمفاوضات والتحذيرات المتعلقة بالمنطقة. اقتصادياً، بتضلّ التجارة والموارد والطاقة والغذاء من الملفات الأساسية. أمنياً، بتكون حماية الحدود والمنشآت والبنية الرقمية من الأولويات، مع متابعة التهديدات السيبرانية والتطورات العسكرية على المستوى العام. وبتظهر أخبار عن حوادث انفجار وتحقيقات داخلية، إلى جانب تحذيرات عامة من محاولات اغتيال تستهدف شخصيات بارزة من دون تسمية أشخاص. وبتكون الزراعة والطقس والفيضانات والطاقة والصحة من الملفات المهمة."],
+["البرازيل","إلياس بشوف إنّ البرازيل في 2027 بتشهد اهتماماً بالاقتصاد والزراعة والطاقة والبيئة والسياسة الداخلية. وبيتوقع نقاشات حول العملة والمصارف والاستثمار والأسعار وفرص العمل. أمنياً، بتبقى مكافحة الجريمة المنظمة وحماية المدن والمرافق العامة من الملفات الأساسية، مع متابعة الإرهاب والجرائم الإلكترونية. وبتظهر أخبار عن تفجيرات أو حوادث انفجار وتحقيقات، إضافة إلى تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. بيئياً، بتكون حرائق الغابات والفيضانات والجفاف وحماية الأمازون من أبرز الملفات، مع اهتمام بالصحة والتعليم والنقل."],
+["فنزويلا","إلياس بشوف إنّ فنزويلا في 2027 بتبقى ملفات السياسة والاقتصاد والطاقة والعلاقات الخارجية في صدارة المشهد. بيتوقع نقاشات حول النفط والعملة والمصارف والأسعار والهجرة والاستثمار. أمنياً، بتضلّ حماية المنشآت النفطية والمرافق العامة والحدود من الأولويات، مع متابعة التوترات الداخلية والتهديدات الرقمية. وبتظهر أخبار عن تفجيرات وحوادث انفجار وتحقيقات، إلى جانب تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. اجتماعياً، بتبرز قضايا الغذاء والدواء والكهرباء والمياه والتعليم، مع اهتمام بالهجرة والعودة وإعادة بناء الخدمات."],
+["جنوب أفريقيا","إلياس بشوف إنّ جنوب أفريقيا في 2027 بتواجه ملفات سياسية واقتصادية مرتبطة بالطاقة والوظائف والخدمات العامة. وبيتوقع اهتماماً بالمصارف والعملة والتعدين والتجارة والاستثمار. أمنياً، بتبقى الجريمة المنظمة وحماية المرافق والنقل والأمن السيبراني من الأولويات، مع متابعة الإرهاب والتطرف. وبتظهر أخبار عن حوادث انفجار أو تفجيرات وتحقيقات، وتحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون ذكر أسماء. وبتكون انقطاعات الكهرباء والحرائق والفيضانات والجفاف من الملفات المؤثرة، إلى جانب الصحة والتعليم والسكن."],
+["أستراليا","إلياس بشوف إنّ أستراليا في 2027 بتواصل التركيز على الاقتصاد والطاقة والتجارة والعلاقات مع آسيا والمحيط الهادئ. وبيتوقع اهتماماً بالمصارف والعقارات والهجرة والوظائف والتعليم. أمنياً، بتكون حماية المطارات والموانئ والمنشآت الرقمية من الأولويات، مع متابعة الإرهاب والتهديدات الإلكترونية، وظهور أخبار عن حوادث انفجار وتحقيقات. كما بتظهر تحذيرات عامة من محاولات اغتيال تستهدف شخصيات سياسية أو بارزة من دون تسمية أشخاص. مناخياً، بتكون حرائق الغابات والفيضانات والعواصف وموجات الحر من أبرز التحديات، مع اهتمام بالصحة والمياه والطاقة المتجددة."]
 ];
 
-function paragraphsFor(name,region){
-return [
-`إلياس بشوف إن ${name} بسنة 2027 رح تدخل بمرحلة سياسية حساسة، ورح تكون القرارات الحكومية والمؤسسات الرسمية تحت متابعة واسعة. رح تظهر اجتماعات بين مسؤولين وشخصيات سياسية، ورح يكون في نقاش حول الإصلاحات وتوزيع الصلاحيات والعلاقات الخارجية. وبشوف إن بعض القرارات رح تثير اعتراضات شعبية، خصوصاً القرارات المرتبطة بالضرائب والأسعار والرواتب والخدمات. رح تظهر مطالبات بالشفافية والمحاسبة، ورح تتحول ملفات إدارية ومالية إلى قضايا رأي عام. وعلى المستوى الخارجي، رح يكون في اتصالات وزيارات دبلوماسية واجتماعات حول التجارة والأمن والطاقة، مع اختلافات بالمواقف حول عدد من الملفات الإقليمية والدولية.`,
-`أمنياً، إلياس بيتوقع إن سنة 2027 رح تحمل أخباراً عن تفجيرات وحوادث انفجار في ${region}. رح تنتشر أخبار الحوادث بسرعة، وتبدأ تحقيقات رسمية، وتظهر إجراءات احترازية وتشديد لحماية المؤسسات والمرافق العامة. وبشوف إن ملف محاولات الاغتيال رح يكون حاضراً بالنقاش العام، مع أخبار عن محاولات تستهدف شخصيات سياسية أو شخصيات بارزة، من دون تحديد أسماء أو توجيه اتهامات لأشخاص بعينهم. رح تظهر بيانات أمنية واجتماعات طارئة ومطالبات بكشف الجهات المسؤولة ومحاسبة المتورطين.`,
-`ورح يكون ملف الإرهاب والتطرف من الملفات الأساسية، مع أخبار عن نشاط خلايا متشددة وشبكات عابرة للحدود، وتحقيقات حول التمويل والتجنيد والتحركات غير القانونية. وبشوف إن اسم داعش رح يرجع إلى الواجهة في بعض النقاشات الأمنية، مع عمليات توقيف ومراجعة للتنسيق بين الأجهزة. وفي المناطق الحدودية، رح تظهر توترات عسكرية وتحركات أمنية، ورح يكون في حديث عن قصف جوي وضربات على مناطق حدودية في سياق التوترات الإقليمية. هالتطورات رح تدفع إلى اجتماعات سياسية وعسكرية واتصالات دبلوماسية لمنع توسع المواجهات.`,
-`المطارات والموانئ والسفارات رح تكون جزءاً من المشهد. إلياس بشوف إن بعض المطارات رح تشهد إنذارات أمنية أو إجراءات احترازية تؤثر على حركة الرحلات، ورح تصدر شركات الطيران إشعارات عن تأخيرات وتغييرات. ورح تظهر تحذيرات سفر من سفارات أجنبية، مع تعليق بعض الخدمات القنصلية أو تعديل حركة الموظفين الدبلوماسيين خلال فترات التوتر. كمان رح تكون حماية المرافق الحيوية ومراكز النقل والطاقة والاتصالات موضع مراجعة، ورح تظهر اجتماعات حول أمن البنية التحتية.`,
-`اقتصادياً، بشوف إن المصارف والعملة والأسعار والديون رح تكون من أبرز الملفات. رح تظهر نقاشات حول السيولة والودائع والتحويلات والتمويل، ورح يكون في ضغط لتحسين الخدمات المصرفية وحماية أموال الناس. وبشوف قضايا مالية تتعلق بعقود أو شركات أو مشاريع عامة، مع تسريبات مستندات وتحقيقات رقابية واتهامات متبادلة، من دون أن تكون كل التفاصيل واضحة من البداية. ورح يتوسع استخدام الدفع الإلكتروني والخدمات الرقمية، لكن رح تزيد معه أهمية مكافحة الاحتيال وحماية الحسابات والبيانات.`,
-`وبقطاع الطاقة، رح تظهر اتفاقات ومشاريع مرتبطة بالكهرباء والوقود والطاقة المتجددة، لكن كلفة المشاريع وشروط العقود رح تثير نقاشاً سياسياً واقتصادياً. بشوف أعطالاً في محطات أو شبكات نقل كهرباء، وانقطاعات تؤثر على مناطق واسعة، وبعدها مطالبات بتحقيقات فنية وصيانة وتحديث البنية التحتية. والمياه رح تكون ملفاً حساساً، مع نقاشات حول التخزين والتحلية وتوزيع الموارد وحماية مصادر المياه من التلوث والهدر.`,
-`أما الحرائق، فرح تظهر أخبار عن حريق كبير في منشأة تجارية أو صناعية أو منطقة زراعية، وبعده تحقيقات حول إجراءات السلامة والتراخيص والتأمين. وبشوف إن بعض الحوادث رح تفتح نقاشاً حول مسؤولية الجهات المشغلة وضرورة تحديث أنظمة الإنذار والإطفاء. ورح تكون المستودعات والأسواق والمرافق العامة تحت متابعة أكبر، خصوصاً بعد أي حادث يسبب أضراراً مادية أو يعطل الخدمات.`,
-`الطقس رح يضيف تحديات جديدة، مع موجات حر وغبار وجفاف في فترات، وأمطار غزيرة وسيول وفيضانات في فترات أخرى. بشوف إن الطرق وشبكات الصرف والمناطق الزراعية رح تتأثر ببعض الحالات الجوية، ورح تظهر مطالبات بتعويض المتضررين وتحسين خطط الطوارئ. ورح يكون في اهتمام بالزلازل والعواصف والظواهر الجوية غير المعتادة، مع ضرورة متابعة المعلومات العلمية وعدم الانجرار وراء الشائعات المنتشرة على الإنترنت.`,
-`اجتماعياً، رح تبرز قضايا التعليم والصحة والسكن والبطالة والهجرة وفرص الشباب. بشوف احتجاجات واعتراضات على قرارات مالية أو خدمية، ورح تظهر مطالبات بتحسين الرواتب والمستشفيات والمدارس والنقل العام. وفي القطاع الصحي، رح يكون في ضغط على المستشفيات وكلفة العلاج وتوفر الأدوية، مع توسع الخدمات الرقمية والتوعية الصحية. أما التعليم، فرح يشهد نقاشاً حول المناهج والتكنولوجيا وجودة التعليم والمهارات المطلوبة لسوق العمل.`,
-`وبآخر السنة، إلياس بشوف إن ${name} رح تكون أمام مجموعة ملفات مترابطة: تطورات سياسية، أخبار أمنية، نقاشات اقتصادية، قضايا خدمات وطقس وسفر. رح تكون المؤسسات أمام اختبار يتعلق بسرعة الاستجابة ووضوح المعلومات وقدرتها على حماية المرافق العامة وتحسين حياة السكان. ورح تبقى ملفات التفجيرات ومحاولات الاغتيال والإرهاب والحدود والاقتصاد من أكثر المواضيع التي تشغل الإعلام والرأي العام خلال السنة.`
+const topics = [
+["السياسة العالمية","إلياس بشوف إنّ 2027 بتشهد تحولات في العلاقات بين القوى الكبرى، مع مفاوضات وتحالفات جديدة وخلافات حول التجارة والطاقة والأمن. بيتوقع أن تتقدم ملفات الانتخابات والإصلاحات الحكومية والعقوبات والوساطات الدبلوماسية. وبتكون المؤسسات الدولية تحت ضغط لإيجاد حلول للأزمات، بينما بتستمر المنافسة على النفوذ والتكنولوجيا والموارد."],
+["الأمن والإرهاب","إلياس بشوف إنّ الأمن بيضلّ من أبرز عناوين 2027، مع متابعة الإرهاب والتطرف وخلايا داعش والتهديدات العابرة للحدود. وبيتوقع تداول أخبار عن تفجيرات وحوادث انفجار وتحقيقات أمنية في دول مختلفة، إضافة إلى تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون ذكر أسماء. وبتزيد إجراءات حماية المطارات والسفارات والمرافق العامة، وبتظهر فترات إغلاق سفارات أو تقليص خدماتها وتحذيرات سفر بحسب التطورات."],
+["الاقتصاد والمصارف","إلياس بيتوقع إنّ الأسواق والمصارف والعملات وأسعار الفائدة والديون بتكون في قلب الاهتمام. وبيشوف إنّ التحول الرقمي والخدمات المصرفية الإلكترونية بتتوسع، مقابل استمرار مخاطر الاحتيال المالي وتسريب البيانات. وبتظهر نقاشات حول التضخم وأسعار الغذاء والطاقة والسكن وفرص العمل، مع محاولات من دول مختلفة لتنويع اقتصاداتها."],
+["التكنولوجيا والأمن السيبراني","إلياس بشوف إنّ الذكاء الاصطناعي والروبوتات والخدمات الرقمية بتدخل بشكل أوسع في الحياة اليومية. وبيتوقع زيادة الهجمات الإلكترونية ومحاولات اختراق المؤسسات والمصارف وتسريب البيانات، مقابل استثمارات أكبر في الدفاع السيبراني وحماية الخصوصية. وبتكون المنافسة على أشباه الموصلات والحوسبة والاتصالات من أبرز الملفات العالمية."],
+["الطقس والكوارث الطبيعية","إلياس بيتوقع سنة فيها تقلبات مناخية واضحة، من موجات حر وجفاف إلى أمطار غزيرة وفيضانات وسيول وعواصف قوية. وبيشوف إنّ بعض المناطق بتواجه حرائق غابات وحرائق صناعية، بينما بتظهر أخبار عن هزات أرضية ونشاط زلزالي في مناطق معروفة بالنشاط الجيولوجي. وبتزيد أهمية الإنذار المبكر وحماية السكان والبنية التحتية."],
+["الصحة والطب","إلياس بشوف إنّ الصحة في 2027 بتشهد توسعاً في الطب الرقمي والذكاء الاصطناعي والتشخيص المبكر، مع اهتمام أكبر بالمستشفيات والأدوية واللقاحات. وبيتوقع استمرار النقاش حول كلفة العلاج ونقص الكوادر والضغط على الأنظمة الصحية. كما بتبرز قضايا الصحة النفسية والتغذية وجودة الهواء والمياه."],
+["السفر والمطارات","إلياس بيتوقع تغييرات في حركة الطيران والسفر بحسب الظروف الاقتصادية والأمنية والمناخية. وبتظهر تحذيرات سفر وإجراءات تفتيش إضافية وتغييرات في بعض الرحلات، مع استمرار توسع المطارات والخدمات الرقمية. وبيشوف إنّ السياحة بتشهد انتعاشاً في مناطق وتراجعاً مؤقتاً في مناطق أخرى بحسب الاستقرار والأسعار."],
+["الطاقة والغذاء والمياه","إلياس بشوف إنّ الطاقة والمياه والغذاء بتكون من أهم ملفات 2027. وبيتوقع توسعاً في الطاقة الشمسية والرياح والتخزين، مقابل استمرار النقاش حول النفط والغاز والأسعار. وبتزيد أهمية الأمن الغذائي وسلاسل الإمداد والزراعة الذكية وتحلية المياه وتقليل الهدر، خصوصاً بالمناطق التي تواجه الجفاف."],
+["الحرائق والحوادث الصناعية","إلياس بيتوقع أن تكون السلامة الصناعية والحرائق من الملفات التي تحظى باهتمام واسع، مع أخبار عن حرائق في منشآت ومخازن ومبانٍ ومناطق طبيعية، وحوادث انفجار يجري التحقيق بأسبابها. وبيشوف إنّ الجهات المختصة بتشدد إجراءات التفتيش والصيانة والتأمين، وبتزيد الدعوات لتطوير أنظمة الإنذار وخطط الإخلاء."],
+["المجتمع والتعليم","إلياس بشوف إنّ التعليم وفرص العمل والسكن والهجرة بتضلّ من أبرز القضايا الاجتماعية. وبيتوقع توسع التعليم الرقمي والتدريب المهني، مع نقاشات حول تأثير الذكاء الاصطناعي على الوظائف. وبتظهر مبادرات شبابية وثقافية ورياضية، بينما بتضلّ الصحة النفسية وكلفة المعيشة والفجوة بين المناطق من الملفات المهمة."]
 ];
-}
 
-function topicParagraphs(key){
-const map={
-security:[
-"إلياس بشوف إن الملف الأمني رح يكون من أكثر الملفات حضوراً خلال سنة 2027. رح تظهر أخبار عن تفجيرات وحوادث انفجار في أكثر من منطقة، ورح تتبعها تحقيقات رسمية وإجراءات احترازية ومراجعة لحماية المؤسسات والمرافق العامة. وفي بعض القضايا، رح تنتشر روايات متضاربة قبل صدور البيانات الرسمية.",
-"وبشوف إن محاولات الاغتيال رح تكون موضوعاً واضحاً في الأخبار، مع حديث عن محاولات تستهدف شخصيات سياسية أو شخصيات عامة بارزة، من دون تسمية أشخاص مستهدفين. رح تثير هذه القضايا نقاشاً حول حماية الشخصيات العامة والتحقيقات والمحاسبة، ورح تظهر اجتماعات أمنية وقرارات لتعزيز الحماية.",
-"الإرهاب وخلايا داعش والتنظيمات المتطرفة رح تظل من الملفات المهمة، مع تحقيقات حول التمويل والتجنيد والتحركات العابرة للحدود. ورح يكون في تنسيق بين الأجهزة الأمنية وتبادل معلومات ومراجعة للإجراءات. وبشوف إن القصف الجوي والضربات على مناطق حدودية رح يثيروا مواقف سياسية واتصالات دبلوماسية لمنع توسع التوترات.",
-"السفارات رح تصدر تحذيرات سفر في فترات معينة، وبعضها رح يراجع خدماته وحركة موظفيه. والمطارات والموانئ والمنشآت الحيوية رح تشهد إجراءات أمنية إضافية. ورح يكون الأمن السيبراني جزءاً من الأمن العام، مع محاولات اختراق تستهدف مؤسسات وخدمات مالية واتصالات."
-],
-economy:[
-"إلياس بشوف إن الاقتصاد العالمي رح يواجه سنة مليانة مراجعات مالية وتحديات مرتبطة بالأسعار والديون والتمويل والطاقة. رح تكون قرارات الحكومات والمصارف المركزية تحت متابعة الأسواق، ورح تظهر نقاشات حول الضرائب والإنفاق العام والدعم وفرص العمل.",
-"المصارف رح تتوسع بالخدمات الرقمية والمدفوعات والتحويلات، لكن رح تظهر قضايا احتيال مالي وسرقة حسابات وتسريب بيانات. وبشوف تحقيقات حول شركات ومعاملات وعقود، وفضائح مالية مرتبطة بأموال عامة أو استثمارات كبيرة، مع مطالبات بالشفافية والمحاسبة.",
-"العملات رح تتأثر بحركة الأسواق وقرارات الفائدة والتوترات السياسية. ورح يكون في اهتمام بالسيولة والودائع والتمويل وأسعار الصرف، إلى جانب نقاش حول الأصول الرقمية وتنظيمها. الشركات رح تعيد حساباتها بسبب كلفة الطاقة والنقل والتأمين.",
-"الغذاء والطاقة رح يكونوا مرتبطين بالاقتصاد بصورة مباشرة، مع تغيرات في أسعار النفط والغاز والكهرباء والمواد الغذائية. وبشوف إن الاستثمار بالطاقة المتجددة والزراعة والتخزين رح يكون من الملفات الأساسية."
-],
-weather:[
-"الطقس بسنة 2027 رح يحمل موجات حر وجفاف وغبار في مناطق، وأمطاراً غزيرة وسيولاً وفيضانات في مناطق تانية. بشوف إن بعض المدن رح تواجه ضغطاً على شبكات تصريف المياه والطرق والمرافق العامة.",
-"حرائق الغابات والأراضي الزراعية والمنشآت الصناعية رح تفتح نقاشاً حول الوقاية والسلامة. رح تظهر تحقيقات حول أسباب الحرائق والتراخيص والتأمين، ورح تكون فرق الطوارئ أمام تحديات كبيرة في بعض الفترات.",
-"المياه رح تكون من أخطر الملفات، مع تراجع المخزون في بعض المناطق وارتفاع الحاجة للتحلية والتخزين وإصلاح الشبكات. وفي مناطق أخرى، رح تسبب الأمطار الغزيرة فيضانات وانجرافات تؤثر على السكان والزراعة والنقل.",
-"الزلازل والعواصف والنشاط البركاني والظواهر الجوية رح تظل مواضيع متابعة من مراكز الرصد والباحثين. وبشوف إن الشائعات رح تنتشر بسرعة، لذلك رح تكون المعلومات العلمية الدقيقة أساسية."
-],
-technology:[
-"التكنولوجيا رح تدخل أكثر في تفاصيل الحياة اليومية، وبشوف توسعاً في الذكاء الاصطناعي والروبوتات والخدمات الرقمية والاتصالات. رح تظهر أدوات جديدة في التعليم والصحة والنقل والقطاع المالي، مع نقاش حول الخصوصية والوظائف والمسؤولية القانونية.",
-"الأمن السيبراني رح يكون من أخطر الملفات. بشوف محاولات اختراق تستهدف مؤسسات حكومية ومصارف وشركات اتصالات ومرافق حيوية، مع تسريبات بيانات وتعطّل بعض الخدمات لفترات. رح تظهر تحقيقات حول الاحتيال وسرقة الهويات الرقمية.",
-"الدفاعات الرقمية رح تتطور، مع أنظمة مراقبة وتنبيه مبكر وتعاون بين الحكومات والشركات المتخصصة. ورح يكون في اهتمام بحماية شبكات الكهرباء والمياه والمطارات والموانئ والمستشفيات من الهجمات الإلكترونية.",
-"الأقمار الصناعية والاتصالات والروبوتات والأنظمة الذكية رح تكون ساحات تنافس دولي. ورح تظهر قوانين جديدة حول البيانات والذكاء الاصطناعي والتعرف على الوجوه، مع نقاش حول حدود استخدام التكنولوجيا."
-],
-health:[
-"الصحة رح تكون من الملفات الأساسية خلال 2027، وبشوف إن المستشفيات رح تواجه ضغطاً مرتبطاً بكلفة العلاج ونقص بعض الموارد وارتفاع الطلب على الخدمات. رح تظهر خطط لتطوير الرعاية الأولية والملفات الطبية الرقمية.",
-"رح يكون في اهتمام بالصحة النفسية والوقاية والتوعية والأمراض الموسمية، إلى جانب الأبحاث والتقنيات الطبية. ورح تنتشر معلومات صحية غير دقيقة على الإنترنت، ما رح يزيد أهمية التوعية والاعتماد على المصادر الطبية المختصة.",
-"بالتعليم، رح تتوسع أدوات التعلم الرقمي والذكاء الاصطناعي، ورح تظهر نقاشات حول جودة المناهج والامتحانات والمهارات المطلوبة لسوق العمل. المدارس والجامعات رح تواجه تحديات في التمويل والتدريب والبنية التحتية.",
-"اجتماعياً، رح تكون تكاليف السكن والعمل والرواتب والهجرة من الملفات المؤثرة. بشوف احتجاجات وإضرابات في بعض الدول بسبب ظروف العمل والقرارات الاقتصادية، ورح تظهر مطالبات بتحسين الأجور والخدمات."
-],
-travel:[
-"السفر بسنة 2027 رح يتأثر بالتطورات الأمنية والسياسية والطقس وحركة الطيران. بشوف تغييرات في بعض مسارات الرحلات وتأخيرات وإلغاءات خلال فترات التوتر أو الظروف الجوية الصعبة.",
-"المطارات رح تشهد تشديداً على إجراءات الحماية والفحص وإدارة الحشود، ورح تظهر أخبار عن إنذارات أمنية وإجراءات احترازية تؤثر على حركة بعض الرحلات. شركات الطيران رح تصدر تحديثات للمسافرين.",
-"السفارات رح تكون جزءاً أساسياً من المشهد، وبشوف تحذيرات سفر تصدر عن دول مختلفة، وتعليقاً مؤقتاً لبعض الخدمات القنصلية في فترات التوتر. ورح يكون في مراجعة لحركة الموظفين الدبلوماسيين وإجراءات حماية المقرات.",
-"السياحة رح تواجه تحديات مرتبطة بالطقس والأسعار والتأمين وتغير مسارات الطيران. وفي المقابل، رح تظهر وجهات جديدة ومشاريع سياحية ومبادرات لتسهيل التأشيرات والخدمات الإلكترونية."
-],
-energy:[
-"الطاقة بسنة 2027 رح تكون من الملفات التي تربط السياسة بالاقتصاد والحياة اليومية. بشوف اتفاقات جديدة في النفط والغاز والكهرباء والطاقة المتجددة، ورح تظهر خلافات حول الأسعار والعقود وكلفة المشاريع.",
-"الكهرباء رح تواجه تحديات مرتبطة بالطلب والحرارة وتقادم الشبكات والأعطال. منشوف انقطاعات في بعض المناطق ومطالبات بتحقيقات فنية وخطط صيانة وتحديث المحطات وخطوط النقل.",
-"المياه رح تكون من أخطر الملفات في مناطق مختلفة، مع جفاف وتراجع مخزون السدود وارتفاع الطلب. ورح تظهر خلافات حول الأنهار والحصص المائية ومشاريع التخزين والتحلية.",
-"الغذاء رح يتأثر بالطقس وكلفة النقل والطاقة والأسمدة وحركة التجارة. بشوف ارتفاعات في أسعار بعض المنتجات ونقاشات حول الأمن الغذائي والمخزون الاستراتيجي ودعم المزارعين."
-],
-politics:[
-"السياسة الدولية بسنة 2027 رح تشهد تحولات واتصالات متواصلة بين الحكومات، وبشوف إن ملفات التجارة والعقوبات والطاقة والأمن والحدود رح تكون في صلب الاجتماعات. رح تظهر خلافات بين قوى دولية حول النفوذ والأسواق والتحالفات.",
-"رح تكون الانتخابات والقرارات الحكومية والاحتجاجات الداخلية من الملفات المهمة في عدد من الدول. وبشوف تغيرات في التحالفات السياسية ونقاشات حول الهجرة والضرائب والإنفاق العام والخدمات.",
-"التوترات العسكرية رح تؤثر على العلاقات الدبلوماسية، مع أخبار عن قصف جوي وضربات على مناطق حدودية وتحركات عسكرية. ورح تظهر اجتماعات لاحتواء التصعيد ومنع توسع النزاعات.",
-"الاقتصاد والطاقة والتكنولوجيا رح يكونوا أدوات أساسية في العلاقات بين الدول، ورح تظهر اتفاقات وشراكات جديدة إلى جانب خلافات تجارية ومالية."
-]};
-return map[key]||[];
-}
+const all = [
+ ...articles.map(x=>({name:x.name,body:x.body})),
+ ...foreign.map(x=>({name:x[0],body:[x[1]]})),
+ ...topics.map(x=>({name:"عالمي: "+x[0],body:[x[1]]}))
+];
 
-function render(title,paras){
-document.getElementById("content").innerHTML=
-"<h1>"+title+"</h1>"+paras.map(p=>"<p>"+p+"</p>").join("");
-window.scrollTo({top:0,behavior:"smooth"});
+function openCurtain(){
+ document.getElementById("curtain").style.opacity="0";
+ setTimeout(()=>document.getElementById("curtain").style.display="none",1500);
+ document.getElementById("loading").style.display="flex";
+ let n=30;
+ const timer=setInterval(()=>{
+  n--;document.getElementById("count").textContent=n;
+  if(n<=0){
+   clearInterval(timer);
+   document.getElementById("loading").style.display="none";
+   document.getElementById("site").style.display="block";
+   document.getElementById("registration").scrollIntoView({behavior:"smooth"});
+  }
+ },1000);
 }
-function showPage(id){
-if(id==="home"){render("أهلاً بكم – رؤية إلياس لسنة 2027",[
-"أهلاً فيكم بموقع ELIAS SPIRIT. أنا إلياس، وهون رح شارك معكم رؤيتي الشخصية لسنة 2027، من خلال مقالات مستقلة عن الدول العربية والأجنبية ومواضيع العالم.",
-"اختاروا الدولة أو الموضوع من القائمة، واقرؤوا المقالة الخاصة فيه. رح تلاقوا ملفات السياسة والأمن والتفجيرات ومحاولات الاغتيال والإرهاب والاقتصاد والمصارف والتكنولوجيا والطقس والطاقة والسفر والصحة والمجتمع."
-]);return}
-const c=countries.find(x=>x[0]===id);
-if(c){render(c[0]+" سنة 2027 – رؤية إلياس",paragraphsFor(c[0],c[2]));return}
-const t=topics.find(x=>x[1]===id);
-if(t){render(t[0]+" سنة 2027 – رؤية إلياس",topicParagraphs(id));return}
+function enterSite(){
+ const name=document.getElementById("nickname").value.trim()||"زائرنا العزيز";
+ const age=document.getElementById("age").value;
+ const zodiac=document.getElementById("zodiac").value;
+ const lang=document.getElementById("language").value;
+ document.getElementById("welcome").innerHTML=
+ `<h2>أهلاً ${escapeHTML(name)}</h2><p>إلياس بيرحّب فيك بعالم توقعات 2027.</p><p class="small">العمر: ${escapeHTML(age||"غير محدد")} | البرج: ${escapeHTML(zodiac)}</p>`;
+ document.getElementById("welcome").classList.remove("hidden");
+ document.getElementById("registration").classList.add("hidden");
+ document.getElementById("content").classList.remove("hidden");
+ build();
 }
-function showGroup(group){
-const list=group==="arab"?countries.filter(c=>c[1]==="arab"):group==="foreign"?countries.filter(c=>c[1]==="foreign"):topics;
-document.getElementById("countryButtons").innerHTML="";
-list.forEach(item=>{
-const b=document.createElement("button");
-b.textContent=group==="topics"?item[0]:item[0];
-b.onclick=()=>group==="topics"?showPage(item[1]):showPage(item[0]);
-document.getElementById("countryButtons").appendChild(b);
-});
-render(group==="arab"?"الدول العربية – توقعات إلياس 2027":group==="foreign"?"الدول الأجنبية – توقعات إلياس 2027":"مواضيع العالم – توقعات إلياس 2027",[
-"اختاروا عنواناً من القائمة لفتح المقالة المستقلة الخاصة فيه. كل صفحة بتعرض رؤية إلياس للملفات السياسية والأمنية والاقتصادية والاجتماعية والطقس والخدمات."
-]);
+function escapeHTML(s){
+ return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
-function filterCountries(){
-const q=document.getElementById("search").value.trim().toLowerCase();
-const all=[...countries.map(c=>({name:c[0],fn:()=>showPage(c[0])})),...topics.map(t=>({name:t[0],fn:()=>showPage(t[1])}))];
-const results=all.filter(x=>x.name.toLowerCase().includes(q));
-document.getElementById("countryButtons").innerHTML="";
-results.forEach(x=>{
-const b=document.createElement("button");b.textContent=x.name;b.onclick=x.fn;
-document.getElementById("countryButtons").appendChild(b);
-});
+function build(){
+ const nav=document.getElementById("navigation");
+ const holder=document.getElementById("articles");
+ all.forEach((item,i)=>{
+  const b=document.createElement("button");
+  b.textContent=item.name;b.dataset.index=i;
+  b.onclick=()=>show(i);nav.appendChild(b);
+  const section=document.createElement("article");
+  section.className="article";section.id="article-"+i;
+  section.innerHTML=`<h2>${escapeHTML(item.name)} – توقعات إلياس 2027</h2>`+
+   item.body.map(p=>`<p>${escapeHTML(p)}</p>`).join("");
+  holder.appendChild(section);
+ });
+ if(all.length)show(0);
 }
-function begin(){
-const name=document.getElementById("nickname").value.trim();
-const age=document.getElementById("age").value;
-if(!name||!age){alert("رجاءً اكتب الاسم والعمر قبل الدخول.");return}
-document.getElementById("loading").style.display="block";
-document.querySelector(".start").disabled=true;
-document.getElementById("progress").style.width="100%";
-let t=30;
-const timer=setInterval(()=>{
-t--;
-document.getElementById("loading").firstChild.textContent="انتظروا، إلياس عم يجهّز التوقعات… "+t;
-if(t<=0){
-clearInterval(timer);
-const intro=document.getElementById("intro");
-intro.style.opacity="0";
-setTimeout(()=>intro.style.display="none",1500);
-showPage("home");
-showGroup("arab");
+function show(i){
+ document.querySelectorAll(".article").forEach(a=>a.classList.remove("active"));
+ document.getElementById("article-"+i).classList.add("active");
+ document.getElementById("article-"+i).scrollIntoView({behavior:"smooth",block:"start"});
 }
-},1000);
+function filterNav(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ document.querySelectorAll("#navigation button").forEach(b=>{
+  b.style.display=b.textContent.toLowerCase().includes(q)?"":"none";
+ });
 }
-showGroup("arab");
 </script>
 </body>
 </html>
