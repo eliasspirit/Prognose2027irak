@@ -3,316 +3,268 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ELIAS SPIRIT – 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELIAS SPIRIT – توقعات إلياس الشخصية 2027</title>
 <style>
-:root{--gold:#d8b45b;--bg:#090909;--panel:#171717;--muted:#aaa}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#292218,#090909 65%);color:#eee;font-family:Tahoma,Arial,sans-serif;line-height:2}
-header{text-align:center;padding:35px 15px;border-bottom:1px solid #665025}
-h1,h2,h3{color:var(--gold)}
-h1{font-size:clamp(28px,6vw,48px);letter-spacing:2px;margin:0}
-main{max-width:1150px;margin:auto;padding:20px}
-.panel{background:var(--panel);border:1px solid #574521;border-radius:14px;padding:22px;margin:20px 0}
-button,input,select{font:inherit;border-radius:8px;padding:11px;border:1px solid #79612e;background:#090909;color:white}
-button{background:linear-gradient(120deg,#8b6a28,#d8b45b);color:#100d07;font-weight:bold;cursor:pointer;margin:4px}
-button:hover{filter:brightness(1.15)}
-input,select{width:100%;margin:7px 0 15px}
-nav{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}
-nav button{font-size:13px}
-.article{display:none}
-.article.active{display:block}
-.article p{text-align:justify;margin:0 0 18px}
-.article h2{border-bottom:1px solid #59451e;padding-bottom:10px}
-#curtain,#loading{position:fixed;inset:0;z-index:10;background:#080604;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
-#loading{display:none}
-#count{font-size:48px;color:var(--gold)}
-#site{display:none}
-#search{width:100%}
-footer{text-align:center;color:#c5b27d;padding:25px;border-top:1px solid #4b3b20;margin-top:30px}
+:root{--gold:#d8b45d;--dark:#080808;--panel:#15130f;--muted:#b9ae91}
+body{
+ margin:0;background:#080808;color:#f5f0e5;
+ font-family:Tahoma,Arial,sans-serif;
+ min-height:100vh;
+ background-image:
+ radial-gradient(circle at 15% 20%,#3b2b1233 0,transparent 30%),
+ radial-gradient(circle at 85% 70%,#80602022 0,transparent 35%);
+}
+button,input,select{font:inherit}
+button{cursor:pointer}
+header{
+ text-align:center;padding:35px 15px 20px;
+ border-bottom:1px solid #6f572b;
+ background:linear-gradient(180deg,#17130c,#090909);
+}
+.logo{font-family:Georgia,serif;color:var(--gold);font-size:clamp(34px,7vw,65px);letter-spacing:5px}
+.subtitle{color:#d7c89f;font-size:17px;margin-top:8px}
+.topline{color:#8f805c;font-size:12px;letter-spacing:3px;margin-top:13px}
+main{width:min(1050px,94%);margin:25px auto}
+.panel{
+ background:linear-gradient(145deg,#191711,#0d0d0c);
+ border:1px solid #6e552a;border-radius:15px;
+ padding:25px;margin:20px 0;
+ box-shadow:0 12px 40px #0009;
+}
+h2,h3{color:var(--gold)}
+h2{font-size:25px}
+p{line-height:2.05;color:#e5dfd1}
+.gold{color:var(--gold)}
+input,select{
+ width:100%;padding:13px;margin:8px 0 16px;
+ background:#080808;color:white;border:1px solid #80652e;
+ border-radius:8px;
+}
+button{
+ background:linear-gradient(135deg,#e4c875,#9b742d);
+ color:#100d07;border:0;border-radius:8px;
+ padding:13px 22px;font-weight:bold;
+}
+button:hover{filter:brightness(1.12)}
 .hidden{display:none!important}
-.langbar{text-align:center;margin:15px}
-.subtitle{color:#c6b68c}
+.center{text-align:center}
+.curtain{
+ position:fixed;inset:0;z-index:10;
+ display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(ellipse,#3b2916,#090706 70%);
+ text-align:center;padding:20px;
+}
+.curtain-inner{max-width:600px}
+.curtain h1{font-family:Georgia,serif;color:var(--gold);font-size:clamp(40px,8vw,76px);letter-spacing:5px}
+.curtain p{color:#d8c99e}
+.curtain.open{animation:fadeCurtain 1.8s forwards;pointer-events:none}
+@keyframes fadeCurtain{to{opacity:0;visibility:hidden}}
+.stars{
+ position:fixed;inset:0;pointer-events:none;opacity:.3;z-index:-1;
+ background-image:radial-gradient(#e9d39a 1px,transparent 1px);
+ background-size:47px 47px;
+}
+.section-title{
+ border-bottom:1px solid #59451f;padding-bottom:12px;
+ margin-top:30px;color:var(--gold);
+}
+.article p{font-size:16px;margin:12px 0 23px}
+.article h3{font-size:19px}
+.country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.country-btn{
+ background:#17140e;color:#e8d9ae;border:1px solid #6f572b;
+ padding:13px;border-radius:9px;
+}
+.country-btn.active{background:#d8b45d;color:#100d07}
+.loading-ring{
+ width:75px;height:75px;border:4px solid #4d3a19;
+ border-top-color:var(--gold);border-radius:50%;
+ animation:spin 1s linear infinite;margin:25px auto;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+footer{text-align:center;color:#b8a77c;padding:35px 15px;border-top:1px solid #4c391b;margin-top:50px}
+.small{font-size:12px;color:#95886b}
 </style>
 </head>
 <body>
+<div class="stars"></div>
 
-<div id="curtain">
- <div>
-  <p class="subtitle">رؤية شخصية للسنة الجديدة</p>
+<div id="curtain" class="curtain">
+ <div class="curtain-inner">
+  <div class="topline">A PERSONAL OUTLOOK FOR 2027</div>
   <h1>ELIAS SPIRIT</h1>
-  <h2>توقعات إلياس الشخصية 2027</h2>
-  <p>افتحوا الستار وادخلوا إلى عالم إلياس</p>
-  <button onclick="openCurtain()">افتحوا الستار</button>
+  <p>وراء كل سنة حكايات، وإلياس عنده نظرته الخاصة للسنة الجديدة.</p>
+  <button onclick="openCurtain()">افتحوا الستارة</button>
  </div>
 </div>
 
-<div id="loading">
- <div>
-  <h1>ELIAS SPIRIT</h1>
-  <h2 id="loadingTitle">انتظروا، إلياس عم يجهّز التوقعات</h2>
-  <div id="count">30</div>
- </div>
-</div>
-
-<div id="site">
 <header>
- <h1>ELIAS SPIRIT</h1>
- <div class="subtitle" id="headerSubtitle">توقعات إلياس الشخصية لعام 2027</div>
- <div class="langbar">
-  <button onclick="setLanguage('ar')">العربية اللبنانية</button>
-  <button onclick="setLanguage('de')">Deutsch</button>
- </div>
+ <div class="logo">ELIAS SPIRIT</div>
+ <div class="subtitle" id="siteSubtitle">توقعات إلياس الشخصية 2027</div>
+ <div class="topline">POLITICS • SECURITY • WORLD EVENTS • 2027</div>
 </header>
 
 <main>
-<section class="panel" id="registration">
- <h2 id="formTitle">أهلاً وسهلاً في عالم إلياس</h2>
- <label id="nameLabel">الاسم أو اللقب</label>
- <input id="nickname" placeholder="اكتبوا الاسم أو اللقب">
- <label id="ageLabel">العمر</label>
- <input id="age" type="number" min="1" max="120">
- <label id="zodiacLabel">البرج</label>
+<section id="registration" class="panel">
+ <h2 class="center">أهلا فيكن بعالم إلياس</h2>
+ <p class="center">قبل ما تبلشوا، عبيوا المعلومات التالية.</p>
+ <label>الاسم المستعار</label>
+ <input id="nickname" placeholder="اكتب اسمك المستعار">
+ <label>العمر</label>
+ <input id="age" type="number" min="1" max="120" placeholder="العمر">
+ <label>البرج</label>
  <select id="zodiac">
+  <option value="">اختار برجك</option>
   <option>الحمل</option><option>الثور</option><option>الجوزاء</option>
   <option>السرطان</option><option>الأسد</option><option>العذراء</option>
   <option>الميزان</option><option>العقرب</option><option>القوس</option>
   <option>الجدي</option><option>الدلو</option><option>الحوت</option>
-  <option>لا أرغب بالإجابة</option>
  </select>
- <button onclick="enterSite()" id="enterButton">ادخلوا إلى التوقعات</button>
+ <label>لغة الموقع</label>
+ <select id="language">
+  <option value="ar">العربية اللبنانية</option>
+  <option value="de">Deutsch</option>
+ </select>
+ <button onclick="startLoading()">بلشوا التجربة</button>
 </section>
 
-<section class="panel hidden" id="welcome"></section>
+<section id="loading" class="panel center hidden">
+ <h2 id="loadingTitle">انتظروا، إلياس عم يجهّز التوقعات</h2>
+ <div class="loading-ring"></div>
+ <div id="countdown" class="gold" style="font-size:35px">30</div>
+ <p>لحظات وبتبلشوا القراءة...</p>
+</section>
 
-<section class="panel hidden" id="content">
- <h2 id="archiveTitle">أرشيف توقعات 2027</h2>
- <input id="search" placeholder="ابحثوا عن دولة أو موضوع..." oninput="filterNav()">
- <nav id="navigation"></nav>
- <div id="articles"></div>
+<section id="mainContent" class="hidden">
+ <div class="panel">
+  <h2 id="welcome"></h2>
+  <p id="intro">اختاروا البلد لتقرؤوا توقعات إلياس الشخصية لسنة 2027.</p>
+  <div class="country-grid" id="countries"></div>
+  <p class="small center">المقالات عم تنضاف تباعا، وكل بلد إله توقعات مستقلة.</p>
+ </div>
+ <div class="panel article" id="article">
+  <h2 class="center">اختاروا البلد</h2>
+  <p class="center">اختاروا اسم البلد من اللائحة لتظهر التوقعات.</p>
+ </div>
 </section>
 </main>
-<footer id="footerNote">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</footer>
-</div>
+
+<footer>
+التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل
+</footer>
 
 <script>
-const data = [
-{
-name:"لبنان",neighbors:"سوريا وإسرائيل وفلسطين عبر الحدود الجنوبية المتنازع على وضعها",
-ar:[
-"إلياس بشوف إنّ لبنان بسنة 2027 بيكون قدّام مرحلة سياسية حساسة، فيها نقاشات عن الحكومة والبرلمان والإصلاحات والعلاقات الخارجية. الحدود الجنوبية بتضلّ من أبرز الملفات، وبتستمر المتابعة الأمنية والدبلوماسية للتطورات مع إسرائيل، فيما الحدود الشرقية والشمالية مع سوريا بتكون مرتبطة بحركة العبور والتجارة والتهريب واللاجئين. إلياس بيتوقع اجتماعات واتصالات إقليمية ودولية حول الاستقرار، مع اختلاف واضح بالمواقف السياسية الداخلية.",
-"اقتصادياً، إلياس بشوف إنّ ملف المصارف والودائع والعملة بيضلّ من أكبر هموم الناس. بتظهر نقاشات عن إعادة هيكلة المصارف، واستعادة الثقة، وتنظيم التحويلات، ومعالجة الخسائر المالية. الأسعار والرواتب والسكن وفرص العمل بتضلّ مواضيع يومية، بينما بتحاول السياحة والخدمات والمشاريع الصغيرة تحريك السوق. وبيتوقع اهتماماً أكبر بالطاقة الشمسية والخدمات الرقمية والقطاع الخاص.",
-"أمنياً، إلياس بيتوقع استمرار التوترات الحدودية وظهور أخبار عن تفجيرات وحوادث انفجار وتحقيقات أمنية، مع تشديد الإجراءات حول المرافق العامة والمعابر. وبيشوف إنّ ملف الإرهاب والخلايا المتطرفة واسم داعش بيضلّ ضمن المتابعة الأمنية، إلى جانب أخبار عن قصف جوي أو ضربات على مناطق حدودية خلال فترات التصعيد الإقليمي. كما بتظهر تحذيرات سفر ومراجعات لإجراءات المطارات والمعابر.",
-"إلياس بشوف إنّ أخبار محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات عامة بارزة بتعود إلى الواجهة خلال السنة، من دون تسمية أي شخص مستهدف. هالأخبار بتزيد الاهتمام بحماية الشخصيات والفعاليات والمؤسسات، وبتفتح نقاشاً حول الأمن الداخلي والتحقيقات القضائية. كما بيتوقع ملفات فساد مالي وتحقيقات مرتبطة بعقود عامة ومشاريع وخدمات.",
-"بالنسبة للحياة اليومية، إلياس بيتوقع استمرار التحديات المتعلقة بالكهرباء والمياه والنفايات والطرقات والاتصالات. وبيشوف إنّ الأعطال والانقطاعات بتدفع الناس للاعتماد على حلول خاصة، فيما بتتوسع مشاريع الطاقة الشمسية والإنترنت. مناخياً، بتظهر فترات أمطار غزيرة وسيول محلية وحر شديد، وبتكون حماية الطرق ومجاري المياه والغابات من الملفات المهمة.",
-"السياحة والسفر بيضلّوا مرتبطين بالوضع الاقتصادي والأمني. إلياس بيتوقع حركة سفر موسمية، مقابل فترات بتظهر فيها تحذيرات سفر أو تغييرات ببرامج الرحلات. وبيشوف إنّ التعليم والطبابة والهجرة وفرص الشباب بيضلّوا من أبرز القضايا الاجتماعية، مع مبادرات محلية ومشاريع رقمية بتحاول تخلق فرص جديدة."
-],
-de:[
-"Ich sehe den Libanon 2027 in einer politisch sensiblen Phase. Regierung, Parlament, Reformen und Außenbeziehungen bleiben zentrale Themen. Die südliche Grenze zu Israel bleibt sicherheitspolitisch besonders wichtig. An der östlichen und nördlichen Grenze zu Syrien stehen Grenzverkehr, Handel, Schmuggel und die Situation von Geflüchteten im Mittelpunkt. Ich erwarte diplomatische Gespräche und regionale Initiativen, während die innenpolitischen Kräfte unterschiedliche Positionen vertreten.",
-"Ich sehe die Banken, Einlagen und die Währung weiterhin als zentrale wirtschaftliche Sorgen. Diskussionen über die Restrukturierung der Banken, die Rechte der Einleger und die Wiederherstellung des Vertrauens prägen das Jahr. Preise, Einkommen, Wohnraum und Arbeitsplätze bleiben wichtige Alltagsthemen. Tourismus, Dienstleistungen und kleine Unternehmen versuchen, neue wirtschaftliche Impulse zu schaffen. Auch Solarenergie und digitale Dienstleistungen gewinnen an Bedeutung.",
-"Im Sicherheitsbereich sehe ich anhaltende Spannungen an den Grenzen sowie Nachrichten über Explosionen, Anschläge und Ermittlungen. Der Schutz öffentlicher Einrichtungen und Grenzübergänge wird verstärkt. Terrorismus, extremistische Zellen und die Aktivitäten des sogenannten IS bleiben Gegenstand der Sicherheitsdebatte. In Zeiten regionaler Eskalation stehen auch Luftangriffe und Spannungen in Grenzgebieten im Mittelpunkt der Berichterstattung. Reisewarnungen und Änderungen bei Flughafen- und Grenzverfahren gehören ebenfalls zu den Themen.",
-"Ich sehe, dass Berichte über mögliche Attentatsversuche gegen politische oder prominente Persönlichkeiten wieder stärker diskutiert werden. Ich nenne dabei keine konkreten Zielpersonen. Solche Meldungen führen zu mehr Aufmerksamkeit für Personenschutz, öffentliche Veranstaltungen und staatliche Einrichtungen. Gleichzeitig bleiben Ermittlungen zu Finanzkorruption, öffentlichen Verträgen und staatlichen Projekten wichtige Themen.",
-"Im Alltag bleiben Stromversorgung, Wasser, Abfallentsorgung, Straßen und Telekommunikation große Herausforderungen. Ich sehe eine stärkere Nutzung privater Lösungen sowie einen Ausbau von Solarenergie und Internetdiensten. Wetterseitig erwarte ich Phasen mit Starkregen, lokalen Überschwemmungen und großer Hitze. Der Schutz von Straßen, Wasserläufen und Wäldern gewinnt an Bedeutung.",
-"Tourismus und Reisen bleiben eng mit der wirtschaftlichen und sicherheitspolitischen Lage verbunden. Ich sehe saisonale Reisebewegungen, aber auch Zeiten mit Reisewarnungen und Flugplanänderungen. Bildung, medizinische Versorgung, Auswanderung und berufliche Chancen junger Menschen bleiben wichtige gesellschaftliche Themen."
-]
-},
-{
-name:"سوريا",neighbors:"تركيا والعراق والأردن ولبنان وإسرائيل",
-ar:[
-"إلياس بشوف إنّ سوريا في 2027 بتكون أمام مرحلة سياسية وإدارية دقيقة، مع نقاشات حول شكل المؤسسات والإدارة المحلية والعلاقات الخارجية وإعادة الإعمار. الحدود مع تركيا والعراق والأردن ولبنان وإسرائيل بتضلّ ملفات مختلفة ومتشابكة، من حركة التجارة واللاجئين إلى الأمن والمعابر والتوترات الإقليمية. وبيتوقع استمرار الاتصالات الدولية حول الاستقرار وعودة الخدمات وإعادة بناء المؤسسات.",
-"اقتصادياً، إلياس بيتوقع إنّ العملة والأسعار والمصارف والتحويلات بتضلّ من أكبر التحديات. إعادة تشغيل المصانع والأسواق والطرق والمرافق العامة بتكون جزءاً من محاولات تحريك الاقتصاد. الكهرباء والمحروقات والمياه وفرص العمل بتضلّ قضايا أساسية، وبتظهر مشاريع صغيرة للطاقة البديلة والخدمات الرقمية. كما بتكون إعادة الإعمار والاستثمارات وعودة النشاط التجاري من الملفات المطروحة.",
-"أمنياً، إلياس بشوف إنّ حماية الحدود والمعابر ومواجهة الجماعات المسلحة بتضلّ من الأولويات. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية، إلى جانب متابعة خلايا متطرفة ومخاوف من نشاط داعش. كما بتظهر توترات حدودية وأخبار عن قصف جوي أو ضربات على مناطق حدودية خلال فترات التصعيد، مع إجراءات حماية إضافية وتحذيرات سفر.",
-"إلياس بيتوقع تداول أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون ذكر أسماء، وبيشوف إنّ هالأخبار بتزيد النقاش حول أمن المؤسسات والقيادات. كما بتظهر ملفات قضائية وتحقيقات مرتبطة بالفساد والمال العام، مع مطالبات بالشفافية والمحاسبة وحماية المدنيين والمرافق الإنسانية.",
-"اجتماعياً، إلياس بشوف إنّ العودة وإعادة الاستقرار بتضلّ مرتبطة بتوفر السكن والعمل والمدارس والطبابة والمياه والكهرباء. وبيتوقع استمرار تحديات النزوح واللاجئين والخدمات الأساسية. مناخياً، بتظهر موجات حر وجفاف وفترات أمطار غزيرة وسيول محلية، وبتكون الزراعة والموارد المائية وإصلاح شبكات الخدمات من أهم الملفات.",
-"السفر والمطارات والمعابر بتضلّ مرتبطة بالوضع الأمني والإداري. إلياس بيتوقع تغييرات في حركة التنقل وإجراءات تفتيش ومتابعة إضافية للمعابر. وبالتكنولوجيا، بتزيد الحاجة لحماية البيانات والأنظمة المصرفية والخدمات الحكومية من الاختراقات والهجمات الإلكترونية."
-],
-de:[
-"Ich sehe Syrien 2027 vor einer anspruchsvollen politischen und administrativen Phase. Die Zukunft staatlicher Institutionen, lokale Verwaltung, Außenbeziehungen und Wiederaufbau bleiben zentrale Themen. Die Grenzen zur Türkei, zum Irak, zu Jordanien, zum Libanon und zu Israel haben jeweils unterschiedliche Bedeutung: Handel, Flüchtlingsbewegungen, Grenzverkehr und regionale Sicherheitsfragen stehen im Mittelpunkt.",
-"Die Wirtschaft bleibt von Währung, Preisen, Banken und Geldtransfers geprägt. Ich sehe Bemühungen, Fabriken, Märkte, Straßen und öffentliche Einrichtungen wieder in Betrieb zu nehmen. Strom, Treibstoff, Wasser und Arbeitsplätze bleiben große Herausforderungen. Projekte für alternative Energie und digitale Dienstleistungen gewinnen an Bedeutung. Wiederaufbau, Investitionen und die Rückkehr des Handels bleiben wichtige wirtschaftliche Themen.",
-"Im Sicherheitsbereich sehe ich Grenzschutz und die Kontrolle der Übergänge als zentrale Aufgaben. Es wird über Explosionen, Anschläge und laufende Ermittlungen berichtet. Extremistische Zellen und die Aktivitäten des sogenannten IS bleiben ein Thema. In Phasen regionaler Eskalation stehen auch Luftangriffe und Spannungen in Grenzregionen im Fokus. Zusätzliche Schutzmaßnahmen und Reisewarnungen prägen die öffentliche Debatte.",
-"Ich sehe Berichte über mögliche Attentatsversuche gegen politische oder prominente Persönlichkeiten, ohne konkrete Personen zu nennen. Diese Meldungen verstärken die Diskussion über den Schutz von Institutionen und Amtsträgern. Ermittlungen zu Korruption und öffentlichen Geldern sowie Forderungen nach Transparenz und Rechenschaft bleiben ebenfalls wichtige Themen.",
-"Gesellschaftlich bleiben Wohnraum, Arbeit, Schulen, medizinische Versorgung, Wasser und Strom entscheidend. Die Lage von Binnenvertriebenen und Flüchtlingen bleibt eine große Herausforderung. Wetterseitig sehe ich Hitzeperioden, Trockenheit, Starkregen und lokale Überschwemmungen. Landwirtschaft, Wasserressourcen und die Reparatur öffentlicher Versorgungsnetze gewinnen an Bedeutung.",
-"Reisen, Flughäfen und Grenzübergänge bleiben von der Sicherheitslage und Verwaltung abhängig. Ich erwarte Änderungen bei Verkehrsabläufen und zusätzliche Kontrollen. Im Technologiebereich wächst der Bedarf, Daten, Bankensysteme und digitale Behördenangebote gegen Cyberangriffe zu schützen."
-]
-},
-{
-name:"العراق",neighbors:"تركيا وإيران وسوريا والأردن والسعودية والكويت",
-ar:[
-"إلياس بشوف إنّ العراق في 2027 بيشهد سنة سياسية مليانة مفاوضات وتغييرات بالمواقف والتحالفات. العلاقة بين الحكومة والبرلمان والقوى السياسية بتكون تحت المجهر، وبتظهر نقاشات حول الإصلاح الإداري والانتخابات واللامركزية وإدارة الموارد. الحدود مع تركيا وإيران وسوريا والأردن والسعودية والكويت بتضلّ من الملفات المهمة، خصوصاً التجارة والمعابر والأمن ومكافحة التهريب.",
-"اقتصادياً، إلياس بيتوقع بقاء النفط والميزانية وسعر الصرف والمصارف والتحويلات في صدارة الاهتمام. وبيشوف إنّ الحكومة بتواجه مطالب بتحسين الخدمات وتوفير فرص العمل وضبط الإنفاق، بينما بتظهر ملفات فساد مالي وتحقيقات مرتبطة بعقود ومشاريع عامة. قطاع الاستثمار والتكنولوجيا والطاقة بيشهد محاولات توسع، لكن الثقة والحوكمة بتضلّ أساس أي تقدم.",
-"أمنياً، إلياس بشوف إنّ حماية الحدود وملاحقة الخلايا المتطرفة بتضلّ من الأولويات، وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية في مناطق مختلفة. كما بيضلّ خطر الإرهاب وعودة نشاط خلايا داعش حاضراً في المتابعة الأمنية، مع تنسيق بين المؤسسات وتشديد إجراءات الحماية حول المرافق العامة والمعابر.",
-"إلياس بيتوقع استمرار التوترات المرتبطة بالمناطق الحدودية، وظهور أخبار عن قصف جوي أو ضربات على مناطق حدودية خلال فترات التصعيد الإقليمي. وبيشوف إنّ هالتطورات بترافقها تحذيرات سفر ومراجعة إجراءات المطارات والمعابر. كما بتظهر أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون ذكر أسماء، وبتفتح نقاشاً حول أمن الشخصيات العامة.",
-"الخدمات اليومية بتضلّ من أكبر التحديات. إلياس بشوف إنّ الكهرباء والمياه والصرف الصحي والطرقات والنقل العام بتكون ملفات أساسية، مع استمرار مشاريع الربط الكهربائي والطاقة الشمسية وتطوير شبكات التوزيع. وبيتوقع حوادث حرائق في منشآت وأسواق ومبانٍ، إلى جانب حملات تفتيش وسلامة عامة وتحقيقات لمعرفة أسبابها.",
-"مناخياً، إلياس بيتوقع موجات حر قوية وعواصف غبارية وفترات أمطار غزيرة وسيول في بعض المناطق، مع ضغط على الزراعة والموارد المائية. اجتماعياً، بتبرز مطالب الشباب بالتوظيف والتعليم والصحة، وبتنشط المشاريع الرقمية والشركات الناشئة. السفر والمطارات بيشهدوا حركة متغيرة مرتبطة بالموسم والوضع الأمني والاقتصادي."
-],
-de:[
-"Ich sehe den Irak 2027 in einem Jahr intensiver politischer Verhandlungen und wechselnder Bündnisse. Das Verhältnis zwischen Regierung, Parlament und politischen Kräften bleibt im Mittelpunkt. Die Grenzen zur Türkei, zum Iran, zu Syrien, Jordanien, Saudi-Arabien und Kuwait sind wichtige Themen für Handel, Grenzübergänge, Sicherheit und die Bekämpfung von Schmuggel.",
-"Öl, Staatshaushalt, Wechselkurs, Banken und Geldtransfers bleiben zentrale wirtschaftliche Themen. Die Regierung steht unter Druck, öffentliche Dienstleistungen zu verbessern und Arbeitsplätze zu schaffen. Gleichzeitig sehe ich Diskussionen über Korruption, öffentliche Verträge und staatliche Projekte. Investitionen in Technologie und Energie gewinnen an Bedeutung.",
-"Ich sehe den Schutz der Grenzen und die Verfolgung extremistischer Zellen als wichtige Sicherheitsaufgaben. Nachrichten über Explosionen, Anschläge und Ermittlungen beschäftigen die Öffentlichkeit. Terrorismus und mögliche Aktivitäten von IS-Zellen bleiben Gegenstand der Sicherheitsdebatte. Öffentliche Einrichtungen und Grenzübergänge erhalten verstärkte Schutzmaßnahmen.",
-"Bei regionalen Spannungen stehen Grenzgebiete, Luftangriffe und mögliche Angriffe aus der Luft im Mittelpunkt der Berichterstattung. Ich sehe Reisewarnungen und Anpassungen bei Flughafen- und Grenzverfahren. Außerdem werden mögliche Attentatsversuche gegen politische oder prominente Persönlichkeiten diskutiert, ohne konkrete Zielpersonen zu nennen.",
-"Strom, Wasser, Abwasser, Straßen und öffentlicher Verkehr bleiben große Herausforderungen. Projekte für Stromverbindungen, Solarenergie und die Modernisierung der Verteilernetze werden weiter diskutiert. Ich sehe auch Berichte über Brände in Betrieben, Märkten und Gebäuden sowie Untersuchungen zur Verbesserung des Brandschutzes.",
-"Wetterseitig erwarte ich starke Hitze, Staubstürme, Starkregen und lokale Überschwemmungen. Landwirtschaft und Wasserressourcen bleiben dadurch unter Druck. Gesellschaftlich stehen Arbeitsplätze, Bildung und Gesundheitsversorgung im Mittelpunkt. Digitale Projekte und junge Unternehmen versuchen, neue Chancen zu schaffen."
-]
-}
-];
+const syria = {
+ ar: [
+ ["سوريا سنة 2027: سنة أمن وسياسة على حافة التوتر",
+ "إلياس بشوف إن سوريا بسنة 2027 رح تضل تحت ضغط أمني وسياسي كبير، ورح يكون في مناطق بتحاول ترجع لحياتها الطبيعية، ومناطق تانية رح تضل عايشة على وقع الخوف من انفجار أمني جديد. الصورة العامة مش صورة استقرار كامل. بشوف إن السلطة رح تواجه امتحانات صعبة، خصوصا بموضوع السيطرة على المناطق، ضبط السلاح، العلاقة بين القوى المحلية، ومستقبل التفاهمات مع الدول المجاورة. رح يكون في قرارات سياسية بتعمل انقسام بين مؤيدين ومعارضين، ورح يرجع اسم سوريا بقوة على طاولة التحركات الإقليمية. إلياس بشوف إن سنة 2027 رح تكون سنة اختبار حقيقي لقدرة الدولة على فرض حضورها، مش بس بالعاصمة، كمان بالمناطق الحدودية والبعيدة."],
+ ["انفجارات قرب مواقع عسكرية وتحركات أمنية",
+ "إلياس بشوف خطر تكرار أخبار الانفجارات بمحيط مواقع عسكرية ومستودعات ومراكز أمنية داخل سوريا. هالنوع من الأحداث رح يرفع مستوى الاستنفار، ورح يفتح أسئلة كبيرة عن الجهة المسؤولة، وعن قدرة الأجهزة على حماية المواقع الحساسة. بشوف إن بعض الانفجارات رح تكون مرتبطة بتوترات أمنية قديمة، وبصراعات بين مجموعات ما حسمت خلافاتها. ورح يكون في مناطق بتشهد انتشار أمني واسع بعد حوادث من هالنوع، مع إقفال طرق لفترات قصيرة وقلق بين السكان. إلياس بشوف كمان إن خبر انفجار قريب من موقع عسكري رح يتحول بسرعة لموضوع سياسي وإعلامي، وكل طرف رح يحاول يقدّم روايته. ما عم حدد موقع أو توقيت أو طريقة تنفيذ، إنما التوقع هو استمرار الخطر الأمني حول المنشآت العسكرية."],
+ ["الاغتيالات والتهديدات ضد شخصيات عامة",
+ "إلياس بشوف إن ملف الاغتيالات رح يضل من أخطر الملفات بسوريا. رح يكون في خوف على شخصيات محلية، مسؤولين، ووجوه مرتبطة بقرارات أمنية وسياسية. وبشوف إن بعض الحوادث الأمنية رح تترك أثر كبير حتى لو ما كانت واسعة، لأن استهداف شخصية معروفة بيخلق توتر بين مجموعات وبيفتح باب اتهامات متبادلة. كمان بشوف إن التهديدات رح تطال أشخاص عندهم نفوذ محلي، ورح يصير في تشدد بالحماية والمرافقة لبعض الشخصيات. وفي توقع عند إلياس عن حادث أمني بيطال موكبا رسميا أو موكبا تابعا لشخصية معروفة، وبيتحول لخبر كبير وبيطرح أسئلة عن سلامة المسؤولين وقدرة الجهات الأمنية على حمايتهم. هيدا توقع عام عن خطر أمني، مش تحديد لشخص مستهدف أو مكان أو طريقة اعتداء."],
+ ["الحدود: توتر مع إسرائيل وقلق من توسع المواجهة",
+ "إلياس بشوف إن الحدود الجنوبية رح تضل من أكثر النقاط حساسية. التوتر مع إسرائيل رح ينعكس على حركة السكان وعلى القرارات الأمنية، ورح يكون في قلق من ضربات جوية وتوغلات وتبدلات ميدانية. بشوف إن أي تطور على الحدود رح ينعكس بسرعة على الداخل السوري، ورح يرفع المخاوف من توسع المواجهة لمناطق إضافية. كمان بشوف إن ملف الجولان رح يرجع للواجهة مع تصريحات سياسية وتحركات دبلوماسية وأمنية. رح يكون في ضغط على القرى القريبة من مناطق التوتر، ورح يعيش السكان بين الخوف من التصعيد والرغبة بالعودة لحياة مستقرة. إلياس بشوف إن الهدوء رح يكون هش، وإن الأخبار الحدودية رح تضل قادرة على تغيير المزاج العام خلال ساعات."],
+ ["المسيرات والقصف والضربات الجوية",
+ "إلياس بشوف إن المسيرات رح تكون حاضرة بقوة بالأخبار السورية خلال 2027، سواء ضمن مراقبة الحدود أو ضمن التوترات الأمنية والعسكرية. رح نسمع عن تحليق مسيرات بمناطق حساسة، وعن مخاوف من ضربات جوية، وعن استنفار بعد رصد تحركات غير مألوفة. وبشوف إن القصف رح يضل احتمال حاضر بمناطق التماس، خصوصا مع استمرار الخلافات بين القوى الموجودة على الأرض. بعض الضربات رح تترك أثر سياسي أكبر من أثرها العسكري، لأن كل حادثة رح تفتح باب اتهامات وتوترات جديدة. إلياس بشوف إن الناس رح تصير تتابع أخبار الطيران والمسيرات والحدود بشكل يومي، ورح يكون في قلق خاص عند العائلات اللي ساكنة قرب مناطق عسكرية أو طرق حدودية. التوقع هون عن استمرار المخاطر العامة، من دون تحديد أهداف أو تفاصيل عسكرية."],
+ ["السياسة والسلطة والقرارات المصيرية",
+ "إلياس بشوف إن القيادة السورية رح تواجه سنة مليانة اختبارات سياسية. اسم أحمد الشرع رح يضل حاضر بقوة ضمن الحديث عن شكل الحكم، والعلاقة بين السلطة والمكونات السورية، ومستقبل المؤسسات الأمنية والعسكرية. بشوف إن أي قرار متعلق بتوزيع الصلاحيات أو دمج القوى المسلحة رح يثير ردود فعل مختلفة. رح يكون في شخصيات سياسية رح تطلع للواجهة، وشخصيات تانية رح تخسر جزء من نفوذها. كمان بشوف إن العلاقة مع الدول العربية وتركيا والغرب رح تكون مرتبطة بملفات الأمن والحدود وإعادة الإعمار وعودة اللاجئين. رح تظهر تصريحات كبيرة عن المصالحة وبناء الدولة، بس الاختبار الحقيقي رح يكون بالتطبيق وبقدرة الناس على لمس تغيير بحياتها اليومية. إلياس بشوف إن السياسة السورية رح تضل مفتوحة على مفاجآت وتبدلات بالمواقف."],
+ ["الشمال والشرق: تركيا والقوى المحلية والموارد",
+ "إلياس بشوف إن الشمال السوري رح يضل منطقة حساسة بسبب تداخل النفوذ التركي والقوى المحلية والملفات الأمنية. رح يكون في ضغط مستمر حول مستقبل المناطق الحدودية، وإدارة المعابر، وحركة التجارة، وعودة السكان. وبالشرق، بشوف إن موضوع النفط والغاز والقمح والمياه رح يضل مرتبط بالخلافات السياسية والأمنية. نهر الفرات رح يكون حاضر بالحديث عن المياه والزراعة وحياة القرى، ورح تظهر مخاوف من نقص المياه وتراجع الإنتاج. كمان بشوف إن أي تغيير بالتفاهمات بين القوى الموجودة بالشرق رح ينعكس على حركة الناس وعلى الوضع الاقتصادي. إلياس بشوف إن هالمناطق رح تحتاج تفاهمات جدية، لأن التوتر المستمر رح يترك أثر على المدارس والأسواق والخدمات وفرص العمل."],
+ ["لبنان والعراق والأردن: الحدود وحركة الناس",
+ "إلياس بشوف إن علاقة سوريا مع لبنان والعراق والأردن رح تكون أساسية خلال 2027. الحدود رح تضل مرتبطة بملفات التهريب والأمن والتجارة واللاجئين، ورح يكون في فترات تشدد بالإجراءات وفترات محاولات لتسهيل حركة البضائع والمسافرين. مع لبنان، بشوف إن أي توتر أمني بسوريا رح ينعكس على المناطق الحدودية اللبنانية، ورح يرجع الحديث عن ضبط المعابر وحركة السلاح. مع العراق، رح يضل الأمن والتجارة والطاقة من الملفات المهمة. ومع الأردن، رح يكون في تركيز على المعابر والتبادل التجاري وعودة اللاجئين. إلياس بشوف إن ملف اللاجئين رح يضل حساس، لأن العودة مرتبطة بالأمان والسكن والعمل والخدمات، مش بالتصريحات السياسية وحدها."],
+ ["الاقتصاد والناس والكوارث الطبيعية",
+ "إلياس بشوف إن الوضع المعيشي رح يضل من أصعب التحديات. الأسعار رح تضل تضغط على العائلات، وفرص العمل رح تكون محدودة بمناطق كثيرة، ورح يضل موضوع الكهرباء والمحروقات والخدمات من أكثر الأمور اللي بتشغل الناس. بشوف إن أي تحسن اقتصادي رح يكون متفاوت بين منطقة ومنطقة، وإن إعادة الإعمار رح تحتاج وقت وتمويل واستقرار. وبالطقس، إلياس بشوف مخاطر أمطار غزيرة وسيول مفاجئة ببعض المناطق، خصوصا بالمناطق المنخفضة والأودية والطرق الجبلية. كمان بشوف إن الحرائق والجفاف رح يضغطوا على الأراضي الزراعية، وإن نقص المياه رح يزيد صعوبة حياة المزارعين. وعلى المستوى الجيولوجي، رح يضل القلق من الهزات الأرضية حاضر بسبب طبيعة المنطقة، مع ضرورة متابعة التحذيرات الرسمية والاستعداد المدني."],
+ ["الخلاصة: شو شايف إلياس بسوريا؟",
+ "إلياس بشوف سوريا بسنة 2027 أمام مرحلة صعبة ومليانة تحولات. انفجارات قرب مواقع عسكرية، توتر على الحدود، مسيرات، قصف، تهديدات واغتيالات، وخطر حوادث أمنية تطال مواكب وشخصيات عامة، كل هيدي العناوين رح تضل حاضرة ضمن صورة القلق الأمني. وبالسياسة، بشوف صراع على النفوذ وشد وجذب حول شكل الدولة ومستقبل المؤسسات والعلاقات الخارجية. وبالاقتصاد، رح يضل المواطن عم يدفع ثمن عدم الاستقرار وارتفاع الأسعار وضعف الخدمات. مع هيك، بشوف كمان محاولات لفتح طرق جديدة للتجارة وإعادة الحياة لبعض المناطق. سنة 2027 بسوريا، بحسب نظرة إلياس، مش سنة راحة كاملة؛ هي سنة قرارات صعبة، اختبارات أمنية، وتغييرات رح يكون تأثيرها كبير على مستقبل البلد."]
+ ],
+ de: [
+ ["Syrien 2027: Sicherheit und Politik unter hohem Druck","Elias sieht Syrien 2027 weiterhin unter starkem politischem und sicherheitspolitischem Druck. Einige Regionen werden versuchen, zum Alltag zurückzukehren, während andere weiterhin von der Angst vor neuen Zwischenfällen geprägt sein werden. Die zentrale Herausforderung wird darin bestehen, staatliche Kontrolle aufzubauen, bewaffnete Gruppen einzubinden und Konflikte zwischen lokalen Kräften einzudämmen. Politische Entscheidungen zur Machtverteilung und zur Zukunft der Sicherheitsorgane werden unterschiedliche Reaktionen auslösen. Elias erwartet ein Jahr, in dem sich zeigen wird, wie weit staatliche Institutionen tatsächlich im ganzen Land präsent sein können."],
+ ["Explosionen in der Nähe militärischer Einrichtungen","Elias sieht auch 2027 ein erhöhtes Risiko für Meldungen über Explosionen im Umfeld militärischer Einrichtungen, Lager und Sicherheitszentren. Solche Vorfälle würden die Alarmbereitschaft erhöhen und neue Fragen nach Verantwortung und Schutz sensibler Anlagen aufwerfen. In einigen Regionen könnten nach Sicherheitsvorfällen verstärkte Kontrollen und zeitweise Straßensperren folgen. Elias sieht außerdem, dass solche Ereignisse rasch politische Bedeutung bekommen: Verschiedene Seiten werden versuchen, ihre eigene Darstellung durchzusetzen. Diese Vorhersage beschreibt ein allgemeines Sicherheitsrisiko und nennt weder konkrete Ziele noch Orte oder Vorgehensweisen."],
+ ["Attentate und Bedrohungen gegen öffentliche Personen","Elias sieht, dass die Gefahr gezielter Gewalt gegen lokale Persönlichkeiten, Amtsträger und Personen mit politischem oder sicherheitspolitischem Einfluss ein ernstes Thema bleiben wird. Schon einzelne Vorfälle könnten das Verhältnis zwischen verschiedenen Gruppen belasten und gegenseitige Anschuldigungen auslösen. Für bekannte Persönlichkeiten könnte der Schutz verstärkt werden. Elias sieht außerdem das Risiko eines Sicherheitsvorfalls im Zusammenhang mit einer offiziellen Fahrzeugkolonne oder dem Konvoi einer bekannten Persönlichkeit. Ein solcher Vorfall könnte landesweit Aufmerksamkeit auslösen und Fragen nach dem Schutz öffentlicher Vertreter aufwerfen. Es werden keine konkreten Zielpersonen, Orte oder Angriffsmethoden vorhergesagt."],
+ ["Die Grenzen: Spannungen mit Israel","Elias sieht den Süden Syriens weiterhin als besonders empfindliche Region. Die Spannungen mit Israel könnten sich auf das Sicherheitsgefühl der Bevölkerung und auf politische Entscheidungen auswirken. Luftangriffe, militärische Bewegungen und neue Spannungen an der Grenze werden die Lage prägen. Entwicklungen auf den Golanhöhen könnten erneut diplomatische und sicherheitspolitische Aufmerksamkeit erhalten. Für die Bevölkerung in grenznahen Orten wird die Unsicherheit besonders belastend sein. Elias sieht eine fragile Ruhe, die durch neue Ereignisse rasch erschüttert werden könnte."],
+ ["Drohnen, Beschuss und Luftangriffe","Elias sieht Drohnen als ein wichtiges Thema der syrischen Sicherheitslage 2027. Meldungen über Drohnenflüge in sensiblen Gebieten könnten die Bevölkerung beunruhigen und zu erhöhter Wachsamkeit führen. Auch die Sorge vor Luftangriffen und Beschuss in Gebieten mit militärischen Spannungen wird bestehen bleiben. Einzelne Vorfälle könnten politisch größere Folgen haben als ihre unmittelbaren militärischen Auswirkungen, weil sie neue Anschuldigungen und diplomatische Reaktionen auslösen. Besonders betroffen vom Sicherheitsgefühl werden Familien sein, die in der Nähe militärischer Einrichtungen oder Grenzregionen leben."],
+ ["Politik, Führung und staatliche Entscheidungen","Elias sieht die syrische Führung 2027 vor schwierigen politischen Prüfungen. Ahmed al-Scharaa wird in Debatten über die Regierungsform, die Sicherheitsorgane und die Einbindung verschiedener gesellschaftlicher Gruppen eine wichtige öffentliche Rolle spielen. Entscheidungen über Zuständigkeiten und die Integration bewaffneter Kräfte könnten unterschiedliche Reaktionen hervorrufen. Einige politische Persönlichkeiten könnten an Einfluss gewinnen, während andere an Bedeutung verlieren. Die Beziehungen zu arabischen Staaten, zur Türkei und zu westlichen Ländern werden eng mit Sicherheitsfragen, Wiederaufbau und der Rückkehr von Flüchtlingen verbunden bleiben. Entscheidend wird sein, ob politische Ankündigungen im Alltag der Bevölkerung spürbare Veränderungen bringen."],
+ ["Norden und Osten: Türkei, lokale Kräfte und Ressourcen","Elias sieht den Norden Syriens weiterhin als Region mit überlappenden Interessen der Türkei und verschiedener lokaler Kräfte. Grenzübergänge, Handel, Sicherheitsfragen und die Rückkehr von Bewohnern werden wichtige Themen bleiben. Im Osten werden Erdöl, Gas, Getreide und Wasser eine zentrale Rolle spielen. Der Euphrat wird besonders im Zusammenhang mit Landwirtschaft, Wasserversorgung und dem Leben in den Dörfern im Mittelpunkt stehen. Neue Vereinbarungen zwischen den dortigen Kräften könnten den Alltag der Bevölkerung deutlich beeinflussen. Ohne tragfähige Absprachen werden Schulen, Märkte, Dienstleistungen und Arbeitsmöglichkeiten weiter unter Druck stehen."],
+ ["Libanon, Irak und Jordanien: Grenzen und Menschenbewegungen","Elias sieht die Beziehungen zu Libanon, Irak und Jordanien als wichtige Faktoren für Syrien 2027. Grenzkontrollen, Handel, Schmuggelbekämpfung und Flüchtlingsfragen werden die Zusammenarbeit prägen. Mit dem Libanon könnten Sicherheitsentwicklungen in Syrien erneut Auswirkungen auf die Grenzregionen haben. Mit dem Irak bleiben Handel, Energie und Sicherheit wichtige Themen. Gegenüber Jordanien werden Grenzübergänge und wirtschaftlicher Austausch eine Rolle spielen. Die Rückkehr syrischer Flüchtlinge wird ein sensibles Thema bleiben, denn sie hängt nicht nur von politischen Erklärungen ab, sondern auch von Sicherheit, Wohnraum, Arbeit und grundlegenden Dienstleistungen."],
+ ["Wirtschaft, Alltag und Naturgefahren","Elias sieht die wirtschaftliche Lage vieler Familien weiterhin als schwierig. Hohe Preise, begrenzte Beschäftigungsmöglichkeiten und Probleme bei Strom, Treibstoff und öffentlichen Dienstleistungen werden den Alltag belasten. Ein möglicher wirtschaftlicher Aufschwung wird regional sehr unterschiedlich ausfallen. Beim Wetter sieht Elias das Risiko heftiger Regenfälle und plötzlicher Überschwemmungen in tiefer gelegenen Gebieten und Tälern. Trockenheit und Waldbrände könnten landwirtschaftliche Flächen zusätzlich belasten. Auch Erdbebenrisiken werden aufgrund der geologischen Lage ein Thema bleiben. Die Bevölkerung wird auf verlässliche Warnungen und gute Katastrophenvorsorge angewiesen sein."],
+ ["Elias' Gesamtbild für Syrien 2027","Elias sieht Syrien 2027 vor einer schwierigen und wechselhaften Phase. Explosionen im Umfeld militärischer Einrichtungen, Spannungen an den Grenzen, Drohnen, Beschuss, Luftangriffe, Bedrohungen und die Gefahr von Attentaten werden Teil des allgemeinen Sicherheitsbildes bleiben. Auch ein Vorfall im Zusammenhang mit einer offiziellen Fahrzeugkolonne könnte große Aufmerksamkeit auslösen. Politisch wird es um Einfluss, staatliche Institutionen und internationale Beziehungen gehen. Wirtschaftlich werden hohe Preise und schwache Dienstleistungen viele Menschen weiter belasten. Gleichzeitig werden einzelne Regionen versuchen, Handel und Alltag wieder aufzubauen. Für Elias ist 2027 kein Jahr vollständiger Ruhe, sondern ein Jahr politischer Entscheidungen und sicherheitspolitischer Prüfungen."]
+ ]
+};
 
-// Weitere ausländische Länder: jeweils mit eigenständigem Länderprofil.
-const foreignCountries = [
-["الولايات المتحدة","كندا والمكسيك"],
-["روسيا","النرويج وفنلندا وإستونيا ولاتفيا وليتوانيا وبولندا وبيلاروسيا وأوكرانيا وجورجيا وأذربيجان وكازاخستان والصين ومنغوليا وكوريا الشمالية"],
-["الصين","روسيا ومنغوليا وكازاخستان وقرغيزستان وطاجيكستان وأفغانستان وباكستان والهند ونيبال وبوتان وميانمار ولاوس وفيتنام وكوريا الشمالية"],
-["أوكرانيا","روسيا وبيلاروسيا وبولندا وسلوفاكيا والمجر ورومانيا ومولدوفا"],
-["ألمانيا","الدنمارك وبولندا والتشيك والنمسا وسويسرا وفرنسا ولوكسمبورغ وبلجيكا وهولندا"],
-["فرنسا","بلجيكا ولوكسمبورغ وألمانيا وسويسرا وإيطاليا وموناكو وإسبانيا وأندورا"],
-["المملكة المتحدة","إيرلندا"],
-["إيطاليا","فرنسا وسويسرا والنمسا وسلوفينيا وسان مارينو والفاتيكان"],
-["إسبانيا","البرتغال وفرنسا وأندورا وجبل طارق"],
-["تركيا","اليونان وبلغاريا وجورجيا وأرمينيا وأذربيجان وإيران والعراق وسوريا"],
-["إيران","تركيا والعراق وأرمينيا وأذربيجان وتركمانستان وأفغانستان وباكستان"],
-["إسرائيل","لبنان وسوريا والأردن ومصر وفلسطين"],
-["الهند","باكستان والصين ونيبال وبوتان وبنغلادش وميانمار"],
-["باكستان","الهند وأفغانستان وإيران والصين"],
-["اليابان","لا توجد حدود برية مع دول أخرى"],
-["كوريا الشمالية","الصين وروسيا وكوريا الجنوبية"],
-["كوريا الجنوبية","كوريا الشمالية، ولا توجد حدود برية أخرى"],
-["البرازيل","الأرجنتين وبوليفيا وكولومبيا وغويانا الفرنسية وغيانا وباراغواي وبيرو وسورينام وأوروغواي وفنزويلا"],
-["فنزويلا","كولومبيا والبرازيل وغيانا"],
-["جنوب أفريقيا","ناميبيا وبوتسوانا وزيمبابوي وموزمبيق وإسواتيني وليسوتو"],
-["أستراليا","لا توجد حدود برية مع دول أخرى"],
-["كندا","الولايات المتحدة"],
-["المكسيك","الولايات المتحدة وغواتيمالا وبليز"],
-["الأرجنتين","تشيلي وبوليفيا وباراغواي والبرازيل وأوروغواي"],
-["إندونيسيا","ماليزيا وبابوا غينيا الجديدة وتيمور الشرقية"],
-["تايلاند","ميانمار ولاوس وكمبوديا وماليزيا"],
-["نيجيريا","بنين والنيجر وتشاد والكاميرون"],
-["كينيا","إثيوبيا والصومال وجنوب السودان وأوغندا وتنزانيا"],
-["إثيوبيا","إريتريا وجيبوتي والصومال وكينيا وجنوب السودان والسودان"],
-["سويسرا","ألمانيا وفرنسا وإيطاليا والنمسا وليختنشتاين"],
-["السويد","النرويج وفنلندا"],
-["النرويج","السويد وفنلندا وروسيا"],
-["فنلندا","السويد والنرويج وروسيا"],
-["هولندا","ألمانيا وبلجيكا"],
-["بلجيكا","فرنسا وألمانيا ولوكسمبورغ وهولندا"],
-["اليونان","ألبانيا ومقدونيا الشمالية وبلغاريا وتركيا"],
-["مصر","ليبيا والسودان وإسرائيل وفلسطين"],
-["السودان","مصر وليبيا وتشاد وأفريقيا الوسطى وجنوب السودان وإثيوبيا وإريتريا"],
-["ليبيا","مصر والسودان وتشاد والنيجر والجزائر وتونس"],
-["الجزائر","تونس وليبيا والنيجر ومالي وموريتانيا والمغرب والصحراء الغربية"],
-["المغرب","الجزائر والصحراء الغربية وإسبانيا عبر حدود سبتة ومليلية"]
-];
+const countryNames = {
+ ar:["سوريا"],
+ de:["Syrien"]
+};
 
-function countryArticle(name,borders){
-return [
-`إلياس بشوف إنّ ${name} في 2027 بتكون أمام سنة فيها تطورات سياسية واقتصادية وأمنية متداخلة. النقاش حول الحكومة والمؤسسات والعلاقات الخارجية بيضلّ حاضراً، وبتظهر اجتماعات واتصالات ومواقف جديدة مرتبطة بمصالح الدولة وعلاقاتها الدولية. وبالنسبة للحدود، إلياس بيتوقع إنّ ملف الحدود مع ${borders} بيضلّ من المواضيع المهمة، سواء على مستوى التجارة والمعابر وحركة المسافرين أو على مستوى التنسيق الأمني والهجرة والتهريب. وبيشوف إنّ أي توتر إقليمي بيزيد الاهتمام بحماية الحدود وبيخلي المعابر وحركة النقل تحت متابعة أكبر.`,
-`اقتصادياً، إلياس بيتوقع إنّ المصارف والعملة والأسعار والاستثمارات وفرص العمل بيكونوا من أهم ملفات السنة. وبيشوف إنّ الحكومة والقطاع الخاص بيحاولوا يلاقوا حلول للتضخم وكلفة المعيشة وتطوير الخدمات، مع اهتمام بالطاقة والصناعة والتجارة والسياحة. التحول الرقمي والذكاء الاصطناعي والخدمات المصرفية الإلكترونية بيكبر دورهم، لكن حماية البيانات ومكافحة الاحتيال المالي بيضلّوا تحديين أساسيين. كمان ملفات السكن والرواتب والضرائب والديون بتكون حاضرة بالنقاش العام.`,
-`أمنياً، إلياس بشوف إنّ حماية الحدود والمطارات والموانئ ومحطات النقل والمنشآت الحيوية بتضلّ من الأولويات. وبيتوقع أخباراً عن تفجيرات وحوادث انفجار وتحقيقات أمنية في دول ومناطق مختلفة، مع تشديد إجراءات السلامة العامة. الإرهاب والتطرف والخلايا المرتبطة بتنظيم داعش بيضلّوا من الملفات اللي بتتابعها الأجهزة المختصة، وبتظهر تحذيرات سفر ومراجعات لإجراءات الحماية عند ارتفاع التوتر. إلياس ما بيربط هالتوقعات بمواقع أو أهداف محددة، بل بيحكي عن الصورة الأمنية العامة.`,
-`إلياس بيتوقع كمان تداول أخبار عن محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات عامة بارزة، من دون ذكر أسماء أو تحديد أشخاص مستهدفين. هالنوع من الأخبار بيزيد الاهتمام بحماية المؤسسات والفعاليات والزيارات الرسمية، وبيفتح نقاشاً حول الأمن والتحقيقات القضائية. كما بتظهر ملفات مرتبطة بالفساد والجرائم المالية والاختراقات الإلكترونية، وبتزيد المطالبات بالشفافية والمحاسبة وتطوير أنظمة الحماية.`,
-`على مستوى الحدود والعلاقات مع الدول المجاورة، إلياس بشوف إنّ التعاون حول التجارة والمياه والطاقة والهجرة ومكافحة التهريب بيضلّ مهماً، إلى جانب خلافات سياسية أو دبلوماسية بتظهر بين فترة وفترة. وبيتوقع إجراءات إضافية على بعض المعابر وتغييرات بحركة السفر والنقل بحسب الظروف. أما المناطق الحدودية، فبتكون بحاجة إلى خدمات أفضل وطرق ومراكز طوارئ واتصالات فعالة، حتى تقدر المجتمعات المحلية تتعامل مع أي أزمة.`,
-`اجتماعياً وخدماتياً، إلياس بيتوقع إنّ التعليم والصحة والسكن والنقل والكهرباء والمياه بيضلّوا من أبرز اهتمامات الناس. وبيشوف توسعاً بالمشاريع الرقمية والتعليم المهني والرعاية الصحية، مقابل استمرار تحديات البطالة والهجرة وكلفة المعيشة. مناخياً، بتظهر موجات حر وجفاف وأمطار غزيرة وسيول وفيضانات محلية، وفي بعض المناطق حرائق غابات أو حوادث صناعية. وبتكون حماية البيئة وإدارة المياه والطاقة والغذاء من الملفات الأساسية خلال السنة.`,
-`بالسفر والمطارات، إلياس بيتوقع تغييرات مرتبطة بالمواسم والظروف الاقتصادية والأمنية، مع تحديث إجراءات التفتيش والسلامة وتطوير الخدمات الإلكترونية. وبيشوف إنّ السياحة بتتحرك بشكل متفاوت بين منطقة وأخرى، وإنّ الاستثمارات بالنقل والطرق والقطارات والموانئ بتضلّ مهمة. وبالتكنولوجيا، بتزيد المنافسة على الذكاء الاصطناعي والأمن السيبراني وحماية البيانات، بينما بتضلّ الصحة النفسية والتعليم والوظائف الجديدة من أبرز الملفات الاجتماعية.`
-];
-}
+let currentLang="ar";
+let timer=null;
 
-const topics=[
-["السياسة العالمية","إلياس بشوف إنّ 2027 بتشهد تحولات في العلاقات بين القوى الكبرى، مع مفاوضات وتحالفات جديدة وخلافات حول التجارة والطاقة والأمن. بيتوقع أن تتقدم ملفات الانتخابات والإصلاحات الحكومية والعقوبات والوساطات الدبلوماسية. وبتكون المؤسسات الدولية تحت ضغط لإيجاد حلول للأزمات، بينما بتستمر المنافسة على النفوذ والتكنولوجيا والموارد."],
-["الأمن والإرهاب","إلياس بشوف إنّ الأمن بيضلّ من أبرز عناوين 2027، مع متابعة الإرهاب والتطرف وخلايا داعش والتهديدات العابرة للحدود. وبيتوقع تداول أخبار عن تفجيرات وحوادث انفجار وتحقيقات أمنية في دول مختلفة، إضافة إلى تحذيرات من محاولات اغتيال تستهدف شخصيات سياسية أو شخصيات بارزة من دون ذكر أسماء. وبتزيد إجراءات حماية المطارات والسفارات والمرافق العامة، وبتظهر فترات إغلاق سفارات أو تقليص خدماتها وتحذيرات سفر بحسب التطورات."],
-["الاقتصاد والمصارف","إلياس بيتوقع إنّ الأسواق والمصارف والعملات وأسعار الفائدة والديون بتكون في قلب الاهتمام. وبيشوف إنّ التحول الرقمي والخدمات المصرفية الإلكترونية بتتوسع، مقابل استمرار مخاطر الاحتيال المالي وتسريب البيانات. وبتظهر نقاشات حول التضخم وأسعار الغذاء والطاقة والسكن وفرص العمل، مع محاولات من دول مختلفة لتنويع اقتصاداتها."],
-["التكنولوجيا والأمن السيبراني","إلياس بشوف إنّ الذكاء الاصطناعي والروبوتات والخدمات الرقمية بتدخل بشكل أوسع في الحياة اليومية. وبيتوقع زيادة الهجمات الإلكترونية ومحاولات اختراق المؤسسات والمصارف وتسريب البيانات، مقابل استثمارات أكبر في الدفاع السيبراني وحماية الخصوصية. وبتكون المنافسة على أشباه الموصلات والحوسبة والاتصالات من أبرز الملفات العالمية."],
-["الطقس والكوارث الطبيعية","إلياس بيتوقع سنة فيها تقلبات مناخية واضحة، من موجات حر وجفاف إلى أمطار غزيرة وفيضانات وسيول وعواصف قوية. وبيشوف إنّ بعض المناطق بتواجه حرائق غابات وحرائق صناعية، بينما بتظهر أخبار عن هزات أرضية ونشاط زلزالي في مناطق معروفة بالنشاط الجيولوجي. وبتزيد أهمية الإنذار المبكر وحماية السكان والبنية التحتية."],
-["الصحة والطب","إلياس بشوف إنّ الصحة في 2027 بتشهد توسعاً في الطب الرقمي والذكاء الاصطناعي والتشخيص المبكر، مع اهتمام أكبر بالمستشفيات والأدوية واللقاحات. وبيتوقع استمرار النقاش حول كلفة العلاج ونقص الكوادر والضغط على الأنظمة الصحية. كما بتبرز قضايا الصحة النفسية والتغذية وجودة الهواء والمياه."],
-["السفر والمطارات","إلياس بيتوقع تغييرات في حركة الطيران والسفر بحسب الظروف الاقتصادية والأمنية والمناخية. وبتظهر تحذيرات سفر وإجراءات تفتيش إضافية وتغييرات في بعض الرحلات، مع استمرار توسع المطارات والخدمات الرقمية. وبيشوف إنّ السياحة بتشهد انتعاشاً في مناطق وتراجعاً مؤقتاً في مناطق أخرى بحسب الاستقرار والأسعار."],
-["الطاقة والغذاء والمياه","إلياس بشوف إنّ الطاقة والمياه والغذاء بتكون من أهم ملفات 2027. وبيتوقع توسعاً في الطاقة الشمسية والرياح والتخزين، مقابل استمرار النقاش حول النفط والغاز والأسعار. وبتزيد أهمية الأمن الغذائي وسلاسل الإمداد والزراعة الذكية وتحلية المياه وتقليل الهدر، خصوصاً بالمناطق التي تواجه الجفاف."],
-["الحرائق والحوادث الصناعية","إلياس بيتوقع أن تكون السلامة الصناعية والحرائق من الملفات التي تحظى باهتمام واسع، مع أخبار عن حرائق في منشآت ومخازن ومبانٍ ومناطق طبيعية، وحوادث انفجار يجري التحقيق بأسبابها. وبيشوف إنّ الجهات المختصة بتشدد إجراءات التفتيش والصيانة والتأمين، وبتزيد الدعوات لتطوير أنظمة الإنذار وخطط الإخلاء."],
-["المجتمع والتعليم","إلياس بشوف إنّ التعليم وفرص العمل والسكن والهجرة بتضلّ من أبرز القضايا الاجتماعية. وبيتوقع توسع التعليم الرقمي والتدريب المهني، مع نقاشات حول تأثير الذكاء الاصطناعي على الوظائف. وبتظهر مبادرات شبابية وثقافية ورياضية، بينما بتضلّ الصحة النفسية وكلفة المعيشة والفجوة بين المناطق من الملفات المهمة."]
-];
-
-let language="ar",all=[];
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-
-function buildData(){
- all=[...data.map(x=>({name:x.name,neighbors:x.neighbors,ar:x.ar,de:x.de}))];
- foreignCountries.forEach(([name,borders])=>{
-  if(!all.some(x=>x.name===name)){
-   const ar=countryArticle(name,borders);
-   const de=ar.map((p,i)=>[
-    `Ich sehe ${name} 2027 vor einer Phase mit politischen, wirtschaftlichen und sicherheitspolitischen Entwicklungen. Die Beziehungen zu den Nachbarstaaten ${borders} bleiben wichtig. Grenzverkehr, Handel, Migration, Schmuggelbekämpfung und Sicherheitskoordination stehen im Mittelpunkt. Regionale Spannungen können zusätzliche Kontrollen und eine stärkere Aufmerksamkeit für Grenzübergänge und Verkehrswege mit sich bringen.`,
-    `Wirtschaftlich bleiben Banken, Währung, Preise, Investitionen und Arbeitsplätze wichtige Themen. Ich sehe Diskussionen über Inflation, Lebenshaltungskosten, Energie, Industrie, Handel und Tourismus. Digitale Dienstleistungen und künstliche Intelligenz gewinnen an Bedeutung. Gleichzeitig werden Datenschutz, digitale Betrugsbekämpfung und die Sicherheit des Finanzsystems stärker beachtet.`,
-    `Im Sicherheitsbereich stehen der Schutz von Grenzen, Flughäfen, Häfen, Verkehrsknotenpunkten und wichtigen Einrichtungen im Mittelpunkt. Ich sehe Nachrichten über Explosionen, Anschläge und Ermittlungen in verschiedenen Regionen. Terrorismus, Extremismus und mögliche IS-Zellen bleiben Gegenstand der Sicherheitsdebatte. Bei erhöhten Spannungen werden Reisewarnungen und zusätzliche Schutzmaßnahmen diskutiert.`,
-    `Ich sehe außerdem öffentliche Diskussionen über mögliche Attentatsversuche gegen politische oder prominente Persönlichkeiten, ohne konkrete Namen oder Zielpersonen zu nennen. Solche Meldungen führen zu mehr Aufmerksamkeit für den Schutz öffentlicher Einrichtungen und offizieller Veranstaltungen. Korruption, Finanzkriminalität und Cyberangriffe bleiben weitere wichtige Themen.`,
-    `Die Beziehungen zu den Nachbarstaaten bleiben durch Handel, Wasser, Energie, Migration und Grenzsicherheit geprägt. Ich sehe Phasen diplomatischer Meinungsverschiedenheiten, aber auch Gespräche über Zusammenarbeit. An Grenzübergängen können zusätzliche Kontrollen und Änderungen im Reiseverkehr eine Rolle spielen. Infrastruktur, Straßen und Notfalldienste in Grenzregionen bleiben wichtig.`,
-    `Gesellschaftlich bleiben Bildung, Gesundheit, Wohnen, Verkehr, Strom und Wasserversorgung zentrale Themen. Ich sehe mehr digitale Bildungsangebote und berufliche Weiterbildung, aber auch Herausforderungen durch Arbeitslosigkeit und Lebenshaltungskosten. Wetterseitig stehen Hitze, Trockenheit, Starkregen, Überschwemmungen und in einigen Regionen Wald- oder Industr brände im Mittelpunkt.`,
-    `Bei Reisen und Flughäfen sehe ich Veränderungen durch saisonale Nachfrage sowie wirtschaftliche und sicherheitspolitische Entwicklungen. Flughäfen, Bahnverbindungen, Straßen und Häfen werden weiter modernisiert. In der Technologie nehmen künstliche Intelligenz, Cybersicherheit und Datenschutz eine größere Rolle ein. Gesundheit, psychisches Wohlbefinden und neue Arbeitsformen bleiben gesellschaftlich wichtige Themen.`
-   ][i]).map(p=>p.replace("Industr brände","Industriebrände"));
-   all.push({name,neighbors:borders,ar,de});
-  }
- });
- topics.forEach(([name,ar])=>all.push({name:"عالمي: "+name,neighbors:"",ar:[ar],de:[`Ich sehe 2027 wichtige internationale Entwicklungen im Bereich ${name}. Politische, wirtschaftliche, gesellschaftliche und technologische Veränderungen prägen die öffentliche Debatte. Staaten und Institutionen beschäftigen sich mit Sicherheit, Zusammenarbeit, Investitionen und dem Schutz der Bevölkerung. Gleichzeitig bleiben Infrastruktur, Gesundheit, Bildung und internationale Beziehungen zentrale Themen.`]}));
-}
-function setLanguage(lang){
- language=lang;
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.getElementById("headerSubtitle").textContent=lang==="ar"?"توقعات إلياس الشخصية لعام 2027":"Elias’ persönliche Prognosen für 2027";
- document.getElementById("formTitle").textContent=lang==="ar"?"أهلاً وسهلاً في عالم إلياس":"Willkommen in der Welt von Elias";
- document.getElementById("nameLabel").textContent=lang==="ar"?"الاسم أو اللقب":"Name oder Spitzname";
- document.getElementById("ageLabel").textContent=lang==="ar"?"العمر":"Alter";
- document.getElementById("zodiacLabel").textContent=lang==="ar"?"البرج":"Sternzeichen";
- document.getElementById("enterButton").textContent=lang==="ar"?"ادخلوا إلى التوقعات":"Zu den Prognosen";
- document.getElementById("archiveTitle").textContent=lang==="ar"?"أرشيف توقعات 2027":"Prognose-Archiv 2027";
- document.getElementById("search").placeholder=lang==="ar"?"ابحثوا عن دولة أو موضوع...":"Land oder Thema suchen...";
- document.getElementById("footerNote").textContent=lang==="ar"?"التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل":"Dies sind persönliche Prognosen von Elias. Das bedeutet nicht, dass sie eintreten werden.";
- document.getElementById("loadingTitle").textContent=lang==="ar"?"انتظروا، إلياس عم يجهّز التوقعات":"Bitte warten, Elias bereitet die Prognosen vor";
- if(!document.getElementById("content").classList.contains("hidden"))renderArticles();
-}
-function renderArticles(){
- const nav=document.getElementById("navigation"),holder=document.getElementById("articles");
- nav.innerHTML="";holder.innerHTML="";
- all.forEach((item,i)=>{
-  const b=document.createElement("button");
-  b.textContent=item.name;b.dataset.index=i;b.onclick=()=>show(i);nav.appendChild(b);
-  const a=document.createElement("article");a.className="article";a.id="article-"+i;
-  const paragraphs=language==="ar"?item.ar:item.de;
-  const title=language==="ar"?"توقعات إلياس 2027":"Elias’ Prognosen 2027";
-  const border=language==="ar"?"الدول المجاورة: ":"Nachbarstaaten: ";
-  a.innerHTML=`<h2>${esc(item.name)} – ${title}</h2>`+
-   (item.neighbors?`<p><strong>${border}</strong>${esc(item.neighbors)}</p>`:"")+
-   paragraphs.map(p=>`<p>${esc(p)}</p>`).join("");
-  holder.appendChild(a);
- });
- if(all.length)show(0,false);
-}
-function show(i,scroll=true){
- document.querySelectorAll(".article").forEach(a=>a.classList.remove("active"));
- const a=document.getElementById("article-"+i);if(!a)return;
- a.classList.add("active");if(scroll)a.scrollIntoView({behavior:"smooth",block:"start"});
-}
-function filterNav(){
- const q=document.getElementById("search").value.toLowerCase();
- document.querySelectorAll("#navigation button").forEach(b=>b.style.display=b.textContent.toLowerCase().includes(q)?"":"none");
-}
-function enterSite(){
- const name=document.getElementById("nickname").value.trim()||(language==="ar"?"زائرنا العزيز":"Besucher");
- document.getElementById("welcome").innerHTML=language==="ar"?`<h2>أهلاً ${esc(name)}</h2><p>إلياس بيرحّب فيك بعالم توقعات 2027.</p>`:`<h2>Willkommen, ${esc(name)}</h2><p>Elias begrüßt dich in der Welt der Prognosen 2027.</p>`;
- document.getElementById("welcome").classList.remove("hidden");
- document.getElementById("registration").classList.add("hidden");
- document.getElementById("content").classList.remove("hidden");
- buildData();renderArticles();
-}
 function openCurtain(){
- document.getElementById("curtain").style.display="none";
- document.getElementById("loading").style.display="flex";
+ document.getElementById("curtain").classList.add("open");
+ setTimeout(()=>document.getElementById("curtain").style.display="none",1900);
+}
+function startLoading(){
+ const name=document.getElementById("nickname").value.trim();
+ const lang=document.getElementById("language").value;
+ if(!name){alert(lang==="de"?"Bitte einen Spitznamen eingeben.":"اكتب اسمك المستعار بالأول.");return;}
+ currentLang=lang;
+ document.getElementById("registration").classList.add("hidden");
+ document.getElementById("loading").classList.remove("hidden");
+ document.getElementById("loadingTitle").textContent=lang==="de"?"Bitte warten, Elias bereitet die Vorhersagen vor":"انتظروا، إلياس عم يجهّز التوقعات";
  let n=30;
- const timer=setInterval(()=>{
-  n--;document.getElementById("count").textContent=n;
+ document.getElementById("countdown").textContent=n;
+ timer=setInterval(()=>{
+  n--;
+  document.getElementById("countdown").textContent=n;
   if(n<=0){
    clearInterval(timer);
-   document.getElementById("loading").style.display="none";
-   document.getElementById("site").style.display="block";
-   document.getElementById("registration").scrollIntoView({behavior:"smooth"});
+   document.getElementById("loading").classList.add("hidden");
+   showMain(name);
   }
  },1000);
 }
-buildData();
+function showMain(name){
+ document.getElementById("mainContent").classList.remove("hidden");
+ document.getElementById("welcome").textContent=currentLang==="de"?"Willkommen, "+name:"أهلا فيك "+name;
+ document.getElementById("intro").textContent=currentLang==="de"?
+ "Wähle ein Land und lies Elias' persönliche Einschätzung für 2027.":
+ "اختار البلد لتقرى توقعات إلياس الشخصية لسنة 2027.";
+ renderCountries();
+ showCountry("syria");
+}
+function renderCountries(){
+ const box=document.getElementById("countries");
+ box.innerHTML="";
+ const names=currentLang==="de"?countryNames.de:countryNames.ar;
+ names.forEach((name,i)=>{
+  const b=document.createElement("button");
+  b.className="country-btn";
+  b.textContent="🇸🇾 "+name;
+  b.onclick=()=>showCountry("syria");
+  box.appendChild(b);
+ });
+}
+function showCountry(id){
+ const data=syria[currentLang];
+ const article=document.getElementById("article");
+ article.innerHTML="";
+ const title=document.createElement("h2");
+ title.className="center";
+ title.textContent=currentLang==="de"?"Syrien 2027 – Elias' persönliche Vorhersagen":"سوريا 2027 – توقعات إلياس الشخصية";
+ article.appendChild(title);
+ data.forEach(section=>{
+  const h=document.createElement("h3");
+  h.className="section-title";
+  h.textContent=section[0];
+  const p=document.createElement("p");
+  p.textContent=section[1];
+  article.appendChild(h);
+  article.appendChild(p);
+ });
+ window.scrollTo({top:article.offsetTop-20,behavior:"smooth"});
+}
 </script>
 </body>
 </html>
