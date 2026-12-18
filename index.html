@@ -558,4 +558,743 @@ document.getElementById('username').addEventListener('keydown',e=>{
 </body>
 </html>
 ```
+```html
+<!-- بداية فصل التوقعات الأمنية العالمية 2027 -->
+<style>
+#elias-security-2027 {
+  --gold: #d7b56d;
+  --gold-light: #f2dca6;
+  --ink: #080a0e;
+  --panel: rgba(17, 21, 29, .88);
+  --muted: #b7b9bf;
+  direction: rtl;
+  color: #f3eee4;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(116,83,42,.22), transparent 48%),
+    linear-gradient(160deg, #080a0e 0%, #111722 48%, #08090d 100%);
+  padding: 55px 18px 65px;
+  margin: 35px auto 0;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+#elias-security-2027 * { box-sizing: border-box; }
+#elias-security-2027::before,
+#elias-security-2027::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+#elias-security-2027::before {
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(215,181,109,.12);
+  border-radius: 50%;
+  top: 100px;
+  left: -250px;
+  box-shadow: 0 0 0 35px rgba(215,181,109,.025),
+              0 0 0 75px rgba(215,181,109,.02);
+}
+#elias-security-2027::after {
+  width: 300px;
+  height: 300px;
+  background: rgba(73,91,117,.12);
+  filter: blur(100px);
+  right: -120px;
+  bottom: 10%;
+}
+#elias-security-2027 .es-wrap {
+  max-width: 1050px;
+  margin: auto;
+  position: relative;
+}
+#elias-security-2027 .es-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+#elias-security-2027 .es-label {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+#elias-security-2027 .es-language {
+  border: 1px solid rgba(215,181,109,.45);
+  color: var(--gold-light);
+  background: rgba(10,12,17,.8);
+  padding: 9px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 12px;
+}
+#elias-security-2027 .es-hero {
+  text-align: center;
+  padding: 35px 15px 48px;
+  border-top: 1px solid rgba(215,181,109,.35);
+  border-bottom: 1px solid rgba(215,181,109,.25);
+  background: linear-gradient(135deg, rgba(215,181,109,.07), transparent 65%);
+}
+#elias-security-2027 .es-year {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 7px;
+  margin-bottom: 16px;
+}
+#elias-security-2027 h2 {
+  color: var(--gold-light);
+  font-size: clamp(29px, 5vw, 49px);
+  line-height: 1.35;
+  margin: 0 auto 17px;
+  font-weight: 800;
+}
+#elias-security-2027 .es-subtitle {
+  color: #c9c4b8;
+  font-size: 15px;
+  line-height: 2;
+  max-width: 700px;
+  margin: auto;
+}
+#elias-security-2027 .es-warning {
+  max-width: 850px;
+  margin: 28px auto 40px;
+  border: 1px solid rgba(215,181,109,.28);
+  border-right: 3px solid var(--gold);
+  background: rgba(215,181,109,.055);
+  padding: 17px 20px;
+  color: #d8d1c2;
+  line-height: 2;
+  font-size: 13px;
+}
+#elias-security-2027 .es-section-title {
+  color: var(--gold);
+  font-size: 21px;
+  margin: 45px 0 20px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgba(215,181,109,.23);
+}
+#elias-security-2027 .es-intro {
+  color: #d2d0ca;
+  font-size: 15px;
+  line-height: 2.2;
+  margin-bottom: 27px;
+}
+#elias-security-2027 .es-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+#elias-security-2027 .es-card {
+  background:
+    linear-gradient(145deg, rgba(34,42,54,.9), rgba(13,16,22,.94));
+  border: 1px solid rgba(215,181,109,.16);
+  border-radius: 13px;
+  padding: 21px 21px 19px;
+  position: relative;
+  overflow: hidden;
+  transition: transform .25s ease, border-color .25s ease;
+}
+#elias-security-2027 .es-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(215,181,109,.5);
+}
+#elias-security-2027 .es-card::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border: 1px solid rgba(215,181,109,.09);
+  border-radius: 50%;
+  left: -55px;
+  bottom: -55px;
+}
+#elias-security-2027 .es-card h3 {
+  color: var(--gold-light);
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+#elias-security-2027 .es-card p {
+  color: #d0d0d0;
+  font-size: 14px;
+  line-height: 2.05;
+  margin: 0;
+}
+#elias-security-2027 .es-number {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 9px;
+}
+#elias-security-2027 .es-wide {
+  grid-column: 1 / -1;
+  background:
+    linear-gradient(110deg, rgba(75,52,36,.25), transparent 55%),
+    linear-gradient(145deg, #202631, #101319);
+}
+#elias-security-2027 .es-closing {
+  margin-top: 42px;
+  padding: 30px 24px;
+  text-align: center;
+  border: 1px solid rgba(215,181,109,.32);
+  background: linear-gradient(135deg, rgba(215,181,109,.1), rgba(10,12,17,.65));
+}
+#elias-security-2027 .es-closing h3 {
+  color: var(--gold-light);
+  font-size: 23px;
+  margin: 0 0 13px;
+}
+#elias-security-2027 .es-closing p {
+  color: #d5d0c5;
+  line-height: 2.2;
+  font-size: 14px;
+  margin: 0;
+}
+#elias-security-2027 .es-endline {
+  width: 90px;
+  height: 1px;
+  background: var(--gold);
+  margin: 32px auto 0;
+  opacity: .7;
+}
+#elias-security-2027[data-lang="de"] {
+  direction: ltr;
+  text-align: left;
+}
+#elias-security-2027[data-lang="de"] .es-warning {
+  border-right: 1px solid rgba(215,181,109,.28);
+  border-left: 3px solid var(--gold);
+}
+#elias-security-2027[data-lang="de"] .es-topline {
+  direction: ltr;
+}
+#elias-security-2027[data-lang="de"] .es-card::after {
+  left: auto;
+  right: -55px;
+}
+#elias-security-2027 [data-de] { display: none; }
+#elias-security-2027[data-lang="de"] [data-ar] { display: none; }
+#elias-security-2027[data-lang="de"] [data-de] { display: block; }
+@media (max-width: 650px) {
+  #elias-security-2027 { padding: 38px 13px 45px; }
+  #elias-security-2027 .es-grid { grid-template-columns: 1fr; }
+  #elias-security-2027 .es-card { padding: 19px; }
+  #elias-security-2027 .es-wide { grid-column: auto; }
+  #elias-security-2027 .es-topline { margin-bottom: 25px; }
+}
+</style>
 
+<section id="elias-security-2027" data-lang="ar">
+  <div class="es-wrap">
+
+    <div class="es-topline">
+      <span class="es-label">
+        <span data-ar>ELIAS SPIRIT · الملف الأمني العالمي</span>
+        <span data-de>ELIAS SPIRIT · GLOBALE SICHERHEIT</span>
+      </span>
+      <button class="es-language" type="button" onclick="eliasSecurityToggleLanguage()">
+        Deutsch
+      </button>
+    </div>
+
+    <header class="es-hero">
+      <div class="es-year">2027 · WORLD SECURITY</div>
+      <h2>
+        <span data-ar>التوقعات الأمنية العالمية لعام 2027</span>
+        <span data-de>Die globalen Sicherheitsprognosen 2027</span>
+      </h2>
+      <p class="es-subtitle" data-ar>
+        سنة من الإنذارات المفاجئة، والاستنفارات الأمنية، والتوترات العابرة للحدود.
+        إلياس بيقدّم بهالفصل تصوّره الشخصي للأحداث الأمنية اللي ممكن تتصدر المشهد العالمي.
+      </p>
+      <p class="es-subtitle" data-de>
+        Ein Jahr möglicher überraschender Sicherheitswarnungen, erhöhter Alarmbereitschaft
+        und grenzüberschreitender Spannungen. Elias präsentiert hier seine persönliche
+        Vorstellung möglicher Entwicklungen im weltweiten Sicherheitsgeschehen.
+      </p>
+    </header>
+
+    <div class="es-warning">
+      <span data-ar>
+        هيدا الفصل عبارة عن تصوّرات وتوقعات شخصية وتخيّلية لعام 2027، مش معلومات استخباراتية
+        ولا أخبار مؤكدة، وما بيعني إنّ الأحداث المذكورة رح تحصل فعلاً.
+      </span>
+      <span data-de>
+        Dieses Kapitel enthält persönliche und fiktive Vorstellungen für 2027.
+        Es handelt sich weder um Geheimdienstinformationen noch um bestätigte Nachrichten.
+        Die beschriebenen Ereignisse müssen nicht tatsächlich eintreten.
+      </span>
+    </div>
+
+    <h3 class="es-section-title">
+      <span data-ar>أوروبا تحت ضغط الإنذارات الأمنية</span>
+      <span data-de>Europa unter dem Druck von Sicherheitswarnungen</span>
+    </h3>
+
+    <p class="es-intro">
+      <span data-ar>
+        إلياس بشوف إنّ أوروبا رح تعيش سنة فيها حوادث أمنية متفرقة، ورح يرجع ملف حماية
+        المدارس والمرافق العامة ومحطات النقل إلى الواجهة. بعض الحوادث رح تخلق حالة إرباك
+        واسعة، حتى لو تبيّن لاحقاً إنّ الخطر كان محدود أو إنذار غير مؤكد.
+      </span>
+      <span data-de>
+        Elias sieht Europa vor einem Jahr mit vereinzelten Sicherheitsvorfällen.
+        Der Schutz von Schulen, öffentlichen Einrichtungen und Verkehrsknotenpunkten
+        könnte erneut in den Mittelpunkt rücken. Manche Vorfälle könnten große
+        Verunsicherung auslösen, selbst wenn sich die Gefahr später als begrenzt erweist.
+      </span>
+    </p>
+
+    <div class="es-grid">
+
+      <article class="es-card">
+        <span class="es-number">01 · DEUTSCHLAND</span>
+        <h3><span data-ar>ألمانيا – حادث أمني بمدرسة</span><span data-de>Deutschland – Sicherheitsvorfall an einer Schule</span></h3>
+        <p data-ar>
+          إلياس بشوف حادث أمني خطير بإحدى المدارس الألمانية. رح يتم إخلاء الطلاب والمدرّسين،
+          وتنتشر الشرطة بمحيط المبنى، وتعيش المنطقة حالة استنفار. الخبر رح يفتح من جديد
+          ملف أمن المدارس وحماية الطلاب، ورح تزيد المطالبات بمراجعة إجراءات السلامة.
+        </p>
+        <p data-de>
+          Elias sieht einen ernsten Sicherheitsvorfall an einer deutschen Schule.
+          Schüler und Lehrkräfte könnten evakuiert werden, während die Polizei das
+          Umfeld sichert. Der Vorfall könnte eine neue Debatte über den Schutz von
+          Schulen und Kindern auslösen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">02 · FRANCE</span>
+        <h3><span data-ar>فرنسا – انفجار بمنطقة عامة</span><span data-de>Frankreich – Explosion in einem öffentlichen Bereich</span></h3>
+        <p data-ar>
+          بفرنسا، إلياس بشوف حادث انفجار ضمن منطقة عامة بمدينة كبرى. رح تتسكر طرقات
+          محيطة، وتنتشر الشرطة والإسعاف، وتبدأ التحقيقات لمعرفة خلفية الحادث. المدينة
+          رح تعيش ساعات من التوتر، خصوصاً مع انتشار روايات متضاربة على الإنترنت.
+        </p>
+        <p data-de>
+          In Frankreich könnte es in einer größeren Stadt zu einer Explosion in einem
+          öffentlichen Bereich kommen. Straßen könnten gesperrt und Rettungsdienste
+          eingesetzt werden. Widersprüchliche Meldungen könnten die Verunsicherung
+          zusätzlich verstärken.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">03 · UNITED KINGDOM</span>
+        <h3><span data-ar>بريطانيا – إنذار بمحطة قطارات</span><span data-de>Großbritannien – Warnung an einem Bahnhof</span></h3>
+        <p data-ar>
+          إلياس بشوف إنذار أمني بمحطة قطارات رئيسية ببريطانيا، يؤدي إلى إخلاء أجزاء
+          من المحطة وتعليق الحركة لفترة مؤقتة. المسافرون رح يواجهوا ارتباك وتأخير،
+          والسلطات رح تفرض إجراءات حماية إلى حين انتهاء الفحوصات.
+        </p>
+        <p data-de>
+          An einem großen britischen Bahnhof könnte eine Sicherheitswarnung zur
+          Räumung einzelner Bereiche und zu vorübergehenden Zugausfällen führen.
+          Reisende könnten mit Verzögerungen und Einschränkungen konfrontiert werden.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">04 · ITALY</span>
+        <h3><span data-ar>إيطاليا – حادث بمركز تجاري</span><span data-de>Italien – Vorfall in einem Einkaufszentrum</span></h3>
+        <p data-ar>
+          بإيطاليا، حادث أمني داخل مركز تجاري رح يثير حالة هلع بين الزوار والعاملين.
+          رح يتم إخلاء المبنى وإغلاق المداخل لفترة، وتتحوّل المنطقة إلى نقطة استنفار
+          لفرق الطوارئ والشرطة، مع فتح تحقيق بالحادث.
+        </p>
+        <p data-de>
+          In Italien könnte ein Sicherheitsvorfall in einem Einkaufszentrum Panik
+          auslösen. Das Gebäude könnte geräumt und vorübergehend geschlossen werden.
+          Polizei und Rettungskräfte würden den Bereich sichern.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">05 · SPAIN</span>
+        <h3><span data-ar>إسبانيا – تهديد خلال تجمّع عام</span><span data-de>Spanien – Warnung bei einer öffentlichen Veranstaltung</span></h3>
+        <p data-ar>
+          بمدينة سياحية بإسبانيا، إلياس بشوف تهديد أمني خلال تجمّع عام. الشرطة رح
+          تتدخل لإخلاء المنطقة وتأمين الموجودين، ورح تتصدر الحادثة الأخبار بسبب
+          المخاوف المتعلقة بسلامة الفعاليات والأماكن السياحية.
+        </p>
+        <p data-de>
+          In einer spanischen Touristenstadt könnte es während einer öffentlichen
+          Veranstaltung eine Sicherheitswarnung geben. Die Polizei könnte den Bereich
+          räumen und die Besucher in Sicherheit bringen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">06 · BELGIUM</span>
+        <h3><span data-ar>بلجيكا – استنفار قرب مؤسسة رسمية</span><span data-de>Belgien – Alarm nahe einer staatlichen Einrichtung</span></h3>
+        <p data-ar>
+          ببلجيكا، إنذار أمني قرب مؤسسة رسمية رح يؤدي إلى إغلاق شوارع محيطة وتشديد
+          الحماية حول مبانٍ حكومية. ورح تخضع بعض المواقع العامة لإجراءات أمنية
+          إضافية، وسط اهتمام كبير من الإعلام.
+        </p>
+        <p data-de>
+          In Belgien könnte eine Sicherheitswarnung in der Nähe einer staatlichen
+          Einrichtung Straßensperrungen und verstärkte Schutzmaßnahmen auslösen.
+        </p>
+      </article>
+
+      <article class="es-card es-wide">
+        <span class="es-number">07 · NETHERLANDS</span>
+        <h3><span data-ar>هولندا – اختراق إلكتروني لمؤسسة عامة</span><span data-de>Niederlande – Cyberangriff auf eine öffentliche Einrichtung</span></h3>
+        <p data-ar>
+          بهولندا، إلياس بشوف اختراق إلكتروني يستهدف مؤسسة عامة، ويتسبب بتعطّل عدد
+          من الخدمات الرقمية. التحقيقات رح تفتح ملف حماية بيانات المواطنين وأمن
+          الأنظمة الحكومية، ورح تدخل المؤسسات بحالة تأهب لمراجعة أنظمة المعلومات.
+        </p>
+        <p data-de>
+          In den Niederlanden könnte ein Cyberangriff eine öffentliche Einrichtung
+          treffen und digitale Dienste beeinträchtigen. Die Behörden könnten daraufhin
+          den Schutz persönlicher Daten und staatlicher IT-Systeme überprüfen.
+        </p>
+      </article>
+    </div>
+
+    <h3 class="es-section-title">
+      <span data-ar>أميركا والشرق الأوسط – حوادث ترفع مستوى التأهب</span>
+      <span data-de>Amerika und Naher Osten – Vorfälle erhöhen die Alarmbereitschaft</span>
+    </h3>
+
+    <div class="es-grid">
+
+      <article class="es-card">
+        <span class="es-number">08 · UNITED STATES</span>
+        <h3><span data-ar>الولايات المتحدة – حادث انفجار بمدينة كبرى</span><span data-de>USA – Explosionsvorfall in einer Großstadt</span></h3>
+        <p data-ar>
+          بالولايات المتحدة، إلياس بشوف حادث انفجار ضمن تصوّر تخيّلي بمدينة كبرى.
+          رح يتم إخلاء مبانٍ قريبة وإغلاق شوارع، وتنتشر فرق الطوارئ والتحقيق.
+          الحادث رح يثير اهتمام إعلامي واسع وأسئلة حول حماية الأماكن العامة.
+        </p>
+        <p data-de>
+          In den USA könnte es in einer Großstadt zu einem fiktiven Explosionsvorfall
+          kommen. Gebäude in der Umgebung könnten geräumt und Straßen gesperrt werden.
+          Der Vorfall könnte eine breite öffentliche Debatte auslösen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">09 · CANADA</span>
+        <h3><span data-ar>كندا – تهديد خلال فعالية عامة</span><span data-de>Kanada – Sicherheitswarnung bei einer Veranstaltung</span></h3>
+        <p data-ar>
+          بكندا، تهديد أمني خلال فعالية عامة رح يؤدي إلى إلغاء المناسبة وإخلاء
+          الموقع. ورح ترتفع الإجراءات الأمنية حول المراكز العامة، وتبدأ مراجعة
+          ترتيبات حماية التجمعات والفعاليات.
+        </p>
+        <p data-de>
+          In Kanada könnte eine Sicherheitswarnung während einer öffentlichen
+          Veranstaltung zur Absage und Räumung des Veranstaltungsortes führen.
+          Die Schutzmaßnahmen für öffentliche Veranstaltungen könnten überprüft werden.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">10 · TURKEY</span>
+        <h3><span data-ar>تركيا – استنفار بمنشأة عامة</span><span data-de>Türkei – Alarm in einer öffentlichen Einrichtung</span></h3>
+        <p data-ar>
+          بتركيا، إلياس بشوف حادث أمني داخل منشأة عامة، يفرض استنفار واسع وإغلاق
+          المنطقة المحيطة لفترة. التحقيقات رح تكون محط اهتمام إعلامي، ورح تتشدد
+          الحماية حول بعض المرافق الحيوية.
+        </p>
+        <p data-de>
+          In der Türkei könnte ein Sicherheitsvorfall in einer öffentlichen
+          Einrichtung einen größeren Polizeieinsatz und vorübergehende Sperrungen
+          nach sich ziehen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">11 · EGYPT</span>
+        <h3><span data-ar>مصر – إنذار بمنطقة مزدحمة</span><span data-de>Ägypten – Warnung in einem belebten Gebiet</span></h3>
+        <p data-ar>
+          بمصر، إنذار أمني بمنطقة مزدحمة رح يؤدي إلى إخلاء المكان وتشديد الإجراءات
+          حول المرافق العامة. ورح تشهد المدينة انتشار أمني إضافي، مع تحذيرات
+          من تداول أخبار غير مؤكدة قبل صدور المعلومات الرسمية.
+        </p>
+        <p data-de>
+          In Ägypten könnte eine Sicherheitswarnung in einem belebten Gebiet zu
+          einer Räumung und verstärkten Schutzmaßnahmen an öffentlichen Einrichtungen
+          führen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">12 · IRAQ</span>
+        <h3><span data-ar>العراق – حادث بمبنى خدمي</span><span data-de>Irak – Vorfall in einem Dienstleistungsgebäude</span></h3>
+        <p data-ar>
+          بالعراق، مبنى خدمي رح يشهد حادث أمني ضمن هالتصوّر. رح يتم إغلاق المنطقة
+          ورفع مستوى الحماية حول المؤسسات المجاورة، وتبدأ الأجهزة المختصة تحقيق
+          واسع لمعرفة خلفية الحادث.
+        </p>
+        <p data-de>
+          Im Irak könnte es in einem öffentlichen Dienstleistungsgebäude zu einem
+          Sicherheitsvorfall kommen. Der Bereich könnte abgesperrt und benachbarte
+          Einrichtungen stärker geschützt werden.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">13 · JORDAN</span>
+        <h3><span data-ar>الأردن – تهديد خلال مناسبة عامة</span><span data-de>Jordanien – Warnung bei einer öffentlichen Veranstaltung</span></h3>
+        <p data-ar>
+          بالأردن، تهديد أمني خلال مناسبة عامة رح يؤدي إلى إلغاء التجمع وإخلاء
+          الموقع. ورح تنتشر القوى الأمنية لتأمين المنطقة، وتتشدّد الإجراءات حول
+          المواقع الحيوية والمرافق العامة.
+        </p>
+        <p data-de>
+          In Jordanien könnte eine Sicherheitswarnung bei einer öffentlichen
+          Veranstaltung zur Absage und Räumung führen. Der Schutz wichtiger
+          Einrichtungen könnte verstärkt werden.
+        </p>
+      </article>
+
+      <article class="es-card es-wide">
+        <span class="es-number">14 · LEBANON</span>
+        <h3><span data-ar>لبنان – انفجار وحالة استنفار مدني</span><span data-de>Libanon – Explosionsvorfall und erhöhte Alarmbereitschaft</span></h3>
+        <p data-ar>
+          بلبنان، إلياس بشوف ضمن هالتصوّر حادث انفجار بمنطقة مدنية، يثير حالة خوف
+          واستنفار. رح تتحرك فرق الإسعاف والدفاع المدني، وتبدأ التحقيقات وسط انتشار
+          واسع للأخبار والتكهنات. بعض المناطق رح تشهد إجراءات أمنية إضافية حول
+          المؤسسات والمرافق العامة، ورح يرجع موضوع الاستقرار الداخلي إلى الواجهة.
+        </p>
+        <p data-de>
+          Im Libanon sieht Elias in diesem fiktiven Szenario einen Explosionsvorfall
+          in einem zivilen Gebiet, der Besorgnis und erhöhte Alarmbereitschaft auslösen
+          könnte. Rettungsdienste würden eingesetzt und Ermittlungen aufgenommen.
+          Einige öffentliche Einrichtungen könnten zusätzliche Schutzmaßnahmen erhalten.
+        </p>
+      </article>
+    </div>
+
+    <h3 class="es-section-title">
+      <span data-ar>آسيا وأستراليا وأفريقيا – إنذارات تمتد عبر القارات</span>
+      <span data-de>Asien, Australien und Afrika – Warnmeldungen über Kontinente hinweg</span>
+    </h3>
+
+    <div class="es-grid">
+
+      <article class="es-card">
+        <span class="es-number">15 · GREECE</span>
+        <h3><span data-ar>اليونان – إنذار بموقع سياحي</span><span data-de>Griechenland – Warnung an einem Touristenort</span></h3>
+        <p data-ar>
+          باليونان، إنذار أمني بموقع سياحي رح يؤدي إلى إخلاء المكان وتعليق الزيارات
+          مؤقتاً. الشرطة رح تتدخل لتأمين المنطقة، ورح تتأثر حركة السياح والزيارات
+          خلال فترة التعامل مع الحادث.
+        </p>
+        <p data-de>
+          In Griechenland könnte eine Sicherheitswarnung an einem touristischen Ort
+          zur Räumung und vorübergehenden Unterbrechung der Besuche führen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">16 · JAPAN</span>
+        <h3><span data-ar>اليابان – حادث بمحطة نقل عامة</span><span data-de>Japan – Vorfall an einem öffentlichen Verkehrsknotenpunkt</span></h3>
+        <p data-ar>
+          باليابان، حادث أمني بمحطة نقل عامة رح يفرض إغلاق مؤقت للموقع وإخلاء
+          المسافرين. ورح تتشدد الإجراءات الأمنية، وتتحوّل الحادثة إلى موضوع رئيسي
+          بالإعلام المحلي.
+        </p>
+        <p data-de>
+          In Japan könnte ein Sicherheitsvorfall an einem öffentlichen Verkehrsknotenpunkt
+          eine vorübergehende Schließung und Evakuierung auslösen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">17 · SOUTH KOREA</span>
+        <h3><span data-ar>كوريا الجنوبية – إنذار بمبنى جامعي</span><span data-de>Südkorea – Warnung in einem Universitätsgebäude</span></h3>
+        <p data-ar>
+          بكوريا الجنوبية، إنذار أمني بمبنى جامعي رح يثير قلق الطلاب والعاملين.
+          رح يتم إخلاء المبنى وتعليق الأنشطة مؤقتاً، وتبدأ السلطات التحقيقات
+          قبل السماح بعودة النشاط الطبيعي.
+        </p>
+        <p data-de>
+          In Südkorea könnte eine Sicherheitswarnung in einem Universitätsgebäude
+          zur Evakuierung und vorübergehenden Aussetzung der Aktivitäten führen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">18 · AUSTRALIA</span>
+        <h3><span data-ar>أستراليا – توقف فعالية عامة</span><span data-de>Australien – Unterbrechung einer öffentlichen Veranstaltung</span></h3>
+        <p data-ar>
+          بأستراليا، فعالية عامة رح تتوقف بعد تهديد أمني، ورح يتم إبعاد الزوار
+          عن الموقع وإغلاق المنطقة المحيطة. المدينة رح تشهد انتشار أمني، مع
+          مراجعة إجراءات حماية التجمعات.
+        </p>
+        <p data-de>
+          In Australien könnte eine öffentliche Veranstaltung nach einer
+          Sicherheitswarnung unterbrochen werden. Besucher könnten den Bereich
+          verlassen müssen und die Sicherheitsvorkehrungen würden überprüft.
+        </p>
+      </article>
+
+      <article class="es-card es-wide">
+        <span class="es-number">19 · AFRICA</span>
+        <h3><span data-ar>أفريقيا – حوادث أمنية بعدة مدن</span><span data-de>Afrika – Sicherheitsvorfälle in mehreren Städten</span></h3>
+        <p data-ar>
+          بأفريقيا، إلياس بشوف حوادث أمنية متفرقة تطال مرافق عامة ومبانٍ حكومية
+          بعدد من المدن. بعض الطرقات رح تتسكر لفترات، ورح تتشدد الحماية حول
+          المؤسسات الحيوية. هالأحداث رح تفرض تحديات إضافية على السلطات المحلية،
+          خصوصاً بالمناطق اللي بتعاني أساساً من توترات أمنية.
+        </p>
+        <p data-de>
+          In mehreren afrikanischen Städten könnte es zu vereinzelten
+          Sicherheitsvorfällen an öffentlichen und staatlichen Einrichtungen kommen.
+          Zeitweilige Straßensperrungen und verstärkte Schutzmaßnahmen könnten
+          die Behörden zusätzlich belasten.
+        </p>
+      </article>
+    </div>
+
+    <h3 class="es-section-title">
+      <span data-ar>السيناريو الأخطر – إنذارات متزامنة بعدة دول</span>
+      <span data-de>Das ernsteste Szenario – Gleichzeitige Warnmeldungen in mehreren Ländern</span>
+    </h3>
+
+    <div class="es-grid">
+      <article class="es-card es-wide">
+        <span class="es-number">20 · INTERNATIONAL SECURITY SCENARIO</span>
+        <h3>
+          <span data-ar>تهديدات أمنية متزامنة عبر الحدود</span>
+          <span data-de>Gleichzeitige Sicherheitswarnungen über Ländergrenzen hinweg</span>
+        </h3>
+        <p data-ar>
+          من أخطر السيناريوهات اللي إلياس بيتصورها لعام 2027، ظهور تهديدات أمنية
+          متزامنة بأكثر من دولة. رح نشوف إخلاء مواقع عامة وإلغاء فعاليات ورفع
+          مستوى التأهب بالمطارات ومحطات النقل. ورح تنتشر أخبار عن توقيف مشتبه
+          فيهم وفتح تحقيقات أمنية واسعة.
+          <br><br>
+          هيدا السيناريو تخيّلي بالكامل، وما بينسب أي حدث لجماعة حقيقية، وما بيعتمد
+          على معلومات عن مخططات فعلية. الفكرة الأساسية فيه هي الضغط الكبير اللي
+          ممكن تسببه الإنذارات المتزامنة على الحكومات والأجهزة الأمنية وحياة الناس.
+        </p>
+        <p data-de>
+          Eines der ernstesten Szenarien in Elias' persönlicher Vorstellung für
+          2027 sind gleichzeitige Sicherheitswarnungen in mehreren Ländern.
+          Öffentliche Orte könnten geräumt, Veranstaltungen abgesagt und die
+          Sicherheitsmaßnahmen an Flughäfen und Verkehrsknotenpunkten erhöht werden.
+          Es könnten Berichte über Festnahmen und umfangreiche Ermittlungen folgen.
+          <br><br>
+          Dieses Szenario ist vollständig fiktiv. Es wird keiner realen Gruppe
+          zugeschrieben und beruht nicht auf Informationen über tatsächliche Pläne.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">21 · FALSE ALARMS</span>
+        <h3><span data-ar>إنذارات كاذبة وأجسام مشبوهة</span><span data-de>Falsche Alarme und verdächtige Gegenstände</span></h3>
+        <p data-ar>
+          رح نشهد كمان سلسلة إنذارات كاذبة وبلاغات عن أجسام مشبوهة بمناطق عامة.
+          هالبلاغات رح تتسبب بإغلاق مبانٍ وشوارع لفترات مؤقتة، وانتشار الشرطة
+          وفرق الطوارئ، قبل ما تتضح حقيقة كل حالة.
+        </p>
+        <p data-de>
+          Es könnte eine Reihe falscher Alarme und Meldungen über verdächtige
+          Gegenstände an öffentlichen Orten geben. Gebäude und Straßen könnten
+          vorsorglich vorübergehend gesperrt werden.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">22 · HOSPITALS</span>
+        <h3><span data-ar>المستشفيات – حماية إضافية</span><span data-de>Krankenhäuser – Zusätzliche Schutzmaßnahmen</span></h3>
+        <p data-ar>
+          المستشفيات رح تكون جزء من المشهد الأمني. بعض المراكز رح تشدد الحماية
+          حول أقسام الطوارئ بعد حوادث عنف، ورح يتم التعامل بجدية مع أي إنذار
+          داخل المباني الطبية.
+        </p>
+        <p data-de>
+          Krankenhäuser könnten ihre Sicherheitsmaßnahmen rund um Notaufnahmen
+          nach Gewaltvorfällen verstärken. Sicherheitsmeldungen innerhalb
+          medizinischer Einrichtungen würden besonders ernst genommen.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">23 · SCHOOLS & UNIVERSITIES</span>
+        <h3><span data-ar>المدارس والجامعات – مراجعة الحماية</span><span data-de>Schulen und Universitäten – Überprüfung der Sicherheit</span></h3>
+        <p data-ar>
+          المدارس والجامعات رح تراجع أنظمة الدخول والخروج، وتزيد الاهتمام
+          بإجراءات حماية الطلاب والعاملين. ورح يصير في تركيز أكبر على خطط
+          الإخلاء والتعامل مع الإنذارات.
+        </p>
+        <p data-de>
+          Schulen und Universitäten könnten ihre Ein- und Ausgangsregelungen
+          überprüfen und Evakuierungspläne sowie Schutzmaßnahmen für Schüler,
+          Studierende und Beschäftigte verbessern.
+        </p>
+      </article>
+
+      <article class="es-card">
+        <span class="es-number">24 · SHOPPING CENTERS</span>
+        <h3><span data-ar>المراكز التجارية – إجراءات مشددة</span><span data-de>Einkaufszentren – Verschärfte Maßnahmen</span></h3>
+        <p data-ar>
+          المراكز التجارية رح تشدد إجراءات الحماية عند المداخل، ورح تزيد
+          الجهوزية للتعامل مع أي بلاغ أمني أو حالة طارئة. بعض الإدارات رح
+          تراجع خطط الإخلاء وتنظيم حركة الزوار.
+        </p>
+        <p data-de>
+          Einkaufszentren könnten die Sicherheitsmaßnahmen an Eingängen verstärken
+          und ihre Notfall- und Evakuierungspläne überarbeiten.
+        </p>
+      </article>
+    </div>
+
+    <div class="es-closing">
+      <h3>
+        <span data-ar>2027 – سنة الأمن والاستنفار</span>
+        <span data-de>2027 – Ein Jahr der Sicherheitsbereitschaft</span>
+      </h3>
+      <p data-ar>
+        إلياس بشوف إنّ الأمن رح يكون عنوان حاضر بمناطق مختلفة من العالم:
+        من المدارس والجامعات إلى المطارات ومحطات القطارات، ومن المراكز التجارية
+        إلى السفارات والمباني الحكومية. إنذارات وإخلاءات وتحقيقات وحوادث أمنية
+        متخيّلة رح ترسم صورة سنة مليانة توتر وترقّب.
+        <br><br>
+        والأهم إنّ هالتصوّر ما بيحصر المخاطر بقارة واحدة، بل بيحكي عن تحديات
+        متفرقة رح تفرض على الحكومات مسؤولية أكبر بحماية الناس والمرافق العامة.
+      </p>
+      <p data-de>
+        Elias sieht Sicherheit als ein zentrales Thema in verschiedenen Teilen
+        der Welt: von Schulen und Universitäten bis zu Flughäfen und Bahnhöfen,
+        von Einkaufszentren bis zu Botschaften und Regierungsgebäuden.
+        Warnmeldungen, Evakuierungen, Ermittlungen und fiktive Sicherheitsvorfälle
+        könnten das Bild eines angespannten Jahres prägen.
+        <br><br>
+        Die beschriebenen Herausforderungen wären nicht auf einen Kontinent
+        beschränkt. Regierungen könnten stärker gefordert sein, Menschen und
+        öffentliche Einrichtungen zu schützen.
+      </p>
+    </div>
+
+    <div class="es-endline"></div>
+  </div>
+</section>
+
+<script>
+(function () {
+  const section = document.getElementById("elias-security-2027");
+  if (!section) return;
+
+  window.eliasSecurityToggleLanguage = function () {
+    const current = section.getAttribute("data-lang");
+    const next = current === "ar" ? "de" : "ar";
+    section.setAttribute("data-lang", next);
+
+    const button = section.querySelector(".es-language");
+    if (button) button.textContent = next === "ar" ? "Deutsch" : "العربية";
+  };
+})();
+</script>
+<!-- نهاية فصل التوقعات الأمنية العالمية 2027 -->
+```
