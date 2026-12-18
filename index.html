@@ -1,975 +1,261 @@
 
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080a10">
-<title>ELIAS SPIRIT | موسوعة توقعات 2027</title>
-
+<title>ELIAS SPIRIT – موسوعة توقعات 2027</title>
 <style>
-:root {
-  --gold:#d8b56e;
-  --gold2:#f2d69a;
-  --bg:#070910;
-  --panel:#111722;
-  --text:#f4efe5;
-  --muted:#a9afbd;
-  --line:#343c4b;
-  --red:#812d3b;
-}
+:root{--gold:#d5b36a;--bg:#08090d;--panel:#151720;--muted:#a9a9b3}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  color:var(--text);
-  background:
-    radial-gradient(ellipse at 50% 0%,#263246 0%,#101521 35%,#070910 75%);
-  font-family:Tahoma,Arial,sans-serif;
-  line-height:1.9;
-  min-height:100vh;
-}
-body:before{
-  content:"";
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  opacity:.13;
-  background-image:
-    radial-gradient(#d8b56e 1px,transparent 1px),
-    linear-gradient(120deg,transparent 49.8%,#d8b56e 50%,transparent 50.2%);
-  background-size:75px 75px,250px 250px;
-}
-button,input{font:inherit}
-button{cursor:pointer}
-a{color:var(--gold)}
+body{margin:0;background:radial-gradient(ellipse at top,#25202b 0,#08090d 55%);color:#f5f0e7;font-family:Arial,sans-serif;min-height:100vh}
+header{text-align:center;padding:35px 15px 20px}
+.logo{width:125px;height:145px;margin:0 auto 15px;position:relative;background:linear-gradient(145deg,#292a30,#08090d);border:2px solid var(--gold);border-radius:48% 48% 35% 35%;box-shadow:0 0 35px #d5b36a33}
+.logo:before{content:"";position:absolute;top:24px;left:25px;width:71px;height:55px;background:#050505;border-radius:48% 48% 35% 35%;border-bottom:5px solid var(--gold)}
+.logo:after{content:"ELIAS";position:absolute;top:89px;left:0;right:0;color:var(--gold);font-weight:bold;letter-spacing:4px}
+h1{color:var(--gold);letter-spacing:3px;margin:8px 0}
+.subtitle{color:var(--muted)}
+main{max-width:1050px;margin:auto;padding:15px}
+.panel{background:#151720eF;border:1px solid #55472d;border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 12px 35px #0006}
+h2,h3{color:var(--gold)}
+input,select,button{font-size:16px;padding:12px;border-radius:8px;border:1px solid #6b5b3b;background:#090b11;color:white}
+input{width:100%;margin:12px 0}
+button{cursor:pointer;background:#9c793c;color:#fff;border:0;font-weight:bold}
+button:hover{background:#c29b53}
+button:disabled{opacity:.5;cursor:wait}
 .hidden{display:none!important}
-.container{width:min(1150px,92%);margin:auto}
-.gold{color:var(--gold)}
-.muted{color:var(--muted)}
-.brand{
-  color:var(--gold);
-  font-family:Georgia,serif;
-  font-weight:bold;
-  letter-spacing:5px;
-  font-size:13px;
-}
-h1,h2,h3{line-height:1.4}
-h1{font-size:clamp(34px,6vw,65px)}
-h2{font-size:clamp(23px,4vw,34px)}
-.hero{text-align:center;padding:65px 15px 40px}
-.hero h1{margin:12px 0}
-.hero p{max-width:760px;margin:12px auto;color:var(--muted)}
-.panel{
-  background:linear-gradient(145deg,#172130ed,#0d121bed);
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:25px;
-  margin:22px 0;
-  box-shadow:0 20px 60px #0007;
-}
-.btn{
-  background:linear-gradient(135deg,#d8b56e,#92703b);
-  color:#14110b;
-  border:0;
-  padding:12px 23px;
-  border-radius:30px;
-  font-weight:bold;
-  transition:.2s;
-}
-.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
-.btn.secondary{
-  color:var(--gold2);
-  background:#1b2431;
-  border:1px solid #77613e;
-}
-.field{
-  background:#080d15;
-  color:white;
-  border:1px solid #566071;
-  padding:13px;
-  border-radius:10px;
-  width:min(340px,100%);
-}
-.gate{
-  position:fixed;
-  inset:0;
-  z-index:20;
-  background:radial-gradient(circle at center,#253044,#05060a 72%);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:18px;
-}
-.gatebox{
-  width:min(570px,100%);
-  text-align:center;
-  background:#0d131e;
-  border:1px solid #9a7948;
-  border-radius:25px;
-  padding:32px 24px;
-  box-shadow:0 0 90px #000;
-}
-.mask{
-  width:135px;
-  height:145px;
-  margin:0 auto 20px;
-  position:relative;
-  border:2px solid var(--gold);
-  border-radius:48% 48% 42% 42%;
-  background:linear-gradient(145deg,#252c37,#080a0e);
-  box-shadow:0 0 35px #d8b56e33;
-}
-.mask:before{
-  content:"";
-  position:absolute;
-  top:48px;
-  left:23px;
-  right:23px;
-  height:20px;
-  background:#050609;
-  border-radius:50%;
-  border-top:2px solid #92703b;
-}
-.mask:after{
-  content:"ELIAS SPIRIT";
-  position:absolute;
-  bottom:18px;
-  left:0;
-  right:0;
-  color:var(--gold);
-  font-size:10px;
-  letter-spacing:2px;
-}
-.loading{
-  position:fixed;
-  z-index:19;
-  inset:0;
-  display:grid;
-  place-items:center;
-  padding:20px;
-  text-align:center;
-  background:radial-gradient(circle at center,#1d293b,#050609 75%);
-}
-.loadingbox{width:min(600px,100%)}
-.loadingbox h2{color:var(--gold)}
-.progress{
-  height:7px;
-  width:min(420px,90%);
-  background:#28303c;
-  border-radius:10px;
-  margin:25px auto;
-  overflow:hidden;
-}
-.progress span{
-  display:block;
-  height:100%;
-  width:0;
-  background:linear-gradient(90deg,#812d3b,#d8b56e);
-  transition:width .25s;
-}
-.topbar{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:12px;
-  padding:15px 0;
-  border-bottom:1px solid var(--line);
-}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:13px;
-}
-.country-card,.topic-card{
-  display:block;
-  color:var(--text);
-  background:#111925;
-  border:1px solid #303b4b;
-  border-radius:14px;
-  padding:16px;
-  text-decoration:none;
-  cursor:pointer;
-  transition:.2s;
-}
-.country-card:hover,.topic-card:hover{
-  border-color:var(--gold);
-  transform:translateY(-3px);
-}
-.country-card small{
-  display:block;
-  color:var(--muted);
-  direction:ltr;
-  text-align:right;
-}
-.search{width:min(450px,100%);margin:10px 0 20px}
-.tag{
-  display:inline-block;
-  border:1px solid #806b47;
-  color:var(--gold);
-  border-radius:30px;
-  padding:3px 12px;
-  font-size:12px;
-}
-.content{
-  max-width:900px;
-  margin:25px auto;
-}
-.content p{
-  font-size:18px;
-  line-height:2.1;
-  margin:0 0 24px;
-  color:#e7e2d9;
-}
-.content h2{color:var(--gold)}
-.dossier-nav{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:20px 0;
-}
-.dossier-nav button.active{
-  background:var(--gold);
-  color:#111;
-}
-.social{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:20px;
-  padding:25px;
-}
-footer{
-  text-align:center;
-  padding:30px;
-  color:var(--muted);
-  border-top:1px solid var(--line);
-}
-@media(max-width:600px){
-  .panel{padding:17px}
-  .content p{font-size:16px}
-}
+.center{text-align:center}
+.small{color:var(--muted);font-size:13px}
+.progress{height:7px;background:#30313a;border-radius:9px;overflow:hidden;margin:20px 0}
+.progress span{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:#20222c;border:1px solid #55472d;border-radius:12px;padding:16px}
+.card button{width:100%;margin-top:10px}
+#detailText{white-space:pre-line;line-height:1.9;font-size:16px}
+a{color:var(--gold);margin:8px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.search{max-width:400px}
+footer{text-align:center;padding:30px;color:var(--muted)}
+[dir="rtl"]{text-align:right}
 </style>
 </head>
-
 <body>
-
-<!-- ALTERSÜBERPRÜFUNG -->
-<div id="ageGate" class="gate">
-  <div class="gatebox">
-    <div class="mask"></div>
-    <div class="brand">ELIAS SPIRIT</div>
-    <h1>موسوعة توقعات <span class="gold">2027</span></h1>
-    <p class="muted">
-      أهلاً وسهلاً في عالم الياس سبيريت.
-      قبل الدخول، أدخل تاريخ ميلادك.
-    </p>
-    <p>تاريخ الميلاد</p>
-    <input id="birthDate" class="field" type="date">
-    <br><br>
-    <button class="btn" onclick="verifyAge()">دخول الموسوعة</button>
-    <p class="muted" style="font-size:12px">
-      الدخول مخصص للأشخاص بعمر 18 سنة وما فوق.
-    </p>
-    <p class="muted" dir="ltr">Welcome to ELIAS SPIRIT.</p>
-  </div>
-</div>
-
-<!-- 10 SEKUNDEN ALTERSPRÜFUNG -->
-<div id="ageLoading" class="loading hidden">
-  <div class="loadingbox">
-    <div class="brand">ELIAS SPIRIT</div>
-    <h1>لحظات قبل الدخول</h1>
-    <h2 id="ageMessage">إلياس عم يحضّر التوقعات…</h2>
-    <div class="progress"><span id="ageProgress"></span></div>
-    <p class="muted">عم يتم التحقق من المعلومات</p>
-  </div>
-</div>
-
-<!-- ALTER UND STERNZEICHEN -->
-<div id="welcome" class="gate hidden">
-  <div class="gatebox">
-    <div class="mask"></div>
-    <div class="brand">ELIAS SPIRIT</div>
-    <h1 class="gold">تم التحقق بنجاح</h1>
-    <h2 id="ageResult"></h2>
-    <h2 id="zodiacResult" class="gold"></h2>
-    <p>أهلاً فيك بعالم توقعات سنة 2027.</p>
-    <button class="btn" onclick="startZodiacLoading()">تابع</button>
-  </div>
-</div>
-
-<!-- 30 SEKUNDEN STERNZEICHEN -->
-<div id="zodiacLoading" class="loading hidden">
-  <div class="loadingbox">
-    <div class="brand">ELIAS SPIRIT · 2027</div>
-    <h1>قراءة برجك</h1>
-    <h2 id="zodiacMessage">عم نحضّر قراءة برجك…</h2>
-    <div class="progress"><span id="zodiacProgress"></span></div>
-    <p class="muted">كل شي بوقته… خليك معنا</p>
-  </div>
-</div>
-
-<!-- HAUPTSEITE -->
-<div id="website" class="hidden">
-
-<header class="hero container">
-  <div class="brand">ELIAS SPIRIT</div>
-  <h1>موسوعة توقعات <span class="gold">2027</span></h1>
-  <p>
-    عالم الياس سبيريت — قراءة شخصية للأحداث والتحولات
-    في لبنان والعالم خلال سنة 2027.
-  </p>
-  <p dir="ltr">
-    ELIAS SPIRIT — Persönliche Jahresdeutungen für 2027.
-  </p>
-  <span class="tag">توقعات شخصية الياس · 06.06.2026</span>
-  <div style="margin-top:22px">
-    <button class="btn secondary" onclick="setLanguage('ar')">العربية</button>
-    <button class="btn secondary" onclick="setLanguage('de')">Deutsch</button>
-  </div>
+<header>
+<div class="logo"></div>
+<h1>ELIAS SPIRIT</h1>
+<div class="subtitle">موسوعة توقعات 2027 | Prophezeiungen 2027</div>
+<p class="small">Ein kostenloses persönliches Projekt – بدون اشتراك أو دفع</p>
 </header>
 
-<main class="container">
-
-<section class="panel">
-  <h2 class="gold">رسالة الياس</h2>
-  <p>
-    أهلاً وسهلاً فيكن بموسوعة ELIAS SPIRIT لسنة 2027.
-    هون رح تلاقوا قراءة الياس الشخصية لمختلف الدول والملفات
-    العالمية. كل دولة إلها ملفّين منفصلين، وكل ملف إلو زاويته
-    الخاصة وتفاصيله المختلفة.
-  </p>
-  <p dir="ltr">
-    Willkommen bei ELIAS SPIRIT 2027. Jedes Land erhält zwei
-    eigenständige Dossiers mit unterschiedlichen Schwerpunkten.
-  </p>
+<main>
+<section id="ageGate" class="panel center">
+<h2 id="ageTitle">Altersprüfung</h2>
+<p id="ageDesc">Bitte gib dein Geburtsdatum ein. Der Zugang ist ab 18 Jahren.</p>
+<input id="birth" type="date" aria-label="Geburtsdatum">
+<button id="enterBtn" onclick="verifyAge()">Weiter</button>
+<p id="ageError" style="color:#ff7777"></p>
 </section>
 
-<section class="panel">
-  <h2 class="gold">توقعات جميع دول العالم</h2>
-  <p class="muted">اختار الدولة لفتح الملف الأول أو الملف الثاني.</p>
-  <input id="countrySearch" class="field search"
-         placeholder="ابحث عن دولة..."
-         oninput="filterCountries()">
-  <div id="countryGrid" class="grid"></div>
+<section id="loading" class="panel center hidden">
+<h2 id="loadingTitle">ELIAS bereitet die Seite vor</h2>
+<p id="loadingMessage">إلياس عم يحضّر التوقعات</p>
+<div class="progress"><span id="bar"></span></div>
+<p id="countdown"></p>
 </section>
 
-<section class="panel">
-  <h2 class="gold">الملفات العالمية لسنة 2027</h2>
-  <div id="topicGrid" class="grid"></div>
+<section id="welcome" class="panel center hidden">
+<h2 id="welcomeTitle">Willkommen bei ELIAS SPIRIT</h2>
+<p id="ageResult"></p>
+<p id="zodiacResult"></p>
+<button onclick="showZodiacLoading()" id="continueBtn">Zu den Vorhersagen</button>
 </section>
 
-<section class="panel">
-  <h2 class="gold">توقعات الأبراج 2027</h2>
-  <p>
-    سنة 2027 تحمل في هذه القراءة الشخصية محاور تتعلق بالعمل
-    والعلاقات والمال والطموح والتغييرات الشخصية.
-    اختر برجك لمشاهدة القراءة الخاصة به.
-  </p>
-  <div id="signGrid" class="grid"></div>
+<section id="zodiacLoading" class="panel center hidden">
+<h2>ELIAS SPIRIT – 2027</h2>
+<p id="zodiacMessage">الياس عم يحضّر توقعات برجك</p>
+<div class="progress"><span id="zodiacBar"></span></div>
+<p id="zodiacCount"></p>
 </section>
 
-<section class="panel">
-  <h2 class="gold">عن ELIAS SPIRIT</h2>
-  <p>
-    توقعات شخصية الياس — كُتبت ابتداءً من 06.06.2026.
-    هذه قراءة شخصية للأحداث المستقبلية وليست تقريراً إخبارياً
-    أو تأكيداً لوقائع لم تحدث.
-  </p>
-  <p dir="ltr">
-    Elias' persönliche Deutungen, verfasst ab dem 06.06.2026.
-  </p>
-  <div class="social">
-    <a href="https://www.facebook.com/eliasofspirit" target="_blank">
-      Facebook — ELIAS SPIRIT
-    </a>
-    <a href="https://www.tiktok.com/elias.spirit" target="_blank">
-      TikTok — ELIAS SPIRIT
-    </a>
-  </div>
-</section>
+<section id="app" class="hidden">
+<div class="panel">
+<div class="topbar">
+<h2 id="mainTitle">Die Welt 2027</h2>
+<div>
+<button onclick="setLang('de')">Deutsch</button>
+<button onclick="setLang('ar')">العربية</button>
+</div>
+</div>
+<p id="intro">Persönliche Einschätzungen von ELIAS SPIRIT, geschrieben ab dem 06.06.2026.</p>
+<input class="search" id="search" placeholder="Land suchen / ابحث عن دولة" oninput="renderCountries()">
+</div>
 
+<div class="panel">
+<h2 id="countriesTitle">Länder-Dossiers</h2>
+<div id="countries" class="grid"></div>
+</div>
+
+<div class="panel">
+<h2 id="globalTitle">Globale Themen 2027</h2>
+<div id="topics" class="grid"></div>
+</div>
+
+<div class="panel hidden" id="detail">
+<button onclick="backHome()" id="backBtn">← Zurück</button>
+<h2 id="detailTitle"></h2>
+<div id="detailText"></div>
+</div>
+</section>
 </main>
 
 <footer>
-  ELIAS SPIRIT · 2027 · Alle Rechte vorbehalten
+<p>ELIAS SPIRIT © 2027</p>
+<a href="https://www.facebook.com/eliasofspirit" target="_blank" rel="noopener">Facebook</a>
+<a href="https://www.tiktok.com/elias.spirit" target="_blank" rel="noopener">TikTok</a>
+<p class="small">Kostenlos nutzbar. Keine Registrierung und keine Zahlung erforderlich.</p>
 </footer>
-</div>
-
-<!-- ANZEIGE EINER VORHERSAGE -->
-<div id="detailPage" class="hidden">
-  <div class="container">
-    <div class="topbar">
-      <button class="btn secondary" onclick="goHome()">← العودة للموسوعة</button>
-      <span class="brand">ELIAS SPIRIT</span>
-      <button class="btn secondary" onclick="toggleLanguage()">AR / DE</button>
-    </div>
-    <main class="content panel">
-      <span class="tag">ELIAS SPIRIT · 2027</span>
-      <h1 id="detailTitle"></h1>
-      <div class="dossier-nav" id="dossierButtons"></div>
-      <h2 id="detailSubtitle"></h2>
-      <div id="detailText"></div>
-      <p class="gold">توقعات شخصية الياس — 06.06.2026</p>
-      <div class="social">
-        <a href="https://www.facebook.com/eliasofspirit" target="_blank">Facebook</a>
-        <a href="https://www.tiktok.com/elias.spirit" target="_blank">TikTok</a>
-      </div>
-    </main>
-  </div>
-</div>
 
 <script>
-/* ---------------------------------------
-   LÄNDERLISTE
---------------------------------------- */
-
 const countries = [
-["أفغانستان","Afghanistan"],["ألبانيا","Albania"],
-["الجزائر","Algeria"],["أندورا","Andorra"],
-["أنغولا","Angola"],["أنتيغوا وباربودا","Antigua and Barbuda"],
-["الأرجنتين","Argentina"],["أرمينيا","Armenia"],
-["أستراليا","Australia"],["النمسا","Austria"],
-["أذربيجان","Azerbaijan"],["الباهاما","Bahamas"],
-["البحرين","Bahrain"],["بنغلادش","Bangladesh"],
-["باربادوس","Barbados"],["بيلاروسيا","Belarus"],
-["بلجيكا","Belgium"],["بليز","Belize"],
-["بنين","Benin"],["بوتان","Bhutan"],
-["بوليفيا","Bolivia"],["البوسنة والهرسك","Bosnia and Herzegovina"],
-["بوتسوانا","Botswana"],["البرازيل","Brazil"],
-["بروناي","Brunei"],["بلغاريا","Bulgaria"],
-["بوركينا فاسو","Burkina Faso"],["بوروندي","Burundi"],
-["الرأس الأخضر","Cabo Verde"],["كمبوديا","Cambodia"],
-["الكاميرون","Cameroon"],["كندا","Canada"],
-["جمهورية أفريقيا الوسطى","Central African Republic"],
-["تشاد","Chad"],["تشيلي","Chile"],["الصين","China"],
-["كولومبيا","Colombia"],["جزر القمر","Comoros"],
-["الكونغو","Congo"],["كوستاريكا","Costa Rica"],
-["كوت ديفوار","Côte d’Ivoire"],["كرواتيا","Croatia"],
-["كوبا","Cuba"],["قبرص","Cyprus"],["التشيك","Czechia"],
-["كوريا الشمالية","North Korea"],
-["جمهورية الكونغو الديمقراطية","DR Congo"],
-["الدنمارك","Denmark"],["جيبوتي","Djibouti"],
-["دومينيكا","Dominica"],
-["جمهورية الدومينيكان","Dominican Republic"],
-["الإكوادور","Ecuador"],["مصر","Egypt"],
-["السلفادور","El Salvador"],["غينيا الاستوائية","Equatorial Guinea"],
-["إريتريا","Eritrea"],["إستونيا","Estonia"],
-["إسواتيني","Eswatini"],["إثيوبيا","Ethiopia"],
-["فيجي","Fiji"],["فنلندا","Finland"],["فرنسا","France"],
-["الغابون","Gabon"],["غامبيا","Gambia"],
-["جورجيا","Georgia"],["ألمانيا","Germany"],
-["غانا","Ghana"],["اليونان","Greece"],
-["غرينادا","Grenada"],["غواتيمالا","Guatemala"],
-["غينيا","Guinea"],["غينيا بيساو","Guinea-Bissau"],
-["غيانا","Guyana"],["هايتي","Haiti"],
-["هندوراس","Honduras"],["المجر","Hungary"],
-["آيسلندا","Iceland"],["الهند","India"],
-["إندونيسيا","Indonesia"],["إيران","Iran"],
-["العراق","Iraq"],["إيرلندا","Ireland"],
-["إسرائيل","Israel"],["إيطاليا","Italy"],
-["جامايكا","Jamaica"],["اليابان","Japan"],
-["الأردن","Jordan"],["كازاخستان","Kazakhstan"],
-["كينيا","Kenya"],["كيريباتي","Kiribati"],
-["الكويت","Kuwait"],["قرغيزستان","Kyrgyzstan"],
-["لاوس","Laos"],["لاتفيا","Latvia"],
-["لبنان","Lebanon"],["ليسوتو","Lesotho"],
-["ليبيريا","Liberia"],["ليبيا","Libya"],
-["ليختنشتاين","Liechtenstein"],["ليتوانيا","Lithuania"],
-["لوكسمبورغ","Luxembourg"],["مدغشقر","Madagascar"],
-["مالاوي","Malawi"],["ماليزيا","Malaysia"],
-["المالديف","Maldives"],["مالي","Mali"],
-["مالطا","Malta"],["جزر مارشال","Marshall Islands"],
-["موريتانيا","Mauritania"],["موريشيوس","Mauritius"],
-["المكسيك","Mexico"],["ميكرونيزيا","Micronesia"],
-["مولدوفا","Moldova"],["موناكو","Monaco"],
-["منغوليا","Mongolia"],["الجبل الأسود","Montenegro"],
-["المغرب","Morocco"],["موزمبيق","Mozambique"],
-["ميانمار","Myanmar"],["ناميبيا","Namibia"],
-["ناورو","Nauru"],["نيبال","Nepal"],
-["هولندا","Netherlands"],["نيوزيلندا","New Zealand"],
-["نيكاراغوا","Nicaragua"],["النيجر","Niger"],
-["نيجيريا","Nigeria"],["مقدونيا الشمالية","North Macedonia"],
-["النرويج","Norway"],["عُمان","Oman"],
-["باكستان","Pakistan"],["بالاو","Palau"],
-["فلسطين","Palestine"],["بنما","Panama"],
-["بابوا غينيا الجديدة","Papua New Guinea"],
-["باراغواي","Paraguay"],["بيرو","Peru"],
-["الفلبين","Philippines"],["بولندا","Poland"],
-["البرتغال","Portugal"],["قطر","Qatar"],
-["كوريا الجنوبية","South Korea"],["رومانيا","Romania"],
-["روسيا","Russia"],["رواندا","Rwanda"],
-["سانت كيتس ونيفيس","Saint Kitts and Nevis"],
-["سانت لوسيا","Saint Lucia"],
-["سانت فنسنت والغرينادين","Saint Vincent and the Grenadines"],
-["ساموا","Samoa"],["سان مارينو","San Marino"],
-["ساو تومي وبرينسيب","Sao Tome and Principe"],
-["السعودية","Saudi Arabia"],["السنغال","Senegal"],
-["صربيا","Serbia"],["سيشل","Seychelles"],
-["سيراليون","Sierra Leone"],["سنغافورة","Singapore"],
-["سلوفاكيا","Slovakia"],["سلوفينيا","Slovenia"],
-["جزر سليمان","Solomon Islands"],["الصومال","Somalia"],
-["جنوب أفريقيا","South Africa"],["جنوب السودان","South Sudan"],
-["إسبانيا","Spain"],["سريلانكا","Sri Lanka"],
-["السودان","Sudan"],["سورينام","Suriname"],
-["السويد","Sweden"],["سويسرا","Switzerland"],
-["سوريا","Syria"],["طاجيكستان","Tajikistan"],
-["تنزانيا","Tanzania"],["تايلاند","Thailand"],
-["تيمور الشرقية","Timor-Leste"],["توغو","Togo"],
-["تونغا","Tonga"],["ترينيداد وتوباغو","Trinidad and Tobago"],
-["تونس","Tunisia"],["تركيا","Türkiye"],
-["تركمانستان","Turkmenistan"],["توفالو","Tuvalu"],
-["أوغندا","Uganda"],["أوكرانيا","Ukraine"],
-["الإمارات","United Arab Emirates"],
-["المملكة المتحدة","United Kingdom"],
-["الولايات المتحدة","United States"],
-["أوروغواي","Uruguay"],["أوزبكستان","Uzbekistan"],
-["فانواتو","Vanuatu"],["الفاتيكان","Vatican City"],
-["فنزويلا","Venezuela"],["فيتنام","Vietnam"],
-["اليمن","Yemen"],["زامبيا","Zambia"],
-["زيمبابوي","Zimbabwe"]
+["Afghanistan","أفغانستان"],["Albanien","ألبانيا"],["Algerien","الجزائر"],["Andorra","أندورا"],["Angola","أنغولا"],["Antigua und Barbuda","أنتيغوا وباربودا"],["Argentinien","الأرجنتين"],["Armenien","أرمينيا"],["Australien","أستراليا"],["Österreich","النمسا"],["Aserbaidschan","أذربيجان"],["Bahamas","البهاما"],["Bahrain","البحرين"],["Bangladesch","بنغلادش"],["Barbados","بربادوس"],["Belarus","بيلاروس"],["Belgien","بلجيكا"],["Belize","بليز"],["Benin","بنين"],["Bhutan","بوتان"],["Bolivien","بوليفيا"],["Bosnien und Herzegowina","البوسنة والهرسك"],["Botswana","بوتسوانا"],["Brasilien","البرازيل"],["Brunei","بروناي"],["Bulgarien","بلغاريا"],["Burkina Faso","بوركينا فاسو"],["Burundi","بوروندي"],["Kap Verde","الرأس الأخضر"],["Kambodscha","كمبوديا"],["Kamerun","الكاميرون"],["Kanada","كندا"],["Zentralafrikanische Republik","جمهورية أفريقيا الوسطى"],["Tschad","تشاد"],["Chile","تشيلي"],["China","الصين"],["Kolumbien","كولومبيا"],["Komoren","جزر القمر"],["Kongo","الكونغو"],["Costa Rica","كوستاريكا"],["Kroatien","كرواتيا"],["Kuba","كوبا"],["Zypern","قبرص"],["Tschechien","التشيك"],["Dänemark","الدنمارك"],["Dschibuti","جيبوتي"],["Dominica","دومينيكا"],["Dominikanische Republik","جمهورية الدومينيكان"],["Ecuador","الإكوادور"],["Ägypten","مصر"],["El Salvador","السلفادور"],["Äquatorialguinea","غينيا الاستوائية"],["Eritrea","إريتريا"],["Estland","إستونيا"],["Eswatini","إسواتيني"],["Äthiopien","إثيوبيا"],["Fidschi","فيجي"],["Finnland","فنلندا"],["Frankreich","فرنسا"],["Gabun","الغابون"],["Gambia","غامبيا"],["Georgien","جورجيا"],["Deutschland","ألمانيا"],["Ghana","غانا"],["Griechenland","اليونان"],["Grenada","غرينادا"],["Guatemala","غواتيمالا"],["Guinea","غينيا"],["Guinea-Bissau","غينيا بيساو"],["Guyana","غيانا"],["Haiti","هايتي"],["Honduras","هندوراس"],["Ungarn","المجر"],["Island","آيسلندا"],["Indien","الهند"],["Indonesien","إندونيسيا"],["Iran","إيران"],["Irak","العراق"],["Irland","أيرلندا"],["Israel","إسرائيل"],["Italien","إيطاليا"],["Jamaika","جامايكا"],["Japan","اليابان"],["Jordanien","الأردن"],["Kasachstan","كازاخستان"],["Kenia","كينيا"],["Kiribati","كيريباتي"],["Kuwait","الكويت"],["Kirgisistan","قرغيزستان"],["Laos","لاوس"],["Lettland","لاتفيا"],["Libanon","لبنان"],["Lesotho","ليسوتو"],["Liberia","ليبيريا"],["Libyen","ليبيا"],["Liechtenstein","ليختنشتاين"],["Litauen","ليتوانيا"],["Luxemburg","لوكسمبورغ"],["Madagaskar","مدغشقر"],["Malawi","ملاوي"],["Malaysia","ماليزيا"],["Malediven","المالديف"],["Mali","مالي"],["Malta","مالطا"],["Marshallinseln","جزر مارشال"],["Mauretanien","موريتانيا"],["Mauritius","موريشيوس"],["Mexiko","المكسيك"],["Mikronesien","ميكرونيزيا"],["Moldau","مولدوفا"],["Monaco","موناكو"],["Mongolei","منغوليا"],["Montenegro","الجبل الأسود"],["Marokko","المغرب"],["Mosambik","موزمبيق"],["Myanmar","ميانمار"],["Namibia","ناميبيا"],["Nauru","ناورو"],["Nepal","نيبال"],["Niederlande","هولندا"],["Neuseeland","نيوزيلندا"],["Nicaragua","نيكاراغوا"],["Niger","النيجر"],["Nigeria","نيجيريا"],["Nordkorea","كوريا الشمالية"],["Nordmazedonien","مقدونيا الشمالية"],["Norwegen","النرويج"],["Oman","عمان"],["Pakistan","باكستان"],["Palau","بالاو"],["Panama","بنما"],["Papua-Neuguinea","بابوا غينيا الجديدة"],["Paraguay","باراغواي"],["Peru","بيرو"],["Philippinen","الفلبين"],["Polen","بولندا"],["Portugal","البرتغال"],["Katar","قطر"],["Rumänien","رومانيا"],["Russland","روسيا"],["Ruanda","رواندا"],["St. Kitts und Nevis","سانت كيتس ونيفيس"],["St. Lucia","سانت لوسيا"],["St. Vincent und die Grenadinen","سانت فنسنت والغرينادين"],["Samoa","ساموا"],["San Marino","سان مارينو"],["São Tomé und Príncipe","ساو تومي وبرينسيب"],["Saudi-Arabien","السعودية"],["Senegal","السنغال"],["Serbien","صربيا"],["Seychellen","سيشل"],["Sierra Leone","سيراليون"],["Singapur","سنغافورة"],["Slowakei","سلوفاكيا"],["Slowenien","سلوفينيا"],["Salomonen","جزر سليمان"],["Somalia","الصومال"],["Südafrika","جنوب أفريقيا"],["Südkorea","كوريا الجنوبية"],["Südsudan","جنوب السودان"],["Spanien","إسبانيا"],["Sri Lanka","سريلانكا"],["Sudan","السودان"],["Suriname","سورينام"],["Schweden","السويد"],["Schweiz","سويسرا"],["Syrien","سوريا"],["Tadschikistan","طاجيكستان"],["Tansania","تنزانيا"],["Thailand","تايلاند"],["Timor-Leste","تيمور الشرقية"],["Togo","توغو"],["Tonga","تونغا"],["Trinidad und Tobago","ترينيداد وتوباغو"],["Tunesien","تونس"],["Türkei","تركيا"],["Turkmenistan","تركمانستان"],["Tuvalu","توفالو"],["Uganda","أوغندا"],["Ukraine","أوكرانيا"],["Vereinigte Arabische Emirate","الإمارات"],["Vereinigtes Königreich","المملكة المتحدة"],["Vereinigte Staaten","الولايات المتحدة"],["Uruguay","أوروغواي"],["Usbekistan","أوزبكستان"],["Vanuatu","فانواتو"],["Vatikanstadt","الفاتيكان"],["Venezuela","فنزويلا"],["Vietnam","فيتنام"],["Jemen","اليمن"],["Sambia","زامبيا"],["Simbabwe","زيمبابوي"]
 ];
-
-/* ---------------------------------------
-   THEMEN DER WELT
---------------------------------------- */
 
 const topics = [
-["الحروب والتوترات الدولية","Kriege und internationale Spannungen",
-"الياس بشوف إن سنة 2027 رح تحمل تحولات مهمة في العلاقات الدولية. رح تتركز الأنظار على المفاوضات والتحالفات وأمن الحدود والقرارات السياسية. رح تكون قدرة الأطراف على الوصول إلى تفاهمات من أبرز العوامل المؤثرة في استقرار المناطق المختلفة."],
-["الضربات والتصعيد العسكري","Militärische Eskalationen und Angriffe",
-"رح تكون أخبار التصعيد والضربات العسكرية من الملفات البارزة خلال 2027. الياس بيركّز على انعكاس هالتطورات على الاستقرار الإقليمي، البنية التحتية، حركة السفر، الاقتصاد والخدمات الأساسية. رح يبقى المسار الدبلوماسي والتهدئة عنوانين مهمين في المشهد."],
-["الاغتيالات والعنف السياسي","Attentate und politische Gewalt",
-"الياس بشوف إن أمن الشخصيات العامة ومواجهة العنف السياسي رح يكونوا من المواضيع الحساسة. رح يزداد الاهتمام بحماية المؤسسات والتحقيقات المستقلة والمحاسبة القانونية، ورح يكون تأثير العنف على الاستقرار والثقة العامة موضع نقاش واسع."],
-["الاقتصاد العالمي","Weltwirtschaft",
-"رح تكون كلفة المعيشة وأسعار الطاقة والتجارة وسلاسل الإمداد من الملفات الأساسية. رح تبرز أهمية القرارات النقدية والمالية وقدرة الدول والشركات على التأقلم مع التغيرات العالمية."],
-["الصحة والطب","Gesundheit und Medizin",
-"رح يتوسع الاهتمام بالأبحاث الطبية والتشخيص المبكر وتطوير العلاجات والصحة النفسية. رح تكون جودة الخدمات الصحية والوصول العادل إلى العلاج من أبرز التحديات والموضوعات."],
-["الذكاء الاصطناعي","Künstliche Intelligenz",
-"الياس بشوف إن الذكاء الاصطناعي رح يدخل أكثر في التعليم والعمل والإدارة والخدمات. رح يتوسع النقاش حول الخصوصية والوظائف والأمن الرقمي وتنظيم الاستخدام."],
-["الطقس والكوارث الطبيعية","Wetter und Naturkatastrophen",
-"رح يبقى تغيّر المناخ والطقس القاسي والحرائق والفيضانات والعواصف من الملفات اللي بتحتاج استعداداً أكبر. رح تبرز أهمية الإنذار المبكر وحماية البنية التحتية."],
-["الطاقة والموارد","Energie und Ressourcen",
-"رح تتجه الأنظار إلى أمن الطاقة ومصادر الطاقة المتجددة والمعادن الحيوية وشبكات الكهرباء. رح تكون الشراكات والاستثمارات والتكنولوجيا عوامل مؤثرة في توازنات الدول."],
-["الهجرة واللجوء","Migration und Flucht",
-"رح يستمر ملف الهجرة واللجوء في التأثير على السياسات والعلاقات الدولية. رح تتقدم قضايا الاندماج والتعليم والعمل وحماية العائلات إلى الواجهة."],
-["الفضاء والعلوم","Weltraum und Wissenschaft",
-"رح تتوسع المنافسة العلمية في استكشاف الفضاء والأقمار الصناعية والاتصالات والأبحاث المتقدمة. رح تكون الشراكات العلمية والتكنولوجيا من المحاور المهمة."],
-["الرياضة العالمية","Weltsport",
-"رح يحمل المشهد الرياضي منافسات كبيرة وتحولات في الاستثمار والإدارة والإعلام. رح تبرز المواهب الشابة والتكنولوجيا في التدريب والتحكيم."]
+["Weltpolitik","السياسة العالمية"],["Kriege und militärische Spannungen","الحروب والتوترات العسكرية"],["Wirtschaft und Handel","الاقتصاد والتجارة"],["Technologie und KI","التكنولوجيا والذكاء الاصطناعي"],["Klima und Natur","المناخ والطبيعة"],["Gesundheit und Forschung","الصحة والأبحاث"],["Energie und Rohstoffe","الطاقة والموارد"],["Gesellschaft und Migration","المجتمع والهجرة"],["Wahlen und Diplomatie","الانتخابات والدبلوماسية"],["Raumfahrt und Wissenschaft","الفضاء والعلوم"]
 ];
 
-/* ---------------------------------------
-   STERNZEICHEN
---------------------------------------- */
+let language="de", selectedCountry="", selectedDossier=1, selectedTopic="";
+const messages=["إلياس عم يحضّر التوقعات","إلياس حاط هاد النظام","شكرا لأنك زرت الصفحة","الياس عارف انك بدك تعرف كلشي طول بالك","خد نفس","وهي التوقعات تفضل"];
 
-const zodiacSigns = [
-["الجدي","Capricorn",1,19],
-["الدلو","Aquarius",1,20],
-["الحوت","Pisces",2,19],
-["الحمل","Aries",3,21],
-["الثور","Taurus",4,20],
-["الجوزاء","Gemini",5,21],
-["السرطان","Cancer",6,21],
-["الأسد","Leo",7,23],
-["العذراء","Virgo",8,23],
-["الميزان","Libra",9,23],
-["العقرب","Scorpio",10,23],
-["القوس","Sagittarius",11,22]
-];
-
-function getZodiac(month,day){
-  if((month===12&&day>=22)||(month===1&&day<=19))
-    return zodiacSigns[0];
-
-  for(let i=1;i<zodiacSigns.length;i++){
-    const s=zodiacSigns[i];
-    if(month===s[2]&&day>=s[3])return s;
-  }
-
-  if(month===1&&day>=20)return zodiacSigns[1];
-  if(month===2&&day>=19)return zodiacSigns[2];
-  if(month===3&&day>=21)return zodiacSigns[3];
-  if(month===4&&day>=20)return zodiacSigns[4];
-  if(month===5&&day>=21)return zodiacSigns[5];
-  if(month===6&&day>=21)return zodiacSigns[6];
-  if(month===7&&day>=23)return zodiacSigns[7];
-  if(month===8&&day>=23)return zodiacSigns[8];
-  if(month===9&&day>=23)return zodiacSigns[9];
-  if(month===10&&day>=23)return zodiacSigns[10];
-  if(month===11&&day>=22)return zodiacSigns[11];
-
-  return zodiacSigns[0];
+function ageOnDate(date){
+ const now=new Date();
+ let age=now.getFullYear()-date.getFullYear();
+ if(now.getMonth()<date.getMonth()||(now.getMonth()===date.getMonth()&&now.getDate()<date.getDate()))age--;
+ return age;
 }
-
-function calculateAge(date){
-  const birth=new Date(date+"T00:00:00");
-  const now=new Date();
-  let age=now.getFullYear()-birth.getFullYear();
-
-  if(now.getMonth()<birth.getMonth()||
-    (now.getMonth()===birth.getMonth()&&now.getDate()<birth.getDate())){
-    age--;
-  }
-  return age;
+function zodiac(m,d){
+ const dates=[
+ ["Steinbock","الجدي",12,22,1,19],["Wassermann","الدلو",1,20,2,18],
+ ["Fische","الحوت",2,19,3,20],["Widder","الحمل",3,21,4,19],
+ ["Stier","الثور",4,20,5,20],["Zwillinge","الجوزاء",5,21,6,20],
+ ["Krebs","السرطان",6,21,7,22],["Löwe","الأسد",7,23,8,22],
+ ["Jungfrau","العذراء",8,23,9,22],["Waage","الميزان",9,23,10,22],
+ ["Skorpion","العقرب",10,23,11,21],["Schütze","القوس",11,22,12,21]
+ ];
+ for(const s of dates){
+  if((m===s[2]&&d>=s[3])||(m===s[4]&&d<=s[5]))return s;
+ }
+ return dates[0];
 }
-
-let visitorZodiac=null;
-let visitorAge=0;
-
-/* ---------------------------------------
-   ALTERSPRÜFUNG: 10 SEKUNDEN
---------------------------------------- */
-
 function verifyAge(){
-  const date=document.getElementById("birthDate").value;
-
-  if(!date){
-    alert("من فضلك أدخل تاريخ ميلادك.");
-    return;
-  }
-
-  const birth=new Date(date+"T00:00:00");
-  if(birth>new Date()){
-    alert("تاريخ الميلاد غير صحيح.");
-    return;
-  }
-
-  visitorAge=calculateAge(date);
-
-  if(visitorAge<18){
-    alert("الدخول مخصص للأشخاص بعمر 18 سنة وما فوق.");
-    return;
-  }
-
-  visitorZodiac=getZodiac(
-    Number(date.slice(5,7)),
-    Number(date.slice(8,10))
-  );
-
-  document.getElementById("ageGate").classList.add("hidden");
-  document.getElementById("ageLoading").classList.remove("hidden");
-
-  const messages=[
-    "إلياس عم يحضّر التوقعات…",
-    "إلياس حاط هاد النظام كرمالك",
-    "شكراً لأنك زرت الصفحة",
-    "الياس عارف إنك بدك تعرف كل شي… طول بالك",
-    "خد نفس…",
-    "عم نجهّز بوابة سنة 2027",
-    "وهي التوقعات… تفضل"
-  ];
-
-  let seconds=0;
-  const timer=setInterval(()=>{
-    seconds++;
-    document.getElementById("ageProgress").style.width=
-      (seconds*10)+"%";
-
-    const index=Math.min(
-      Math.floor(seconds/1.5),
-      messages.length-1
-    );
-
-    document.getElementById("ageMessage").textContent=messages[index];
-
-    if(seconds>=10){
-      clearInterval(timer);
-
-      document.getElementById("ageLoading").classList.add("hidden");
-      document.getElementById("welcome").classList.remove("hidden");
-
-      document.getElementById("ageResult").textContent=
-        "مظبوط، عمرك "+visitorAge+" سنة";
-
-      document.getElementById("zodiacResult").textContent=
-        "برجك "+visitorZodiac[0]+" — "+visitorZodiac[1];
-    }
-  },1000);
+ const field=document.getElementById("birth"),value=field.value;
+ const err=document.getElementById("ageError");
+ if(!value){err.textContent="Bitte gib dein Geburtsdatum ein.";return}
+ const [y,m,d]=value.split("-").map(Number);
+ const date=new Date(y,m-1,d),now=new Date();
+ if(date.getFullYear()!==y||date.getMonth()!==m-1||date.getDate()!==d||date>now){err.textContent="Ungültiges Geburtsdatum.";return}
+ const age=ageOnDate(date);
+ if(age<18){err.textContent="Der Zugang ist ab 18 Jahren.";return}
+ err.textContent="";
+ document.getElementById("ageGate").classList.add("hidden");
+ document.getElementById("loading").classList.remove("hidden");
+ runLoading(10,"loadingMessage","bar","countdown",()=>{
+  document.getElementById("loading").classList.add("hidden");
+  document.getElementById("welcome").classList.remove("hidden");
+  const sign=zodiac(m,d);
+  document.getElementById("ageResult").textContent=language==="de"?"Altersprüfung erfolgreich. Du bist "+age+" Jahre alt.":"تم التحقق بنجاح. عمرك "+age+" سنة.";
+  document.getElementById("zodiacResult").textContent=language==="de"?"Dein Sternzeichen: "+sign[0]:"برجك: "+sign[1];
+  window.userZodiac=sign;
+ });
 }
-
-/* ---------------------------------------
-   30 SEKUNDEN STERNZEICHEN-VORBEREITUNG
---------------------------------------- */
-
-function startZodiacLoading(){
-  document.getElementById("welcome").classList.add("hidden");
-  document.getElementById("zodiacLoading").classList.remove("hidden");
-
-  const messages=[
-    "قراءة طاقة برج "+visitorZodiac[0]+" في 2027…",
-    "التركيز على العمل والمال والعلاقات",
-    "محطات مفصلية وتغيّرات في الأولويات",
-    "إلياس عم يجمع خيوط السنة…",
-    "القراءة عم تقترب من نهايتها",
-    "بقي القليل… جهّز حالك"
-  ];
-
-  let seconds=0;
-
-  const timer=setInterval(()=>{
-    seconds++;
-
-    document.getElementById("zodiacProgress").style.width=
-      (seconds/30*100)+"%";
-
-    const index=Math.min(
-      Math.floor(seconds/5),
-      messages.length-1
-    );
-
-    document.getElementById("zodiacMessage").textContent=
-      messages[index];
-
-    if(seconds>=30){
-      clearInterval(timer);
-      document.getElementById("zodiacLoading").classList.add("hidden");
-      document.getElementById("website").classList.remove("hidden");
-    }
-  },1000);
+function runLoading(seconds,msgId,barId,countId,done){
+ let n=0;
+ const msg=document.getElementById(msgId),bar=document.getElementById(barId),count=document.getElementById(countId);
+ msg.textContent=messages[0];
+ const timer=setInterval(()=>{
+  n++;
+  bar.style.width=(n/seconds*100)+"%";
+  count.textContent=(seconds-n)+" Sekunden";
+  msg.textContent=messages[Math.min(messages.length-1,Math.floor(n/seconds*messages.length))];
+  if(n>=seconds){clearInterval(timer);done()}
+ },1000);
 }
-
-/* ---------------------------------------
-   LÄNDERKARTEN
---------------------------------------- */
-
+function showZodiacLoading(){
+ document.getElementById("welcome").classList.add("hidden");
+ document.getElementById("zodiacLoading").classList.remove("hidden");
+ runLoading(30,"zodiacMessage","zodiacBar","zodiacCount",()=>{
+  document.getElementById("zodiacLoading").classList.add("hidden");
+  document.getElementById("app").classList.remove("hidden");
+  renderCountries();renderTopics();
+ });
+}
+function setLang(lang){
+ language=lang;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.getElementById("mainTitle").textContent=lang==="de"?"Die Welt 2027":"العالم 2027";
+ document.getElementById("intro").textContent=lang==="de"?"Persönliche Einschätzungen von ELIAS SPIRIT, geschrieben ab dem 06.06.2026.":"توقعات الياس الشخصية، مكتوبة ابتداءً من 06.06.2026.";
+ document.getElementById("countriesTitle").textContent=lang==="de"?"Länder-Dossiers":"ملفات الدول";
+ document.getElementById("globalTitle").textContent=lang==="de"?"Globale Themen 2027":"مواضيع عالمية 2027";
+ document.getElementById("search").placeholder=lang==="de"?"Land suchen":"ابحث عن دولة";
+ renderCountries();renderTopics();
+}
 function renderCountries(){
-  const grid=document.getElementById("countryGrid");
-  grid.innerHTML="";
-
-  countries.forEach((country,index)=>{
-    const card=document.createElement("div");
-    card.className="country-card";
-    card.dataset.search=(country[0]+" "+country[1]).toLowerCase();
-
-    card.innerHTML=`
-      <strong>${country[0]}</strong>
-      <small>${country[1]}</small>
-      <div style="margin-top:10px;display:flex;gap:7px;flex-wrap:wrap">
-        <button class="btn secondary" onclick="openCountry(${index},1)">
-          الملف الأول
-        </button>
-        <button class="btn secondary" onclick="openCountry(${index},2)">
-          الملف الثاني
-        </button>
-      </div>
-    `;
-    grid.appendChild(card);
+ const q=document.getElementById("search").value.toLowerCase();
+ const root=document.getElementById("countries");root.innerHTML="";
+ countries.filter(c=>(c[0]+" "+c[1]).toLowerCase().includes(q)).forEach(c=>{
+  const card=document.createElement("div");card.className="card";
+  const name=document.createElement("h3");name.textContent=language==="de"?c[0]:c[1];card.appendChild(name);
+  [1,2].forEach(n=>{
+   const b=document.createElement("button");b.textContent=language==="de"?"Dossier "+n:"الملف "+n;
+   b.onclick=()=>openCountry(c,n);card.appendChild(b);
   });
+  root.appendChild(card);
+ });
 }
-
-function filterCountries(){
-  const q=document.getElementById("countrySearch").value.toLowerCase();
-
-  document.querySelectorAll(".country-card").forEach(card=>{
-    card.style.display=card.dataset.search.includes(q)?"block":"none";
-  });
-}
-
-/* ---------------------------------------
-   ZWEI UNTERSCHIEDLICHE DOSSIERS PRO LAND
---------------------------------------- */
-
-const dossierOne=[
-"الياس بشوف إن سنة 2027 رح تحمل لهذا البلد مرحلة إعادة ترتيب للأولويات. النقاش العام رح يتركّز على الاستقرار وفرص العمل وقدرة المؤسسات على تحويل الوعود إلى خطوات ملموسة. العيون رح تكون على القرارات اللي بتنعكس مباشرة على حياة الناس، وعلى الفجوة بين الخطاب السياسي والنتائج اليومية.",
-"على المستوى الاقتصادي، الصورة اللي برسمها الياس فيها حركة بين الحذر والرغبة بالتجديد. رح يبرز سؤال القدرة الشرائية وحركة التجارة والاستثمار، وكيف رح تتعامل القطاعات الأساسية مع التغيّرات الإقليمية والدولية. التفاصيل الصغيرة بحياة المواطنين رح تكون مقياس الحكم الحقيقي على المرحلة.",
-"سياسياً، رح نشهد نقاشات حول شكل الإدارة والتحالفات والخيارات الاستراتيجية. رح تكون الثقة العامة موضوعاً أساسياً، وأي خطوة إصلاحية رح تُقاس بقدرتها على الاستمرار وبنتائجها الفعلية. البلد رح يكون أمام اختبار بين المصالح الضيقة والحاجة إلى رؤية أوسع.",
-"أما اجتماعياً، فالياس بيركّز على الشباب والتعليم والهجرة وفرص بناء مستقبل مستقر. رح ترتفع أهمية المبادرات المحلية والعمل المجتمعي، ورح تظهر قصص نجاح مرتبطة بالتكنولوجيا والمشاريع الصغيرة والتعاون بين الناس.",
-"إقليمياً ودولياً، رح تتأثر خيارات البلد بحركة العلاقات مع الجوار وبالتحولات في التجارة والطاقة والأمن. ملف الحدود والتعاون الدبلوماسي رح يحضر بقوة، ورح يكون واضح إن القرارات الداخلية ما عادت منفصلة عن المشهد العالمي.",
-"وبالنسبة للملفات الأمنية والعسكرية، الياس بيشوف إن سنة 2027 رح تضع الاستقرار والجاهزية السياسية أمام امتحان مستمر. رح تبقى أخبار التوترات والتحركات والوساطات حاضرة، فيما رح يكون أثرها على المدنيين والخدمات والاقتصاد موضع اهتمام واسع."
-];
-
-const dossierTwo=[
-"بقراءته الثانية لسنة 2027، الياس بيرجع إلى هذا البلد من زاوية مختلفة: كيف رح تتفاعل المؤسسات والناس مع القرارات الكبيرة؟ رح نشوف اهتماماً أكبر بالمحاسبة والشفافية، ورح تصير قدرة الجهات الرسمية على شرح خياراتها جزءاً من النقاش اليومي.",
-"اقتصادياً، رح تبرز ملفات الأسعار والسكن والطاقة وفرص العمل. أصحاب المؤسسات الصغيرة والعاملون والطلاب رح يكونوا في قلب الأسئلة، ورح تتجه الأنظار إلى الحلول العملية اللي بتخفف الضغط وتفتح مجالات جديدة للنمو.",
-"على صعيد السياسة الداخلية، رح تتقدم ملفات الإدارة والقوانين والعلاقة بين السلطات إلى الواجهة. الياس بشوف إن الرأي العام رح يطلب نتائج قابلة للقياس، ورح يكون لأي تفاهم سياسي أثر مباشر على وتيرة العمل وعلى ثقة الناس.",
-"الملف الاجتماعي رح يحمل نقاشاً حول الهوية والانتماء والتنوع ودور الجيل الجديد. الثقافة والإعلام والتعليم رح يكونوا مساحات أساسية للتعبير، ورح تظهر مبادرات بتربط الخبرة المحلية بالأفكار الحديثة.",
-"في العلاقات الخارجية، رح تكون المفاوضات والشراكات التجارية والتعاون العلمي والطاقة من الملفات اللي تستحق المتابعة. رح تتبدل الأولويات بحسب التطورات الدولية، ورح يظل الحفاظ على المصالح الوطنية عنواناً مركزياً.",
-"أما أخبار الحروب والتصعيد والضربات والتوترات، فرح تبقى من أكثر العناوين جذباً للانتباه خلال السنة. الياس بيركّز على التحولات السياسية والأمنية اللي بترافقها، وعلى أثرها على حياة الناس والبنية التحتية وحركة النزوح والخدمات."
-];
-
-const dossierOneGerman=[
-"Für 2027 zeichnet sich in dieser persönlichen Deutung eine Phase neuer Prioritäten ab. Im Mittelpunkt stehen Stabilität, Arbeitsmöglichkeiten und die Frage, ob öffentliche Institutionen konkrete Verbesserungen erreichen.",
-"Die wirtschaftliche Entwicklung wird zwischen Vorsicht und Erneuerung stehen. Kaufkraft, Handel, Investitionen und die Belastbarkeit wichtiger Branchen prägen die öffentliche Debatte.",
-"Politisch rücken Vertrauen, neue Bündnisse und die Qualität staatlicher Entscheidungen in den Vordergrund. Entscheidend wird sein, ob angekündigte Reformen im Alltag spürbar werden.",
-"Gesellschaftlich gewinnen junge Menschen, Bildung, Migration und lokale Initiativen an Bedeutung. Technologie und kleinere Unternehmen können neue Chancen eröffnen.",
-"Außenpolitisch beeinflussen regionale Beziehungen, Energiefragen, Handel und Diplomatie die Handlungsspielräume. Dialog und Vermittlung bleiben wichtige Wege zur Entspannung.",
-"Sicherheitsfragen und militärische Spannungen bleiben Teil der öffentlichen Diskussion. Besonders sichtbar werden ihre politischen und gesellschaftlichen Folgen sowie die Bedeutung von Deeskalation."
-];
-
-const dossierTwoGerman=[
-"Diese zweite persönliche Lesart für 2027 betrachtet das Land aus einem anderen Blickwinkel: Wie reagieren Institutionen und Bevölkerung auf wichtige Entscheidungen? Rechenschaft und Transparenz gewinnen an Gewicht.",
-"Wirtschaftlich stehen Preise, Wohnen, Energie und Beschäftigung im Mittelpunkt. Kleine Unternehmen, Beschäftigte und Studierende prägen die Suche nach alltagstauglichen Lösungen.",
-"Innenpolitisch rücken Verwaltung, Gesetzgebung und das Verhältnis staatlicher Institutionen stärker ins öffentliche Bewusstsein. Die Bevölkerung erwartet nachvollziehbare Ergebnisse.",
-"Gesellschaftliche Debatten drehen sich um Identität, Vielfalt, Kultur, Medien und die Rolle der jüngeren Generation. Bildung und neue Initiativen können wichtige Impulse setzen.",
-"Außenpolitisch bleiben Verhandlungen, Handelspartnerschaften, Forschung und Energie wichtige Themen. Internationale Entwicklungen beeinflussen die nationalen Prioritäten.",
-"Meldungen über Kriege, Eskalationen, Luftangriffe und Spannungen werden weiterhin große Aufmerksamkeit erhalten. Im Vordergrund stehen politische Veränderungen und ihre Auswirkungen auf Alltag, Infrastruktur und Versorgung."
-];
-
-let currentCountry=null;
-let currentDossier=1;
-let currentLanguage="ar";
-
-function openCountry(index,dossier){
-  currentCountry=countries[index];
-  currentDossier=dossier;
-
-  document.getElementById("website").classList.add("hidden");
-  document.getElementById("detailPage").classList.remove("hidden");
-
-  renderDossier();
-  window.scrollTo(0,0);
-}
-
-function renderDossier(){
-  const ar=currentCountry[0];
-  const de=currentCountry[1];
-
-  document.getElementById("detailTitle").textContent=
-    currentLanguage==="ar"?ar:de;
-
-  const buttons=document.getElementById("dossierButtons");
-
-  buttons.innerHTML=`
-    <button class="btn ${currentDossier===1?"active":"secondary"}"
-      onclick="changeDossier(1)">الملف الأول</button>
-    <button class="btn ${currentDossier===2?"active":"secondary"}"
-      onclick="changeDossier(2)">الملف الثاني</button>
-  `;
-
-  const isOne=currentDossier===1;
-
-  document.getElementById("detailSubtitle").textContent=
-    currentLanguage==="ar"
-    ?(isOne?"الملف الأول: المشهد العام والتحولات":"الملف الثاني: التفاصيل والملفات الحساسة")
-    :(isOne?"Dossier 1: Gesamtbild und Veränderungen":"Dossier 2: Entwicklungen und sensible Themen");
-
-  const arabic=isOne?dossierOne:dossierTwo;
-  const german=isOne?dossierOneGerman:dossierTwoGerman;
-  const paragraphs=currentLanguage==="ar"?arabic:german;
-
-  document.getElementById("detailText").innerHTML=
-    paragraphs.map(p=>`<p>${p}</p>`).join("");
-
-  document.getElementById("detailText").dir=
-    currentLanguage==="ar"?"rtl":"ltr";
-}
-
-function changeDossier(n){
-  currentDossier=n;
-  renderDossier();
-}
-
-function goHome(){
-  document.getElementById("detailPage").classList.add("hidden");
-  document.getElementById("website").classList.remove("hidden");
-  window.scrollTo(0,0);
-}
-
-/* ---------------------------------------
-   GLOBALE THEMEN
---------------------------------------- */
-
 function renderTopics(){
-  const grid=document.getElementById("topicGrid");
-
-  topics.forEach((topic,index)=>{
-    const card=document.createElement("div");
-    card.className="topic-card";
-    card.innerHTML=`
-      <strong>${topic[0]}</strong>
-      <p class="muted" style="font-size:13px">${topic[1]}</p>
-      <button class="btn secondary" onclick="openTopic(${index})">اقرأ الملف</button>
-    `;
-    grid.appendChild(card);
-  });
+ const root=document.getElementById("topics");root.innerHTML="";
+ topics.forEach((t,i)=>{
+  const card=document.createElement("div");card.className="card";
+  const h=document.createElement("h3");h.textContent=language==="de"?t[0]:t[1];card.appendChild(h);
+  const b=document.createElement("button");b.textContent=language==="de"?"Öffnen":"افتح";
+  b.onclick=()=>openTopic(t);card.appendChild(b);root.appendChild(card);
+ });
 }
-
-function openTopic(index){
-  const topic=topics[index];
-
-  currentCountry=[topic[0],topic[1]];
-  currentDossier=1;
-
-  dossierOne[0]=topic[2];
-
-  document.getElementById("website").classList.add("hidden");
-  document.getElementById("detailPage").classList.remove("hidden");
-
-  document.getElementById("detailTitle").textContent=topic[0];
-  document.getElementById("dossierButtons").innerHTML="";
-  document.getElementById("detailSubtitle").textContent=topic[1];
-
-  document.getElementById("detailText").innerHTML=`
-    <p>${topic[2]}</p>
-    <p>رح تكون متابعة هالملف مرتبطة بالتطورات اليومية وبالقرارات اللي بتغيّر مسار الأحداث. الياس بيركّز على الصورة العامة والتحولات والانعكاسات على الناس والدول ضمن قراءته الشخصية لسنة 2027.</p>
-  `;
-
-  window.scrollTo(0,0);
+function openCountry(country,n){
+ selectedCountry=country;selectedDossier=n;selectedTopic="";
+ const name=language==="de"?country[0]:country[1];
+ document.getElementById("detailTitle").textContent=name+" – "+(language==="de"?"Dossier ":"الملف ")+n;
+ const paragraphs=language==="de"?[
+ `ELIAS SPIRIT – Persönliches Länder-Dossier ${n} für ${country[0]} im Jahr 2027.\n\nPolitik und staatliche Institutionen: Im Jahr 2027 stehen Stabilität, Regierungsentscheidungen und das Verhältnis zwischen staatlichen Institutionen und Bevölkerung im Mittelpunkt der persönlichen Analyse. Die Entwicklung des Landes wird eng mit regionalen Beziehungen und internationalen Partnerschaften verbunden sein.\n\nWirtschaft: Handel, Beschäftigung, Lebenshaltungskosten, Energieversorgung und Investitionen bilden zentrale Themen. Die wirtschaftliche Lage wird davon geprägt, wie Regierung und Unternehmen auf internationale Veränderungen reagieren.\n\nGesellschaft: Bildung, junge Menschen, soziale Sicherheit und Migration bleiben wichtige Bestandteile der gesellschaftlichen Debatte. Öffentliche Erwartungen an Transparenz und verlässliche Dienstleistungen gewinnen an Bedeutung.`,
+ `ELIAS SPIRIT – Zweites unabhängiges Länder-Dossier für ${country[0]} 2027.\n\nInternationale Beziehungen: Die außenpolitische Position des Landes, seine Nachbarschaft und die Zusammenarbeit mit internationalen Organisationen prägen die strategische Lage. Diplomatische Kontakte und wirtschaftliche Abkommen spielen eine wichtige Rolle.\n\nSicherheit und regionale Spannungen: Grenzfragen, politische Spannungen und militärische Entwicklungen gehören zu den wichtigen Beobachtungsfeldern. Die Auswirkungen auf Zivilbevölkerung, Infrastruktur und regionale Stabilität stehen im Mittelpunkt.\n\nZukunft und Entwicklung: Technologie, digitale Dienste, Energie, Infrastruktur und wissenschaftliche Zusammenarbeit eröffnen wichtige Entwicklungsthemen. Das Land steht vor Entscheidungen, die seine langfristige Ausrichtung prägen.`
+ ]:[
+ `إلياس سبيريت – الملف الأول عن ${country[1]} لعام 2027.\n\nالسياسة والمؤسسات: تتركز القراءة الشخصية على الاستقرار السياسي وقرارات الحكومة والعلاقة بين مؤسسات الدولة والمجتمع. العلاقات الإقليمية والشراكات الدولية تشكل جزءاً أساسياً من المشهد.\n\nالاقتصاد: التجارة وفرص العمل وكلفة المعيشة والطاقة والاستثمارات من أبرز الملفات. طريقة تعامل الدولة والشركات مع المتغيرات الدولية تؤثر في المسار الاقتصادي.\n\nالمجتمع: التعليم والشباب والحماية الاجتماعية والهجرة تبقى من المواضيع الأساسية. تزداد أهمية الشفافية وتحسين الخدمات العامة.`,
+ `إلياس سبيريت – الملف الثاني المستقل عن ${country[1]} لعام 2027.\n\nالعلاقات الدولية: موقع الدولة الخارجي وعلاقاتها مع الجوار والمنظمات الدولية يشكلان جزءاً مهماً من المشهد. الاتصالات الدبلوماسية والاتفاقيات الاقتصادية تحتل مكانة أساسية.\n\nالأمن والتوترات الإقليمية: الملفات الحدودية والتوترات السياسية والتطورات العسكرية من محاور المتابعة. تتركز القراءة على انعكاساتها على المدنيين والبنية التحتية والاستقرار الإقليمي.\n\nالمستقبل والتطور: التكنولوجيا والخدمات الرقمية والطاقة والبنية التحتية والتعاون العلمي من ملفات التطور المهمة. القرارات المتخذة خلال هذه المرحلة تؤثر في الاتجاه الطويل الأمد.`
+ ];
+ showDetail(paragraphs[n-1]);
 }
-
-/* ---------------------------------------
-   STERNZEICHEN-KARTEN
---------------------------------------- */
-
-const zodiacTexts=[
-"سنة 2027 رح تحمل لمواليد الجدي تركيزاً على المسؤولية والعمل وتنظيم الأولويات. رح يكون بناء الاستقرار عنواناً مهماً، ورح تتقدم القرارات العملية على الوعود السريعة.",
-"لمواليد الدلو، الياس بشوف سنة فيها أفكار جديدة وتغييرات في طريقة التواصل والعمل. رح تبرز الصداقات والمشاريع الجماعية والتكنولوجيا.",
-"لمواليد الحوت، رح يكون التركيز على العلاقات والراحة النفسية وإعادة ترتيب الحياة الشخصية. رح تبرز أهمية الوضوح ووضع الحدود.",
-"لمواليد الحمل، رح تحمل السنة طاقة مبادرة وطموح. رح يكون العمل والمشاريع الشخصية في الواجهة، مع أهمية التروي قبل القرارات الكبيرة.",
-"لمواليد الثور، رح يكون الاستقرار المالي والمهني من أبرز المحاور. رح تتقدم مسائل البيت والعمل والموارد والخيارات طويلة الأمد.",
-"لمواليد الجوزاء، رح تكون الاتصالات والتعلم والتنقل وتوسيع العلاقات من أبرز العناوين. رح تظهر فرص مرتبطة بالمعرفة والأفكار.",
-"لمواليد السرطان، رح يكون البيت والعائلة والأمان العاطفي من المحاور المهمة. رح تبرز قرارات شخصية تتعلق بالاستقرار.",
-"لمواليد الأسد، رح تحمل السنة اهتماماً بالظهور والإبداع والعمل. رح يكون التوازن بين الطموح والراحة مهماً.",
-"لمواليد العذراء، رح تبرز التنظيمات اليومية والعمل والصحة العامة وتطوير المهارات. رح تكون التفاصيل الصغيرة مؤثرة.",
-"لمواليد الميزان، رح يكون التركيز على الشراكات والعلاقات والتعاون. رح تتقدم الحاجة إلى التوازن والوضوح في الاتفاقات.",
-"لمواليد العقرب، رح تكون سنة إعادة تقييم الأولويات والعلاقات والموارد. رح تبرز الرغبة بالتغيير وبناء مرحلة مختلفة.",
-"لمواليد القوس، رح تحمل السنة اهتماماً بالسفر والتعلم والتجارب الجديدة. رح يكون توسيع الأفق عنواناً أساسياً."
-];
-
-function renderSigns(){
-  const grid=document.getElementById("signGrid");
-
-  zodiacSigns.forEach((s,i)=>{
-    const card=document.createElement("div");
-    card.className="topic-card";
-    card.innerHTML=`
-      <strong>${s[0]}</strong>
-      <small dir="ltr" class="muted">${s[1]}</small>
-      <p class="muted">${zodiacTexts[i]}</p>
-    `;
-    grid.appendChild(card);
-  });
+function openTopic(topic){
+ selectedCountry="";selectedTopic=topic;
+ document.getElementById("detailTitle").textContent=language==="de"?topic[0]:topic[1];
+ const text=language==="de"
+ ?`${topic[0]} – Persönliche Einschätzung von ELIAS SPIRIT für 2027.\n\nDieses Dossier betrachtet die weltweiten Entwicklungen im Jahr 2027 aus politischer, gesellschaftlicher und wirtschaftlicher Perspektive. Im Mittelpunkt stehen internationale Zusammenarbeit, staatliche Entscheidungen, wirtschaftliche Interessen und die Folgen für die Bevölkerung.\n\nBei Kriegen und militärischen Spannungen richtet sich der Blick auf diplomatische Bemühungen, regionale Sicherheitslagen, politische Konflikte und humanitäre Folgen. Die Beobachtung umfasst auch Sanktionen, internationale Vermittlung, Wiederaufbau und den Schutz ziviler Infrastruktur.\n\nDie wirtschaftliche Entwicklung hängt eng mit Handel, Energieversorgung, Technologie und den Entscheidungen großer Wirtschaftsräume zusammen. Wissenschaftliche Innovationen und digitale Systeme verändern zugleich Arbeit, Bildung und öffentliche Dienstleistungen.\n\nDiese Texte sind persönliche Einschätzungen von ELIAS SPIRIT und keine bestätigten Nachrichten über zukünftige Ereignisse.`
+ :`${topic[1]} – قراءة شخصية من إلياس سبيريت لعام 2027.\n\nيتناول هذا الملف التطورات العالمية من الزوايا السياسية والاجتماعية والاقتصادية. يركز على التعاون الدولي وقرارات الحكومات والمصالح الاقتصادية وانعكاساتها على الناس.\n\nفي ملفات الحروب والتوترات العسكرية، تتركز القراءة على المساعي الدبلوماسية والأوضاع الأمنية الإقليمية والنزاعات السياسية والآثار الإنسانية. وتشمل المتابعة العقوبات والوساطات الدولية وإعادة الإعمار وحماية البنية التحتية المدنية.\n\nيرتبط الاقتصاد بالتجارة والطاقة والتكنولوجيا وقرارات الاقتصادات الكبرى. كما تغير الابتكارات العلمية والأنظمة الرقمية مجالات العمل والتعليم والخدمات العامة.\n\nهذه نصوص وتقديرات شخصية من إلياس سبيريت وليست أخباراً مؤكدة عن المستقبل.`;
+ showDetail(text);
 }
-
-/* ---------------------------------------
-   SPRACHE
---------------------------------------- */
-
-function setLanguage(lang){
-  currentLanguage=lang;
-  document.documentElement.lang=lang;
-  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
-
-  if(currentCountry && !document.getElementById("detailPage").classList.contains("hidden")){
-    renderDossier();
-  }
+function showDetail(text){
+ document.getElementById("detailText").textContent=text;
+ document.getElementById("detail").classList.remove("hidden");
+ document.getElementById("countriesTitle").parentElement.classList.add("hidden");
+ document.getElementById("topics").parentElement.classList.add("hidden");
+ document.getElementById("search").classList.add("hidden");
 }
-
-function toggleLanguage(){
-  setLanguage(currentLanguage==="ar"?"de":"ar");
+function backHome(){
+ document.getElementById("detail").classList.add("hidden");
+ document.getElementById("countriesTitle").parentElement.classList.remove("hidden");
+ document.getElementById("topics").parentElement.classList.remove("hidden");
+ document.getElementById("search").classList.remove("hidden");
 }
-
-/* ---------------------------------------
-   START
---------------------------------------- */
-
-renderCountries();
-renderTopics();
-renderSigns();
-
 </script>
 </body>
 </html>
