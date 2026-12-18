@@ -1,195 +1,954 @@
-<section id="visitorGate" style="
-min-height:100vh;background:#08090d;color:#f4f0e8;
-display:flex;align-items:center;justify-content:center;
-padding:25px;font-family:Tahoma,Arial,sans-serif;
-text-align:center">
- <div style="
- max-width:540px;width:100%;padding:35px 22px;
- background:#11141c;border:1px solid #c9a45c;
- box-shadow:0 0 50px #000">
-  <div style="color:#c9a45c;letter-spacing:4px">ELIAS SPIRIT</div>
-  <h1 style="font-size:38px;margin:12px 0">2027</h1>
-  <h2 style="color:#e6c27b">أهلاً بك في موسوعة إلياس</h2>
-  <p>قبل الدخول، اختر لغتك</p>
-  <button onclick="visitorLanguage='ar';showVisitorForm()"
-   style="padding:12px 25px;margin:8px;background:#c9a45c;border:0">
-   العربية
-  </button>
-  <button onclick="visitorLanguage='de';showVisitorForm()"
-   style="padding:12px 25px;margin:8px;background:#c9a45c;border:0">
-   Deutsch
-  </button>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090d">
+<title>ELIAS SPIRIT | توقعات إلياس الشخصية 2027</title>
 
-  <div id="visitorForm" style="display:none;margin-top:25px">
-   <h3 id="visitorHeading">تأكيد العمر</h3>
-   <label id="birthLabel" for="birthDate">تاريخ ميلادك</label>
-   <input id="birthDate" type="date" style="
-   display:block;width:100%;padding:13px;margin:15px 0;
-   background:#08090d;color:white;border:1px solid #c9a45c">
-   <button id="ageSubmit" onclick="verifyVisitor()" style="
-   width:100%;padding:14px;background:#c9a45c;
-   color:#111;border:0;font-weight:bold">
-   تأكيد والدخول
-   </button>
-   <p id="ageError" style="color:#e77b7b"></p>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap');
+
+:root{
+ --gold:#d8b46a;
+ --gold2:#f5dca0;
+ --dark:#08090d;
+ --panel:#11131a;
+ --muted:#a9a4a0;
+ --red:#761f2a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--dark);color:#eee;
+ font-family:'Cairo',sans-serif;overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;z-index:-3;
+ background:
+ radial-gradient(ellipse at 50% 20%,rgba(113,28,40,.28),transparent 55%),
+ radial-gradient(ellipse at 80% 80%,rgba(183,139,62,.12),transparent 45%),
+ linear-gradient(135deg,#08090d,#141018 50%,#08090d);
+}
+body:after{
+ content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+ opacity:.18;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+}
+*{scrollbar-color:#80633b #111}
+
+#intro{
+ position:fixed;inset:0;z-index:1000;background:#050609;
+ display:flex;align-items:center;justify-content:center;flex-direction:column;
+ text-align:center;overflow:hidden;
+}
+.curtain{
+ position:absolute;top:0;bottom:0;width:51%;z-index:3;
+ background:repeating-linear-gradient(90deg,#210b12 0,#390e1b 12px,#17080e 25px,#300d17 38px);
+ box-shadow:inset 0 0 60px #000;
+ transition:transform 2.8s cubic-bezier(.7,0,.2,1);
+}
+.curtain.left{left:0;border-right:2px solid #9a7541}
+.curtain.right{right:0;border-left:2px solid #9a7541}
+#intro.open .curtain.left{transform:translateX(-105%)}
+#intro.open .curtain.right{transform:translateX(105%)}
+.intro-content{position:relative;z-index:2;padding:25px}
+.intro-content h1{
+ color:var(--gold2);font-family:'Amiri',serif;font-size:clamp(38px,8vw,82px);
+ text-shadow:0 0 30px #a36c32;margin:0;
+}
+.intro-content p{color:#d1c5b0;letter-spacing:2px}
+.enter-btn,.gold-btn{
+ border:1px solid var(--gold);background:linear-gradient(120deg,#241711,#604324);
+ color:#f8e5b7;padding:14px 34px;font-family:inherit;font-size:16px;
+ cursor:pointer;border-radius:3px;transition:.3s;
+}
+.enter-btn:hover,.gold-btn:hover{box-shadow:0 0 25px #c59b4e;transform:translateY(-2px)}
+#introHint{color:#a99b84;font-size:12px;margin-top:18px}
+
+header{
+ position:relative;text-align:center;padding:35px 15px 20px;
+ border-bottom:1px solid #604b2c;
+ background:linear-gradient(180deg,rgba(0,0,0,.65),transparent);
+}
+.brand{font-family:'Amiri',serif;color:var(--gold2);font-size:clamp(35px,6vw,65px);margin:0}
+.subtitle{color:#b6a58c;letter-spacing:3px;font-size:12px}
+.topline{color:#9e8251;font-size:11px;letter-spacing:4px;margin-top:12px}
+
+nav{
+ position:sticky;top:0;z-index:30;background:rgba(7,8,12,.94);
+ backdrop-filter:blur(12px);border-bottom:1px solid #493820;
+ display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px;
+}
+nav button{
+ background:transparent;color:#d4c3a2;border:1px solid #3e3426;
+ padding:7px 13px;font-family:inherit;cursor:pointer;font-size:12px;
+}
+nav button:hover{background:#332317;color:#fff0c8}
+
+.hero{
+ max-width:1100px;margin:35px auto;padding:20px;
+ display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center;
+}
+.hero-art{
+ min-height:390px;position:relative;display:flex;align-items:center;justify-content:center;
+ border:1px solid #59452e;
+ background:
+ radial-gradient(ellipse at 50% 42%,rgba(173,112,59,.23),transparent 45%),
+ linear-gradient(180deg,#171018,#08090d);
+ overflow:hidden;
+}
+.hero-art:before{
+ content:"";position:absolute;width:290px;height:290px;border:1px solid #9b7948;
+ border-radius:50%;box-shadow:0 0 70px #684a2c,inset 0 0 50px #392519;
+}
+.human{
+ position:relative;width:210px;height:340px;z-index:2;
+ animation:breath 4s ease-in-out infinite;
+}
+.human .body{
+ position:absolute;bottom:0;left:25px;width:160px;height:220px;
+ background:linear-gradient(100deg,#08090d,#25212a 48%,#08090d);
+ clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);
+ border-top:2px solid #80613d;
+}
+.human .neck{
+ position:absolute;top:104px;left:88px;width:36px;height:43px;
+ background:linear-gradient(90deg,#76503d,#c18e68,#704733);
+}
+.human .head{
+ position:absolute;top:20px;left:56px;width:100px;height:116px;
+ border-radius:47% 47% 42% 42%;
+ background:linear-gradient(100deg,#684532,#bd8b68 48%,#684532);
+ box-shadow:inset -12px 0 15px #352018;
+}
+.human .hair{
+ position:absolute;top:8px;left:48px;width:116px;height:68px;
+ border-radius:55% 55% 25% 20%;
+ background:linear-gradient(90deg,#09090b,#282124,#08090b);
+ z-index:3;
+}
+.human .face-shadow{
+ position:absolute;top:70px;left:58px;width:98px;height:65px;
+ background:linear-gradient(90deg,rgba(0,0,0,.5),transparent);
+ border-radius:0 0 45% 45%;z-index:4;
+}
+.human .eyes{
+ position:absolute;top:76px;left:75px;width:60px;height:10px;z-index:5;
+ border-top:2px solid #1b1110;
+}
+.human .coat{
+ position:absolute;bottom:0;left:25px;width:160px;height:220px;z-index:4;
+ clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);
+ background:linear-gradient(100deg,transparent 30%,rgba(177,137,76,.18) 50%,transparent 70%);
+}
+@keyframes breath{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+.hero-copy h2{font-family:'Amiri',serif;color:var(--gold2);font-size:34px;margin:0 0 12px}
+.hero-copy p{color:#c4b9aa;line-height:2.1}
+.hero-copy .quote{
+ border-right:3px solid var(--gold);padding:10px 18px;
+ color:#f1d9a5;font-family:'Amiri',serif;font-size:22px;
+ background:linear-gradient(90deg,transparent,rgba(164,117,57,.1));
+}
+.section-title{
+ text-align:center;color:var(--gold2);font-family:'Amiri',serif;
+ font-size:clamp(28px,5vw,43px);margin:50px 0 8px;
+}
+.section-sub{text-align:center;color:#8f8475;font-size:12px;margin-bottom:25px}
+#speechStage{
+ max-width:900px;margin:25px auto;padding:20px;
+ display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;
+ border:1px solid #66502f;background:linear-gradient(120deg,#17131a,#0c0d12);
+}
+.mini-human{
+ width:120px;height:165px;position:relative;margin:auto;
+}
+.mini-human:before{
+ content:"";position:absolute;top:5px;left:35px;width:55px;height:65px;
+ border-radius:50%;background:linear-gradient(90deg,#684532,#c18d68,#4a3027);
+ box-shadow:0 -10px 0 4px #171217;
+}
+.mini-human:after{
+ content:"";position:absolute;bottom:0;left:13px;width:100px;height:100px;
+ background:linear-gradient(90deg,#090a0d,#35303a,#090a0d);
+ clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);
+}
+.speech-bubble{
+ position:relative;padding:18px 22px;background:#1a1718;
+ border:1px solid #7d6139;color:#f2dfbb;line-height:2;
+ min-height:110px;font-family:'Amiri',serif;font-size:22px;
+}
+.speech-bubble:before{
+ content:"";position:absolute;right:-10px;top:40px;width:18px;height:18px;
+ background:#1a1718;border-top:1px solid #7d6139;border-right:1px solid #7d6139;
+ transform:rotate(45deg);
+}
+.speaker{color:#b9955b;font-size:11px;margin-bottom:5px}
+#typing{display:inline}
+.cursor{display:inline-block;width:2px;height:20px;background:#e6c27b;margin-right:4px;animation:blink .7s infinite}
+@keyframes blink{50%{opacity:0}}
+
+#countdown{
+ text-align:center;color:#b49b70;font-size:13px;margin:15px;
+}
+main{max-width:1150px;margin:auto;padding:0 18px 70px}
+.search-wrap{max-width:600px;margin:25px auto}
+.search-wrap input{
+ width:100%;padding:14px;background:#11131a;border:1px solid #51432d;
+ color:#fff;font-family:inherit;outline:none;
+}
+.articles{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;
+}
+.article{
+ border:1px solid #4b3b29;background:linear-gradient(145deg,#17151a,#0c0d12);
+ padding:22px;position:relative;overflow:hidden;transition:.3s;
+}
+.article:hover{transform:translateY(-5px);border-color:#b08b50;box-shadow:0 10px 30px #000}
+.article:before{
+ content:"";position:absolute;top:0;right:0;width:55px;height:2px;background:var(--gold);
+}
+.article h3{font-family:'Amiri',serif;font-size:25px;color:var(--gold2);margin:0 0 12px}
+.article p{font-size:14px;color:#c5bcb1;line-height:2.05}
+.article .tag{font-size:10px;color:#a98752;letter-spacing:2px}
+.article button{
+ border:0;border-bottom:1px solid #8e7044;background:transparent;
+ color:#e4c68e;padding:8px 0;cursor:pointer;font-family:inherit;
+}
+.full-article{
+ display:none;margin-top:15px;padding-top:12px;border-top:1px solid #493b2c;
+}
+.article.expanded .full-article{display:block}
+.article.expanded .more{display:none}
+
+.notice{
+ max-width:900px;margin:35px auto;padding:22px;
+ border:1px solid #4d3c2a;background:#111117;color:#bdb2a4;
+ line-height:2;text-align:center;font-size:12px;
+}
+footer{
+ border-top:1px solid #493820;text-align:center;padding:30px 15px;
+ color:#8f806b;font-size:12px;
+}
+footer strong{color:var(--gold2);font-family:'Amiri',serif;font-size:22px}
+#language{
+ position:absolute;left:15px;top:15px;background:#17151a;
+ border:1px solid #80613d;color:#e5cc9c;padding:7px;
+}
+#backTop{
+ position:fixed;bottom:20px;left:20px;z-index:50;
+ background:#372719;color:#f5dca0;border:1px solid #9b7745;
+ padding:10px 14px;cursor:pointer;
+}
+@media(max-width:720px){
+ .hero{grid-template-columns:1fr}
+ .hero-art{min-height:320px}
+ #speechStage{grid-template-columns:1fr}
+ .mini-human{height:130px}
+ .speech-bubble:before{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+ <div class="curtain left"></div>
+ <div class="curtain right"></div>
+ <div class="intro-content">
+  <div style="color:#b18b50;letter-spacing:5px;font-size:11px">THE PERSONAL PROPHECIES</div>
+  <h1>ELIAS SPIRIT</h1>
+  <p>توقعات إلياس الشخصية — 2027</p>
+  <button class="enter-btn" onclick="enterSite()">ادخل إلى عالم إلياس</button>
+  <div id="introHint">خلف الستار تبدأ الحكاية...</div>
+ </div>
+</div>
+
+<header>
+ <select id="language" onchange="changeLanguage(this.value)">
+  <option value="ar">العربية</option>
+  <option value="de">Deutsch</option>
+ </select>
+ <h1 class="brand">ELIAS SPIRIT</h1>
+ <div class="subtitle">توقعات إلياس الشخصية 2027</div>
+ <div class="topline">العالم • الأسرار • المستقبل • ما وراء المألوف</div>
+</header>
+
+<nav>
+ <button onclick="scrollToId('elias')">إلياس</button>
+ <button onclick="scrollToId('world')">العالم</button>
+ <button onclick="scrollToId('space')">الفضاء والأجسام الغريبة</button>
+ <button onclick="scrollToId('nature')">الكوارث والطبيعة</button>
+ <button onclick="scrollToId('technology')">التكنولوجيا</button>
+ <button onclick="scrollToId('countries')">الدول</button>
+</nav>
+
+<section class="hero" id="elias">
+ <div class="hero-art">
+  <div class="human">
+   <div class="hair"></div><div class="head"></div><div class="neck"></div>
+   <div class="face-shadow"></div><div class="eyes"></div>
+   <div class="body"></div><div class="coat"></div>
   </div>
-
-  <div id="visitorWelcome" style="display:none;margin-top:25px">
-   <h2 id="welcomeTitle" style="color:#e6c27b"></h2>
-   <p id="visitorAge"></p>
-   <p id="visitorZodiac"></p>
-   <p id="visitorCount"></p>
-   <h3 id="loadingMessage" style="color:#c9a45c"></h3>
-   <div style="height:5px;background:#333;margin-top:20px">
-    <div id="loadingBar" style="
-    height:5px;width:0;background:#c9a45c;transition:width 1s"></div>
-   </div>
+ </div>
+ <div class="hero-copy">
+  <div class="topline">THE MAN BEHIND THE WORDS</div>
+  <h2>أنا إلياس... وهذه قراءتي لعام 2027</h2>
+  <p>
+   أنا لا أقدّم نشرة أخبار، ولا أقرأ بيانات رسمية. أنا إلياس، أقدّم رؤيتي الشخصية
+   للعالم وما أراه في صورة الغد. سنة 2027 تحمل عناوين كبيرة: اضطراب سياسي،
+   تحولات اقتصادية، أحداث طبيعية، أسرار فضائية، وملفات تعود إلى الواجهة.
+  </p>
+  <div class="quote">
+   «افتحوا أعينكم... فالعالم يدخل سنة لا تشبه السنوات التي سبقتها».
   </div>
  </div>
 </section>
 
+<h2 class="section-title">إلياس يتحدث إليكم</h2>
+<div class="section-sub">رسالة افتتاحية من الشخصية الرئيسية</div>
+
+<div id="speechStage">
+ <div class="mini-human"></div>
+ <div class="speech-bubble">
+  <div class="speaker">إلياس — يتحدث الآن</div>
+  <span id="typing">أهلاً بكم... أنا إلياس. انتظروني، أنا أجهّز توقعاتي الشخصية لعام 2027، وأرتّب الملفات التي سأفتحها أمامكم.</span><span class="cursor"></span>
+ </div>
+</div>
+<div id="countdown">إلياس يحضّر كلماته...</div>
+
+<main>
+ <h2 class="section-title">ملفات عام 2027</h2>
+ <div class="section-sub">توقعات شخصية مكتوبة بأسلوب إلياس</div>
+
+ <div class="search-wrap">
+  <input id="search" type="search" placeholder="ابحث عن دولة أو موضوع..." oninput="filterArticles()">
+ </div>
+
+ <div class="articles" id="articles">
+
+  <article class="article" id="world">
+   <div class="tag">WORLD • INTERNATIONAL</div>
+   <h3>العالم يدخل مرحلة اضطراب دولي</h3>
+   <p>
+    إلياس يتوقع أن يكون عام 2027 عاماً مليئاً بالتحولات الدولية. التوتر بين القوى الكبرى
+    يفرض نفسه على الاجتماعات والقرارات الاقتصادية والأمنية. ملفات قديمة تعود إلى
+    الطاولة، واتفاقيات جديدة تغيّر طريقة التعامل بين دول كانت تقف على مسافات بعيدة.
+   </p>
+   <div class="full-article">
+    <p>
+     إلياس يتوقع تصاعد النقاش حول النفوذ الدولي، وحدود السيطرة الاقتصادية، وطرق
+     حماية الممرات التجارية. أوروبا تعيد فتح ملفات الدفاع والطاقة، والولايات المتحدة
+     تواجه نقاشات داخلية وخارجية حول دورها الدولي. الصين تواصل تثبيت حضورها
+     الاقتصادي والتكنولوجي، فيما تتنافس القوى الإقليمية على توسيع نفوذها.
+    </p>
+    <p>
+     أرى أن عام 2027 يحمل اجتماعات دولية ثقيلة، تصريحات حادة، وقرارات مفاجئة
+     في العلاقات بين الدول. عنوان السنة هو إعادة ترتيب المصالح، وليس العودة إلى
+     الهدوء القديم.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">MIDDLE EAST</div>
+   <h3>الشرق الأوسط ومرحلة إعادة الحسابات</h3>
+   <p>
+    إلياس يتوقع أن يبقى الشرق الأوسط في قلب الأخبار الدولية. ملفات الحدود والطاقة
+    والبحر والأمن تعود بقوة، وتظهر تحركات دبلوماسية تحمل رسائل مباشرة إلى أكثر
+    من عاصمة.
+   </p>
+   <div class="full-article">
+    <p>
+     دول المنطقة تدخل في مرحلة إعادة حسابات سياسية واقتصادية. المفاوضات تتقدم
+     في ملف وتتراجع في ملف آخر، وتظهر تفاهمات جديدة حول التجارة والطاقة والنقل.
+     العواصم الخليجية تواصل تعزيز حضورها الاقتصادي، بينما تبقى ملفات فلسطين
+     وسوريا ولبنان والعراق حاضرة في المشهد الإقليمي.
+    </p>
+    <p>
+     إلياس يتوقع أن تكون الحدود والمعابر والموانئ والطيران المدني من أبرز عناوين
+     المتابعة خلال السنة، مع اهتمام كبير بالإجراءات الأمنية والتنسيق بين الحكومات.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">EUROPE</div>
+   <h3>أوروبا بين السياسة والطاقة والشارع</h3>
+   <p>
+    إلياس يتوقع أن تشهد أوروبا نقاشات حادة حول الهجرة والطاقة والأمن والاقتصاد.
+    مدن كبرى تعيش احتجاجات ومطالب اجتماعية، والحكومات تواجه ضغوطاً لاتخاذ قرارات
+    تتعلق بالمعيشة والخدمات العامة.
+   </p>
+   <div class="full-article">
+    <p>
+     ألمانيا وفرنسا وبريطانيا وإيطاليا وإسبانيا ستكون في واجهة النقاشات الأوروبية.
+     أسعار الطاقة والإسكان والنقل والوظائف تفرض نفسها على الحياة اليومية.
+     كما يتوسع النقاش حول حماية البنية التحتية الرقمية وشبكات الكهرباء والاتصالات.
+    </p>
+    <p>
+     إلياس يتوقع أن تتصدر ملفات الأمن السيبراني والطاقة المتجددة والتصنيع والدفاع
+     عناوين أوروبية مهمة، وأن تظهر خلافات سياسية حول كيفية توزيع الأعباء الاقتصادية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">UNITED STATES</div>
+   <h3>الولايات المتحدة والقرارات الكبيرة</h3>
+   <p>
+    إلياس يتوقع استمرار الجدل حول الاقتصاد والحدود والتكنولوجيا والسياسة الخارجية.
+    قرارات أميركية تفتح نقاشاً واسعاً داخل البلاد وخارجها، وتبقى العلاقات مع الصين
+    وأوروبا والشرق الأوسط تحت الأضواء.
+   </p>
+   <div class="full-article">
+    <p>
+     ملفات الذكاء الاصطناعي والرقائق الإلكترونية والطاقة والدفاع تتقدم إلى الواجهة.
+     شركات التكنولوجيا تواجه نقاشات جديدة حول الخصوصية والاحتكار والمسؤولية.
+     كما تزداد أهمية حماية شبكات الخدمات والمصارف والمرافق الحيوية.
+    </p>
+    <p>
+     إلياس يتوقع سنة من التصريحات القوية والقرارات الاقتصادية التي تثير نقاشاً
+     واسعاً، مع اهتمام متزايد بتأثير التطور التكنولوجي على الوظائف والحياة اليومية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">ASIA • CHINA</div>
+   <h3>الصين وآسيا في قلب التحول الاقتصادي</h3>
+   <p>
+    إلياس يتوقع توسع المنافسة الاقتصادية والتكنولوجية في آسيا. التجارة والصناعة
+    والرقائق والذكاء الاصطناعي والموانئ البحرية تصبح عناوين رئيسية في صراع النفوذ
+    الاقتصادي.
+   </p>
+   <div class="full-article">
+    <p>
+     الصين والهند واليابان وكوريا الجنوبية ودول جنوب شرق آسيا تواصل تعزيز مواقعها
+     في الأسواق العالمية. سلاسل التوريد والنقل البحري والتصنيع المتقدم تشهد
+     تغييرات واضحة، وتظهر شراكات اقتصادية جديدة.
+    </p>
+    <p>
+     إلياس يتوقع أن يكون التنافس على التكنولوجيا والطاقة والمعادن الأساسية من
+     أبرز ملفات آسيا في 2027، وأن تتصدر المنطقة أخبار الابتكار والاستثمار.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">AFRICA</div>
+   <h3>أفريقيا وملفات المياه والموارد</h3>
+   <p>
+    إلياس يتوقع أن تزداد أهمية أفريقيا في ملفات المعادن والطاقة والمياه والزراعة.
+    دول أفريقية تتحرك لتعزيز شراكاتها التجارية، بينما تبقى تحديات الأمن الغذائي
+    والبنية التحتية حاضرة بقوة.
+   </p>
+   <div class="full-article">
+    <p>
+     منطقة الساحل والقرن الأفريقي وشمال أفريقيا تشهد اهتماماً دولياً متزايداً
+     بملفات الأمن والموانئ والموارد. وتبرز قضايا المياه والأنهار والجفاف وإدارة
+     الأراضي الزراعية في النقاشات الإقليمية.
+    </p>
+    <p>
+     إلياس يتوقع أن تحمل السنة أخباراً مهمة عن مشاريع الطاقة الشمسية والرياح
+     والنقل والاتصالات، إلى جانب مطالب اجتماعية مرتبطة بالعمل والخدمات.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article" id="space">
+   <div class="tag">SPACE • UNKNOWN OBJECTS</div>
+   <h3>الأجسام الغريبة والسماء المليئة بالأسئلة</h3>
+   <p>
+    إلياس يتوقع عودة ملف الأجسام الطائرة غير المعروفة إلى الواجهة بقوة. تسجيلات
+    جديدة وشهادات وتقارير رسمية تفتح نقاشاً عالمياً حول أشياء تظهر في السماء
+    ولا يُحسم تفسيرها بسرعة.
+   </p>
+   <div class="full-article">
+    <p>
+     أرى أن عام 2027 يحمل اهتماماً أكبر بالمشاهدات الجوية غير المفسرة، خصوصاً
+     مع انتشار الكاميرات المتطورة والرادارات وأجهزة الرصد المدنية والعسكرية.
+     تقارير عن أضواء وأجسام غير مألوفة تثير فضول الناس وتدفع الباحثين إلى التدقيق
+     في البيانات والصور.
+    </p>
+    <p>
+     إلياس يتوقع نقاشاً واسعاً حول احتمال وجود تفسيرات طبيعية أو تقنية أو بشرية
+     لبعض المشاهدات، مع استمرار الأسئلة المفتوحة حول الحالات التي لا تتوفر لها
+     معلومات كافية. لا أقدّم هذه المشاهدات دليلاً على زيارة كائنات فضائية؛ بل أضعها
+     ضمن الملفات الغامضة التي تستحق التحقيق العلمي.
+    </p>
+    <p>
+     الفضاء نفسه يشهد سباقاً جديداً حول الأقمار الصناعية والرحلات والمركبات
+     والاستكشاف القمري. وأخبار الفضاء تصبح جزءاً أساسياً من اهتمام الجمهور.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article" id="nature">
+   <div class="tag">EARTH • EARTHQUAKES</div>
+   <h3>الزلازل والهزات الأرضية</h3>
+   <p>
+    إلياس يتوقع أن يبقى النشاط الزلزالي من أكثر الملفات التي تشغل العالم في 2027.
+    مناطق الحزام الزلزالي حول المحيط الهادئ، وتركيا واليونان وشرق المتوسط،
+    تبقى تحت متابعة مراكز الرصد والباحثين.
+   </p>
+   <div class="full-article">
+    <p>
+     مناطق مثل اليابان وإندونيسيا والفلبين وتشيلي والساحل الغربي للأميركيتين
+     تقع ضمن أحزمة معروفة بالنشاط الزلزالي. كما تواصل تركيا واليونان وبلدان
+     شرق المتوسط الاهتمام بخطط الجاهزية وتحديث أنظمة الإنذار والاستجابة.
+    </p>
+    <p>
+     إلياس يتوقع أن تفرض أخبار الهزات الأرضية والتدريبات الوقائية وملفات الأبنية
+     المقاومة للزلازل نفسها على نشرات الأخبار. لا أحد يستطيع تحديد يوم ومكان
+     الزلزال مسبقاً بدقة علمية موثوقة، ولذلك تبقى الجاهزية أساس الحماية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">FLOODS • RAIN • STORMS</div>
+   <h3>السيول والأمطار والعواصف</h3>
+   <p>
+    إلياس يتوقع أن تتصدر الأمطار الغزيرة والسيول والفيضانات أخبار مناطق متعددة
+    من العالم. المدن القريبة من الأنهار والسواحل والمناطق ذات البنية التحتية
+    الضعيفة تواجه اختبارات صعبة أمام الطقس القاسي.
+   </p>
+   <div class="full-article">
+    <p>
+     جنوب وجنوب شرق آسيا، وأجزاء من أفريقيا، وأميركا الجنوبية، وأوروبا خلال
+     مواسم العواصف، تبقى مناطق تحتاج إلى متابعة دقيقة للطقس. الأمطار الشديدة
+     قد تؤدي إلى إغلاق طرق وتعطل النقل وارتفاع منسوب المياه في بعض المناطق.
+    </p>
+    <p>
+     إلياس يتوقع أن تزداد أهمية أنظمة تصريف المياه والإنذار المبكر وخطط الإخلاء
+     وحماية المنازل والبنى التحتية. وتعود قضية التغير المناخي والاستعداد للطقس
+     المتطرف إلى صدارة النقاشات العامة.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">WILDFIRES • HEAT</div>
+   <h3>حرائق الغابات والحرارة الشديدة</h3>
+   <p>
+    إلياس يتوقع أن يكون ملف الحرائق من الملفات الثقيلة في صيف 2027. مناطق
+    حوض المتوسط وغرب أميركا الشمالية وأجزاء من أستراليا وأميركا الجنوبية
+    تواصل مواجهة تحديات الحر والجفاف والغطاء النباتي الجاف.
+   </p>
+   <div class="full-article">
+    <p>
+     إسبانيا والبرتغال واليونان وتركيا وجنوب فرنسا وإيطاليا تبقى ضمن المناطق
+     التي تتابع خطر حرائق الغابات خلال المواسم الحارة. وفي أميركا الشمالية
+     وأستراليا وأجزاء من أميركا الجنوبية، تستمر أهمية فرق الإطفاء والإنذار
+     المبكر وإدارة الغابات.
+    </p>
+    <p>
+     إلياس يتوقع أن تفتح الحرائق نقاشاً جديداً حول حماية القرى القريبة من الغابات،
+     وتنظيم البناء، وتوفير المياه، ودعم فرق الإنقاذ. كما تبرز موجات الحر وتأثيرها
+     على الصحة والطاقة والزراعة.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">VOLCANOES • GEOLOGY</div>
+   <h3>البراكين والظواهر الجيولوجية</h3>
+   <p>
+    إلياس يتوقع استمرار الاهتمام العالمي بالنشاط البركاني في إندونيسيا واليابان
+    وآيسلندا وإيطاليا ومناطق المحيط الهادئ. صور الحمم والرماد والتحذيرات
+    البركانية تعود إلى واجهة الأخبار.
+   </p>
+   <div class="full-article">
+    <p>
+     المناطق الواقعة على حزام النار في المحيط الهادئ تظل تحت مراقبة علمية دائمة.
+     كما تتابع مراكز الرصد النشاط البركاني في آيسلندا وجنوب إيطاليا ومناطق أخرى.
+     وتبرز أهمية مراقبة الغازات والرماد وتأثيرهما على الطيران والصحة والبيئة.
+    </p>
+    <p>
+     إلياس يتوقع أن تزداد التغطية الإعلامية للظواهر الجيولوجية، وأن تصبح
+     المعلومات العلمية المبسطة أكثر حضوراً في حياة الناس.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">OCEANS • TSUNAMI WATCH</div>
+   <h3>المحيطات والسواحل</h3>
+   <p>
+    إلياس يتوقع أن تزداد الأخبار المتعلقة بارتفاع حرارة البحار والعواصف البحرية
+    وتآكل السواحل. الموانئ وشركات الشحن والدول الساحلية ترفع مستوى الاهتمام
+    بحماية البنية التحتية البحرية.
+   </p>
+   <div class="full-article">
+    <p>
+     المحيط الهادئ والهندي والأطلسي والبحر المتوسط تشهد متابعة مستمرة للأحوال
+     البحرية. وتبقى التحذيرات من التسونامي مرتبطة بأحداث زلزالية بحرية محددة
+     وبأنظمة إنذار رسمية، لا بتوقعات شخصية عن موعد أو مكان.
+    </p>
+    <p>
+     إلياس يتوقع أن تصبح حماية السواحل والموانئ ومخزون المياه ومصادر الغذاء
+     البحري من أبرز الملفات البيئية والاقتصادية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article" id="technology">
+   <div class="tag">CYBER • AI • BANKING</div>
+   <h3>الهجمات الرقمية والذكاء الاصطناعي</h3>
+   <p>
+    إلياس يتوقع أن يكون عام 2027 عاماً حاسماً في عالم التكنولوجيا. اختراقات
+    رقمية وتعطل خدمات إلكترونية ونقاشات حول الذكاء الاصطناعي تضع حماية
+    البيانات والمصارف والمؤسسات في الواجهة.
+   </p>
+   <div class="full-article">
+    <p>
+     المصارف وشركات الاتصالات والمطارات والمؤسسات الحكومية ترفع اهتمامها
+     بالأمن الرقمي. وتظهر نقاشات حول الاحتيال الإلكتروني وانتحال الهوية
+     والمعلومات المضللة والأنظمة الآلية.
+    </p>
+    <p>
+     إلياس يتوقع أن تتوسع الاستثمارات في حماية البيانات واستمرارية الخدمات،
+     وأن يصبح الوعي الرقمي ضرورة يومية لكل شخص ومؤسسة.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">ENERGY • OIL • GAS</div>
+   <h3>النفط والغاز والطاقة الجديدة</h3>
+   <p>
+    إلياس يتوقع أن تبقى الطاقة عنواناً أساسياً في السياسة والاقتصاد. النفط والغاز
+    وخطوط الأنابيب والموانئ ومحطات الكهرباء تدخل في حسابات الدول والشركات،
+    بينما تتوسع مشاريع الطاقة الشمسية والرياح.
+   </p>
+   <div class="full-article">
+    <p>
+     دول الخليج والعراق وشمال أفريقيا وشرق المتوسط تواصل الاهتمام بمشاريع
+     الطاقة والتصدير والاستثمار. أوروبا تركز على أمن الإمدادات وتنويع المصادر،
+     فيما تزداد المنافسة على المعادن اللازمة للصناعات الحديثة والبطاريات.
+    </p>
+    <p>
+     إلياس يتوقع أن تحمل السنة اتفاقيات جديدة ومفاوضات طويلة حول خطوط النقل
+     والتخزين والتصدير، وأن تتصدر الكهرباء وأسعار الوقود النقاشات الاجتماعية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">IRAQ</div>
+   <h3>العراق: الأمن والطاقة والشارع</h3>
+   <p>
+    إلياس يتوقع أن يبقى العراق أمام ملفات ثقيلة تتعلق بالكهرباء والاقتصاد
+    والحدود والمياه والخدمات. بغداد وأربيل والمحافظات الجنوبية تشهد نقاشات
+    واسعة حول الإدارة والموارد وفرص العمل.
+   </p>
+   <div class="full-article">
+    <p>
+     ملف الكهرباء يعود بقوة مع ارتفاع الطلب في الصيف. الموانئ والنفط والغاز
+     والاستثمار في البنية التحتية تبقى عناوين أساسية. كما يستمر النقاش حول
+     العلاقات بين الحكومة الاتحادية وإقليم كردستان والموارد المالية.
+    </p>
+    <p>
+     إلياس يتوقع أن تتصدر ملفات مكافحة الفساد والتحقيقات الإدارية والشفافية
+     المشهد العام، وأن ترتفع المطالب الشعبية بتحسين الخدمات والمياه وفرص العمل.
+     وتبقى حماية المطارات والمنشآت الحيوية والبعثات الدبلوماسية ضمن الأولويات
+     الأمنية الرسمية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">LEBANON</div>
+   <h3>لبنان: الكهرباء والاقتصاد والحدود</h3>
+   <p>
+    إلياس يتوقع أن تبقى الملفات الاقتصادية والخدماتية والأمنية في صدارة المشهد
+    اللبناني. الناس تواصل المطالبة بالكهرباء والمياه والإصلاحات، فيما تظل
+    التطورات الإقليمية مؤثرة على الوضع الداخلي.
+   </p>
+   <div class="full-article">
+    <p>
+     بيروت والجنوب والبقاع والشمال وجبل لبنان تشهد متابعة متواصلة للملفات
+     المعيشية والبلدية والخدماتية. المصارف والودائع والعملة وإعادة الإعمار
+     والاستثمار تبقى من أبرز القضايا المطروحة.
+    </p>
+    <p>
+     إلياس يتوقع أن تتجدد النقاشات حول الحدود والطاقة والغاز والاتصالات
+     الدبلوماسية، وأن تكون الخدمات العامة والشفافية في إدارة المؤسسات
+     محور اهتمام الناس.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">SYRIA</div>
+   <h3>سوريا: الإعمار والحدود وعودة الملفات</h3>
+   <p>
+    إلياس يتوقع أن تظل سوريا في قلب الاهتمام الإقليمي والدولي. ملفات الإعمار
+    والاقتصاد والعودة والخدمات والحدود تشغل الحكومات والمنظمات والناس.
+   </p>
+   <div class="full-article">
+    <p>
+     المدن والبنية التحتية والطاقة والمياه والتعليم والصحة تتصدر النقاش حول
+     مستقبل البلاد. المعابر والتجارة وعودة النشاط الاقتصادي تكتسب أهمية
+     متزايدة، كما يبقى ملف اللاجئين والنازحين من القضايا الإنسانية الأساسية.
+    </p>
+    <p>
+     إلياس يتوقع أن تكون الاتصالات الإقليمية والدولية حول سوريا من الملفات
+     البارزة، وأن تتجه الأنظار إلى مشاريع إعادة الخدمات والبناء والاستقرار
+     الاقتصادي والاجتماعي.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">GULF • ARABIAN PENINSULA</div>
+   <h3>الخليج العربي: مشاريع وتحولات</h3>
+   <p>
+    إلياس يتوقع استمرار المشاريع الكبرى في السعودية والإمارات وقطر والكويت
+    وعُمان والبحرين. الطاقة والسياحة والنقل والتكنولوجيا والاستثمار تتقدم
+    في المشهد الاقتصادي.
+   </p>
+   <div class="full-article">
+    <p>
+     الموانئ والمطارات والمناطق الاقتصادية ومشاريع المدن الجديدة تواصل جذب
+     الاهتمام. كما تتوسع المنافسة على الذكاء الاصطناعي والطاقة النظيفة والخدمات
+     المالية والسياحة العالمية.
+    </p>
+    <p>
+     إلياس يتوقع أن تظهر اتفاقيات اقتصادية جديدة وتفاهمات إقليمية حول التجارة
+     والنقل والطاقة والمياه، مع تركيز أكبر على تنويع مصادر الدخل.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">AVIATION • AIRPORTS</div>
+   <h3>المطارات والطيران العالمي</h3>
+   <p>
+    إلياس يتوقع أن يشهد قطاع الطيران اهتماماً متزايداً بالأمن الرقمي وسلامة
+    الرحلات وإدارة المطارات. تحديثات تقنية وإجراءات جديدة تظهر في مطارات
+    دولية وإقليمية.
+   </p>
+   <div class="full-article">
+    <p>
+     المطارات الكبرى في أوروبا والشرق الأوسط وآسيا وأميركا تواصل الاستثمار
+     في أنظمة التفتيش والبيانات وإدارة حركة المسافرين. وتبقى الاضطرابات الجوية
+     والإضرابات وأزمات التشغيل من العوامل التي تؤثر على حركة الطيران.
+    </p>
+    <p>
+     إلياس يتوقع أن يكون أمن أنظمة الحجز والملاحة والاتصالات من الملفات
+     الأساسية لشركات الطيران والجهات المنظمة.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">HEALTH • SCIENCE</div>
+   <h3>الطب والعلوم والاكتشافات</h3>
+   <p>
+    إلياس يتوقع أن يحمل عام 2027 أخباراً علمية مهمة في الطب والتقنيات الحيوية
+    والأدوية والتشخيص المبكر. الذكاء الاصطناعي يدخل أكثر في المختبرات
+    والمستشفيات والبحث العلمي.
+   </p>
+   <div class="full-article">
+    <p>
+     التطورات في علاج الأمراض والأجهزة الطبية والطب الشخصي وتحليل البيانات
+     تثير اهتماماً عالمياً. كما تستمر الجهود الدولية في مراقبة الأوبئة وتحسين
+     أنظمة الاستجابة الصحية.
+    </p>
+    <p>
+     إلياس يتوقع أن تتصدر الاكتشافات الطبية والتقنيات الجديدة عناوين علمية
+     بارزة، وأن يزداد النقاش حول أخلاقيات استخدام الذكاء الاصطناعي في الطب.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">ECONOMY • MONEY</div>
+   <h3>الاقتصاد العالمي والأسواق</h3>
+   <p>
+    إلياس يتوقع أن يكون عام 2027 عاماً حساساً للأسواق والوظائف والديون
+    والتجارة. الحكومات تواجه مطالب بتحسين المعيشة، والشركات تعيد تقييم
+    استثماراتها وخططها.
+   </p>
+   <div class="full-article">
+    <p>
+     أسعار الفائدة والتضخم والطاقة والإسكان وسلاسل التوريد تبقى ملفات رئيسية.
+     كما يتوسع النقاش حول العملات الرقمية والمدفوعات الإلكترونية ومستقبل
+     العمل مع انتشار الأتمتة والذكاء الاصطناعي.
+    </p>
+    <p>
+     إلياس يتوقع أن تتجه الأنظار إلى قرارات البنوك المركزية والاتفاقيات التجارية
+     والإنفاق الحكومي، مع اهتمام أكبر بحماية المستهلك والوظائف الصغيرة
+     والمتوسطة.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+  <article class="article">
+   <div class="tag">OCEAN LIFE • ANIMALS</div>
+   <h3>البيئة والحياة البرية</h3>
+   <p>
+    إلياس يتوقع أن تعود قضايا التنوع البيولوجي والتلوث البلاستيكي وحماية
+    الغابات والمحيطات إلى واجهة الاهتمام العالمي. صور الحياة البرية والتغيرات
+    البيئية تفتح نقاشاً حول مستقبل الطبيعة.
+   </p>
+   <div class="full-article">
+    <p>
+     الشعاب المرجانية والأنهار والغابات والمناطق القطبية تشهد متابعة علمية
+     متزايدة. وتظهر حملات جديدة لحماية الأنواع المهددة ومكافحة الصيد غير
+     القانوني والتلوث.
+    </p>
+    <p>
+     إلياس يتوقع أن يصبح ملف المياه النظيفة وحماية المحيطات وإدارة النفايات
+     من أبرز القضايا التي تجمع الحكومات والمنظمات والمجتمعات المحلية.
+    </p>
+   </div>
+   <button class="more" onclick="toggleArticle(this)">اقرأ التوقع الكامل ←</button>
+  </article>
+
+ </div>
+
+ <div class="notice">
+  <strong style="color:#e2c58d">ملاحظة من إلياس</strong><br>
+  هذه الصفحات تعبّر عن توقعات شخصية وقراءة تخيلية للمستقبل، وليست أخباراً مؤكدة
+  أو معلومات استخباراتية أو تحذيرات علمية. ذكر المناطق في موضوع الزلازل والحرائق
+  والفيضانات لا يعني تحديد وقوع كارثة فيها. في حالات الطوارئ، تُعتمد بيانات
+  الجهات الرسمية ومراكز الرصد المختصة.
+ </div>
+</main>
+
+<footer>
+ <strong>ELIAS SPIRIT</strong>
+ <p>توقعات إلياس الشخصية — 2027</p>
+ <p>كل الحقوق محفوظة © 2027</p>
+</footer>
+
+<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ للأعلى</button>
+
 <script>
-let visitorLanguage="ar";
+const intro=document.getElementById('intro');
 
-function showVisitorForm(){
- document.getElementById("visitorForm").style.display="block";
- const german=visitorLanguage==="de";
- document.getElementById("visitorHeading").textContent=
- german?"Altersbestätigung":"تأكيد العمر";
- document.getElementById("birthLabel").textContent=
- german?"Geburtsdatum":"تاريخ ميلادك";
- document.getElementById("ageSubmit").textContent=
- german?"Bestätigen und eintreten":"تأكيد والدخول";
+function enterSite(){
+ intro.classList.add('open');
+ setTimeout(()=>{intro.style.display='none'},3000);
 }
 
-function calculateAge(year,month,day){
- const now=new Date();
- let age=now.getFullYear()-year;
- const beforeBirthday=
- now.getMonth()+1<month ||
- (now.getMonth()+1===month && now.getDate()<day);
- if(beforeBirthday)age--;
- return age;
-}
+const speeches=[
+ "أهلاً بكم... أنا إلياس. انتظروني، أنا أجهّز توقعاتي الشخصية لعام 2027، وأرتّب الملفات التي سأفتحها أمامكم.",
+ "سأتحدث عن العالم من شرقه إلى غربه، عن الدول والسياسة والاقتصاد والطاقة، وعن الأحداث التي تشغل الناس.",
+ "سأتوقف عند السماء والفضاء والأجسام الغريبة، وعند الأسئلة التي لا تزال تنتظر إجابات علمية واضحة.",
+ "وسأتحدث أيضاً عن الطبيعة: الحرائق والسيول والعواصف والزلازل والبراكين، وعن أهمية الاستعداد وحماية الناس.",
+ "خذوا وقتكم في القراءة... فهذه رؤيتي الشخصية، وهذه صفحات أعددتها لكم بأسلوب إلياس.",
+ "أهلاً بكم في ELIAS SPIRIT... لنبدأ."
+];
 
-function getZodiac(month,day){
- const signs=[
- ["الجدي","Capricorn",12,22,1,19],
- ["الدلو","Aquarius",1,20,2,18],
- ["الحوت","Pisces",2,19,3,20],
- ["الحمل","Aries",3,21,4,19],
- ["الثور","Taurus",4,20,5,20],
- ["الجوزاء","Gemini",5,21,6,20],
- ["السرطان","Cancer",6,21,7,22],
- ["الأسد","Leo",7,23,8,22],
- ["العذراء","Virgo",8,23,9,22],
- ["الميزان","Libra",9,23,10,22],
- ["العقرب","Scorpio",10,23,11,21],
- ["القوس","Sagittarius",11,22,12,21]
- ];
- for(const s of signs){
-  const afterStart=
-   month===s[2] && day>=s[3];
-  const beforeEnd=
-   month===s[4] && day<=s[5];
-  if(afterStart||beforeEnd)return visitorLanguage==="ar"?s[0]:s[1];
- }
- return visitorLanguage==="ar"?"الجدي":"Capricorn";
-}
+let speechIndex=0;
+const typing=document.getElementById('typing');
+const countdown=document.getElementById('countdown');
 
-function verifyVisitor(){
- const field=document.getElementById("birthDate");
- const error=document.getElementById("ageError");
- error.textContent="";
- if(!field.value){
-  error.textContent=visitorLanguage==="de"?
-  "Bitte geben Sie Ihr Geburtsdatum ein.":
-  "أدخل تاريخ ميلادك أولاً.";
-  return;
- }
-
- const parts=field.value.split("-").map(Number);
- const [year,month,day]=parts;
- const date=new Date(year,month-1,day);
- const valid=
-  parts.length===3 &&
-  date.getFullYear()===year &&
-  date.getMonth()===month-1 &&
-  date.getDate()===day &&
-  date<=new Date();
-
- if(!valid){
-  error.textContent=visitorLanguage==="de"?
-  "Ungültiges Geburtsdatum.":
-  "تاريخ الميلاد غير صحيح.";
-  return;
- }
-
- const age=calculateAge(year,month,day);
- if(age<18){
-  error.textContent=visitorLanguage==="de"?
-  "Der Zugang ist ab 18 Jahren erlaubt.":
-  "الدخول متاح لمن بلغ 18 سنة.";
-  return;
- }
-
- document.getElementById("visitorForm").style.display="none";
- document.getElementById("visitorWelcome").style.display="block";
-
- const zodiac=getZodiac(month,day);
- document.getElementById("welcomeTitle").textContent=
- visitorLanguage==="de"?"Willkommen bei ELIAS SPIRIT":"أهلاً بك في ELIAS SPIRIT";
-
- document.getElementById("visitorAge").textContent=
- visitorLanguage==="de"?
- "Ihr Alter: "+age+" Jahre":
- "مظبوط، عمرك "+age+" سنة.";
-
- document.getElementById("visitorZodiac").textContent=
- visitorLanguage==="de"?
- "Ihr Sternzeichen: "+zodiac:
- "برجك هو: "+zodiac;
-
- const count=Number(localStorage.getItem("eliasVisitors")||0)+1;
- localStorage.setItem("eliasVisitors",String(count));
-
- document.getElementById("visitorCount").textContent=
- visitorLanguage==="de"?
- "Besuche auf diesem Gerät: "+count:
- "عدد مرات الدخول من هذا الجهاز: "+count;
-
- const messages=visitorLanguage==="de"?[
- "Elias bereitet die Prognosen vor",
- "Elias hat dieses System gestaltet",
- "Danke für deinen Besuch",
- "Elias weiß, dass du alles wissen möchtest",
- "Atme tief durch",
- "Hier sind die persönlichen Prognosen"
- ]:[
- "إلياس عم يحضّر التوقعات",
- "إلياس حاط هاد النظام",
- "شكراً لأنك زرت الصفحة",
- "إلياس عارف إنك بدك تعرف كلشي، طول بالك",
- "خد نفس",
- "وهي التوقعات، تفضل"
- ];
-
- let step=0;
- const message=document.getElementById("loadingMessage");
- const bar=document.getElementById("loadingBar");
- message.textContent=messages[0];
-
+function typeText(text){
+ typing.textContent="";
+ let i=0;
  const timer=setInterval(()=>{
-  step++;
-  bar.style.width=Math.min(100,step/10*100)+"%";
-  if(step<messages.length){
-   message.textContent=messages[step];
-  }
-  if(step>=10){
-   clearInterval(timer);
-   document.getElementById("visitorGate").style.display="none";
-   document.getElementById("languageScreen").style.display="flex";
-  }
- },1000);
+  typing.textContent+=text.charAt(i);
+  i++;
+  if(i>=text.length)clearInterval(timer);
+ },32);
+}
+
+function nextSpeech(){
+ typeText(speeches[speechIndex]);
+ speechIndex=(speechIndex+1)%speeches.length;
+}
+nextSpeech();
+setInterval(nextSpeech,8500);
+
+let seconds=30;
+const countTimer=setInterval(()=>{
+ seconds--;
+ countdown.textContent=seconds>0
+  ? "إلياس يجهّز التوقعات... "+seconds+" ثانية"
+  : "إلياس أصبح جاهزاً. التوقعات أمامكم.";
+ if(seconds<=0)clearInterval(countTimer);
+},1000);
+
+function toggleArticle(button){
+ const article=button.closest('.article');
+ article.classList.toggle('expanded');
+ button.textContent=article.classList.contains('expanded')
+  ? "إغلاق التفاصيل ↑"
+  : "اقرأ التوقع الكامل ←";
+}
+
+function filterArticles(){
+ const q=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('.article').forEach(article=>{
+  article.style.display=article.innerText.toLowerCase().includes(q)?"block":"none";
+ });
+}
+
+function scrollToId(id){
+ document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+const german={
+ "توقعات إلياس الشخصية 2027":"Elias' persönliche Vorhersagen 2027",
+ "العالم يدخل مرحلة اضطراب دولي":"Die Welt in einer Phase internationaler Spannungen",
+ "الأجسام الغريبة والسماء المليئة بالأسئلة":"Unbekannte Flugobjekte und offene Fragen am Himmel",
+ "الزلازل والهزات الأرضية":"Erdbeben und seismische Aktivität",
+ "السيول والأمطار والعواصف":"Überschwemmungen, Regen und Stürme",
+ "حرائق الغابات والحرارة الشديدة":"Waldbrände und extreme Hitze",
+ "أنا إلياس... وهذه قراءتي لعام 2027":"Ich bin Elias ... und dies ist mein persönlicher Blick auf 2027"
+};
+
+function changeLanguage(lang){
+ if(lang==="ar"){
+  location.reload();
+  return;
+ }
+ document.documentElement.lang="de";
+ document.documentElement.dir="ltr";
+ document.querySelectorAll("h1,h2,h3").forEach(el=>{
+  const original=el.textContent.trim();
+  if(german[original])el.textContent=german[original];
+ });
+ document.querySelector(".subtitle").textContent="Elias' persönliche Vorhersagen 2027";
+ document.querySelector(".topline").textContent="WELT • GEHEIMNISSE • ZUKUNFT • DAS UNBEKANNTE";
+ document.querySelector(".hero-copy p").textContent=
+ "Ich bin Elias. Diese Website präsentiert meine persönliche, kreative Sicht auf das Jahr 2027: internationale Entwicklungen, Naturereignisse, Technologie und die großen Fragen des Weltraums.";
+ document.querySelector(".hero-copy .quote").textContent=
+ "„Öffnet eure Augen ... die Welt tritt in ein Jahr voller Veränderungen.“";
+ document.querySelector(".section-sub").textContent="Eine persönliche Botschaft von Elias";
+ document.querySelector("#search").placeholder="Land oder Thema suchen...";
+ document.querySelector(".notice").innerHTML=
+ "<strong style='color:#e2c58d'>Hinweis von Elias</strong><br>Diese Seiten enthalten persönliche und kreative Zukunftsdeutungen. Sie sind keine bestätigten Nachrichten, wissenschaftlichen Warnungen oder gesicherten Vorhersagen. Für Notfälle gelten die Informationen der zuständigen Behörden.";
+ document.querySelector("footer p").textContent="Elias' persönliche Vorhersagen — 2027";
+ typing.textContent="Willkommen. Ich bin Elias. Ich habe meine persönlichen Texte für 2027 vorbereitet. Entdeckt die Themen und lest meine Gedanken in Ruhe.";
 }
 </script>
+</body>
+</html>
