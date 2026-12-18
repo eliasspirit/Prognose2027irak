@@ -1,9 +1,975 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ELIAS SPIRIT — موسوعة توقعات 2027</title><link rel="stylesheet" href="style.css"></head><body>
-<div id="gate" class="gate"><div class="gatebox"><div class="mask">◉</div><div class="brand">ELIAS SPIRIT</div><h1>موسوعة توقعات 2027</h1><p class="sub">ادخل تاريخ ميلادك للمتابعة والتحقق من العمر وحساب برجك.</p><label for="dob">تاريخ الميلاد</label><br><input class="field" id="dob" type="date" max="2008-12-18"><p><button class="btn" onclick="beginGate()">دخول الموسوعة</button></p><p class="sub">هذه الصفحة مخصصة للبالغين بعمر 18 سنة وما فوق.</p></div></div>
-<div id="loading" class="loading hidden"><div class="panel"><div class="brand">ELIAS SPIRIT</div><h1>لحظات قبل فتح البوابة</h1><h2 id="status" class="gold">إلياس عم يحضّر التوقعات…</h2><div class="progress"><span id="bar"></span></div><p>يتم التحقق من تاريخ الميلاد</p></div></div>
-<div id="zodiacIntro" class="gate hidden"><div class="gatebox"><div class="mask">✦</div><div class="brand">تم التحقق بنجاح</div><h1 id="ageText">مظبوط انت عمرك</h1><h2 class="gold" id="signText"></h2><p class="sub">هلق مننتقل لقراءة برجك ضمن موسوعة 2027.</p><button class="btn" onclick="startZodiac()">تابع إلى توقعات البرج</button></div></div>
-<div id="zodiacWait" class="loading hidden"><div class="panel"><div class="brand">ELIAS SPIRIT · 2027</div><h1>قراءة برجك</h1><h2 id="zodiacStatus" class="gold">عم نحضّر القراءة…</h2><div class="progress"><span id="zodiacBar"></span></div><p>ثلاثون ثانية من التحضير</p></div></div>
-<div id="mainSite" class="hidden"><header class="hero wrap"><div class="brand">ELIAS SPIRIT · موسوعة التوقعات</div><h1>توقعات <span class="gold">2027</span></h1><p class="sub">قراءة شخصية الياس للأحداث والتحولات حول العالم — بالعربية اللبنانية والألمانية.</p><div class="lang"><button class="btn" onclick="switchLang('ar')">العربية</button><button class="btn" onclick="switchLang('de')">Deutsch</button></div><p class="tag">توقعات شخصية الياس · كُتبت ابتداءً من 06.06.2026</p></header>
-<main class="wrap"><section class="panel"><h2 class="gold">كل دول العالم</h2><p>لكل دولة ملفان مستقلان، وكل ملف يفتح صفحة خاصة فيه.</p><input id="search" class="field search" oninput="filterCountries()" placeholder="ابحث عن دولة بالعربية أو الألمانية…"><div class="grid" style="margin-top:18px"><a class="country" href="predictions/afghanistan-2027-dossier-1.html"><strong>أفغانستان</strong><small>Afghanistan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/afghanistan-2027-dossier-2.html"><strong>أفغانستان</strong><small>Afghanistan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/albania-2027-dossier-1.html"><strong>ألبانيا</strong><small>Albania</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/albania-2027-dossier-2.html"><strong>ألبانيا</strong><small>Albania</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/algeria-2027-dossier-1.html"><strong>الجزائر</strong><small>Algeria</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/algeria-2027-dossier-2.html"><strong>الجزائر</strong><small>Algeria</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/andorra-2027-dossier-1.html"><strong>أندورا</strong><small>Andorra</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/andorra-2027-dossier-2.html"><strong>أندورا</strong><small>Andorra</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/angola-2027-dossier-1.html"><strong>أنغولا</strong><small>Angola</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/angola-2027-dossier-2.html"><strong>أنغولا</strong><small>Angola</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/antigua-and-barbuda-2027-dossier-1.html"><strong>أنتيغوا وباربودا</strong><small>Antigua and Barbuda</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/antigua-and-barbuda-2027-dossier-2.html"><strong>أنتيغوا وباربودا</strong><small>Antigua and Barbuda</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/argentina-2027-dossier-1.html"><strong>الأرجنتين</strong><small>Argentina</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/argentina-2027-dossier-2.html"><strong>الأرجنتين</strong><small>Argentina</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/armenia-2027-dossier-1.html"><strong>أرمينيا</strong><small>Armenia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/armenia-2027-dossier-2.html"><strong>أرمينيا</strong><small>Armenia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/australia-2027-dossier-1.html"><strong>أستراليا</strong><small>Australia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/australia-2027-dossier-2.html"><strong>أستراليا</strong><small>Australia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/austria-2027-dossier-1.html"><strong>النمسا</strong><small>Austria</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/austria-2027-dossier-2.html"><strong>النمسا</strong><small>Austria</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/azerbaijan-2027-dossier-1.html"><strong>أذربيجان</strong><small>Azerbaijan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/azerbaijan-2027-dossier-2.html"><strong>أذربيجان</strong><small>Azerbaijan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bahamas-2027-dossier-1.html"><strong>الباهاما</strong><small>Bahamas</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bahamas-2027-dossier-2.html"><strong>الباهاما</strong><small>Bahamas</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bahrain-2027-dossier-1.html"><strong>البحرين</strong><small>Bahrain</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bahrain-2027-dossier-2.html"><strong>البحرين</strong><small>Bahrain</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bangladesh-2027-dossier-1.html"><strong>بنغلادش</strong><small>Bangladesh</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bangladesh-2027-dossier-2.html"><strong>بنغلادش</strong><small>Bangladesh</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/barbados-2027-dossier-1.html"><strong>باربادوس</strong><small>Barbados</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/barbados-2027-dossier-2.html"><strong>باربادوس</strong><small>Barbados</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/belarus-2027-dossier-1.html"><strong>بيلاروسيا</strong><small>Belarus</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/belarus-2027-dossier-2.html"><strong>بيلاروسيا</strong><small>Belarus</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/belgium-2027-dossier-1.html"><strong>بلجيكا</strong><small>Belgium</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/belgium-2027-dossier-2.html"><strong>بلجيكا</strong><small>Belgium</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/belize-2027-dossier-1.html"><strong>بليز</strong><small>Belize</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/belize-2027-dossier-2.html"><strong>بليز</strong><small>Belize</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/benin-2027-dossier-1.html"><strong>بنين</strong><small>Benin</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/benin-2027-dossier-2.html"><strong>بنين</strong><small>Benin</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bhutan-2027-dossier-1.html"><strong>بوتان</strong><small>Bhutan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bhutan-2027-dossier-2.html"><strong>بوتان</strong><small>Bhutan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bolivia-2027-dossier-1.html"><strong>بوليفيا</strong><small>Bolivia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bolivia-2027-dossier-2.html"><strong>بوليفيا</strong><small>Bolivia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bosnia-and-herzegovina-2027-dossier-1.html"><strong>البوسنة والهرسك</strong><small>Bosnia and Herzegovina</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bosnia-and-herzegovina-2027-dossier-2.html"><strong>البوسنة والهرسك</strong><small>Bosnia and Herzegovina</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/botswana-2027-dossier-1.html"><strong>بوتسوانا</strong><small>Botswana</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/botswana-2027-dossier-2.html"><strong>بوتسوانا</strong><small>Botswana</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/brazil-2027-dossier-1.html"><strong>البرازيل</strong><small>Brazil</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/brazil-2027-dossier-2.html"><strong>البرازيل</strong><small>Brazil</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/brunei-2027-dossier-1.html"><strong>بروناي</strong><small>Brunei</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/brunei-2027-dossier-2.html"><strong>بروناي</strong><small>Brunei</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/bulgaria-2027-dossier-1.html"><strong>بلغاريا</strong><small>Bulgaria</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/bulgaria-2027-dossier-2.html"><strong>بلغاريا</strong><small>Bulgaria</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/burkina-faso-2027-dossier-1.html"><strong>بوركينا فاسو</strong><small>Burkina Faso</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/burkina-faso-2027-dossier-2.html"><strong>بوركينا فاسو</strong><small>Burkina Faso</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/burundi-2027-dossier-1.html"><strong>بوروندي</strong><small>Burundi</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/burundi-2027-dossier-2.html"><strong>بوروندي</strong><small>Burundi</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/cabo-verde-2027-dossier-1.html"><strong>الرأس الأخضر</strong><small>Cabo Verde</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/cabo-verde-2027-dossier-2.html"><strong>الرأس الأخضر</strong><small>Cabo Verde</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/cambodia-2027-dossier-1.html"><strong>كمبوديا</strong><small>Cambodia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/cambodia-2027-dossier-2.html"><strong>كمبوديا</strong><small>Cambodia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/cameroon-2027-dossier-1.html"><strong>الكاميرون</strong><small>Cameroon</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/cameroon-2027-dossier-2.html"><strong>الكاميرون</strong><small>Cameroon</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/canada-2027-dossier-1.html"><strong>كندا</strong><small>Canada</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/canada-2027-dossier-2.html"><strong>كندا</strong><small>Canada</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/central-african-republic-2027-dossier-1.html"><strong>جمهورية أفريقيا الوسطى</strong><small>Central African Republic</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/central-african-republic-2027-dossier-2.html"><strong>جمهورية أفريقيا الوسطى</strong><small>Central African Republic</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/chad-2027-dossier-1.html"><strong>تشاد</strong><small>Chad</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/chad-2027-dossier-2.html"><strong>تشاد</strong><small>Chad</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/chile-2027-dossier-1.html"><strong>تشيلي</strong><small>Chile</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/chile-2027-dossier-2.html"><strong>تشيلي</strong><small>Chile</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/china-2027-dossier-1.html"><strong>الصين</strong><small>China</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/china-2027-dossier-2.html"><strong>الصين</strong><small>China</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/colombia-2027-dossier-1.html"><strong>كولومبيا</strong><small>Colombia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/colombia-2027-dossier-2.html"><strong>كولومبيا</strong><small>Colombia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/comoros-2027-dossier-1.html"><strong>جزر القمر</strong><small>Comoros</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/comoros-2027-dossier-2.html"><strong>جزر القمر</strong><small>Comoros</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/congo-2027-dossier-1.html"><strong>الكونغو</strong><small>Congo</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/congo-2027-dossier-2.html"><strong>الكونغو</strong><small>Congo</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/costa-rica-2027-dossier-1.html"><strong>كوستاريكا</strong><small>Costa Rica</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/costa-rica-2027-dossier-2.html"><strong>كوستاريكا</strong><small>Costa Rica</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/c-te-d-ivoire-2027-dossier-1.html"><strong>كوت ديفوار</strong><small>Côte d’Ivoire</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/c-te-d-ivoire-2027-dossier-2.html"><strong>كوت ديفوار</strong><small>Côte d’Ivoire</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/croatia-2027-dossier-1.html"><strong>كرواتيا</strong><small>Croatia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/croatia-2027-dossier-2.html"><strong>كرواتيا</strong><small>Croatia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/cuba-2027-dossier-1.html"><strong>كوبا</strong><small>Cuba</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/cuba-2027-dossier-2.html"><strong>كوبا</strong><small>Cuba</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/cyprus-2027-dossier-1.html"><strong>قبرص</strong><small>Cyprus</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/cyprus-2027-dossier-2.html"><strong>قبرص</strong><small>Cyprus</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/czechia-2027-dossier-1.html"><strong>التشيك</strong><small>Czechia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/czechia-2027-dossier-2.html"><strong>التشيك</strong><small>Czechia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/north-korea-2027-dossier-1.html"><strong>كوريا الشمالية</strong><small>North Korea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/north-korea-2027-dossier-2.html"><strong>كوريا الشمالية</strong><small>North Korea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/dr-congo-2027-dossier-1.html"><strong>جمهورية الكونغو الديمقراطية</strong><small>DR Congo</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/dr-congo-2027-dossier-2.html"><strong>جمهورية الكونغو الديمقراطية</strong><small>DR Congo</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/denmark-2027-dossier-1.html"><strong>الدنمارك</strong><small>Denmark</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/denmark-2027-dossier-2.html"><strong>الدنمارك</strong><small>Denmark</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/djibouti-2027-dossier-1.html"><strong>جيبوتي</strong><small>Djibouti</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/djibouti-2027-dossier-2.html"><strong>جيبوتي</strong><small>Djibouti</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/dominica-2027-dossier-1.html"><strong>دومينيكا</strong><small>Dominica</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/dominica-2027-dossier-2.html"><strong>دومينيكا</strong><small>Dominica</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/dominican-republic-2027-dossier-1.html"><strong>جمهورية الدومينيكان</strong><small>Dominican Republic</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/dominican-republic-2027-dossier-2.html"><strong>جمهورية الدومينيكان</strong><small>Dominican Republic</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/ecuador-2027-dossier-1.html"><strong>الإكوادور</strong><small>Ecuador</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/ecuador-2027-dossier-2.html"><strong>الإكوادور</strong><small>Ecuador</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/egypt-2027-dossier-1.html"><strong>مصر</strong><small>Egypt</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/egypt-2027-dossier-2.html"><strong>مصر</strong><small>Egypt</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/el-salvador-2027-dossier-1.html"><strong>السلفادور</strong><small>El Salvador</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/el-salvador-2027-dossier-2.html"><strong>السلفادور</strong><small>El Salvador</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/equatorial-guinea-2027-dossier-1.html"><strong>غينيا الاستوائية</strong><small>Equatorial Guinea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/equatorial-guinea-2027-dossier-2.html"><strong>غينيا الاستوائية</strong><small>Equatorial Guinea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/eritrea-2027-dossier-1.html"><strong>إريتريا</strong><small>Eritrea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/eritrea-2027-dossier-2.html"><strong>إريتريا</strong><small>Eritrea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/estonia-2027-dossier-1.html"><strong>إستونيا</strong><small>Estonia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/estonia-2027-dossier-2.html"><strong>إستونيا</strong><small>Estonia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/eswatini-2027-dossier-1.html"><strong>إسواتيني</strong><small>Eswatini</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/eswatini-2027-dossier-2.html"><strong>إسواتيني</strong><small>Eswatini</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/ethiopia-2027-dossier-1.html"><strong>إثيوبيا</strong><small>Ethiopia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/ethiopia-2027-dossier-2.html"><strong>إثيوبيا</strong><small>Ethiopia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/fiji-2027-dossier-1.html"><strong>فيجي</strong><small>Fiji</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/fiji-2027-dossier-2.html"><strong>فيجي</strong><small>Fiji</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/finland-2027-dossier-1.html"><strong>فنلندا</strong><small>Finland</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/finland-2027-dossier-2.html"><strong>فنلندا</strong><small>Finland</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/france-2027-dossier-1.html"><strong>فرنسا</strong><small>France</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/france-2027-dossier-2.html"><strong>فرنسا</strong><small>France</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/gabon-2027-dossier-1.html"><strong>الغابون</strong><small>Gabon</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/gabon-2027-dossier-2.html"><strong>الغابون</strong><small>Gabon</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/gambia-2027-dossier-1.html"><strong>غامبيا</strong><small>Gambia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/gambia-2027-dossier-2.html"><strong>غامبيا</strong><small>Gambia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/georgia-2027-dossier-1.html"><strong>جورجيا</strong><small>Georgia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/georgia-2027-dossier-2.html"><strong>جورجيا</strong><small>Georgia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/germany-2027-dossier-1.html"><strong>ألمانيا</strong><small>Germany</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/germany-2027-dossier-2.html"><strong>ألمانيا</strong><small>Germany</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/ghana-2027-dossier-1.html"><strong>غانا</strong><small>Ghana</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/ghana-2027-dossier-2.html"><strong>غانا</strong><small>Ghana</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/greece-2027-dossier-1.html"><strong>اليونان</strong><small>Greece</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/greece-2027-dossier-2.html"><strong>اليونان</strong><small>Greece</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/grenada-2027-dossier-1.html"><strong>غرينادا</strong><small>Grenada</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/grenada-2027-dossier-2.html"><strong>غرينادا</strong><small>Grenada</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/guatemala-2027-dossier-1.html"><strong>غواتيمالا</strong><small>Guatemala</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/guatemala-2027-dossier-2.html"><strong>غواتيمالا</strong><small>Guatemala</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/guinea-2027-dossier-1.html"><strong>غينيا</strong><small>Guinea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/guinea-2027-dossier-2.html"><strong>غينيا</strong><small>Guinea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/guinea-bissau-2027-dossier-1.html"><strong>غينيا بيساو</strong><small>Guinea-Bissau</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/guinea-bissau-2027-dossier-2.html"><strong>غينيا بيساو</strong><small>Guinea-Bissau</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/guyana-2027-dossier-1.html"><strong>غيانا</strong><small>Guyana</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/guyana-2027-dossier-2.html"><strong>غيانا</strong><small>Guyana</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/haiti-2027-dossier-1.html"><strong>هايتي</strong><small>Haiti</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/haiti-2027-dossier-2.html"><strong>هايتي</strong><small>Haiti</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/honduras-2027-dossier-1.html"><strong>هندوراس</strong><small>Honduras</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/honduras-2027-dossier-2.html"><strong>هندوراس</strong><small>Honduras</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/hungary-2027-dossier-1.html"><strong>المجر</strong><small>Hungary</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/hungary-2027-dossier-2.html"><strong>المجر</strong><small>Hungary</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/iceland-2027-dossier-1.html"><strong>آيسلندا</strong><small>Iceland</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/iceland-2027-dossier-2.html"><strong>آيسلندا</strong><small>Iceland</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/india-2027-dossier-1.html"><strong>الهند</strong><small>India</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/india-2027-dossier-2.html"><strong>الهند</strong><small>India</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/indonesia-2027-dossier-1.html"><strong>إندونيسيا</strong><small>Indonesia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/indonesia-2027-dossier-2.html"><strong>إندونيسيا</strong><small>Indonesia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/iran-2027-dossier-1.html"><strong>إيران</strong><small>Iran</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/iran-2027-dossier-2.html"><strong>إيران</strong><small>Iran</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/iraq-2027-dossier-1.html"><strong>العراق</strong><small>Iraq</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/iraq-2027-dossier-2.html"><strong>العراق</strong><small>Iraq</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/ireland-2027-dossier-1.html"><strong>إيرلندا</strong><small>Ireland</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/ireland-2027-dossier-2.html"><strong>إيرلندا</strong><small>Ireland</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/israel-2027-dossier-1.html"><strong>إسرائيل</strong><small>Israel</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/israel-2027-dossier-2.html"><strong>إسرائيل</strong><small>Israel</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/italy-2027-dossier-1.html"><strong>إيطاليا</strong><small>Italy</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/italy-2027-dossier-2.html"><strong>إيطاليا</strong><small>Italy</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/jamaica-2027-dossier-1.html"><strong>جامايكا</strong><small>Jamaica</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/jamaica-2027-dossier-2.html"><strong>جامايكا</strong><small>Jamaica</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/japan-2027-dossier-1.html"><strong>اليابان</strong><small>Japan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/japan-2027-dossier-2.html"><strong>اليابان</strong><small>Japan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/jordan-2027-dossier-1.html"><strong>الأردن</strong><small>Jordan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/jordan-2027-dossier-2.html"><strong>الأردن</strong><small>Jordan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/kazakhstan-2027-dossier-1.html"><strong>كازاخستان</strong><small>Kazakhstan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/kazakhstan-2027-dossier-2.html"><strong>كازاخستان</strong><small>Kazakhstan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/kenya-2027-dossier-1.html"><strong>كينيا</strong><small>Kenya</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/kenya-2027-dossier-2.html"><strong>كينيا</strong><small>Kenya</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/kiribati-2027-dossier-1.html"><strong>كيريباتي</strong><small>Kiribati</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/kiribati-2027-dossier-2.html"><strong>كيريباتي</strong><small>Kiribati</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/kuwait-2027-dossier-1.html"><strong>الكويت</strong><small>Kuwait</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/kuwait-2027-dossier-2.html"><strong>الكويت</strong><small>Kuwait</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/kyrgyzstan-2027-dossier-1.html"><strong>قرغيزستان</strong><small>Kyrgyzstan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/kyrgyzstan-2027-dossier-2.html"><strong>قرغيزستان</strong><small>Kyrgyzstan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/laos-2027-dossier-1.html"><strong>لاوس</strong><small>Laos</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/laos-2027-dossier-2.html"><strong>لاوس</strong><small>Laos</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/latvia-2027-dossier-1.html"><strong>لاتفيا</strong><small>Latvia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/latvia-2027-dossier-2.html"><strong>لاتفيا</strong><small>Latvia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/lebanon-2027-dossier-1.html"><strong>لبنان</strong><small>Lebanon</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/lebanon-2027-dossier-2.html"><strong>لبنان</strong><small>Lebanon</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/lesotho-2027-dossier-1.html"><strong>ليسوتو</strong><small>Lesotho</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/lesotho-2027-dossier-2.html"><strong>ليسوتو</strong><small>Lesotho</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/liberia-2027-dossier-1.html"><strong>ليبيريا</strong><small>Liberia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/liberia-2027-dossier-2.html"><strong>ليبيريا</strong><small>Liberia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/libya-2027-dossier-1.html"><strong>ليبيا</strong><small>Libya</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/libya-2027-dossier-2.html"><strong>ليبيا</strong><small>Libya</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/liechtenstein-2027-dossier-1.html"><strong>ليختنشتاين</strong><small>Liechtenstein</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/liechtenstein-2027-dossier-2.html"><strong>ليختنشتاين</strong><small>Liechtenstein</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/lithuania-2027-dossier-1.html"><strong>ليتوانيا</strong><small>Lithuania</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/lithuania-2027-dossier-2.html"><strong>ليتوانيا</strong><small>Lithuania</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/luxembourg-2027-dossier-1.html"><strong>لوكسمبورغ</strong><small>Luxembourg</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/luxembourg-2027-dossier-2.html"><strong>لوكسمبورغ</strong><small>Luxembourg</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/madagascar-2027-dossier-1.html"><strong>مدغشقر</strong><small>Madagascar</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/madagascar-2027-dossier-2.html"><strong>مدغشقر</strong><small>Madagascar</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/malawi-2027-dossier-1.html"><strong>مالاوي</strong><small>Malawi</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/malawi-2027-dossier-2.html"><strong>مالاوي</strong><small>Malawi</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/malaysia-2027-dossier-1.html"><strong>ماليزيا</strong><small>Malaysia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/malaysia-2027-dossier-2.html"><strong>ماليزيا</strong><small>Malaysia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/maldives-2027-dossier-1.html"><strong>المالديف</strong><small>Maldives</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/maldives-2027-dossier-2.html"><strong>المالديف</strong><small>Maldives</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mali-2027-dossier-1.html"><strong>مالي</strong><small>Mali</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mali-2027-dossier-2.html"><strong>مالي</strong><small>Mali</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/malta-2027-dossier-1.html"><strong>مالطا</strong><small>Malta</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/malta-2027-dossier-2.html"><strong>مالطا</strong><small>Malta</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/marshall-islands-2027-dossier-1.html"><strong>جزر مارشال</strong><small>Marshall Islands</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/marshall-islands-2027-dossier-2.html"><strong>جزر مارشال</strong><small>Marshall Islands</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mauritania-2027-dossier-1.html"><strong>موريتانيا</strong><small>Mauritania</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mauritania-2027-dossier-2.html"><strong>موريتانيا</strong><small>Mauritania</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mauritius-2027-dossier-1.html"><strong>موريشيوس</strong><small>Mauritius</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mauritius-2027-dossier-2.html"><strong>موريشيوس</strong><small>Mauritius</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mexico-2027-dossier-1.html"><strong>المكسيك</strong><small>Mexico</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mexico-2027-dossier-2.html"><strong>المكسيك</strong><small>Mexico</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/micronesia-2027-dossier-1.html"><strong>ميكرونيزيا</strong><small>Micronesia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/micronesia-2027-dossier-2.html"><strong>ميكرونيزيا</strong><small>Micronesia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/moldova-2027-dossier-1.html"><strong>مولدوفا</strong><small>Moldova</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/moldova-2027-dossier-2.html"><strong>مولدوفا</strong><small>Moldova</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/monaco-2027-dossier-1.html"><strong>موناكو</strong><small>Monaco</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/monaco-2027-dossier-2.html"><strong>موناكو</strong><small>Monaco</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mongolia-2027-dossier-1.html"><strong>منغوليا</strong><small>Mongolia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mongolia-2027-dossier-2.html"><strong>منغوليا</strong><small>Mongolia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/montenegro-2027-dossier-1.html"><strong>الجبل الأسود</strong><small>Montenegro</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/montenegro-2027-dossier-2.html"><strong>الجبل الأسود</strong><small>Montenegro</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/morocco-2027-dossier-1.html"><strong>المغرب</strong><small>Morocco</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/morocco-2027-dossier-2.html"><strong>المغرب</strong><small>Morocco</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/mozambique-2027-dossier-1.html"><strong>موزمبيق</strong><small>Mozambique</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/mozambique-2027-dossier-2.html"><strong>موزمبيق</strong><small>Mozambique</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/myanmar-2027-dossier-1.html"><strong>ميانمار</strong><small>Myanmar</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/myanmar-2027-dossier-2.html"><strong>ميانمار</strong><small>Myanmar</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/namibia-2027-dossier-1.html"><strong>ناميبيا</strong><small>Namibia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/namibia-2027-dossier-2.html"><strong>ناميبيا</strong><small>Namibia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/nauru-2027-dossier-1.html"><strong>ناورو</strong><small>Nauru</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/nauru-2027-dossier-2.html"><strong>ناورو</strong><small>Nauru</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/nepal-2027-dossier-1.html"><strong>نيبال</strong><small>Nepal</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/nepal-2027-dossier-2.html"><strong>نيبال</strong><small>Nepal</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/netherlands-2027-dossier-1.html"><strong>هولندا</strong><small>Netherlands</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/netherlands-2027-dossier-2.html"><strong>هولندا</strong><small>Netherlands</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/new-zealand-2027-dossier-1.html"><strong>نيوزيلندا</strong><small>New Zealand</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/new-zealand-2027-dossier-2.html"><strong>نيوزيلندا</strong><small>New Zealand</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/nicaragua-2027-dossier-1.html"><strong>نيكاراغوا</strong><small>Nicaragua</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/nicaragua-2027-dossier-2.html"><strong>نيكاراغوا</strong><small>Nicaragua</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/niger-2027-dossier-1.html"><strong>النيجر</strong><small>Niger</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/niger-2027-dossier-2.html"><strong>النيجر</strong><small>Niger</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/nigeria-2027-dossier-1.html"><strong>نيجيريا</strong><small>Nigeria</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/nigeria-2027-dossier-2.html"><strong>نيجيريا</strong><small>Nigeria</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/north-macedonia-2027-dossier-1.html"><strong>مقدونيا الشمالية</strong><small>North Macedonia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/north-macedonia-2027-dossier-2.html"><strong>مقدونيا الشمالية</strong><small>North Macedonia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/norway-2027-dossier-1.html"><strong>النرويج</strong><small>Norway</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/norway-2027-dossier-2.html"><strong>النرويج</strong><small>Norway</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/oman-2027-dossier-1.html"><strong>عُمان</strong><small>Oman</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/oman-2027-dossier-2.html"><strong>عُمان</strong><small>Oman</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/pakistan-2027-dossier-1.html"><strong>باكستان</strong><small>Pakistan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/pakistan-2027-dossier-2.html"><strong>باكستان</strong><small>Pakistan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/palau-2027-dossier-1.html"><strong>بالاو</strong><small>Palau</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/palau-2027-dossier-2.html"><strong>بالاو</strong><small>Palau</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/palestine-2027-dossier-1.html"><strong>فلسطين</strong><small>Palestine</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/palestine-2027-dossier-2.html"><strong>فلسطين</strong><small>Palestine</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/panama-2027-dossier-1.html"><strong>بنما</strong><small>Panama</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/panama-2027-dossier-2.html"><strong>بنما</strong><small>Panama</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/papua-new-guinea-2027-dossier-1.html"><strong>بابوا غينيا الجديدة</strong><small>Papua New Guinea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/papua-new-guinea-2027-dossier-2.html"><strong>بابوا غينيا الجديدة</strong><small>Papua New Guinea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/paraguay-2027-dossier-1.html"><strong>باراغواي</strong><small>Paraguay</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/paraguay-2027-dossier-2.html"><strong>باراغواي</strong><small>Paraguay</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/peru-2027-dossier-1.html"><strong>بيرو</strong><small>Peru</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/peru-2027-dossier-2.html"><strong>بيرو</strong><small>Peru</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/philippines-2027-dossier-1.html"><strong>الفلبين</strong><small>Philippines</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/philippines-2027-dossier-2.html"><strong>الفلبين</strong><small>Philippines</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/poland-2027-dossier-1.html"><strong>بولندا</strong><small>Poland</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/poland-2027-dossier-2.html"><strong>بولندا</strong><small>Poland</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/portugal-2027-dossier-1.html"><strong>البرتغال</strong><small>Portugal</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/portugal-2027-dossier-2.html"><strong>البرتغال</strong><small>Portugal</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/qatar-2027-dossier-1.html"><strong>قطر</strong><small>Qatar</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/qatar-2027-dossier-2.html"><strong>قطر</strong><small>Qatar</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/south-korea-2027-dossier-1.html"><strong>كوريا الجنوبية</strong><small>South Korea</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/south-korea-2027-dossier-2.html"><strong>كوريا الجنوبية</strong><small>South Korea</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/romania-2027-dossier-1.html"><strong>رومانيا</strong><small>Romania</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/romania-2027-dossier-2.html"><strong>رومانيا</strong><small>Romania</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/russia-2027-dossier-1.html"><strong>روسيا</strong><small>Russia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/russia-2027-dossier-2.html"><strong>روسيا</strong><small>Russia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/rwanda-2027-dossier-1.html"><strong>رواندا</strong><small>Rwanda</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/rwanda-2027-dossier-2.html"><strong>رواندا</strong><small>Rwanda</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/saint-kitts-and-nevis-2027-dossier-1.html"><strong>سانت كيتس ونيفيس</strong><small>Saint Kitts and Nevis</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/saint-kitts-and-nevis-2027-dossier-2.html"><strong>سانت كيتس ونيفيس</strong><small>Saint Kitts and Nevis</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/saint-lucia-2027-dossier-1.html"><strong>سانت لوسيا</strong><small>Saint Lucia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/saint-lucia-2027-dossier-2.html"><strong>سانت لوسيا</strong><small>Saint Lucia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/saint-vincent-and-the-grenadines-2027-dossier-1.html"><strong>سانت فنسنت والغرينادين</strong><small>Saint Vincent and the Grenadines</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/saint-vincent-and-the-grenadines-2027-dossier-2.html"><strong>سانت فنسنت والغرينادين</strong><small>Saint Vincent and the Grenadines</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/samoa-2027-dossier-1.html"><strong>ساموا</strong><small>Samoa</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/samoa-2027-dossier-2.html"><strong>ساموا</strong><small>Samoa</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/san-marino-2027-dossier-1.html"><strong>سان مارينو</strong><small>San Marino</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/san-marino-2027-dossier-2.html"><strong>سان مارينو</strong><small>San Marino</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/sao-tome-and-principe-2027-dossier-1.html"><strong>ساو تومي وبرينسيب</strong><small>Sao Tome and Principe</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/sao-tome-and-principe-2027-dossier-2.html"><strong>ساو تومي وبرينسيب</strong><small>Sao Tome and Principe</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/saudi-arabia-2027-dossier-1.html"><strong>السعودية</strong><small>Saudi Arabia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/saudi-arabia-2027-dossier-2.html"><strong>السعودية</strong><small>Saudi Arabia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/senegal-2027-dossier-1.html"><strong>السنغال</strong><small>Senegal</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/senegal-2027-dossier-2.html"><strong>السنغال</strong><small>Senegal</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/serbia-2027-dossier-1.html"><strong>صربيا</strong><small>Serbia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/serbia-2027-dossier-2.html"><strong>صربيا</strong><small>Serbia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/seychelles-2027-dossier-1.html"><strong>سيشل</strong><small>Seychelles</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/seychelles-2027-dossier-2.html"><strong>سيشل</strong><small>Seychelles</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/sierra-leone-2027-dossier-1.html"><strong>سيراليون</strong><small>Sierra Leone</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/sierra-leone-2027-dossier-2.html"><strong>سيراليون</strong><small>Sierra Leone</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/singapore-2027-dossier-1.html"><strong>سنغافورة</strong><small>Singapore</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/singapore-2027-dossier-2.html"><strong>سنغافورة</strong><small>Singapore</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/slovakia-2027-dossier-1.html"><strong>سلوفاكيا</strong><small>Slovakia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/slovakia-2027-dossier-2.html"><strong>سلوفاكيا</strong><small>Slovakia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/slovenia-2027-dossier-1.html"><strong>سلوفينيا</strong><small>Slovenia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/slovenia-2027-dossier-2.html"><strong>سلوفينيا</strong><small>Slovenia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/solomon-islands-2027-dossier-1.html"><strong>جزر سليمان</strong><small>Solomon Islands</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/solomon-islands-2027-dossier-2.html"><strong>جزر سليمان</strong><small>Solomon Islands</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/somalia-2027-dossier-1.html"><strong>الصومال</strong><small>Somalia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/somalia-2027-dossier-2.html"><strong>الصومال</strong><small>Somalia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/south-africa-2027-dossier-1.html"><strong>جنوب أفريقيا</strong><small>South Africa</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/south-africa-2027-dossier-2.html"><strong>جنوب أفريقيا</strong><small>South Africa</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/south-sudan-2027-dossier-1.html"><strong>جنوب السودان</strong><small>South Sudan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/south-sudan-2027-dossier-2.html"><strong>جنوب السودان</strong><small>South Sudan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/spain-2027-dossier-1.html"><strong>إسبانيا</strong><small>Spain</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/spain-2027-dossier-2.html"><strong>إسبانيا</strong><small>Spain</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/sri-lanka-2027-dossier-1.html"><strong>سريلانكا</strong><small>Sri Lanka</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/sri-lanka-2027-dossier-2.html"><strong>سريلانكا</strong><small>Sri Lanka</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/sudan-2027-dossier-1.html"><strong>السودان</strong><small>Sudan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/sudan-2027-dossier-2.html"><strong>السودان</strong><small>Sudan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/suriname-2027-dossier-1.html"><strong>سورينام</strong><small>Suriname</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/suriname-2027-dossier-2.html"><strong>سورينام</strong><small>Suriname</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/sweden-2027-dossier-1.html"><strong>السويد</strong><small>Sweden</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/sweden-2027-dossier-2.html"><strong>السويد</strong><small>Sweden</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/switzerland-2027-dossier-1.html"><strong>سويسرا</strong><small>Switzerland</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/switzerland-2027-dossier-2.html"><strong>سويسرا</strong><small>Switzerland</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/syria-2027-dossier-1.html"><strong>سوريا</strong><small>Syria</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/syria-2027-dossier-2.html"><strong>سوريا</strong><small>Syria</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/tajikistan-2027-dossier-1.html"><strong>طاجيكستان</strong><small>Tajikistan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/tajikistan-2027-dossier-2.html"><strong>طاجيكستان</strong><small>Tajikistan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/tanzania-2027-dossier-1.html"><strong>تنزانيا</strong><small>Tanzania</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/tanzania-2027-dossier-2.html"><strong>تنزانيا</strong><small>Tanzania</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/thailand-2027-dossier-1.html"><strong>تايلاند</strong><small>Thailand</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/thailand-2027-dossier-2.html"><strong>تايلاند</strong><small>Thailand</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/timor-leste-2027-dossier-1.html"><strong>تيمور الشرقية</strong><small>Timor-Leste</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/timor-leste-2027-dossier-2.html"><strong>تيمور الشرقية</strong><small>Timor-Leste</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/togo-2027-dossier-1.html"><strong>توغو</strong><small>Togo</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/togo-2027-dossier-2.html"><strong>توغو</strong><small>Togo</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/tonga-2027-dossier-1.html"><strong>تونغا</strong><small>Tonga</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/tonga-2027-dossier-2.html"><strong>تونغا</strong><small>Tonga</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/trinidad-and-tobago-2027-dossier-1.html"><strong>ترينيداد وتوباغو</strong><small>Trinidad and Tobago</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/trinidad-and-tobago-2027-dossier-2.html"><strong>ترينيداد وتوباغو</strong><small>Trinidad and Tobago</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/tunisia-2027-dossier-1.html"><strong>تونس</strong><small>Tunisia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/tunisia-2027-dossier-2.html"><strong>تونس</strong><small>Tunisia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/t-rkiye-2027-dossier-1.html"><strong>تركيا</strong><small>Türkiye</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/t-rkiye-2027-dossier-2.html"><strong>تركيا</strong><small>Türkiye</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/turkmenistan-2027-dossier-1.html"><strong>تركمانستان</strong><small>Turkmenistan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/turkmenistan-2027-dossier-2.html"><strong>تركمانستان</strong><small>Turkmenistan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/tuvalu-2027-dossier-1.html"><strong>توفالو</strong><small>Tuvalu</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/tuvalu-2027-dossier-2.html"><strong>توفالو</strong><small>Tuvalu</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/uganda-2027-dossier-1.html"><strong>أوغندا</strong><small>Uganda</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/uganda-2027-dossier-2.html"><strong>أوغندا</strong><small>Uganda</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/ukraine-2027-dossier-1.html"><strong>أوكرانيا</strong><small>Ukraine</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/ukraine-2027-dossier-2.html"><strong>أوكرانيا</strong><small>Ukraine</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/united-arab-emirates-2027-dossier-1.html"><strong>الإمارات</strong><small>United Arab Emirates</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/united-arab-emirates-2027-dossier-2.html"><strong>الإمارات</strong><small>United Arab Emirates</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/united-kingdom-2027-dossier-1.html"><strong>المملكة المتحدة</strong><small>United Kingdom</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/united-kingdom-2027-dossier-2.html"><strong>المملكة المتحدة</strong><small>United Kingdom</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/united-states-2027-dossier-1.html"><strong>الولايات المتحدة</strong><small>United States</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/united-states-2027-dossier-2.html"><strong>الولايات المتحدة</strong><small>United States</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/uruguay-2027-dossier-1.html"><strong>أوروغواي</strong><small>Uruguay</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/uruguay-2027-dossier-2.html"><strong>أوروغواي</strong><small>Uruguay</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/uzbekistan-2027-dossier-1.html"><strong>أوزبكستان</strong><small>Uzbekistan</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/uzbekistan-2027-dossier-2.html"><strong>أوزبكستان</strong><small>Uzbekistan</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/vanuatu-2027-dossier-1.html"><strong>فانواتو</strong><small>Vanuatu</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/vanuatu-2027-dossier-2.html"><strong>فانواتو</strong><small>Vanuatu</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/vatican-city-2027-dossier-1.html"><strong>الفاتيكان</strong><small>Vatican City</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/vatican-city-2027-dossier-2.html"><strong>الفاتيكان</strong><small>Vatican City</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/venezuela-2027-dossier-1.html"><strong>فنزويلا</strong><small>Venezuela</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/venezuela-2027-dossier-2.html"><strong>فنزويلا</strong><small>Venezuela</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/vietnam-2027-dossier-1.html"><strong>فيتنام</strong><small>Vietnam</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/vietnam-2027-dossier-2.html"><strong>فيتنام</strong><small>Vietnam</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/yemen-2027-dossier-1.html"><strong>اليمن</strong><small>Yemen</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/yemen-2027-dossier-2.html"><strong>اليمن</strong><small>Yemen</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/zambia-2027-dossier-1.html"><strong>زامبيا</strong><small>Zambia</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/zambia-2027-dossier-2.html"><strong>زامبيا</strong><small>Zambia</small><span class="tag">الملف الثاني</span></a><a class="country" href="predictions/zimbabwe-2027-dossier-1.html"><strong>زيمبابوي</strong><small>Zimbabwe</small><span class="tag">الملف الأول</span></a><a class="country" href="predictions/zimbabwe-2027-dossier-2.html"><strong>زيمبابوي</strong><small>Zimbabwe</small><span class="tag">الملف الثاني</span></a></div></section>
-<section class="panel"><h2 class="gold">الملفات العالمية</h2><div class="grid"><a class="country" href="predictions/global-01-war-and-international-tensions.html"><strong>الحروب والتوترات الدولية</strong><small>War and international tensions</small></a><a class="country" href="predictions/global-02-strikes-and-military-escalation.html"><strong>الضربات والتصعيد العسكري</strong><small>Strikes and military escalation</small></a><a class="country" href="predictions/global-03-assassinations-and-political-violence.html"><strong>الاغتيالات والعنف السياسي</strong><small>Assassinations and political violence</small></a><a class="country" href="predictions/global-04-economy-and-markets.html"><strong>الاقتصاد والأسواق</strong><small>Economy and markets</small></a><a class="country" href="predictions/global-05-health-and-medicine.html"><strong>الصحة والطب</strong><small>Health and medicine</small></a><a class="country" href="predictions/global-06-technology-and-artificial-intelligence.html"><strong>التكنولوجيا والذكاء الاصطناعي</strong><small>Technology and artificial intelligence</small></a><a class="country" href="predictions/global-07-weather-and-natural-disasters.html"><strong>الطقس والكوارث الطبيعية</strong><small>Weather and natural disasters</small></a><a class="country" href="predictions/global-08-energy-and-resources.html"><strong>الطاقة والموارد</strong><small>Energy and resources</small></a><a class="country" href="predictions/global-09-migration-and-displacement.html"><strong>الهجرة واللجوء</strong><small>Migration and displacement</small></a><a class="country" href="predictions/global-10-global-sports.html"><strong>الرياضة العالمية</strong><small>Global sports</small></a></div></section>
-<section class="panel"><h2 class="gold">عن ELIAS SPIRIT</h2><p>موسوعة توقعات 2027 من إعداد الياس، بصياغة لبنانية مباشرة، مع صفحات مستقلة للدول وملفات خاصة بالموضوعات العالمية.</p><p dir="ltr">A personal outlook for 2027 by Elias, presented in Lebanese Arabic and German.</p><div class="social"><a href="https://www.facebook.com/eliasofspirit" target="_blank">Facebook: eliasofspirit</a><a href="https://www.tiktok.com/elias.spirit" target="_blank">TikTok: elias.spirit</a></div></section></main></div><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080a10">
+<title>ELIAS SPIRIT | موسوعة توقعات 2027</title>
+
+<style>
+:root {
+  --gold:#d8b56e;
+  --gold2:#f2d69a;
+  --bg:#070910;
+  --panel:#111722;
+  --text:#f4efe5;
+  --muted:#a9afbd;
+  --line:#343c4b;
+  --red:#812d3b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--text);
+  background:
+    radial-gradient(ellipse at 50% 0%,#263246 0%,#101521 35%,#070910 75%);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.9;
+  min-height:100vh;
+}
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.13;
+  background-image:
+    radial-gradient(#d8b56e 1px,transparent 1px),
+    linear-gradient(120deg,transparent 49.8%,#d8b56e 50%,transparent 50.2%);
+  background-size:75px 75px,250px 250px;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--gold)}
+.hidden{display:none!important}
+.container{width:min(1150px,92%);margin:auto}
+.gold{color:var(--gold)}
+.muted{color:var(--muted)}
+.brand{
+  color:var(--gold);
+  font-family:Georgia,serif;
+  font-weight:bold;
+  letter-spacing:5px;
+  font-size:13px;
+}
+h1,h2,h3{line-height:1.4}
+h1{font-size:clamp(34px,6vw,65px)}
+h2{font-size:clamp(23px,4vw,34px)}
+.hero{text-align:center;padding:65px 15px 40px}
+.hero h1{margin:12px 0}
+.hero p{max-width:760px;margin:12px auto;color:var(--muted)}
+.panel{
+  background:linear-gradient(145deg,#172130ed,#0d121bed);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:25px;
+  margin:22px 0;
+  box-shadow:0 20px 60px #0007;
+}
+.btn{
+  background:linear-gradient(135deg,#d8b56e,#92703b);
+  color:#14110b;
+  border:0;
+  padding:12px 23px;
+  border-radius:30px;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn.secondary{
+  color:var(--gold2);
+  background:#1b2431;
+  border:1px solid #77613e;
+}
+.field{
+  background:#080d15;
+  color:white;
+  border:1px solid #566071;
+  padding:13px;
+  border-radius:10px;
+  width:min(340px,100%);
+}
+.gate{
+  position:fixed;
+  inset:0;
+  z-index:20;
+  background:radial-gradient(circle at center,#253044,#05060a 72%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+}
+.gatebox{
+  width:min(570px,100%);
+  text-align:center;
+  background:#0d131e;
+  border:1px solid #9a7948;
+  border-radius:25px;
+  padding:32px 24px;
+  box-shadow:0 0 90px #000;
+}
+.mask{
+  width:135px;
+  height:145px;
+  margin:0 auto 20px;
+  position:relative;
+  border:2px solid var(--gold);
+  border-radius:48% 48% 42% 42%;
+  background:linear-gradient(145deg,#252c37,#080a0e);
+  box-shadow:0 0 35px #d8b56e33;
+}
+.mask:before{
+  content:"";
+  position:absolute;
+  top:48px;
+  left:23px;
+  right:23px;
+  height:20px;
+  background:#050609;
+  border-radius:50%;
+  border-top:2px solid #92703b;
+}
+.mask:after{
+  content:"ELIAS SPIRIT";
+  position:absolute;
+  bottom:18px;
+  left:0;
+  right:0;
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:2px;
+}
+.loading{
+  position:fixed;
+  z-index:19;
+  inset:0;
+  display:grid;
+  place-items:center;
+  padding:20px;
+  text-align:center;
+  background:radial-gradient(circle at center,#1d293b,#050609 75%);
+}
+.loadingbox{width:min(600px,100%)}
+.loadingbox h2{color:var(--gold)}
+.progress{
+  height:7px;
+  width:min(420px,90%);
+  background:#28303c;
+  border-radius:10px;
+  margin:25px auto;
+  overflow:hidden;
+}
+.progress span{
+  display:block;
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#812d3b,#d8b56e);
+  transition:width .25s;
+}
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:15px 0;
+  border-bottom:1px solid var(--line);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:13px;
+}
+.country-card,.topic-card{
+  display:block;
+  color:var(--text);
+  background:#111925;
+  border:1px solid #303b4b;
+  border-radius:14px;
+  padding:16px;
+  text-decoration:none;
+  cursor:pointer;
+  transition:.2s;
+}
+.country-card:hover,.topic-card:hover{
+  border-color:var(--gold);
+  transform:translateY(-3px);
+}
+.country-card small{
+  display:block;
+  color:var(--muted);
+  direction:ltr;
+  text-align:right;
+}
+.search{width:min(450px,100%);margin:10px 0 20px}
+.tag{
+  display:inline-block;
+  border:1px solid #806b47;
+  color:var(--gold);
+  border-radius:30px;
+  padding:3px 12px;
+  font-size:12px;
+}
+.content{
+  max-width:900px;
+  margin:25px auto;
+}
+.content p{
+  font-size:18px;
+  line-height:2.1;
+  margin:0 0 24px;
+  color:#e7e2d9;
+}
+.content h2{color:var(--gold)}
+.dossier-nav{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:20px 0;
+}
+.dossier-nav button.active{
+  background:var(--gold);
+  color:#111;
+}
+.social{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  padding:25px;
+}
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+}
+@media(max-width:600px){
+  .panel{padding:17px}
+  .content p{font-size:16px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ALTERSÜBERPRÜFUNG -->
+<div id="ageGate" class="gate">
+  <div class="gatebox">
+    <div class="mask"></div>
+    <div class="brand">ELIAS SPIRIT</div>
+    <h1>موسوعة توقعات <span class="gold">2027</span></h1>
+    <p class="muted">
+      أهلاً وسهلاً في عالم الياس سبيريت.
+      قبل الدخول، أدخل تاريخ ميلادك.
+    </p>
+    <p>تاريخ الميلاد</p>
+    <input id="birthDate" class="field" type="date">
+    <br><br>
+    <button class="btn" onclick="verifyAge()">دخول الموسوعة</button>
+    <p class="muted" style="font-size:12px">
+      الدخول مخصص للأشخاص بعمر 18 سنة وما فوق.
+    </p>
+    <p class="muted" dir="ltr">Welcome to ELIAS SPIRIT.</p>
+  </div>
+</div>
+
+<!-- 10 SEKUNDEN ALTERSPRÜFUNG -->
+<div id="ageLoading" class="loading hidden">
+  <div class="loadingbox">
+    <div class="brand">ELIAS SPIRIT</div>
+    <h1>لحظات قبل الدخول</h1>
+    <h2 id="ageMessage">إلياس عم يحضّر التوقعات…</h2>
+    <div class="progress"><span id="ageProgress"></span></div>
+    <p class="muted">عم يتم التحقق من المعلومات</p>
+  </div>
+</div>
+
+<!-- ALTER UND STERNZEICHEN -->
+<div id="welcome" class="gate hidden">
+  <div class="gatebox">
+    <div class="mask"></div>
+    <div class="brand">ELIAS SPIRIT</div>
+    <h1 class="gold">تم التحقق بنجاح</h1>
+    <h2 id="ageResult"></h2>
+    <h2 id="zodiacResult" class="gold"></h2>
+    <p>أهلاً فيك بعالم توقعات سنة 2027.</p>
+    <button class="btn" onclick="startZodiacLoading()">تابع</button>
+  </div>
+</div>
+
+<!-- 30 SEKUNDEN STERNZEICHEN -->
+<div id="zodiacLoading" class="loading hidden">
+  <div class="loadingbox">
+    <div class="brand">ELIAS SPIRIT · 2027</div>
+    <h1>قراءة برجك</h1>
+    <h2 id="zodiacMessage">عم نحضّر قراءة برجك…</h2>
+    <div class="progress"><span id="zodiacProgress"></span></div>
+    <p class="muted">كل شي بوقته… خليك معنا</p>
+  </div>
+</div>
+
+<!-- HAUPTSEITE -->
+<div id="website" class="hidden">
+
+<header class="hero container">
+  <div class="brand">ELIAS SPIRIT</div>
+  <h1>موسوعة توقعات <span class="gold">2027</span></h1>
+  <p>
+    عالم الياس سبيريت — قراءة شخصية للأحداث والتحولات
+    في لبنان والعالم خلال سنة 2027.
+  </p>
+  <p dir="ltr">
+    ELIAS SPIRIT — Persönliche Jahresdeutungen für 2027.
+  </p>
+  <span class="tag">توقعات شخصية الياس · 06.06.2026</span>
+  <div style="margin-top:22px">
+    <button class="btn secondary" onclick="setLanguage('ar')">العربية</button>
+    <button class="btn secondary" onclick="setLanguage('de')">Deutsch</button>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="panel">
+  <h2 class="gold">رسالة الياس</h2>
+  <p>
+    أهلاً وسهلاً فيكن بموسوعة ELIAS SPIRIT لسنة 2027.
+    هون رح تلاقوا قراءة الياس الشخصية لمختلف الدول والملفات
+    العالمية. كل دولة إلها ملفّين منفصلين، وكل ملف إلو زاويته
+    الخاصة وتفاصيله المختلفة.
+  </p>
+  <p dir="ltr">
+    Willkommen bei ELIAS SPIRIT 2027. Jedes Land erhält zwei
+    eigenständige Dossiers mit unterschiedlichen Schwerpunkten.
+  </p>
+</section>
+
+<section class="panel">
+  <h2 class="gold">توقعات جميع دول العالم</h2>
+  <p class="muted">اختار الدولة لفتح الملف الأول أو الملف الثاني.</p>
+  <input id="countrySearch" class="field search"
+         placeholder="ابحث عن دولة..."
+         oninput="filterCountries()">
+  <div id="countryGrid" class="grid"></div>
+</section>
+
+<section class="panel">
+  <h2 class="gold">الملفات العالمية لسنة 2027</h2>
+  <div id="topicGrid" class="grid"></div>
+</section>
+
+<section class="panel">
+  <h2 class="gold">توقعات الأبراج 2027</h2>
+  <p>
+    سنة 2027 تحمل في هذه القراءة الشخصية محاور تتعلق بالعمل
+    والعلاقات والمال والطموح والتغييرات الشخصية.
+    اختر برجك لمشاهدة القراءة الخاصة به.
+  </p>
+  <div id="signGrid" class="grid"></div>
+</section>
+
+<section class="panel">
+  <h2 class="gold">عن ELIAS SPIRIT</h2>
+  <p>
+    توقعات شخصية الياس — كُتبت ابتداءً من 06.06.2026.
+    هذه قراءة شخصية للأحداث المستقبلية وليست تقريراً إخبارياً
+    أو تأكيداً لوقائع لم تحدث.
+  </p>
+  <p dir="ltr">
+    Elias' persönliche Deutungen, verfasst ab dem 06.06.2026.
+  </p>
+  <div class="social">
+    <a href="https://www.facebook.com/eliasofspirit" target="_blank">
+      Facebook — ELIAS SPIRIT
+    </a>
+    <a href="https://www.tiktok.com/elias.spirit" target="_blank">
+      TikTok — ELIAS SPIRIT
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  ELIAS SPIRIT · 2027 · Alle Rechte vorbehalten
+</footer>
+</div>
+
+<!-- ANZEIGE EINER VORHERSAGE -->
+<div id="detailPage" class="hidden">
+  <div class="container">
+    <div class="topbar">
+      <button class="btn secondary" onclick="goHome()">← العودة للموسوعة</button>
+      <span class="brand">ELIAS SPIRIT</span>
+      <button class="btn secondary" onclick="toggleLanguage()">AR / DE</button>
+    </div>
+    <main class="content panel">
+      <span class="tag">ELIAS SPIRIT · 2027</span>
+      <h1 id="detailTitle"></h1>
+      <div class="dossier-nav" id="dossierButtons"></div>
+      <h2 id="detailSubtitle"></h2>
+      <div id="detailText"></div>
+      <p class="gold">توقعات شخصية الياس — 06.06.2026</p>
+      <div class="social">
+        <a href="https://www.facebook.com/eliasofspirit" target="_blank">Facebook</a>
+        <a href="https://www.tiktok.com/elias.spirit" target="_blank">TikTok</a>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+/* ---------------------------------------
+   LÄNDERLISTE
+--------------------------------------- */
+
+const countries = [
+["أفغانستان","Afghanistan"],["ألبانيا","Albania"],
+["الجزائر","Algeria"],["أندورا","Andorra"],
+["أنغولا","Angola"],["أنتيغوا وباربودا","Antigua and Barbuda"],
+["الأرجنتين","Argentina"],["أرمينيا","Armenia"],
+["أستراليا","Australia"],["النمسا","Austria"],
+["أذربيجان","Azerbaijan"],["الباهاما","Bahamas"],
+["البحرين","Bahrain"],["بنغلادش","Bangladesh"],
+["باربادوس","Barbados"],["بيلاروسيا","Belarus"],
+["بلجيكا","Belgium"],["بليز","Belize"],
+["بنين","Benin"],["بوتان","Bhutan"],
+["بوليفيا","Bolivia"],["البوسنة والهرسك","Bosnia and Herzegovina"],
+["بوتسوانا","Botswana"],["البرازيل","Brazil"],
+["بروناي","Brunei"],["بلغاريا","Bulgaria"],
+["بوركينا فاسو","Burkina Faso"],["بوروندي","Burundi"],
+["الرأس الأخضر","Cabo Verde"],["كمبوديا","Cambodia"],
+["الكاميرون","Cameroon"],["كندا","Canada"],
+["جمهورية أفريقيا الوسطى","Central African Republic"],
+["تشاد","Chad"],["تشيلي","Chile"],["الصين","China"],
+["كولومبيا","Colombia"],["جزر القمر","Comoros"],
+["الكونغو","Congo"],["كوستاريكا","Costa Rica"],
+["كوت ديفوار","Côte d’Ivoire"],["كرواتيا","Croatia"],
+["كوبا","Cuba"],["قبرص","Cyprus"],["التشيك","Czechia"],
+["كوريا الشمالية","North Korea"],
+["جمهورية الكونغو الديمقراطية","DR Congo"],
+["الدنمارك","Denmark"],["جيبوتي","Djibouti"],
+["دومينيكا","Dominica"],
+["جمهورية الدومينيكان","Dominican Republic"],
+["الإكوادور","Ecuador"],["مصر","Egypt"],
+["السلفادور","El Salvador"],["غينيا الاستوائية","Equatorial Guinea"],
+["إريتريا","Eritrea"],["إستونيا","Estonia"],
+["إسواتيني","Eswatini"],["إثيوبيا","Ethiopia"],
+["فيجي","Fiji"],["فنلندا","Finland"],["فرنسا","France"],
+["الغابون","Gabon"],["غامبيا","Gambia"],
+["جورجيا","Georgia"],["ألمانيا","Germany"],
+["غانا","Ghana"],["اليونان","Greece"],
+["غرينادا","Grenada"],["غواتيمالا","Guatemala"],
+["غينيا","Guinea"],["غينيا بيساو","Guinea-Bissau"],
+["غيانا","Guyana"],["هايتي","Haiti"],
+["هندوراس","Honduras"],["المجر","Hungary"],
+["آيسلندا","Iceland"],["الهند","India"],
+["إندونيسيا","Indonesia"],["إيران","Iran"],
+["العراق","Iraq"],["إيرلندا","Ireland"],
+["إسرائيل","Israel"],["إيطاليا","Italy"],
+["جامايكا","Jamaica"],["اليابان","Japan"],
+["الأردن","Jordan"],["كازاخستان","Kazakhstan"],
+["كينيا","Kenya"],["كيريباتي","Kiribati"],
+["الكويت","Kuwait"],["قرغيزستان","Kyrgyzstan"],
+["لاوس","Laos"],["لاتفيا","Latvia"],
+["لبنان","Lebanon"],["ليسوتو","Lesotho"],
+["ليبيريا","Liberia"],["ليبيا","Libya"],
+["ليختنشتاين","Liechtenstein"],["ليتوانيا","Lithuania"],
+["لوكسمبورغ","Luxembourg"],["مدغشقر","Madagascar"],
+["مالاوي","Malawi"],["ماليزيا","Malaysia"],
+["المالديف","Maldives"],["مالي","Mali"],
+["مالطا","Malta"],["جزر مارشال","Marshall Islands"],
+["موريتانيا","Mauritania"],["موريشيوس","Mauritius"],
+["المكسيك","Mexico"],["ميكرونيزيا","Micronesia"],
+["مولدوفا","Moldova"],["موناكو","Monaco"],
+["منغوليا","Mongolia"],["الجبل الأسود","Montenegro"],
+["المغرب","Morocco"],["موزمبيق","Mozambique"],
+["ميانمار","Myanmar"],["ناميبيا","Namibia"],
+["ناورو","Nauru"],["نيبال","Nepal"],
+["هولندا","Netherlands"],["نيوزيلندا","New Zealand"],
+["نيكاراغوا","Nicaragua"],["النيجر","Niger"],
+["نيجيريا","Nigeria"],["مقدونيا الشمالية","North Macedonia"],
+["النرويج","Norway"],["عُمان","Oman"],
+["باكستان","Pakistan"],["بالاو","Palau"],
+["فلسطين","Palestine"],["بنما","Panama"],
+["بابوا غينيا الجديدة","Papua New Guinea"],
+["باراغواي","Paraguay"],["بيرو","Peru"],
+["الفلبين","Philippines"],["بولندا","Poland"],
+["البرتغال","Portugal"],["قطر","Qatar"],
+["كوريا الجنوبية","South Korea"],["رومانيا","Romania"],
+["روسيا","Russia"],["رواندا","Rwanda"],
+["سانت كيتس ونيفيس","Saint Kitts and Nevis"],
+["سانت لوسيا","Saint Lucia"],
+["سانت فنسنت والغرينادين","Saint Vincent and the Grenadines"],
+["ساموا","Samoa"],["سان مارينو","San Marino"],
+["ساو تومي وبرينسيب","Sao Tome and Principe"],
+["السعودية","Saudi Arabia"],["السنغال","Senegal"],
+["صربيا","Serbia"],["سيشل","Seychelles"],
+["سيراليون","Sierra Leone"],["سنغافورة","Singapore"],
+["سلوفاكيا","Slovakia"],["سلوفينيا","Slovenia"],
+["جزر سليمان","Solomon Islands"],["الصومال","Somalia"],
+["جنوب أفريقيا","South Africa"],["جنوب السودان","South Sudan"],
+["إسبانيا","Spain"],["سريلانكا","Sri Lanka"],
+["السودان","Sudan"],["سورينام","Suriname"],
+["السويد","Sweden"],["سويسرا","Switzerland"],
+["سوريا","Syria"],["طاجيكستان","Tajikistan"],
+["تنزانيا","Tanzania"],["تايلاند","Thailand"],
+["تيمور الشرقية","Timor-Leste"],["توغو","Togo"],
+["تونغا","Tonga"],["ترينيداد وتوباغو","Trinidad and Tobago"],
+["تونس","Tunisia"],["تركيا","Türkiye"],
+["تركمانستان","Turkmenistan"],["توفالو","Tuvalu"],
+["أوغندا","Uganda"],["أوكرانيا","Ukraine"],
+["الإمارات","United Arab Emirates"],
+["المملكة المتحدة","United Kingdom"],
+["الولايات المتحدة","United States"],
+["أوروغواي","Uruguay"],["أوزبكستان","Uzbekistan"],
+["فانواتو","Vanuatu"],["الفاتيكان","Vatican City"],
+["فنزويلا","Venezuela"],["فيتنام","Vietnam"],
+["اليمن","Yemen"],["زامبيا","Zambia"],
+["زيمبابوي","Zimbabwe"]
+];
+
+/* ---------------------------------------
+   THEMEN DER WELT
+--------------------------------------- */
+
+const topics = [
+["الحروب والتوترات الدولية","Kriege und internationale Spannungen",
+"الياس بشوف إن سنة 2027 رح تحمل تحولات مهمة في العلاقات الدولية. رح تتركز الأنظار على المفاوضات والتحالفات وأمن الحدود والقرارات السياسية. رح تكون قدرة الأطراف على الوصول إلى تفاهمات من أبرز العوامل المؤثرة في استقرار المناطق المختلفة."],
+["الضربات والتصعيد العسكري","Militärische Eskalationen und Angriffe",
+"رح تكون أخبار التصعيد والضربات العسكرية من الملفات البارزة خلال 2027. الياس بيركّز على انعكاس هالتطورات على الاستقرار الإقليمي، البنية التحتية، حركة السفر، الاقتصاد والخدمات الأساسية. رح يبقى المسار الدبلوماسي والتهدئة عنوانين مهمين في المشهد."],
+["الاغتيالات والعنف السياسي","Attentate und politische Gewalt",
+"الياس بشوف إن أمن الشخصيات العامة ومواجهة العنف السياسي رح يكونوا من المواضيع الحساسة. رح يزداد الاهتمام بحماية المؤسسات والتحقيقات المستقلة والمحاسبة القانونية، ورح يكون تأثير العنف على الاستقرار والثقة العامة موضع نقاش واسع."],
+["الاقتصاد العالمي","Weltwirtschaft",
+"رح تكون كلفة المعيشة وأسعار الطاقة والتجارة وسلاسل الإمداد من الملفات الأساسية. رح تبرز أهمية القرارات النقدية والمالية وقدرة الدول والشركات على التأقلم مع التغيرات العالمية."],
+["الصحة والطب","Gesundheit und Medizin",
+"رح يتوسع الاهتمام بالأبحاث الطبية والتشخيص المبكر وتطوير العلاجات والصحة النفسية. رح تكون جودة الخدمات الصحية والوصول العادل إلى العلاج من أبرز التحديات والموضوعات."],
+["الذكاء الاصطناعي","Künstliche Intelligenz",
+"الياس بشوف إن الذكاء الاصطناعي رح يدخل أكثر في التعليم والعمل والإدارة والخدمات. رح يتوسع النقاش حول الخصوصية والوظائف والأمن الرقمي وتنظيم الاستخدام."],
+["الطقس والكوارث الطبيعية","Wetter und Naturkatastrophen",
+"رح يبقى تغيّر المناخ والطقس القاسي والحرائق والفيضانات والعواصف من الملفات اللي بتحتاج استعداداً أكبر. رح تبرز أهمية الإنذار المبكر وحماية البنية التحتية."],
+["الطاقة والموارد","Energie und Ressourcen",
+"رح تتجه الأنظار إلى أمن الطاقة ومصادر الطاقة المتجددة والمعادن الحيوية وشبكات الكهرباء. رح تكون الشراكات والاستثمارات والتكنولوجيا عوامل مؤثرة في توازنات الدول."],
+["الهجرة واللجوء","Migration und Flucht",
+"رح يستمر ملف الهجرة واللجوء في التأثير على السياسات والعلاقات الدولية. رح تتقدم قضايا الاندماج والتعليم والعمل وحماية العائلات إلى الواجهة."],
+["الفضاء والعلوم","Weltraum und Wissenschaft",
+"رح تتوسع المنافسة العلمية في استكشاف الفضاء والأقمار الصناعية والاتصالات والأبحاث المتقدمة. رح تكون الشراكات العلمية والتكنولوجيا من المحاور المهمة."],
+["الرياضة العالمية","Weltsport",
+"رح يحمل المشهد الرياضي منافسات كبيرة وتحولات في الاستثمار والإدارة والإعلام. رح تبرز المواهب الشابة والتكنولوجيا في التدريب والتحكيم."]
+];
+
+/* ---------------------------------------
+   STERNZEICHEN
+--------------------------------------- */
+
+const zodiacSigns = [
+["الجدي","Capricorn",1,19],
+["الدلو","Aquarius",1,20],
+["الحوت","Pisces",2,19],
+["الحمل","Aries",3,21],
+["الثور","Taurus",4,20],
+["الجوزاء","Gemini",5,21],
+["السرطان","Cancer",6,21],
+["الأسد","Leo",7,23],
+["العذراء","Virgo",8,23],
+["الميزان","Libra",9,23],
+["العقرب","Scorpio",10,23],
+["القوس","Sagittarius",11,22]
+];
+
+function getZodiac(month,day){
+  if((month===12&&day>=22)||(month===1&&day<=19))
+    return zodiacSigns[0];
+
+  for(let i=1;i<zodiacSigns.length;i++){
+    const s=zodiacSigns[i];
+    if(month===s[2]&&day>=s[3])return s;
+  }
+
+  if(month===1&&day>=20)return zodiacSigns[1];
+  if(month===2&&day>=19)return zodiacSigns[2];
+  if(month===3&&day>=21)return zodiacSigns[3];
+  if(month===4&&day>=20)return zodiacSigns[4];
+  if(month===5&&day>=21)return zodiacSigns[5];
+  if(month===6&&day>=21)return zodiacSigns[6];
+  if(month===7&&day>=23)return zodiacSigns[7];
+  if(month===8&&day>=23)return zodiacSigns[8];
+  if(month===9&&day>=23)return zodiacSigns[9];
+  if(month===10&&day>=23)return zodiacSigns[10];
+  if(month===11&&day>=22)return zodiacSigns[11];
+
+  return zodiacSigns[0];
+}
+
+function calculateAge(date){
+  const birth=new Date(date+"T00:00:00");
+  const now=new Date();
+  let age=now.getFullYear()-birth.getFullYear();
+
+  if(now.getMonth()<birth.getMonth()||
+    (now.getMonth()===birth.getMonth()&&now.getDate()<birth.getDate())){
+    age--;
+  }
+  return age;
+}
+
+let visitorZodiac=null;
+let visitorAge=0;
+
+/* ---------------------------------------
+   ALTERSPRÜFUNG: 10 SEKUNDEN
+--------------------------------------- */
+
+function verifyAge(){
+  const date=document.getElementById("birthDate").value;
+
+  if(!date){
+    alert("من فضلك أدخل تاريخ ميلادك.");
+    return;
+  }
+
+  const birth=new Date(date+"T00:00:00");
+  if(birth>new Date()){
+    alert("تاريخ الميلاد غير صحيح.");
+    return;
+  }
+
+  visitorAge=calculateAge(date);
+
+  if(visitorAge<18){
+    alert("الدخول مخصص للأشخاص بعمر 18 سنة وما فوق.");
+    return;
+  }
+
+  visitorZodiac=getZodiac(
+    Number(date.slice(5,7)),
+    Number(date.slice(8,10))
+  );
+
+  document.getElementById("ageGate").classList.add("hidden");
+  document.getElementById("ageLoading").classList.remove("hidden");
+
+  const messages=[
+    "إلياس عم يحضّر التوقعات…",
+    "إلياس حاط هاد النظام كرمالك",
+    "شكراً لأنك زرت الصفحة",
+    "الياس عارف إنك بدك تعرف كل شي… طول بالك",
+    "خد نفس…",
+    "عم نجهّز بوابة سنة 2027",
+    "وهي التوقعات… تفضل"
+  ];
+
+  let seconds=0;
+  const timer=setInterval(()=>{
+    seconds++;
+    document.getElementById("ageProgress").style.width=
+      (seconds*10)+"%";
+
+    const index=Math.min(
+      Math.floor(seconds/1.5),
+      messages.length-1
+    );
+
+    document.getElementById("ageMessage").textContent=messages[index];
+
+    if(seconds>=10){
+      clearInterval(timer);
+
+      document.getElementById("ageLoading").classList.add("hidden");
+      document.getElementById("welcome").classList.remove("hidden");
+
+      document.getElementById("ageResult").textContent=
+        "مظبوط، عمرك "+visitorAge+" سنة";
+
+      document.getElementById("zodiacResult").textContent=
+        "برجك "+visitorZodiac[0]+" — "+visitorZodiac[1];
+    }
+  },1000);
+}
+
+/* ---------------------------------------
+   30 SEKUNDEN STERNZEICHEN-VORBEREITUNG
+--------------------------------------- */
+
+function startZodiacLoading(){
+  document.getElementById("welcome").classList.add("hidden");
+  document.getElementById("zodiacLoading").classList.remove("hidden");
+
+  const messages=[
+    "قراءة طاقة برج "+visitorZodiac[0]+" في 2027…",
+    "التركيز على العمل والمال والعلاقات",
+    "محطات مفصلية وتغيّرات في الأولويات",
+    "إلياس عم يجمع خيوط السنة…",
+    "القراءة عم تقترب من نهايتها",
+    "بقي القليل… جهّز حالك"
+  ];
+
+  let seconds=0;
+
+  const timer=setInterval(()=>{
+    seconds++;
+
+    document.getElementById("zodiacProgress").style.width=
+      (seconds/30*100)+"%";
+
+    const index=Math.min(
+      Math.floor(seconds/5),
+      messages.length-1
+    );
+
+    document.getElementById("zodiacMessage").textContent=
+      messages[index];
+
+    if(seconds>=30){
+      clearInterval(timer);
+      document.getElementById("zodiacLoading").classList.add("hidden");
+      document.getElementById("website").classList.remove("hidden");
+    }
+  },1000);
+}
+
+/* ---------------------------------------
+   LÄNDERKARTEN
+--------------------------------------- */
+
+function renderCountries(){
+  const grid=document.getElementById("countryGrid");
+  grid.innerHTML="";
+
+  countries.forEach((country,index)=>{
+    const card=document.createElement("div");
+    card.className="country-card";
+    card.dataset.search=(country[0]+" "+country[1]).toLowerCase();
+
+    card.innerHTML=`
+      <strong>${country[0]}</strong>
+      <small>${country[1]}</small>
+      <div style="margin-top:10px;display:flex;gap:7px;flex-wrap:wrap">
+        <button class="btn secondary" onclick="openCountry(${index},1)">
+          الملف الأول
+        </button>
+        <button class="btn secondary" onclick="openCountry(${index},2)">
+          الملف الثاني
+        </button>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function filterCountries(){
+  const q=document.getElementById("countrySearch").value.toLowerCase();
+
+  document.querySelectorAll(".country-card").forEach(card=>{
+    card.style.display=card.dataset.search.includes(q)?"block":"none";
+  });
+}
+
+/* ---------------------------------------
+   ZWEI UNTERSCHIEDLICHE DOSSIERS PRO LAND
+--------------------------------------- */
+
+const dossierOne=[
+"الياس بشوف إن سنة 2027 رح تحمل لهذا البلد مرحلة إعادة ترتيب للأولويات. النقاش العام رح يتركّز على الاستقرار وفرص العمل وقدرة المؤسسات على تحويل الوعود إلى خطوات ملموسة. العيون رح تكون على القرارات اللي بتنعكس مباشرة على حياة الناس، وعلى الفجوة بين الخطاب السياسي والنتائج اليومية.",
+"على المستوى الاقتصادي، الصورة اللي برسمها الياس فيها حركة بين الحذر والرغبة بالتجديد. رح يبرز سؤال القدرة الشرائية وحركة التجارة والاستثمار، وكيف رح تتعامل القطاعات الأساسية مع التغيّرات الإقليمية والدولية. التفاصيل الصغيرة بحياة المواطنين رح تكون مقياس الحكم الحقيقي على المرحلة.",
+"سياسياً، رح نشهد نقاشات حول شكل الإدارة والتحالفات والخيارات الاستراتيجية. رح تكون الثقة العامة موضوعاً أساسياً، وأي خطوة إصلاحية رح تُقاس بقدرتها على الاستمرار وبنتائجها الفعلية. البلد رح يكون أمام اختبار بين المصالح الضيقة والحاجة إلى رؤية أوسع.",
+"أما اجتماعياً، فالياس بيركّز على الشباب والتعليم والهجرة وفرص بناء مستقبل مستقر. رح ترتفع أهمية المبادرات المحلية والعمل المجتمعي، ورح تظهر قصص نجاح مرتبطة بالتكنولوجيا والمشاريع الصغيرة والتعاون بين الناس.",
+"إقليمياً ودولياً، رح تتأثر خيارات البلد بحركة العلاقات مع الجوار وبالتحولات في التجارة والطاقة والأمن. ملف الحدود والتعاون الدبلوماسي رح يحضر بقوة، ورح يكون واضح إن القرارات الداخلية ما عادت منفصلة عن المشهد العالمي.",
+"وبالنسبة للملفات الأمنية والعسكرية، الياس بيشوف إن سنة 2027 رح تضع الاستقرار والجاهزية السياسية أمام امتحان مستمر. رح تبقى أخبار التوترات والتحركات والوساطات حاضرة، فيما رح يكون أثرها على المدنيين والخدمات والاقتصاد موضع اهتمام واسع."
+];
+
+const dossierTwo=[
+"بقراءته الثانية لسنة 2027، الياس بيرجع إلى هذا البلد من زاوية مختلفة: كيف رح تتفاعل المؤسسات والناس مع القرارات الكبيرة؟ رح نشوف اهتماماً أكبر بالمحاسبة والشفافية، ورح تصير قدرة الجهات الرسمية على شرح خياراتها جزءاً من النقاش اليومي.",
+"اقتصادياً، رح تبرز ملفات الأسعار والسكن والطاقة وفرص العمل. أصحاب المؤسسات الصغيرة والعاملون والطلاب رح يكونوا في قلب الأسئلة، ورح تتجه الأنظار إلى الحلول العملية اللي بتخفف الضغط وتفتح مجالات جديدة للنمو.",
+"على صعيد السياسة الداخلية، رح تتقدم ملفات الإدارة والقوانين والعلاقة بين السلطات إلى الواجهة. الياس بشوف إن الرأي العام رح يطلب نتائج قابلة للقياس، ورح يكون لأي تفاهم سياسي أثر مباشر على وتيرة العمل وعلى ثقة الناس.",
+"الملف الاجتماعي رح يحمل نقاشاً حول الهوية والانتماء والتنوع ودور الجيل الجديد. الثقافة والإعلام والتعليم رح يكونوا مساحات أساسية للتعبير، ورح تظهر مبادرات بتربط الخبرة المحلية بالأفكار الحديثة.",
+"في العلاقات الخارجية، رح تكون المفاوضات والشراكات التجارية والتعاون العلمي والطاقة من الملفات اللي تستحق المتابعة. رح تتبدل الأولويات بحسب التطورات الدولية، ورح يظل الحفاظ على المصالح الوطنية عنواناً مركزياً.",
+"أما أخبار الحروب والتصعيد والضربات والتوترات، فرح تبقى من أكثر العناوين جذباً للانتباه خلال السنة. الياس بيركّز على التحولات السياسية والأمنية اللي بترافقها، وعلى أثرها على حياة الناس والبنية التحتية وحركة النزوح والخدمات."
+];
+
+const dossierOneGerman=[
+"Für 2027 zeichnet sich in dieser persönlichen Deutung eine Phase neuer Prioritäten ab. Im Mittelpunkt stehen Stabilität, Arbeitsmöglichkeiten und die Frage, ob öffentliche Institutionen konkrete Verbesserungen erreichen.",
+"Die wirtschaftliche Entwicklung wird zwischen Vorsicht und Erneuerung stehen. Kaufkraft, Handel, Investitionen und die Belastbarkeit wichtiger Branchen prägen die öffentliche Debatte.",
+"Politisch rücken Vertrauen, neue Bündnisse und die Qualität staatlicher Entscheidungen in den Vordergrund. Entscheidend wird sein, ob angekündigte Reformen im Alltag spürbar werden.",
+"Gesellschaftlich gewinnen junge Menschen, Bildung, Migration und lokale Initiativen an Bedeutung. Technologie und kleinere Unternehmen können neue Chancen eröffnen.",
+"Außenpolitisch beeinflussen regionale Beziehungen, Energiefragen, Handel und Diplomatie die Handlungsspielräume. Dialog und Vermittlung bleiben wichtige Wege zur Entspannung.",
+"Sicherheitsfragen und militärische Spannungen bleiben Teil der öffentlichen Diskussion. Besonders sichtbar werden ihre politischen und gesellschaftlichen Folgen sowie die Bedeutung von Deeskalation."
+];
+
+const dossierTwoGerman=[
+"Diese zweite persönliche Lesart für 2027 betrachtet das Land aus einem anderen Blickwinkel: Wie reagieren Institutionen und Bevölkerung auf wichtige Entscheidungen? Rechenschaft und Transparenz gewinnen an Gewicht.",
+"Wirtschaftlich stehen Preise, Wohnen, Energie und Beschäftigung im Mittelpunkt. Kleine Unternehmen, Beschäftigte und Studierende prägen die Suche nach alltagstauglichen Lösungen.",
+"Innenpolitisch rücken Verwaltung, Gesetzgebung und das Verhältnis staatlicher Institutionen stärker ins öffentliche Bewusstsein. Die Bevölkerung erwartet nachvollziehbare Ergebnisse.",
+"Gesellschaftliche Debatten drehen sich um Identität, Vielfalt, Kultur, Medien und die Rolle der jüngeren Generation. Bildung und neue Initiativen können wichtige Impulse setzen.",
+"Außenpolitisch bleiben Verhandlungen, Handelspartnerschaften, Forschung und Energie wichtige Themen. Internationale Entwicklungen beeinflussen die nationalen Prioritäten.",
+"Meldungen über Kriege, Eskalationen, Luftangriffe und Spannungen werden weiterhin große Aufmerksamkeit erhalten. Im Vordergrund stehen politische Veränderungen und ihre Auswirkungen auf Alltag, Infrastruktur und Versorgung."
+];
+
+let currentCountry=null;
+let currentDossier=1;
+let currentLanguage="ar";
+
+function openCountry(index,dossier){
+  currentCountry=countries[index];
+  currentDossier=dossier;
+
+  document.getElementById("website").classList.add("hidden");
+  document.getElementById("detailPage").classList.remove("hidden");
+
+  renderDossier();
+  window.scrollTo(0,0);
+}
+
+function renderDossier(){
+  const ar=currentCountry[0];
+  const de=currentCountry[1];
+
+  document.getElementById("detailTitle").textContent=
+    currentLanguage==="ar"?ar:de;
+
+  const buttons=document.getElementById("dossierButtons");
+
+  buttons.innerHTML=`
+    <button class="btn ${currentDossier===1?"active":"secondary"}"
+      onclick="changeDossier(1)">الملف الأول</button>
+    <button class="btn ${currentDossier===2?"active":"secondary"}"
+      onclick="changeDossier(2)">الملف الثاني</button>
+  `;
+
+  const isOne=currentDossier===1;
+
+  document.getElementById("detailSubtitle").textContent=
+    currentLanguage==="ar"
+    ?(isOne?"الملف الأول: المشهد العام والتحولات":"الملف الثاني: التفاصيل والملفات الحساسة")
+    :(isOne?"Dossier 1: Gesamtbild und Veränderungen":"Dossier 2: Entwicklungen und sensible Themen");
+
+  const arabic=isOne?dossierOne:dossierTwo;
+  const german=isOne?dossierOneGerman:dossierTwoGerman;
+  const paragraphs=currentLanguage==="ar"?arabic:german;
+
+  document.getElementById("detailText").innerHTML=
+    paragraphs.map(p=>`<p>${p}</p>`).join("");
+
+  document.getElementById("detailText").dir=
+    currentLanguage==="ar"?"rtl":"ltr";
+}
+
+function changeDossier(n){
+  currentDossier=n;
+  renderDossier();
+}
+
+function goHome(){
+  document.getElementById("detailPage").classList.add("hidden");
+  document.getElementById("website").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+/* ---------------------------------------
+   GLOBALE THEMEN
+--------------------------------------- */
+
+function renderTopics(){
+  const grid=document.getElementById("topicGrid");
+
+  topics.forEach((topic,index)=>{
+    const card=document.createElement("div");
+    card.className="topic-card";
+    card.innerHTML=`
+      <strong>${topic[0]}</strong>
+      <p class="muted" style="font-size:13px">${topic[1]}</p>
+      <button class="btn secondary" onclick="openTopic(${index})">اقرأ الملف</button>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function openTopic(index){
+  const topic=topics[index];
+
+  currentCountry=[topic[0],topic[1]];
+  currentDossier=1;
+
+  dossierOne[0]=topic[2];
+
+  document.getElementById("website").classList.add("hidden");
+  document.getElementById("detailPage").classList.remove("hidden");
+
+  document.getElementById("detailTitle").textContent=topic[0];
+  document.getElementById("dossierButtons").innerHTML="";
+  document.getElementById("detailSubtitle").textContent=topic[1];
+
+  document.getElementById("detailText").innerHTML=`
+    <p>${topic[2]}</p>
+    <p>رح تكون متابعة هالملف مرتبطة بالتطورات اليومية وبالقرارات اللي بتغيّر مسار الأحداث. الياس بيركّز على الصورة العامة والتحولات والانعكاسات على الناس والدول ضمن قراءته الشخصية لسنة 2027.</p>
+  `;
+
+  window.scrollTo(0,0);
+}
+
+/* ---------------------------------------
+   STERNZEICHEN-KARTEN
+--------------------------------------- */
+
+const zodiacTexts=[
+"سنة 2027 رح تحمل لمواليد الجدي تركيزاً على المسؤولية والعمل وتنظيم الأولويات. رح يكون بناء الاستقرار عنواناً مهماً، ورح تتقدم القرارات العملية على الوعود السريعة.",
+"لمواليد الدلو، الياس بشوف سنة فيها أفكار جديدة وتغييرات في طريقة التواصل والعمل. رح تبرز الصداقات والمشاريع الجماعية والتكنولوجيا.",
+"لمواليد الحوت، رح يكون التركيز على العلاقات والراحة النفسية وإعادة ترتيب الحياة الشخصية. رح تبرز أهمية الوضوح ووضع الحدود.",
+"لمواليد الحمل، رح تحمل السنة طاقة مبادرة وطموح. رح يكون العمل والمشاريع الشخصية في الواجهة، مع أهمية التروي قبل القرارات الكبيرة.",
+"لمواليد الثور، رح يكون الاستقرار المالي والمهني من أبرز المحاور. رح تتقدم مسائل البيت والعمل والموارد والخيارات طويلة الأمد.",
+"لمواليد الجوزاء، رح تكون الاتصالات والتعلم والتنقل وتوسيع العلاقات من أبرز العناوين. رح تظهر فرص مرتبطة بالمعرفة والأفكار.",
+"لمواليد السرطان، رح يكون البيت والعائلة والأمان العاطفي من المحاور المهمة. رح تبرز قرارات شخصية تتعلق بالاستقرار.",
+"لمواليد الأسد، رح تحمل السنة اهتماماً بالظهور والإبداع والعمل. رح يكون التوازن بين الطموح والراحة مهماً.",
+"لمواليد العذراء، رح تبرز التنظيمات اليومية والعمل والصحة العامة وتطوير المهارات. رح تكون التفاصيل الصغيرة مؤثرة.",
+"لمواليد الميزان، رح يكون التركيز على الشراكات والعلاقات والتعاون. رح تتقدم الحاجة إلى التوازن والوضوح في الاتفاقات.",
+"لمواليد العقرب، رح تكون سنة إعادة تقييم الأولويات والعلاقات والموارد. رح تبرز الرغبة بالتغيير وبناء مرحلة مختلفة.",
+"لمواليد القوس، رح تحمل السنة اهتماماً بالسفر والتعلم والتجارب الجديدة. رح يكون توسيع الأفق عنواناً أساسياً."
+];
+
+function renderSigns(){
+  const grid=document.getElementById("signGrid");
+
+  zodiacSigns.forEach((s,i)=>{
+    const card=document.createElement("div");
+    card.className="topic-card";
+    card.innerHTML=`
+      <strong>${s[0]}</strong>
+      <small dir="ltr" class="muted">${s[1]}</small>
+      <p class="muted">${zodiacTexts[i]}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* ---------------------------------------
+   SPRACHE
+--------------------------------------- */
+
+function setLanguage(lang){
+  currentLanguage=lang;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+
+  if(currentCountry && !document.getElementById("detailPage").classList.contains("hidden")){
+    renderDossier();
+  }
+}
+
+function toggleLanguage(){
+  setLanguage(currentLanguage==="ar"?"de":"ar");
+}
+
+/* ---------------------------------------
+   START
+--------------------------------------- */
+
+renderCountries();
+renderTopics();
+renderSigns();
+
+</script>
+</body>
+</html>
