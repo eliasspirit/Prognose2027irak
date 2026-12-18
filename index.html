@@ -1,1019 +1,966 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#08090e">
-<title>ELIAS SPIRIT | موسوعة 2027</title>
+<meta name="theme-color" content="#08090d">
+<title>ELIAS SPIRIT | موسوعة توقعات 2027</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;900&display=swap');
-
 :root{
-  --bg:#08090e;
-  --panel:#11141e;
-  --panel2:#171b28;
-  --gold:#d8b46a;
-  --red:#b72c42;
-  --text:#f4f1eb;
-  --muted:#a5a8b5;
-  --border:rgba(216,180,106,.22);
+  --bg:#08090d;
+  --panel:#11141c;
+  --panel2:#171b26;
+  --gold:#c9a45c;
+  --gold2:#f0d69b;
+  --white:#f4f0e8;
+  --muted:#a6a7b0;
+  --red:#8e3039;
+  --line:rgba(201,164,92,.25);
 }
-
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:'Cairo',sans-serif;
-  overflow-x:hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%,#24202a 0%,transparent 55%),
+    var(--bg);
+  color:var(--white);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.9;
 }
 button,input{font:inherit}
 button{cursor:pointer}
-a{color:inherit;text-decoration:none}
+a{color:inherit}
 .hidden{display:none!important}
-
-/* BACKGROUND */
-body:before{
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-3;
-  background:
-    radial-gradient(ellipse at 15% 15%,rgba(119,28,48,.20),transparent 40%),
-    radial-gradient(ellipse at 85% 70%,rgba(40,56,105,.20),transparent 45%),
-    linear-gradient(140deg,#08090e,#10121b 55%,#090a10);
+.muted{color:var(--muted)}
+.gold{color:var(--gold2)}
+.eyebrow{
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:12px;
+  text-transform:uppercase;
 }
-#particles{
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  z-index:-1;
+.section-title{
+  font-size:clamp(25px,4vw,38px);
+  margin:8px 0 20px;
+}
+hr{border:0;border-top:1px solid var(--line);margin:25px 0}
+
+/* اختيار اللغة */
+#languageScreen{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:25px;
+  background:
+    radial-gradient(circle at center,rgba(201,164,92,.12),transparent 40%),
+    #07080c;
+}
+.language-box{
+  width:min(680px,100%);
+  text-align:center;
+  padding:45px 25px;
+  border:1px solid var(--line);
+  background:rgba(15,17,24,.92);
+  box-shadow:0 20px 90px #000;
+  position:relative;
   overflow:hidden;
 }
-.particle{
+.language-box:before{
+  content:"";
   position:absolute;
-  width:3px;height:3px;
-  border-radius:50%;
-  background:var(--gold);
-  opacity:.45;
-  animation:floatParticle linear infinite;
+  inset:-100%;
+  background:conic-gradient(transparent,rgba(201,164,92,.12),transparent 30%);
+  animation:rotate 12s linear infinite;
 }
-@keyframes floatParticle{
-  from{transform:translateY(105vh) translateX(0);opacity:0}
-  15%{opacity:.5}
-  85%{opacity:.35}
-  to{transform:translateY(-10vh) translateX(50px);opacity:0}
+.language-inner{position:relative;z-index:1}
+.brand-small{font-size:13px;letter-spacing:5px;color:var(--gold)}
+.language-box h1{
+  font-size:clamp(35px,8vw,66px);
+  margin:12px 0 0;
+  letter-spacing:3px;
+}
+.language-box p{color:var(--muted)}
+.language-buttons{
+  display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:30px
+}
+.language-buttons button{
+  min-width:190px;padding:17px 25px;
+  border:1px solid var(--gold);
+  background:linear-gradient(135deg,#272019,#11141c);
+  color:var(--gold2);font-weight:bold;
+  transition:.3s;
+}
+.language-buttons button:hover{
+  transform:translateY(-5px);
+  background:#4a3820;
+  box-shadow:0 0 25px #c9a45c55;
 }
 
-/* INTRO */
-#ageGate{
-  position:fixed;inset:0;z-index:1000;
-  display:flex;align-items:center;justify-content:center;
-  padding:20px;
-  background:
-    linear-gradient(rgba(4,5,9,.83),rgba(4,5,9,.96)),
-    radial-gradient(circle at center,#3c1a29,#08090e 70%);
-}
-.gate-box{
-  width:min(480px,100%);
+/* الغلاف */
+#site{display:none}
+.hero{
+  min-height:640px;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   text-align:center;
-  padding:35px 25px;
-  border:1px solid var(--border);
-  background:rgba(14,16,24,.94);
-  box-shadow:0 0 70px #000;
-  border-radius:22px;
-  animation:appear .8s ease;
+  padding:70px 20px;
+  background:
+    linear-gradient(180deg,rgba(4,5,8,.35),#08090d 100%),
+    radial-gradient(ellipse at 50% 45%,#443323 0%,#17131a 38%,#08090d 75%);
 }
-@keyframes appear{
-  from{opacity:0;transform:translateY(25px) scale(.97)}
-  to{opacity:1;transform:none}
-}
-.logo-mark{
-  width:105px;height:105px;margin:0 auto 15px;
-  border:2px solid var(--gold);
+.hero:before,.hero:after{
+  content:"";
+  position:absolute;
+  width:480px;height:480px;border:1px solid #c9a45c22;
   border-radius:50%;
-  display:grid;place-items:center;
-  box-shadow:0 0 35px rgba(216,180,106,.22);
-  animation:pulse 3s infinite;
-  font-size:42px;
+  animation:pulse 6s ease-in-out infinite;
 }
-@keyframes pulse{
-  0%,100%{box-shadow:0 0 15px rgba(216,180,106,.15)}
-  50%{box-shadow:0 0 40px rgba(216,180,106,.48)}
+.hero:after{width:650px;height:650px;animation-delay:2s}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.hero h1{
+  font-size:clamp(38px,8vw,82px);
+  line-height:1.15;
+  margin:12px 0;
+  text-shadow:0 0 35px #c9a45c44;
 }
-.brand{
-  font-family:'Orbitron',sans-serif;
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:clamp(22px,5vw,34px);
-  font-weight:900;
+.hero .arabic-title{
+  color:var(--gold2);
+  font-size:clamp(22px,4vw,36px);
+  margin:12px 0;
 }
-.gate-box h2{margin:12px 0 5px}
-.gate-box p{color:var(--muted);font-size:14px}
-.gate-box input{
-  width:100%;padding:14px;margin:16px 0;
-  background:#080a10;color:white;
-  border:1px solid var(--border);border-radius:10px;
+.hero-description{max-width:700px;margin:20px auto;color:#d0c8ba}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.main-btn{
+  border:1px solid var(--gold);
+  color:#17120b;
+  background:linear-gradient(135deg,#f0d69b,#a77b38);
+  padding:13px 25px;font-weight:bold;
 }
-.gold-btn{
-  border:0;border-radius:10px;
-  padding:13px 22px;
-  color:#17120a;
-  background:linear-gradient(110deg,#a77b38,#f2d89a,#b78c48);
-  font-weight:900;
-  transition:.25s;
+.main-btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.outline-btn{
+  background:transparent;color:var(--gold2);
+  border:1px solid var(--gold);padding:13px 25px;
 }
-.gold-btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
-.error{color:#ff8493;min-height:25px;font-size:13px}
+.outline-btn:hover{background:#c9a45c18}
 
-/* LOADING */
-#loading{
-  position:fixed;inset:0;z-index:900;
-  background:#08090e;
-  display:flex;align-items:center;justify-content:center;
-  text-align:center;padding:20px;
+/* شخصية الغلاف */
+.figure{
+  width:155px;height:205px;margin:25px auto 10px;position:relative;
+  filter:drop-shadow(0 0 30px #c9a45c55);
+  animation:float 5s ease-in-out infinite;
 }
-.loader-content{width:min(450px,100%)}
-.spinner{
-  width:75px;height:75px;margin:0 auto 25px;
-  border:3px solid #252631;
-  border-top-color:var(--gold);
-  border-right-color:var(--red);
-  border-radius:50%;
-  animation:spin 1s linear infinite;
+.figure .head{
+  position:absolute;top:0;left:42px;width:72px;height:82px;
+  border-radius:48% 48% 38% 38%;
+  background:linear-gradient(90deg,#090a0d,#26242a,#08090c);
+  border:1px solid #c9a45c55;
 }
-@keyframes spin{to{transform:rotate(360deg)}}
-.loader-message{
-  color:var(--gold);font-size:19px;font-weight:800;
-  min-height:55px;
+.figure .hood{
+  position:absolute;top:-14px;left:22px;width:112px;height:125px;
+  border-radius:55% 55% 25% 25%;
+  border:2px solid #9a7948;
+  background:linear-gradient(120deg,#17151b,#030407 70%);
+  clip-path:polygon(50% 0,100% 30%,82% 100%,18% 100%,0 30%);
 }
-.progress{
-  height:5px;background:#252631;border-radius:9px;
-  overflow:hidden;margin-top:22px;
+.figure .eyes{
+  position:absolute;top:49px;left:57px;width:45px;height:8px;
+  background:#d8b46c;filter:blur(4px);
+  box-shadow:0 0 18px #e6c27b;
 }
-.progress span{
-  display:block;height:100%;width:0;
-  background:linear-gradient(90deg,var(--red),var(--gold));
-  transition:width .3s;
+.figure .body{
+  position:absolute;top:88px;left:5px;width:145px;height:117px;
+  background:linear-gradient(90deg,#050609,#202029,#050609);
+  clip-path:polygon(30% 0,70% 0,100% 100%,0 100%);
+  border-top:1px solid #c9a45c55;
 }
+.hero-line{
+  width:100px;height:1px;background:var(--gold);
+  margin:25px auto;box-shadow:0 0 12px var(--gold);
+}
+.hero-scroll{color:var(--gold);font-size:12px;letter-spacing:3px}
 
-/* MAIN HEADER */
-header{
-  position:sticky;top:0;z-index:100;
-  background:rgba(7,8,13,.90);
-  backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--border);
+/* التنقل */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
 }
 .nav{
-  max-width:1300px;margin:auto;padding:12px 20px;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:15px;
+  max-width:1250px;margin:auto;padding:12px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap
 }
-.nav-brand{
-  color:var(--gold);
-  font-family:'Orbitron',sans-serif;
-  font-size:17px;font-weight:900;letter-spacing:2px;
+.nav-brand{font-weight:bold;letter-spacing:2px;color:var(--gold2)}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap}
+.nav-links button,.lang-switch{
+  background:transparent;border:1px solid transparent;
+  color:#ddd;padding:8px 12px;font-size:13px
 }
-.nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.nav-links a,.nav-links button{
-  color:#ddd;background:none;border:0;font-size:13px;
-}
-.nav-links a:hover,.nav-links button:hover{color:var(--gold)}
-.lang-btn{
-  border:1px solid var(--border)!important;
-  padding:7px 12px;border-radius:8px;
-}
+.nav-links button:hover,.lang-switch:hover{border-color:var(--gold);color:var(--gold2)}
+.lang-switch{border-color:var(--line)}
 
-/* HERO */
-.hero{
-  min-height:610px;
-  position:relative;
-  display:flex;align-items:center;justify-content:center;
-  text-align:center;padding:80px 20px;
-  overflow:hidden;
-  background:
-    linear-gradient(90deg,rgba(5,6,10,.88),rgba(5,6,10,.45),rgba(5,6,10,.9)),
-    radial-gradient(ellipse at 50% 40%,#4a1b2b 0%,#171321 40%,#090a10 78%);
+/* المحتوى */
+.container{width:min(1200px,92%);margin:55px auto}
+.intro-panel{
+  border:1px solid var(--line);
+  background:linear-gradient(135deg,#171922,#0d0f15);
+  padding:28px;border-radius:4px;
 }
-.hero:before{
-  content:"";
-  position:absolute;width:480px;height:480px;
-  border:1px solid rgba(216,180,106,.14);
-  border-radius:50%;
-  animation:orbit 24s linear infinite;
+.intro-panel p{color:#c6c1b9}
+.search-area{display:flex;gap:10px;margin:25px 0}
+.search-area input{
+  width:100%;padding:14px 16px;
+  color:white;background:#10131a;border:1px solid var(--line);
+  outline:none;
 }
-.hero:after{
-  content:"";
-  position:absolute;width:620px;height:620px;
-  border:1px dashed rgba(216,180,106,.10);
-  border-radius:50%;
-  animation:orbit 38s linear infinite reverse;
+.search-area input:focus{border-color:var(--gold)}
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px
 }
-@keyframes orbit{to{transform:rotate(360deg)}}
-.hero-inner{position:relative;z-index:2;max-width:850px}
-.hero-kicker{
-  color:var(--gold);letter-spacing:5px;
-  font-family:'Orbitron',sans-serif;font-size:12px;
+.topic-card{
+  min-height:230px;position:relative;overflow:hidden;
+  border:1px solid var(--line);
+  background:linear-gradient(145deg,#20202a,#0c0e14);
+  padding:23px;cursor:pointer;transition:.35s;
+  display:flex;flex-direction:column;justify-content:flex-end;
 }
-.hero h1{
-  font-size:clamp(37px,8vw,82px);
-  line-height:1.2;margin:20px 0;
-  font-weight:900;
-  text-shadow:0 0 35px rgba(216,180,106,.25);
+.topic-card:before{
+  content:"";position:absolute;inset:-70%;
+  background:conic-gradient(transparent,transparent,#c9a45c22,transparent);
+  animation:rotate 15s linear infinite;
 }
-.hero h1 span{color:var(--gold)}
-.hero p{
-  color:#d0ced0;font-size:clamp(14px,2vw,18px);
-  max-width:650px;margin:0 auto 28px;
+.topic-card:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,#07080c 5%,transparent 90%);
 }
-.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.outline-btn{
-  background:transparent;color:var(--gold);
-  border:1px solid var(--gold);padding:12px 22px;border-radius:10px;
-}
-.outline-btn:hover{background:rgba(216,180,106,.1)}
-
-/* MOVING TICKER */
-.ticker{
-  overflow:hidden;white-space:nowrap;
-  border-block:1px solid var(--border);
-  background:#0d0f17;padding:12px 0;color:var(--gold);
-}
-.ticker-track{
-  display:inline-block;
-  min-width:200%;
-  animation:ticker 35s linear infinite;
-}
-.ticker-track span{margin:0 45px}
-@keyframes ticker{to{transform:translateX(50%)}}
-
-/* SECTION */
-section.content-section{
-  max-width:1300px;margin:auto;padding:65px 20px;
-}
-.section-heading{text-align:center;margin-bottom:32px}
-.section-heading small{color:var(--gold);letter-spacing:3px}
-.section-heading h2{font-size:clamp(25px,4vw,39px);margin:7px 0}
-.section-heading p{color:var(--muted);font-size:14px}
-
-/* FEATURE COVERS */
-.cover-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:20px;
-}
-.cover{
-  min-height:300px;
-  position:relative;
-  overflow:hidden;
-  isolation:isolate;
-  border:1px solid var(--border);
-  border-radius:17px;
-  background:var(--cover-bg,#171b28);
-  cursor:pointer;
-  transition:transform .35s,border-color .35s,box-shadow .35s;
-}
-.cover:hover{
-  transform:translateY(-9px) scale(1.012);
+.topic-card>*{position:relative;z-index:2}
+.topic-card:hover{
+  transform:translateY(-7px);
   border-color:var(--gold);
-  box-shadow:0 20px 55px rgba(0,0,0,.4),0 0 25px rgba(216,180,106,.10);
+  box-shadow:0 15px 40px #0009,0 0 25px #c9a45c18;
 }
-.cover-art{
-  position:absolute;inset:0;z-index:-2;
-  overflow:hidden;
+.card-symbol{
+  position:absolute;top:18px;left:22px;
+  color:#c9a45c55;font-size:65px;font-weight:bold;
+  animation:float 5s ease-in-out infinite;
 }
-.cover-art:before{
-  content:"";
-  position:absolute;width:240px;height:240px;
-  top:-55px;right:-40px;
-  border:1px solid rgba(255,255,255,.15);
-  border-radius:50%;
-  box-shadow:0 0 0 22px rgba(255,255,255,.025),0 0 0 50px rgba(255,255,255,.02);
-  animation:artFloat 9s ease-in-out infinite alternate;
-}
-.cover-art:after{
-  content:"";
-  position:absolute;inset:0;
-  background:linear-gradient(0deg,rgba(4,5,10,.98),rgba(4,5,10,.2) 85%);
-}
-@keyframes artFloat{
-  from{transform:translate(0,0) rotate(0)}
-  to{transform:translate(-25px,25px) rotate(18deg)}
-}
-.cover-symbol{
-  position:absolute;top:42px;left:30px;
-  font-size:78px;opacity:.34;
-  filter:drop-shadow(0 0 20px rgba(255,255,255,.25));
-  animation:symbolFloat 5s ease-in-out infinite;
-}
-@keyframes symbolFloat{
-  0%,100%{transform:translateY(0) rotate(-5deg)}
-  50%{transform:translateY(-15px) rotate(5deg)}
-}
-.cover-content{
-  position:absolute;bottom:0;right:0;left:0;padding:24px;
-}
-.cover-tag{
-  display:inline-block;
-  border:1px solid rgba(216,180,106,.5);
-  color:var(--gold);padding:4px 10px;
-  border-radius:20px;font-size:11px;margin-bottom:10px;
-}
-.cover h3{font-size:24px;margin:0 0 8px}
-.cover p{font-size:13px;color:#c1c1c8;margin:0 0 15px}
-.cover-open{color:var(--gold);font-size:13px;font-weight:800}
-.cover:nth-child(3n+1){--cover-bg:linear-gradient(145deg,#40202c,#171b29 70%)}
-.cover:nth-child(3n+2){--cover-bg:linear-gradient(145deg,#1d3550,#131725 70%)}
-.cover:nth-child(3n){--cover-bg:linear-gradient(145deg,#40331d,#171725 70%)}
+.card-kicker{font-size:11px;color:var(--gold);letter-spacing:2px}
+.topic-card h3{margin:8px 0;font-size:22px}
+.topic-card p{color:#aaa;font-size:13px;margin:0}
+.topic-card .read{color:var(--gold2);font-size:12px;margin-top:15px}
 
-/* SEARCH */
-.search-wrap{max-width:650px;margin:0 auto 28px}
-.search-wrap input{
-  width:100%;padding:15px 18px;
-  background:#10131d;border:1px solid var(--border);
-  color:white;border-radius:12px;outline:none;
-}
-.search-wrap input:focus{border-color:var(--gold)}
-
-/* ARTICLE VIEW */
+/* المقال */
 #articleView{
-  max-width:1050px;margin:35px auto 80px;padding:20px;
-}
-.article-panel{
-  border:1px solid var(--border);
-  border-radius:18px;
-  background:linear-gradient(145deg,#141824,#0c0e16);
-  padding:clamp(20px,5vw,45px);
+  display:none;
+  width:min(950px,92%);margin:50px auto 90px;
 }
 .article-top{
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:12px;margin-bottom:20px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:22px;margin-bottom:25px;
+}
+.article-top h1{font-size:clamp(28px,5vw,45px);line-height:1.4}
+.article-meta{color:var(--gold);font-size:12px;letter-spacing:1px}
+.article-body{
+  background:linear-gradient(145deg,#12151d,#0c0e13);
+  border:1px solid var(--line);
+  padding:clamp(20px,4vw,45px);
+}
+.article-body h2{color:var(--gold2);margin-top:32px}
+.article-body p{color:#ded9d0;margin:0 0 20px;text-align:justify}
+.article-body .interpretation{
+  border-right:3px solid var(--gold);
+  padding:15px 18px;margin:25px 0;
+  background:#c9a45c0c;color:#e8d5b2;
 }
 .back-btn{
-  background:#252a38;border:1px solid var(--border);
-  color:var(--gold);border-radius:9px;padding:9px 15px;
+  background:transparent;border:1px solid var(--gold);
+  color:var(--gold2);padding:10px 20px;margin-bottom:20px;
 }
-.article-panel h1{font-size:clamp(26px,5vw,43px);color:var(--gold);line-height:1.35}
-.article-meta{color:var(--muted);font-size:12px;margin-bottom:25px}
-.article-body{font-size:16px;line-height:2.2;color:#e3e1dd;white-space:pre-line}
-.article-body h3{color:var(--gold);margin-top:30px}
-.article-note{
-  margin-top:35px;padding:15px;
-  border-right:3px solid var(--gold);
-  background:rgba(216,180,106,.07);
-  color:#c8c4ba;font-size:12px;line-height:1.9;
-}
+.back-btn:hover{background:#c9a45c18}
 
-/* SOCIAL / FOOTER */
-.socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.socials a{
-  border:1px solid var(--border);padding:10px 18px;
-  border-radius:9px;color:var(--gold);font-size:13px;
+/* الفهرس */
+.index-list{
+  columns:2;column-gap:35px;
 }
+.index-list button{
+  display:block;width:100%;text-align:right;
+  background:transparent;border:0;border-bottom:1px solid #ffffff13;
+  color:#ddd;padding:9px 5px;
+}
+.index-list button:hover{color:var(--gold2)}
 footer{
-  border-top:1px solid var(--border);
-  text-align:center;padding:35px 20px;color:var(--muted);
-  font-size:12px;
+  border-top:1px solid var(--line);
+  padding:40px 20px;text-align:center;color:#888;
+  background:#07080b;
 }
-footer strong{color:var(--gold);font-family:'Orbitron',sans-serif}
-
-/* RESPONSIVE */
-@media(max-width:850px){
-  .cover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .nav{align-items:flex-start}
-  .nav-links{gap:10px}
-}
-@media(max-width:560px){
-  .cover-grid{grid-template-columns:1fr}
-  .cover{min-height:270px}
-  .nav{flex-direction:column;align-items:center}
+.socials{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:15px}
+.socials a{color:var(--gold2);text-decoration:none}
+.disclaimer{max-width:800px;margin:20px auto;font-size:12px;color:#777}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(.92);opacity:.2}50%{transform:scale(1.08);opacity:.7}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:650px){
+  .nav{justify-content:center}
   .nav-links{justify-content:center}
-  .hero{min-height:550px}
+  .search-area{flex-direction:column}
+  .index-list{columns:1}
+  .hero{min-height:570px}
 }
 </style>
 </head>
 
 <body>
-<div id="particles"></div>
 
-<!-- AGE VERIFICATION -->
-<div id="ageGate">
-  <div class="gate-box">
-    <div class="logo-mark">♟</div>
-    <div class="brand">ELIAS SPIRIT</div>
-    <h2 data-ar="أهلاً بك في عالم التوقعات" data-de="Willkommen in der Welt der Prognosen">أهلاً بك في عالم التوقعات</h2>
-    <p data-ar="أدخل تاريخ ميلادك للتحقق من العمر وحساب برجك." data-de="Gib dein Geburtsdatum ein, um dein Alter und Sternzeichen zu berechnen.">أدخل تاريخ ميلادك للتحقق من العمر وحساب برجك.</p>
-    <input type="date" id="birthDate" aria-label="Geburtsdatum">
-    <div class="error" id="ageError"></div>
-    <button class="gold-btn" id="verifyBtn" data-ar="تأكيد الدخول" data-de="Eintritt bestätigen">تأكيد الدخول</button>
-    <p style="font-size:11px;margin-top:18px">18+ | ELIAS SPIRIT</p>
-  </div>
-</div>
-
-<!-- LOADING -->
-<div id="loading" class="hidden">
-  <div class="loader-content">
-    <div class="spinner"></div>
-    <div class="brand">ELIAS SPIRIT</div>
-    <p class="loader-message" id="loaderMessage">إلياس عم يحضّر التوقعات...</p>
-    <div class="progress"><span id="progressBar"></span></div>
-  </div>
-</div>
-
-<header>
-  <div class="nav">
-    <a class="nav-brand" href="#" id="homeLink">ELIAS SPIRIT</a>
-    <nav class="nav-links">
-      <a href="#home" data-ar="الرئيسية" data-de="Startseite">الرئيسية</a>
-      <a href="#topics" data-ar="الأقسام" data-de="Themen">الأقسام</a>
-      <a href="#about" data-ar="عن الموسوعة" data-de="Über uns">عن الموسوعة</a>
-      <button class="lang-btn" id="languageBtn">Deutsch</button>
-    </nav>
-  </div>
-</header>
-
-<main id="home">
-  <section class="hero">
-    <div class="hero-inner">
-      <div class="hero-kicker">THE WORLD • 2027 • ELIAS SPIRIT</div>
-      <h1>العالم أمام <span>2027</span></h1>
-      <p data-ar="موسوعة إلياس سبيريت للأحداث السياسية والعالمية، الملفات الأمنية، التكنولوجيا، الاقتصاد، الطبيعة، والمفاجآت التي تشغل العالم." data-de="Die ELIAS-SPIRIT-Enzyklopädie: Weltpolitik, Sicherheit, Technologie, Wirtschaft, Naturereignisse und Themen, die die Welt bewegen.">
-        موسوعة إلياس سبيريت للأحداث السياسية والعالمية، الملفات الأمنية، التكنولوجيا، الاقتصاد، الطبيعة، والمفاجآت التي تشغل العالم.
-      </p>
-      <div class="hero-actions">
-        <a class="gold-btn" href="#topics" data-ar="اكتشف الأقسام" data-de="Themen entdecken">اكتشف الأقسام</a>
-        <a class="outline-btn" href="#about" data-ar="عن ELIAS SPIRIT" data-de="Über ELIAS SPIRIT">عن ELIAS SPIRIT</a>
+<!-- شاشة اللغة: تظهر أولاً -->
+<section id="languageScreen">
+  <div class="language-box">
+    <div class="language-inner">
+      <div class="brand-small">ELIAS SPIRIT</div>
+      <h1>2027</h1>
+      <h2 class="gold">موسوعة التوقعات العالمية</h2>
+      <p>اختر لغتك للانتقال إلى الموسوعة</p>
+      <p class="muted">Wählen Sie Ihre Sprache</p>
+      <div class="language-buttons">
+        <button id="arabicChoice">العربية</button>
+        <button id="germanChoice">Deutsch</button>
       </div>
-    </div>
-  </section>
-
-  <div class="ticker">
-    <div class="ticker-track">
-      <span>✦ السياسة العالمية</span><span>✦ الشرق الأوسط</span>
-      <span>✦ التكنولوجيا والاقتصاد</span><span>✦ لبنان وسوريا والعراق</span>
-      <span>✦ الطيران والسفارات</span><span>✦ أحداث 2027</span>
-      <span>✦ السياسة العالمية</span><span>✦ الشرق الأوسط</span>
-    </div>
-  </div>
-
-  <section class="content-section" id="topics">
-    <div class="section-heading">
-      <small>THE ARCHIVE</small>
-      <h2 data-ar="عالم من الملفات والأحداث" data-de="Eine Welt voller Themen und Ereignisse">عالم من الملفات والأحداث</h2>
-      <p data-ar="اختر الغلاف لفتح الملف الكامل." data-de="Wähle ein Cover, um das jeweilige Dossier zu öffnen.">اختر الغلاف لفتح الملف الكامل.</p>
-    </div>
-
-    <div class="search-wrap">
-      <input id="searchInput" type="search" placeholder="ابحث عن بلد أو موضوع...">
-    </div>
-    <div class="cover-grid" id="coverGrid"></div>
-  </section>
-
-  <section class="content-section" id="about">
-    <div class="section-heading">
-      <small>ABOUT THE PROJECT</small>
-      <h2 data-ar="عن ELIAS SPIRIT" data-de="Über ELIAS SPIRIT">عن ELIAS SPIRIT</h2>
-      <p data-ar="موسوعة مستقلة بتصميم خاص، تجمع ملفات متنوعة عن العالم." data-de="Ein unabhängiges Projekt mit Dossiers zu verschiedenen Themen weltweit.">موسوعة مستقلة بتصميم خاص، تجمع ملفات متنوعة عن العالم.</p>
-    </div>
-    <div class="article-panel" style="text-align:center">
-      <div class="brand">ELIAS SPIRIT</div>
-      <p data-ar="من السياسة إلى الاقتصاد، ومن التكنولوجيا إلى الطبيعة، مساحة لقراءة السيناريوهات والملفات التي تثير الاهتمام." data-de="Von Politik und Wirtschaft bis zu Technologie und Natur: ein Ort für Szenarien und Themen, die Aufmerksamkeit verdienen.">
-        من السياسة إلى الاقتصاد، ومن التكنولوجيا إلى الطبيعة، مساحة لقراءة السيناريوهات والملفات التي تثير الاهتمام.
-      </p>
-      <div class="socials">
-        <a href="https://www.facebook.com/eliasofspirit" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.tiktok.com/@elias.spirit" target="_blank" rel="noopener">TikTok</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- ARTICLE PAGE -->
-<section id="articleView" class="hidden">
-  <div class="article-panel">
-    <div class="article-top">
-      <button class="back-btn" id="backBtn">← العودة إلى الأقسام</button>
-      <span class="cover-tag">ELIAS SPIRIT • 2027</span>
-    </div>
-    <h1 id="articleTitle"></h1>
-    <div class="article-meta" id="articleMeta"></div>
-    <div class="article-body" id="articleBody"></div>
-    <div class="article-note" id="articleNote">
-      هذه المواد تعبر عن سيناريوهات وتصورات شخصية لأغراض القراءة والنقاش، وليست أخباراً مؤكدة أو معلومات مثبتة عن أحداث مستقبلية.
     </div>
   </div>
 </section>
 
+<div id="site">
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">THE WORLD • POLITICS • FUTURE</div>
+    <div class="figure" aria-hidden="true">
+      <div class="hood"></div>
+      <div class="head"></div>
+      <div class="eyes"></div>
+      <div class="body"></div>
+    </div>
+    <h1>ELIAS SPIRIT</h1>
+    <div class="arabic-title" data-ar="موسوعة توقعات 2027" data-de="Enzyklopädie der Zukunft 2027">موسوعة توقعات 2027</div>
+    <div class="hero-line"></div>
+    <p class="hero-description"
+       data-ar="ملفات سياسية وأمنية واقتصادية واجتماعية وطبيعية من مختلف دول العالم. ادخل إلى الملفات، اقرأ التفاصيل، واكتشف التفسيرات والتحليلات."
+       data-de="Politische, sicherheitspolitische, wirtschaftliche, gesellschaftliche und natürliche Themen aus aller Welt. Entdecken Sie die Dossiers und ihre Analysen.">
+       ملفات سياسية وأمنية واقتصادية واجتماعية وطبيعية من مختلف دول العالم.
+    </p>
+    <div class="hero-actions">
+      <button class="main-btn" id="enterLibrary">اكتشف الموسوعة</button>
+      <button class="outline-btn" id="goIndex">فهرس الملفات</button>
+    </div>
+    <div class="hero-scroll">SCROLL TO EXPLORE</div>
+  </div>
+</header>
+
+<div class="topbar">
+  <nav class="nav">
+    <div class="nav-brand">ELIAS SPIRIT</div>
+    <div class="nav-links">
+      <button data-go="home" data-ar="الرئيسية" data-de="Startseite">الرئيسية</button>
+      <button data-go="library" data-ar="الموسوعة" data-de="Enzyklopädie">الموسوعة</button>
+      <button data-go="index" data-ar="الفهرس" data-de="Inhaltsverzeichnis">الفهرس</button>
+      <button data-go="about" data-ar="عن الموقع" data-de="Über uns">عن الموقع</button>
+    </div>
+    <button class="lang-switch" id="switchLanguage">Deutsch</button>
+  </nav>
+</div>
+
+<main id="homeContent">
+
+<section class="container" id="library">
+  <div class="intro-panel">
+    <div class="eyebrow">THE 2027 DOSSIERS</div>
+    <h2 class="section-title" data-ar="أرشيف الملفات والتوقعات" data-de="Archiv der Dossiers und Prognosen">أرشيف الملفات والتوقعات</h2>
+    <p data-ar="تضم الموسوعة ملفات مستقلة حسب الدولة والموضوع. كل ملف يعرض المشهد العام، التطورات السياسية والأمنية والاقتصادية، ثم تفسيراً للاتجاهات والنتائج المحتملة. النصوص هنا تصورات تحليلية وسيناريوهات مستقبلية وليست معلومات مؤكدة عن أحداث لم تقع."
+       data-de="Die Enzyklopädie enthält eigenständige Länder- und Themendossiers. Jedes Dossier behandelt die allgemeine Lage, politische, sicherheitspolitische und wirtschaftliche Entwicklungen sowie eine Einordnung möglicher Folgen. Die Texte sind analytische Zukunftsszenarien und keine bestätigten Tatsachen über zukünftige Ereignisse.">
+      تضم الموسوعة ملفات مستقلة حسب الدولة والموضوع.
+    </p>
+    <div class="search-area">
+      <input id="searchInput" type="search"
+        placeholder="ابحث عن دولة أو موضوع..."
+        aria-label="بحث">
+      <button class="main-btn" id="clearSearch">مسح البحث</button>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-ar="الملفات الرئيسية" data-de="Hauptdossiers">الملفات الرئيسية</h2>
+  <div class="cards" id="topicCards"></div>
+</section>
+
+<section class="container" id="index">
+  <div class="eyebrow">DIRECTORY</div>
+  <h2 class="section-title" data-ar="فهرس الموسوعة" data-de="Inhaltsverzeichnis">فهرس الموسوعة</h2>
+  <div class="intro-panel">
+    <div class="index-list" id="indexList"></div>
+  </div>
+</section>
+
+<section class="container" id="about">
+  <div class="intro-panel">
+    <div class="eyebrow">ABOUT ELIAS SPIRIT</div>
+    <h2 class="section-title" data-ar="عن الموسوعة" data-de="Über die Enzyklopädie">عن الموسوعة</h2>
+    <p data-ar="ELIAS SPIRIT مشروع محتوى مستقل يجمع سيناريوهات وتفسيرات تتناول السياسة والأمن والاقتصاد والمجتمع والطبيعة والتكنولوجيا. هدفه تنظيم الموضوعات في ملفات سهلة القراءة والبحث، مع التمييز بين التحليل والرأي وبين الخبر الموثق."
+       data-de="ELIAS SPIRIT ist ein unabhängiges Inhaltsprojekt mit Szenarien und Einordnungen zu Politik, Sicherheit, Wirtschaft, Gesellschaft, Natur und Technologie. Ziel ist es, Themen in übersichtlichen Dossiers zu organisieren und Analyse, Meinung und bestätigte Nachrichten voneinander zu unterscheiden.">
+      ELIAS SPIRIT مشروع محتوى مستقل.
+    </p>
+    <p data-ar="تاريخ تجميع الإطار العام للمشروع: 06.06.2026"
+       data-de="Referenzdatum der Zusammenstellung: 06.06.2026">
+       تاريخ تجميع الإطار العام للمشروع: 06.06.2026
+    </p>
+    <p data-ar="تنبيه تحريري: الأحداث المستقبلية الواردة في هذه الموسوعة مكتوبة كسيناريوهات وتصورات تحليلية. لا تثبت وقوع اغتيال أو انفجار أو كارثة أو اتهام بحق أي شخص أو جهة، ولا ينبغي التعامل معها كإنذار أمني أو معلومة مؤكدة."
+       data-de="Redaktioneller Hinweis: Zukünftige Ereignisse werden als Szenarien und analytische Überlegungen dargestellt. Sie belegen weder Attentate, Explosionen noch Katastrophen oder Vorwürfe gegen Personen oder Organisationen und sind keine bestätigten Sicherheitswarnungen.">
+       تنبيه تحريري.
+    </p>
+  </div>
+</section>
+</main>
+
+<section id="articleView">
+  <button class="back-btn" id="backToLibrary">← العودة إلى الموسوعة</button>
+  <div class="article-top">
+    <div class="article-meta">ELIAS SPIRIT • 2027</div>
+    <h1 id="articleTitle"></h1>
+    <div class="muted" id="articleSubtitle"></div>
+  </div>
+  <article class="article-body" id="articleBody"></article>
+</section>
+
 <footer>
-  <strong>ELIAS SPIRIT</strong>
-  <p>© 2027 • All rights reserved</p>
-  <p data-ar="محتوى شخصي وسيناريوهات غير مؤكدة." data-de="Persönliche Szenarien, keine bestätigten Zukunftsnachrichten.">محتوى شخصي وسيناريوهات غير مؤكدة.</p>
+  <div class="brand-small">ELIAS SPIRIT</div>
+  <p>موسوعة توقعات 2027</p>
+  <div class="socials">
+    <a href="https://www.facebook.com/eliasofspirit" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.tiktok.com/@elias.spirit" target="_blank" rel="noopener">TikTok</a>
+  </div>
+  <p class="disclaimer">
+    المحتوى عبارة عن سيناريوهات وتفسيرات مستقبلية غير مؤكدة، وليس أخباراً موثقة أو تحذيرات رسمية.
+  </p>
+  <small>© ELIAS SPIRIT</small>
 </footer>
+</div>
 
 <script>
-/* PARTICLES */
-const particleBox=document.getElementById('particles');
-for(let i=0;i<45;i++){
-  const p=document.createElement('i');
-  p.className='particle';
-  p.style.left=Math.random()*100+'%';
-  p.style.animationDuration=(10+Math.random()*18)+'s';
-  p.style.animationDelay=(-Math.random()*25)+'s';
-  p.style.opacity=(.15+Math.random()*.4);
-  particleBox.appendChild(p);
-}
-
-/* DATA */
-const dossiers=[
+const articles = [
 {
- id:'world',
- icon:'🌍',color:'linear-gradient(145deg,#273d59,#101521)',
- tag:'WORLD • 2027',
- title:'توقعات العالم 2027',
- deTitle:'Weltprognosen 2027',
- desc:'السياسة الدولية، الأزمات، الاقتصاد والتغيرات العالمية.',
- deDesc:'Internationale Politik, Krisen, Wirtschaft und globale Veränderungen.',
- body:`العالم في سنة 2027 أمام مجموعة واسعة من الملفات السياسية والاقتصادية والتكنولوجية. هذا الملف يجمع سيناريوهات عن العلاقات بين الولايات المتحدة والصين وروسيا وأوروبا، وعن التوترات الإقليمية وتأثيرها على الأسواق والطاقة والسفر.
-
-الولايات المتحدة:
-تحتل القرارات السياسية والاقتصادية الأميركية مساحة كبيرة من المشهد العالمي. وتبقى العلاقات مع الصين وروسيا والشرق الأوسط من الملفات التي تثير النقاش، إلى جانب حركة الأسواق والدولار والذهب.
-
-أوروبا:
-تظهر ملفات الاحتجاجات والخلافات السياسية والاقتصادية، مع نقاشات حول الطاقة والهجرة والصناعة والخدمات العامة. وتبقى العلاقات بين دول الاتحاد الأوروبي من المحاور المهمة.
-
-آسيا:
-تستمر ملفات التجارة والتكنولوجيا والأمن البحري في جذب الاهتمام، خصوصاً في شرق آسيا. كما تبرز قضايا سلاسل التوريد والطاقة والتنافس الاقتصادي.
-
-الشرق الأوسط:
-تظل ملفات الحدود والطاقة والملاحة والدبلوماسية حاضرة في النقاشات الدولية. وأي توتر إقليمي ينعكس على حركة التجارة والسفر وأسعار الطاقة.
-
-الاقتصاد العالمي:
-تحت المجهر أسواق المال والعملات والذهب والطاقة والقطاع المصرفي، إلى جانب تأثير الذكاء الاصطناعي على الوظائف والشركات.
-
-هذا الملف يقدم تصورات درامية وشخصية عن اتجاهات وأحداث محتملة للنقاش، وليس تقريراً عن وقائع مستقبلية مؤكدة.`
+ id:"world",
+ icon:"🌍",
+ category:"العالم",
+ title:"توقعات العالم لسنة 2027",
+ subtitle:"المشهد الدولي والتحولات السياسية والاقتصادية والأمنية",
+ deTitle:"Weltprognosen 2027",
+ deSubtitle:"Internationale Entwicklungen in Politik, Wirtschaft und Sicherheit",
+ tags:"العالم دولية سياسة اقتصاد أسواق الصين أميركا روسيا أوروبا",
+ sections:[
+ ["المشهد الدولي في 2027",
+ "يدخل العالم سنة 2027 وسط تنافس دولي واسع، وتتحرك القوى الكبرى على أساس حماية مصالحها الاقتصادية والأمنية. العلاقات بين واشنطن وموسكو وبكين تبقى محوراً أساسياً في السياسة الدولية، فيما تتقدم ملفات الطاقة والتجارة وسلاسل الإمداد والذكاء الاصطناعي إلى واجهة القرارات الحكومية. لا تتحرك الدول بمعزل عن بعضها؛ فقرار اقتصادي في عاصمة كبرى ينعكس على الأسواق والعملات وأسعار الطاقة في مناطق بعيدة."],
+ ["الولايات المتحدة وروسيا وأوروبا",
+ "تواجه الإدارة الأميركية نقاشات داخلية حول السياسة الخارجية والإنفاق والأمن والاقتصاد. العلاقة مع روسيا تبقى مرتبطة بالحرب في أوكرانيا، والعقوبات، والاتصالات الدبلوماسية، وتوازنات أوروبا الشرقية. في أوروبا، تتصاعد النقاشات حول الدفاع والطاقة والهجرة والإنفاق العام، وتظهر خلافات بين الحكومات حول الأولويات الاقتصادية والأمنية. تترافق هذه الملفات مع احتجاجات اجتماعية ومطالب بتحسين المعيشة والخدمات."],
+ ["الصين وشرق آسيا",
+ "تواصل الصين تعزيز حضورها الاقتصادي والتكنولوجي والعسكري في المنطقة. يبقى ملف تايوان وبحر الصين الجنوبي من أبرز نقاط التوتر الدبلوماسي، وتستمر المناورات والتصريحات المتبادلة في رفع مستوى الحذر. تتأثر التجارة العالمية بأي اضطراب في الممرات البحرية أو سلاسل التوريد الآسيوية، بينما تتابع اليابان وكوريا الجنوبية التطورات الأمنية والاقتصادية عن قرب."],
+ ["الاقتصاد والذهب والعملات",
+ "تظل أسعار الذهب والطاقة والعملات مرتبطة بقرارات المصارف المركزية والتضخم والنمو الاقتصادي والتوترات الدولية. تتعرض الأسواق لتقلبات مع صدور بيانات اقتصادية أو تغيّر السياسات التجارية. كما تستمر المخاوف المتعلقة بالديون العامة وأسعار السكن والبطالة وكلفة المعيشة. يتابع المستثمرون والشركات هذه المؤشرات لتعديل خططهم، فيما تتحمل الأسر أثر ارتفاع الأسعار على الغذاء والنقل والطاقة."],
+ ["الطاقة والغذاء والمياه",
+ "تزداد أهمية أمن الطاقة والمياه والغذاء في التخطيط الدولي. تؤثر موجات الجفاف والفيضانات وتراجع المحاصيل في أسعار بعض المنتجات الزراعية، وتواجه مناطق عديدة ضغطاً على شبكات المياه والكهرباء. كما تدفع المنافسة على مصادر الطاقة الحكومات إلى مراجعة اتفاقيات الاستيراد والتصدير والاستثمار في البنية التحتية والطاقة المتجددة."],
+ ["التفسير العام",
+ "التفسير الأبرز لمشهد 2027 هو أن العالم يعيش مرحلة إعادة ترتيب للأولويات. الاقتصاد والأمن والتكنولوجيا والمناخ لم تعد ملفات منفصلة؛ بل أصبحت مترابطة. أي أزمة في الطاقة أو النقل أو الاتصالات تؤثر في التجارة والخدمات والأسواق، وأي خلاف سياسي كبير ينعكس على الاستثمارات وحركة السفر. لذلك تبقى قراءة المؤشرات والتطورات الموثقة أهم من التعامل مع السيناريوهات كحقائق مسبقة."]
+ ]
 },
 {
- id:'lebanon',
- icon:'🇱🇧',color:'linear-gradient(145deg,#63252d,#15121b)',
- tag:'LEBANON',
- title:'توقعات لبنان 2027',
- deTitle:'Libanon 2027',
- desc:'السياسة، الجنوب، المصارف، الكهرباء، المجتمع والاقتصاد.',
- deDesc:'Politik, Süden, Banken, Stromversorgung, Gesellschaft und Wirtschaft.',
- body:`لبنان في سنة 2027 أمام ملفات سياسية واجتماعية واقتصادية كثيرة، وكل ملف منها يفتح نقاشاً حول مستقبل البلد وقدرة المؤسسات على التعامل مع التحديات.
-
-بيروت والسياسة:
-تظل القرارات الحكومية والخلافات السياسية والتحركات الشعبية من أبرز الملفات. وتعود النقاشات حول الإصلاحات، إدارة الدولة، الخدمات العامة، والعلاقة بين القوى السياسية إلى الواجهة.
-
-ملف السلاح:
-يستمر النقاش حول حصرية السلاح ودور الدولة والضمانات الأمنية ومستقبل المناطق الحدودية. ويظل الحوار السياسي والوساطات الداخلية والخارجية جزءاً من المشهد.
-
-الجنوب:
-تحتل بنت جبيل والخيام والناقورة ومارون الراس والقرى الحدودية مساحة كبيرة من الاهتمام. وتشمل الملفات التهدئة، عودة السكان، إعادة الإعمار، الأضرار الزراعية، ودور الجيش واليونيفيل.
-
-البقاع وطرابلس:
-تظهر قضايا الحدود الشرقية والتهريب والخدمات والبطالة والاحتجاجات المعيشية. وتبقى المطالب بتحسين الكهرباء والمياه وفرص العمل حاضرة.
-
-المصارف والودائع:
-يستمر ملف المودعين والودائع والإصلاح المالي في صدارة النقاش. كما تبرز قضايا الأسعار والرواتب وكلفة المعيشة.
-
-مرفأ بيروت:
-يبقى مطلب الحقيقة والمحاسبة واستكمال المسار القضائي من الملفات الأساسية في النقاش العام.
-
-البيئة والطبيعة:
-تتضمن السيناريوهات حرائق الغابات والعواصف والسيول والهزات الأرضية وأزمات المياه، مع التركيز على الوقاية وسلامة الأبنية والبنية التحتية.
-
-الحقوق والحريات:
-تستمر النقاشات حول المساواة والخصوصية والحماية القانونية وحقوق الأشخاص من دون تمييز.
-
-هذه سيناريوهات شخصية للنقاش وليست وقائع مؤكدة أو ادعاءات عن استهداف أشخاص بعينهم.`
+ id:"lebanon",
+ icon:"🇱🇧",
+ category:"لبنان",
+ title:"توقعات لبنان 2027… سنة التحولات الكبرى",
+ subtitle:"السياسة والجنوب والاقتصاد والمصارف والحقوق والمجتمع",
+ deTitle:"Libanon 2027 – Ein Jahr großer Veränderungen",
+ deSubtitle:"Politik, Süden, Wirtschaft, Banken, Rechte und Gesellschaft",
+ tags:"لبنان بيروت الجنوب الضاحية البقاع طرابلس المصارف المودعين الانتخابات",
+ sections:[
+ ["المشهد السياسي",
+ "يدخل لبنان سنة 2027 وهو يحمل ملفات سياسية متراكمة تتعلق بعمل المؤسسات، والتوازنات بين القوى، والعلاقة بين الرئاسات، والإصلاحات الاقتصادية. يستمر النقاش حول دور الدولة وقدرتها على فرض القرارات وتنفيذها، وتبقى العلاقة بين الحكومة والمجلس النيابي والقوى السياسية محوراً أساسياً في الحياة العامة. تتقدم ملفات التعيينات والإدارة العامة والرقابة ومكافحة الفساد إلى واجهة النقاش الشعبي."],
+ ["الجنوب والحدود وإعادة الإعمار",
+ "يبقى الجنوب اللبناني من أكثر الملفات حساسية. يتواصل الاهتمام بأوضاع القرى الحدودية والنازحين وإعادة الإعمار وعودة السكان إلى منازلهم وأعمالهم. ويستمر النقاش حول دور الجيش اللبناني وقوات اليونيفيل والقرارات الدولية وترتيبات الاستقرار الحدودي. كما يبقى ملف السلاح وسيادة الدولة من أبرز الملفات السياسية، وتظهر اختلافات واسعة حول آليات المعالجة والضمانات المطلوبة لحماية السكان."],
+ ["بيروت والتحقيقات والعدالة",
+ "تظل قضية انفجار مرفأ بيروت حاضرة في الذاكرة العامة وفي النقاش حول استقلال القضاء وحق العائلات في معرفة الحقيقة. يتجدد الاهتمام بمسار التحقيقات والوثائق والشهادات والمسؤولية المؤسساتية. ويشمل النقاش العام أيضاً ملفات الاغتيالات السياسية السابقة، ومنها اغتيال رفيق الحريري وجبران تويني ووسام الحسن ومحمد شطح، من زاوية المطالبة بكشف الحقيقة وحماية العدالة ومنع الإفلات من العقاب. هذا الملف يتناول الذاكرة والتحقيقات والمطالب القضائية، ولا يتنبأ باستهداف أشخاص أحياء."],
+ ["الاقتصاد والمصارف والمودعون",
+ "تبقى الأزمة المصرفية وحقوق المودعين وإعادة هيكلة القطاع المالي من أهم التحديات. يتركز النقاش على توزيع الخسائر، والشفافية، واستعادة الثقة، ومصير الودائع، ودور المصرف المركزي والمصارف التجارية. ويواجه المواطنون ضغط الأسعار وكلفة السكن والتعليم والاستشفاء والنقل، بينما تستمر المطالبات بإصلاحات واضحة تعيد تنظيم الاقتصاد وتدعم فرص العمل."],
+ ["الكهرباء والمياه والخدمات",
+ "تظل الكهرباء والمياه والاتصالات والنقل ملفات يومية تمس حياة المواطنين. ترتبط التحسينات بقدرة المؤسسات على التمويل والإدارة والرقابة، وبإصلاح شبكات الإنتاج والتوزيع والحد من الهدر. كما يبرز ملف الطاقة المتجددة والمولدات الخاصة وكلفة الفواتير، إلى جانب الحاجة إلى إدارة عادلة للمياه ومواجهة التلوث والجفاف."],
+ ["المناطق والبيئة",
+ "تواجه مناطق عكار والشوف وتنورين ومناطق جبلية أخرى تحديات الحرائق خلال مواسم الجفاف، فيما تبقى العواصف والسيول والثلوج من المخاطر الطبيعية التي تحتاج إلى استعداد بلدي ومؤسساتي. وفي البقاع والشمال، تبرز قضايا المياه والزراعة والطرقات والخدمات. أما طرابلس فتواصل مواجهة تحديات البطالة والفقر والبنية التحتية، مع مطالبات بتنمية اقتصادية حقيقية."],
+ ["الحقوق والحريات حتى 2028",
+ "يتواصل النقاش حول حقوق مجتمع الميم وحقوق الأشخاص العابرين جندرياً في لبنان، بما يشمل الخصوصية والكرامة والمساواة والحماية من التمييز. ويظل تفسير المادة 534 من قانون العقوبات من الملفات القانونية والحقوقية المثيرة للنقاش. تشمل المطالبات تحسين الوصول إلى الخدمات الصحية والإدارية، وحماية البيانات الشخصية، ومعاملة الأفراد بكرامة، وتطوير ضمانات قانونية واضحة."],
+ ["التفسير العام",
+ "تتحدد صورة لبنان في 2027 بقدرة مؤسساته على معالجة الملفات المتراكمة: السيادة، والإعمار، والاقتصاد، والقضاء، والخدمات، والحقوق. وتبقى الثقة العامة العامل الأهم؛ إذ لا يكفي إعلان الخطط من دون تنفيذ ورقابة ومحاسبة. وتحتاج البلاد إلى حلول عملية تخفف الضغط عن السكان وتعيد بناء العلاقة بين المواطن والدولة."]
+ ]
 },
 {
- id:'syria',
- icon:'🇸🇾',color:'linear-gradient(145deg,#31533d,#111820)',
- tag:'SYRIA',
- title:'سوريا 2027',
- deTitle:'Syrien 2027',
- desc:'السلطة، الحدود، الساحل، الاقتصاد، الأمن والمجتمع.',
- deDesc:'Regierung, Grenzen, Küste, Wirtschaft, Sicherheit und Gesellschaft.',
- body:`سوريا في سنة 2027 أمام ملفات سياسية وأمنية واقتصادية واجتماعية مترابطة. وتبقى دمشق وحلب وحمص والساحل والجنوب والشمال مناطق أساسية في النقاش حول مستقبل البلاد.
-
-السلطة والإدارة:
-تظهر ملفات التغييرات الإدارية والمشاركة السياسية وتوزيع الصلاحيات والعلاقة بين الحكومة والمجتمعات المحلية.
-
-الساحل السوري:
-تعود اللاذقية وطرطوس إلى النقاش حول الاستقرار والخدمات والعدالة وحماية المدنيين ومنع الانتقام والانقسام.
-
-السويداء:
-تستمر النقاشات حول الإدارة المحلية والضمانات والعلاقة مع الحكومة المركزية والحوار بين الأطراف.
-
-الشمال والأكراد:
-تظهر ملفات الحقوق واللغة والإدارة ودمج المؤسسات والتفاهمات المتعلقة بمستقبل المنطقة.
-
-الحدود:
-تظل الحدود مع لبنان والعراق وتركيا والجنوب من الملفات المهمة، إلى جانب مكافحة التهريب والتنسيق الأمني والدبلوماسية.
-
-الاقتصاد:
-تحتل الكهرباء والمياه والمحروقات والعملة والأسعار والاستثمار وإعادة الإعمار مساحة كبيرة من الاهتمام.
-
-النزوح والعودة:
-تستمر الحاجة إلى السكن والخدمات وإصلاح البنية التحتية وتهيئة الظروف لعودة آمنة وكريمة.
-
-الصحة والبيئة:
-تظهر ملفات المستشفيات والأدوية وسلامة الغذاء والمياه والحرائق والسيول والثلوج.
-
-الهدف الأساسي في هذه السيناريوهات هو تسليط الضوء على الاستقرار وحماية المدنيين والعدالة ومنع تجدد العنف.`
+ id:"syria",
+ icon:"🇸🇾",
+ category:"سوريا",
+ title:"توقعات سوريا 2027… الأمن والسياسة وإعادة بناء الدولة",
+ subtitle:"التحولات الإدارية والحدود والاقتصاد وعودة النازحين",
+ deTitle:"Syrien 2027 – Sicherheit und staatlicher Wiederaufbau",
+ deSubtitle:"Verwaltung, Grenzen, Wirtschaft und Rückkehr",
+ tags:"سوريا دمشق حلب إدلب درعا السويداء الساحل الأكراد الحدود",
+ sections:[
+ ["المشهد السياسي والإداري",
+ "تدخل سوريا سنة 2027 وهي تواجه تحدي بناء مؤسسات مستقرة وإدارة مرحلة انتقالية معقدة. يتصدر النقاش شكل النظام الإداري، وتوزيع الصلاحيات، وإعادة تنظيم المؤسسات، والعلاقة بين المركز والمحافظات. كما تبرز الحاجة إلى مشاركة سياسية واسعة وضمانات تحمي التنوع الاجتماعي والمناطقي، وتمنع تحول الخلافات إلى صراعات طويلة."],
+ ["دمشق والمناطق الرئيسية",
+ "تبقى دمشق مركز القرارات السياسية والإدارية والاقتصادية. وفي حلب وإدلب والشمال، تتقدم ملفات الأمن والخدمات وإعادة تشغيل المرافق وعودة النشاط التجاري. أما درعا والقنيطرة والسويداء فتواجه ملفات محلية مرتبطة بالإدارة والأمن والتفاهمات المجتمعية. وفي الساحل، تبرز أهمية حماية المدنيين واستقرار المؤسسات وإعادة بناء الثقة بين المجتمعات."],
+ ["الحدود والعلاقات الإقليمية",
+ "تحظى الحدود مع لبنان والعراق وتركيا والأردن باهتمام واسع بسبب حركة التجارة والعبور واللاجئين والتهريب والتنسيق الأمني. تتطلب إدارة الحدود تعاوناً مؤسساتياً يحمي السكان ويمنع الأنشطة غير القانونية. كما ترتبط التطورات في الجنوب السوري بملفات التفاهمات الإقليمية والقرارات الدولية وحماية المدنيين."],
+ ["المكونات الاجتماعية والملفات الحساسة",
+ "تحتاج العلاقة بين المكونات المختلفة إلى ضمانات سياسية وقانونية تحمي الحقوق والتمثيل المحلي. ويشمل ذلك النقاش حول الإدارة المحلية في المناطق الكردية، والتفاهمات في السويداء، وأوضاع الساحل، وملفات المعتقلين والمفقودين. كما تبقى حماية دور العبادة والمواقع الدينية والثقافية مسؤولية أساسية للمؤسسات."],
+ ["الاقتصاد والخدمات",
+ "يظل الاقتصاد السوري مرتبطاً بإعادة تشغيل الكهرباء والمياه والوقود والطرق والمستشفيات والمدارس. وتتأثر القدرة على التعافي بحجم الاستثمارات وعودة النشاط التجاري وتوفر التمويل واستقرار العملة. كما تحتاج الزراعة إلى المياه والبذور والأسمدة والأسواق، فيما تواجه الأسر تحديات تتعلق بالدخل والأسعار وفرص العمل."],
+ ["النازحون والعودة",
+ "تتطلب عودة النازحين واللاجئين ضمانات تتعلق بالأمن والسكن والوثائق والملكية والخدمات وفرص العمل. ولا تقتصر العودة على عبور الحدود؛ بل تحتاج إلى بيئة مستقرة ومؤسسات قادرة على حماية الحقوق وتسوية النزاعات العقارية وتوفير المدارس والرعاية الصحية."],
+ ["التفسير العام",
+ "المسار السوري في 2027 يرتبط بثلاثة شروط رئيسية: مؤسسات موثوقة، وضمانات حقوقية لكل المكونات، وتحسن ملموس في الخدمات والاقتصاد. أي تقدم سياسي يحتاج إلى ترجمة عملية في حياة الناس، وأي استقرار أمني يحتاج إلى عدالة ومحاسبة وإدارة محلية فعالة."]
+ ]
 },
 {
- id:'iraq',
- icon:'🇮🇶',color:'linear-gradient(145deg,#624126,#15151b)',
- tag:'IRAQ',
- title:'العراق 2027',
- deTitle:'Irak 2027',
- desc:'الحدود، بغداد، المطارات، الطاقة، الاقتصاد والمحافظات.',
- deDesc:'Grenzen, Bagdad, Flughäfen, Energie, Wirtschaft und Provinzen.',
- body:`العراق في سنة 2027 أمام ملفات أمنية وسياسية واقتصادية وخدمية متعددة. وتبرز بغداد والحدود والمحافظات الجنوبية والشمالية في النقاش حول الاستقرار والسيادة والخدمات.
-
-بغداد:
-تحتل حماية المؤسسات الحكومية والخدمات العامة والمطار والسفارات مساحة من الاهتمام. وتظهر سيناريوهات عن اجتماعات أمنية وتحقيقات ومراجعات لإجراءات السلامة.
-
-الحدود مع سوريا:
-تظل مناطق القائم وربيعة والأنبار من الملفات المهمة، مع التركيز على المعابر والتنسيق الحدودي والتجارة ومكافحة التهريب.
-
-الحدود مع إيران وتركيا:
-تظهر ملفات التعاون العسكري والسيادة والمياه والوجود العسكري والعلاقات الدبلوماسية.
-
-أربيل ودهوك:
-تستمر قضايا أمن المنشآت الحيوية وحركة الطيران وسلامة السكان في المناطق الحدودية.
-
-البصرة والموانئ:
-تحت المجهر قطاع النفط والعقود والمشاريع التجارية وميناء أم قصر وميناء الفاو.
-
-كركوك ونينوى وصلاح الدين وديالى:
-تظهر قضايا الخدمات والمشاريع والحرائق والسيول والرقابة المالية والتحقيقات.
-
-الجنوب:
-تظل المياه والملوحة والكهرباء والزراعة والاحتجاجات المعيشية من الملفات المهمة.
-
-الاقتصاد:
-تحتل العقود العامة والطاقة والبنوك والرقابة المالية ومشاريع البنية التحتية مساحة كبيرة من النقاش.
-
-هذه تصورات درامية وشخصية، وليست تقارير مؤكدة عن حوادث أو اتهامات لأشخاص أو مؤسسات.`
+ id:"iraq",
+ icon:"🇮🇶",
+ category:"العراق",
+ title:"العراق في 2027… مرحلة أمنية وسياسية حساسة",
+ subtitle:"السيادة والحدود والطاقة والاقتصاد والاحتجاجات",
+ deTitle:"Irak 2027 – Eine sensible politische und sicherheitspolitische Phase",
+ deSubtitle:"Souveränität, Grenzen, Energie, Wirtschaft und Proteste",
+ tags:"العراق بغداد البصرة الموصل الأنبار القائم ربيعة أربيل كركوك",
+ sections:[
+ ["بغداد والمشهد الأمني",
+ "يدخل العراق سنة 2027 وسط نقاشات متواصلة حول حماية المؤسسات الحكومية واستقرار العاصمة وأمن المرافق العامة. تبقى بغداد مركز القرارات السياسية والاقتصادية، وتظهر أهمية التنسيق بين الأجهزة والمؤسسات في إدارة الأزمات والتحقيق في الحوادث وحماية الخدمات. ويترافق ذلك مع مطالبات بالشفافية وإعلان نتائج التحقيقات أمام الرأي العام."],
+ ["السيادة والحدود",
+ "يستمر ملف السيادة في صدارة النقاش العراقي، خصوصاً مع التطورات الإقليمية والتحركات العسكرية في المناطق القريبة من الحدود. تبرز أهمية التنسيق بين بغداد وأربيل والمحافظات الحدودية، إضافة إلى التعاون مع دول الجوار ضمن اتفاقات واضحة تحترم سيادة العراق. وتبقى مناطق القائم والأنبار وربيعة ونينوى وديالى من المناطق التي تتطلب اهتماماً أمنياً وخدمياً مستمراً."],
+ ["إقليم كردستان والعلاقة مع بغداد",
+ "تستمر الملفات المتعلقة بالموازنة والرواتب والنفط والصلاحيات الإدارية والعلاقة بين الحكومة الاتحادية وإقليم كردستان. ويؤثر التفاهم بين الطرفين في الاستقرار المالي والإداري وفي قدرة المؤسسات على تقديم الخدمات. كما تبقى ملفات أربيل ودهوك والمناطق المتنازع عليها جزءاً من النقاش السياسي."],
+ ["البصرة والطاقة والموانئ",
+ "تحتفظ البصرة بأهمية استراتيجية بسبب النفط والغاز والموانئ والتجارة. ويبرز ملف تطوير ميناء أم قصر ومشروع الفاو الكبير والطرق التجارية بوصفه جزءاً من مستقبل الاقتصاد العراقي. كما تتطلب المنشآت النفطية والمرافق الحيوية خطط حماية وصيانة واستثمار، إلى جانب معالجة التلوث وشح المياه وتوفير فرص العمل."],
+ ["كركوك ونينوى وصلاح الدين",
+ "تواجه كركوك ونينوى وصلاح الدين ملفات تتعلق بالإدارة المحلية وإعادة الإعمار والتمثيل السياسي وعودة السكان. وفي الموصل، تبقى الخدمات والبنية التحتية والفرص الاقتصادية عناصر أساسية لاستكمال التعافي. كما تحتاج المناطق المتضررة إلى دعم المدارس والمستشفيات والطرق وشبكات المياه والكهرباء."],
+ ["الاقتصاد والفساد والتحقيقات",
+ "يبقى الاقتصاد العراقي مرتبطاً بإيرادات النفط وإدارة الإنفاق العام وتنويع مصادر الدخل. وتستمر المطالبات بمراجعة العقود ومكافحة الفساد وتحسين الرقابة المالية. وتؤثر أي فضيحة مالية أو تحقيق واسع في ثقة المواطنين بالمؤسسات، لذلك تبرز الحاجة إلى إجراءات قضائية مستقلة وشفافة ونشر المعلومات الرسمية."],
+ ["الاحتجاجات والخدمات",
+ "تظل الكهرباء والمياه والبطالة والسكن والرواتب والخدمات الصحية والتعليمية من أسباب الاحتقان الاجتماعي. وتظهر أهمية الاستجابة للمطالب عبر خطط قابلة للقياس وموازنات معلنة ومحاسبة إدارية. وفي ذي قار وميسان وبغداد والبصرة، يبقى تحسين الخدمات وفرص العمل عاملاً رئيسياً في العلاقة بين المواطنين والحكومة."],
+ ["الطقس والمياه",
+ "تواجه البلاد تحديات مرتبطة بالعواصف الترابية وارتفاع درجات الحرارة وتراجع الموارد المائية وملوحة المياه في بعض المناطق. وتحتاج الزراعة إلى إدارة أفضل للموارد وتطوير شبكات الري والتنسيق بشأن حصص المياه. كما تبرز أهمية خطط الطوارئ لمواجهة السيول والأمطار الغزيرة وحماية المناطق السكنية."],
+ ["التفسير العام",
+ "العراق في 2027 أمام اختبار مؤسساتي: حماية السيادة، وتحسين الخدمات، وإدارة الموارد، ومكافحة الفساد، وتنظيم العلاقة بين المركز والمحافظات والإقليم. الاستقرار الحقيقي لا يتحقق بالإجراءات الأمنية وحدها، بل يحتاج إلى اقتصاد منتج وقضاء مستقل وخدمات عامة يشعر المواطن بنتائجها."]
+ ]
 },
 {
- id:'kuwait',
- icon:'🇰🇼',color:'linear-gradient(145deg,#344d3a,#101820)',
- tag:'KUWAIT',
- title:'الكويت 2027',
- deTitle:'Kuwait 2027',
- desc:'الجنسية، البدون، الانتخابات، الحكومة والنفط.',
- deDesc:'Staatsbürgerschaft, Bidun, Wahlen, Regierung und Öl.',
- body:`الكويت في سنة 2027 أمام مجموعة من الملفات السياسية والاجتماعية والاقتصادية التي تحظى باهتمام واسع.
-
-الجنسية:
-يستمر النقاش حول مراجعة الملفات والوثائق والاعتراضات والحقوق والإجراءات الرسمية، وما يترتب على القرارات من آثار على العائلات.
-
-البدون:
-يبرز ملف البدون من زاوية الحقوق والوثائق والمعايير القانونية ومستقبل الملفات العالقة. وتبقى المطالبات بالوضوح والإنصاف وتسريع الإجراءات حاضرة.
-
-الحياة البرلمانية:
-تظهر نقاشات حول الانتخابات والمجلس وقانون الانتخاب والحقوق السياسية والمشاركة العامة.
-
-الحكومة:
-تحت الاهتمام الأداء الحكومي والتغييرات الوزارية والخدمات العامة والإدارة.
-
-الأمن والعلاقات الإقليمية:
-تظل حماية المنشآت الحيوية والتنسيق الخليجي والتطورات الإقليمية من الملفات المهمة.
-
-النفط والطاقة:
-تحت المجهر الإنتاج والاستثمار والمصافي والطاقة المتجددة والعقود والمشاريع.
-
-الاقتصاد والمجتمع:
-تظهر ملفات السكن والإيجارات والرواتب والدعم والتعليم والصحة والعمالة الوافدة.
-
-الطقس والموانئ:
-تشمل السيناريوهات الأمطار والحرارة والمياه وحركة الموانئ والرقابة البحرية.
-
-هذه قراءة سيناريوهات وليست تأكيداً لنتائج سياسية أو قرارات مستقبلية.`
+ id:"kuwait",
+ icon:"🇰🇼",
+ category:"الكويت",
+ title:"توقعات الكويت 2027… الجنسية والانتخابات والاقتصاد",
+ subtitle:"الإدارة الحكومية والهوية الوطنية والطاقة والحقوق",
+ deTitle:"Kuwait 2027 – Staatsangehörigkeit, Wahlen und Wirtschaft",
+ deSubtitle:"Verwaltung, nationale Identität, Energie und Rechte",
+ tags:"الكويت الجنسية البدون الانتخابات البرلمان النفط الحكومة",
+ sections:[
+ ["المشهد السياسي والحكومي",
+ "تدخل الكويت سنة 2027 مع استمرار النقاش حول العلاقة بين الحكومة ومجلس الأمة والحياة النيابية والإصلاح الإداري. تبرز ملفات تشكيل الحكومات وأولويات الإنفاق ومكافحة الفساد وتطوير الخدمات. كما تبقى المشاركة السياسية والتمثيل النيابي من القضايا المؤثرة في النقاش العام."],
+ ["ملف الجنسية",
+ "يظل ملف الجنسية من أكثر الملفات حساسية اجتماعياً وقانونياً. يتناول النقاش مراجعة الملفات القديمة، والتدقيق في الوثائق، وآثار القرارات الإدارية على الأسر، وسبل الاعتراض والتظلم وضمان الإجراءات القانونية. وتحتاج معالجة هذا الملف إلى وضوح المعايير واحترام الحقوق الإنسانية والقانونية وتجنب المعاملة الجماعية."],
+ ["البدون والحقوق المدنية",
+ "يبقى وضع المقيمين بصورة غير قانونية والبدون محوراً أساسياً في النقاش الحقوقي والاجتماعي. تشمل الملفات التعليم والصحة والعمل والوثائق والإجراءات القانونية وفرص الاستقرار الأسري. وتبرز أهمية الحلول المنظمة التي تراعي الحالات الفردية والحقوق الأساسية وتضع معايير واضحة للمراجعة والتسوية."],
+ ["النفط والطاقة والاقتصاد",
+ "يعتمد الاقتصاد الكويتي بدرجة كبيرة على الطاقة، لذلك تبقى أسعار النفط والاستثمارات والمشروعات الكبرى من العوامل المؤثرة في الموازنة. ويتقدم النقاش حول تنويع الاقتصاد وتطوير القطاع الخاص وتحسين بيئة الأعمال وتوفير وظائف للشباب. كما تبرز أهمية مشاريع الإسكان والنقل والموانئ والخدمات الرقمية."],
+ ["المجتمع والخدمات",
+ "تظل الصحة والتعليم والإسكان وسوق العمل من الملفات اليومية التي تقيس بها الأسر أداء المؤسسات. وتحتاج الخطط الحكومية إلى متابعة تنفيذية ومؤشرات واضحة للجودة والسرعة والعدالة في الوصول إلى الخدمات. كما تبرز قضايا العمالة الوافدة وحقوق العاملين وتنظيم سوق العمل."],
+ ["التفسير العام",
+ "يرتبط مستقبل الكويت في 2027 بقدرة المؤسسات على بناء توافق سياسي وإداري، وإدارة ملف الجنسية والبدون بمعايير قانونية واضحة، وتنويع الاقتصاد، وتحسين الخدمات. الشفافية والإجراءات العادلة تشكل أساس الثقة والاستقرار الاجتماعي."]
+ ]
 },
 {
- id:'cyber',
- icon:'💻',color:'linear-gradient(145deg,#16465a,#101421)',
- tag:'TECHNOLOGY',
- title:'الاختراقات الإلكترونية وأزمات الكهرباء',
- deTitle:'Cyberangriffe und Stromkrisen',
- desc:'البيانات، البنوك، الاتصالات، مراكز البيانات والطاقة.',
- deDesc:'Daten, Banken, Telekommunikation, Rechenzentren und Energie.',
- body:`في سنة 2027 تبرز التكنولوجيا والبنية الرقمية كجزء أساسي من حياة الناس وعمل المؤسسات.
-
-ألمانيا:
-يتناول السيناريو انقطاعاً واسعاً للكهرباء في برلين واضطراب بعض الخدمات المالية في فرانكفورت، مع مراجعات تقنية لأنظمة إدارة الطاقة والخدمات المصرفية.
-
-فرنسا وبريطانيا:
-تظهر سيناريوهات عن أعطال رقمية وخدمات مصرفية ومنصات حكومية ومراجعة أنظمة الحماية والنسخ الاحتياطية.
-
-الولايات المتحدة وكندا:
-تحت الاهتمام حماية بيانات الشركات وشبكات الاتصالات والخدمات السحابية، إلى جانب مراجعات أمنية للبنية الرقمية.
-
-إيطاليا وإسبانيا وسويسرا وهولندا:
-تتناول السيناريوهات انقطاع الكهرباء ومشكلات الدفع الإلكتروني والخدمات المصرفية ومراكز البيانات.
-
-اليابان وكوريا الجنوبية والصين والهند:
-تظهر ملفات الاتصالات والطاقة والمدفوعات الرقمية والخدمات الصناعية.
-
-الخليج ولبنان:
-تحت المجهر الخدمات الحكومية الرقمية والمصارف والإنترنت والكهرباء ومراكز البيانات.
-
-الشركات العالمية:
-تزداد أهمية استمرارية الخدمات السحابية والاتصالات وأنظمة الحجز والدفع والفواتير.
-
-المصارف:
-تظل حماية الحسابات والتحويلات والتوعية من الاحتيال الرقمي من الملفات الأساسية.
-
-هذه سيناريوهات تقنية درامية وليست إبلاغاً عن اختراقات مؤكدة لشركات محددة.`
+ id:"cyber",
+ icon:"⌘",
+ category:"التكنولوجيا",
+ title:"2027… الاختراقات الإلكترونية وأزمات الكهرباء والمصارف",
+ subtitle:"الأمن الرقمي والاتصالات والمدفوعات والبنية التحتية",
+ deTitle:"2027 – Cyberangriffe, Strom- und Bankenstörungen",
+ deSubtitle:"Digitale Sicherheit, Telekommunikation und Infrastruktur",
+ tags:"اختراق إلكتروني سايبر كهرباء مصارف بنوك بيانات إنترنت شركات",
+ sections:[
+ ["التحول الرقمي والمخاطر",
+ "تتوسع الخدمات الرقمية في الحكومات والمصارف والشركات، وتزداد معها أهمية حماية البيانات والأنظمة. تعتمد المؤسسات على الحوسبة السحابية ومراكز البيانات وشبكات الاتصالات، ما يجعل الاستمرارية التشغيلية والأمن السيبراني جزءاً أساسياً من إدارة المخاطر. ويؤدي أي خلل تقني واسع إلى تعطيل الخدمات وتأخير المعاملات وإرباك المستخدمين."],
+ ["أوروبا والقطاع المالي",
+ "تواجه المؤسسات المالية في فرانكفورت وزيورخ ولندن تحديات متعلقة بحماية بيانات العملاء واستمرارية منصات الدفع والخدمات المصرفية. وفي برلين وباريس وأمستردام، تبرز أهمية حماية الشبكات الحكومية ومراكز البيانات. أما إيطاليا وإسبانيا فتواجهان تحديات مرتبطة بالدفع الإلكتروني والخدمات الرقمية وشبكات الطاقة."],
+ ["أميركا وآسيا",
+ "تحتل نيويورك وواشنطن وكاليفورنيا موقعاً مهماً في ملفات أمن البيانات وشركات التكنولوجيا. وفي طوكيو وأوساكا وسيول وشنغهاي ومومباي، ترتبط المخاطر الرقمية بالاتصالات والصناعة والمدفوعات والطاقة. كما يزداد الاهتمام بحماية الأنظمة من الاحتيال وانتحال الهوية والتلاعب بالمحتوى."],
+ ["الشرق الأوسط ولبنان",
+ "تتوسع الخدمات المصرفية والإلكترونية في دبي والرياض والدوحة والقاهرة وبيروت، فيما تبقى استمرارية الإنترنت والكهرباء وشبكات الاتصالات من القضايا الأساسية. في لبنان، يرتبط الملف الرقمي بأزمة الكهرباء والاتصالات والثقة بالقطاع المصرفي، ويحتاج إلى حماية بيانات المواطنين وتطوير البنية التحتية وتوفير خطط بديلة عند تعطل الخدمات."],
+ ["الشركات العالمية والذكاء الاصطناعي",
+ "تتزايد أهمية أمن الخدمات السحابية ومنصات العمل والتجارة الإلكترونية وشبكات النقل والحجوزات. وتواجه الشركات تحديات تتعلق بالخصوصية والتسريب والاحتيال والمحتوى المزيف الناتج عن الذكاء الاصطناعي. كما تبرز ضرورة وضع ضوابط للمعلومات الشخصية والتحقق من الأخبار والصور والتسجيلات قبل تداولها."],
+ ["التفسير العام",
+ "الخلل الرقمي لم يعد مشكلة تقنية محدودة؛ بل أصبح قضية اقتصادية واجتماعية وأمنية. تعتمد المصارف والمستشفيات والمطارات والمتاجر على الأنظمة المتصلة، ولذلك تحتاج المؤسسات إلى نسخ احتياطية وخطط استمرارية وتدريب الموظفين وإبلاغ الجمهور بشفافية عند حدوث أي خلل."]
+ ]
 },
 {
- id:'aviation',
- icon:'✈️',color:'linear-gradient(145deg,#4b344d,#101421)',
- tag:'AVIATION & EMBASSIES',
- title:'السفارات والطيران',
- deTitle:'Botschaften und Luftverkehr',
- desc:'السفر، الرحلات، التنبيهات الدبلوماسية والخدمات القنصلية.',
- deDesc:'Reisen, Flüge, diplomatische Hinweise und konsularische Dienste.',
- body:`تحتل حركة الطيران والسفارات والخدمات القنصلية مساحة مهمة ضمن سيناريوهات 2027.
-
-السفارات:
-تتناول السيناريوهات مراجعة الخدمات القنصلية وتغيير مواعيد الاستقبال وتحديث تعليمات السفر والتواصل بين وزارات الخارجية.
-
-المطارات:
-تظهر احتمالات تأخير الرحلات وإعادة تنظيم الجداول وتحديث أنظمة الحجز والتسجيل، إلى جانب إجراءات السلامة العامة.
-
-شركات الطيران:
-تحت الاهتمام الأعطال التقنية وتغيير المسارات وإلغاء بعض الخدمات وتأثير التوترات الإقليمية على حركة السفر.
-
-الدبلوماسية:
-تظهر زيارات رسمية واجتماعات مؤجلة واتصالات بين الدول لمناقشة التطورات الإقليمية.
-
-المسافرون:
-يبقى من المهم متابعة البيانات الرسمية وشركات الطيران وعدم الاعتماد على الشائعات المنتشرة على مواقع التواصل.
-
-هذا الملف يعرض تصورات عامة، ولا يمثل تحذيراً حقيقياً من سفارة أو مطار أو شركة طيران.`
+ id:"embassies",
+ icon:"✈",
+ category:"السفارات والطيران",
+ title:"السفارات والطيران والحوادث الأمنية حول العالم",
+ subtitle:"التنبيهات الدبلوماسية وحركة المطارات واستمرارية السفر",
+ deTitle:"Botschaften, Luftverkehr und Sicherheitsereignisse",
+ deSubtitle:"Diplomatische Hinweise, Flughäfen und Reiseverkehr",
+ tags:"السفارات الطيران مطارات رحلات إجلاء سفر قنصليات",
+ sections:[
+ ["السفارات والعلاقات الدبلوماسية",
+ "تتأثر البعثات الدبلوماسية بالتوترات السياسية والأمنية في الدول المضيفة. وتشمل الإجراءات المعتادة مراجعة مستوى الحماية، وتعديل ساعات العمل، وتعليق بعض الخدمات القنصلية، وإصدار تنبيهات للمواطنين. وتبقى هذه الإجراءات مرتبطة بتقييمات رسمية تصدرها الحكومات والبعثات، ولا يجوز اعتبار السيناريوهات الواردة هنا إعلاناً عن إغلاق سفارة بعينها."],
+ ["المطارات وحركة الطيران",
+ "تواجه شركات الطيران والمطارات تحديات تشغيلية مرتبطة بالطقس والازدحام والصيانة والأنظمة الرقمية والتطورات الإقليمية. وتشمل النتائج المحتملة تأخير الرحلات أو تغيير المسارات أو نقل مواعيد الزيارات الرسمية. وتحتاج شركات الطيران إلى التواصل المباشر مع المسافرين وتحديث بيانات الرحلات باستمرار."],
+ ["أوروبا والشرق الأوسط",
+ "تظل مطارات لندن وباريس وبرلين وروما ومدريد ومراكز السفر في الشرق الأوسط نقاطاً مهمة في حركة النقل الدولي. وتتأثر حركة الطيران بالتنسيق بين سلطات الطيران المدني وشركات النقل والجهات المختصة. كما تؤثر التوترات الإقليمية في قرارات المسارات الجوية والتأمين وتكاليف التشغيل."],
+ ["الأمن العام والتحقيقات",
+ "تشمل إدارة الأمن العام التعامل مع البلاغات والأجسام المشبوهة والإنذارات والحوادث في الأماكن العامة وفق الإجراءات الرسمية. وقد تؤدي بعض البلاغات إلى إخلاء احترازي مؤقت أو إغلاق منطقة خدمية إلى حين انتهاء التحقق. ويجب ترك تفاصيل الاستجابة للجهات المختصة وعدم نشر معلومات غير مؤكدة."],
+ ["التفسير العام",
+ "المشهد الدبلوماسي والجوي في 2027 يرتبط بمبدأ الاحتياط وإدارة المخاطر. التنبيه الرسمي يختلف عن الشائعة، وإلغاء رحلة لا يعني بالضرورة وجود تهديد أمني. المرجع الأساسي للمسافر هو شركة الطيران والمطار ووزارة الخارجية والسلطات الرسمية."]
+ ]
 },
 {
- id:'nature',
- icon:'🌋',color:'linear-gradient(145deg,#59402b,#14131a)',
- tag:'NATURE',
- title:'الزلازل والحرائق والفيضانات',
- deTitle:'Erdbeben, Brände und Überschwemmungen',
- desc:'الطقس، الزلازل، المياه، الغابات والاستعداد للطوارئ.',
- deDesc:'Wetter, Erdbeben, Wasser, Wälder und Katastrophenvorsorge.',
- body:`الطبيعة والطقس من الملفات التي تتطلب متابعة علمية واستعداداً عاماً. وتتضمن سيناريوهات 2027 مناطق مختلفة من آسيا وأوروبا والأميركتين والشرق الأوسط وأفريقيا.
-
-شرق آسيا:
-تظهر ملفات الأمطار الموسمية والفيضانات والهزات الأرضية والحرائق.
-
-جنوب أوروبا:
-تحت الاهتمام موجات الحر والجفاف وحرائق الغابات وتأثيرها على الزراعة والسياحة.
-
-أوروبا الوسطى:
-تتناول السيناريوهات الأمطار الغزيرة والفيضانات والعواصف وتأثيرها على النقل والبنية التحتية.
-
-الأميركتان:
-تظهر ملفات الحرائق والعواصف والانهيارات الأرضية والفيضانات.
-
-أفريقيا والشرق الأوسط:
-تحت المجهر المياه والجفاف والأمن الغذائي والحرائق والسيول.
-
-لبنان وسوريا:
-تظهر ملفات حرائق الأحراج والثلوج والسيول والمياه وسلامة الأبنية.
-
-ملاحظة مهمة:
-لا يمكن تحديد موعد ومكان الزلزال بدقة مسبقاً. تعتمد متابعة المخاطر الطبيعية على الجهات العلمية والإنذارات الرسمية والاستعداد المجتمعي.`
+ id:"nature",
+ icon:"🌋",
+ category:"الطبيعة والمناخ",
+ title:"2027… الزلازل والحرائق والفيضانات والتغيرات الطبيعية",
+ subtitle:"المناخ والاستعداد المدني وإدارة الكوارث",
+ deTitle:"2027 – Erdbeben, Brände, Überschwemmungen und Klima",
+ deSubtitle:"Klima, Vorsorge und Katastrophenschutz",
+ tags:"زلازل حرائق فيضانات مناخ أعاصير جفاف طقس",
+ sections:[
+ ["الزلازل",
+ "تبقى اليابان وإندونيسيا والفلبين وتشيلي وبيرو ومناطق أخرى ضمن نطاقات النشاط الزلزالي المعروفة. لا تستطيع العلوم تحديد يوم ومكان وقوة الزلزال بدقة قبل وقوعه، لذلك لا يصح تقديم تاريخ محدد على أنه موعد زلزال قادم. الأساس العلمي هو تقييم المخاطر الجيولوجية، ومراقبة النشاط، وتطبيق معايير البناء والاستعداد المدني."],
+ ["الحرائق وموجات الحر",
+ "تواجه مناطق من جنوب أوروبا وشمال أفريقيا وأستراليا وأميركا الشمالية مواسم حر وجفاف ترفع خطر حرائق الغابات. وتتأثر المناطق الزراعية والسكنية بارتفاع درجات الحرارة والرياح ونقص الرطوبة. تشمل الاستجابة الوقاية وإدارة الغابات وتجهيز فرق الإطفاء وتوفير معلومات واضحة للسكان."],
+ ["الفيضانات والعواصف",
+ "تتعرض مناطق في آسيا وأفريقيا وأوروبا والأميركتين لأمطار غزيرة وفيضانات موسمية وعواصف. وتظهر أهمية صيانة شبكات الصرف والأنهار والسدود، وتنظيم البناء في المناطق المعرضة للسيول، وتطوير أنظمة الإنذار المبكر. كما تتطلب المدن خططاً لحماية المستشفيات والمدارس والطرق ومرافق الطاقة."],
+ ["المياه والزراعة",
+ "يؤثر الجفاف وتراجع الأمطار وارتفاع الحرارة في المحاصيل والموارد المائية. وتواجه بعض المناطق ارتفاعاً في كلفة الغذاء نتيجة تراجع الإنتاج أو اضطراب النقل. وتحتاج الحكومات إلى إدارة مستدامة للمياه وتطوير الري وتقليل الهدر وحماية الأراضي الزراعية."],
+ ["التفسير العام",
+ "لا يمكن تحويل الظواهر الطبيعية إلى مواعيد مؤكدة أو ربطها بتنبؤات شخصية. القراءة العلمية تعتمد على بيانات المناخ والجيولوجيا والإنذار الرسمي. والاستعداد الجيد يقلل الخسائر عبر التخطيط والبنية التحتية والتوعية والإخلاء المنظم عند صدور تعليمات الجهات المختصة."]
+ ]
 },
 {
- id:'rights',
- icon:'⚖️',color:'linear-gradient(145deg,#47365e,#11131d)',
- tag:'RIGHTS & SOCIETY',
- title:'الحقوق والحريات والمجتمع',
- deTitle:'Rechte, Freiheit und Gesellschaft',
- desc:'المساواة، الخصوصية، القانون والحماية من التمييز.',
- deDesc:'Gleichberechtigung, Privatsphäre, Recht und Schutz vor Diskriminierung.',
- body:`تتناول هذه الصفحة النقاشات الاجتماعية والحقوقية في لبنان والمنطقة، مع التركيز على كرامة الإنسان والمساواة أمام القانون.
-
-الحقوق الشخصية:
-تظهر مطالبات بحماية الخصوصية والحرية الشخصية ومنع التهديد والابتزاز والعنف والتمييز.
-
-المتحولون والمثليون:
-يتناول الملف النقاش حول الحماية القانونية والاعتراف بالهوية والأوراق الرسمية والوصول إلى الخدمات من دون إهانة أو تمييز.
-
-المادة 534:
-تظهر نقاشات قانونية وحقوقية حول المادة 534 من قانون العقوبات اللبناني وتفسيرها وآثارها على الحريات الشخصية.
-
-المجتمع:
-تتباين المواقف الاجتماعية والسياسية والدينية، ويستمر الحوار حول المساواة والمواطنة وحقوق الجميع.
-
-الرسالة الأساسية:
-كرامة الإنسان وحقوقه وحمايته يجب أن تكون للجميع من دون تمييز.`
+ id:"security",
+ icon:"◈",
+ category:"السياسة والأمن",
+ title:"2027… التوترات السياسية والأزمات الأمنية",
+ subtitle:"الأزمات الحكومية والاحتجاجات والتحقيقات وحماية المدنيين",
+ deTitle:"2027 – Politische Spannungen und Sicherheitskrisen",
+ deSubtitle:"Regierungskrisen, Proteste und Ermittlungen",
+ tags:"سياسة أمن اغتيالات تحقيقات احتجاجات انفجارات حماية مدنيين",
+ sections:[
+ ["التوترات السياسية",
+ "تتأثر الحكومات خلال 2027 بالخلافات الداخلية والضغوط الاقتصادية والاحتجاجات الشعبية والتنافس الانتخابي. وتظهر الأزمات عندما تتعارض أولويات الأحزاب والمؤسسات أو تتعثر الإصلاحات. وقد تؤدي الخلافات إلى تعديل حكومي أو تأجيل اجتماعات أو فتح تحقيقات برلمانية أو قضائية."],
+ ["الاغتيالات والذاكرة السياسية",
+ "يبقى ملف الاغتيالات السياسية السابقة حاضراً في عدد من الدول، خصوصاً في المجتمعات التي لم تصل فيها التحقيقات إلى نتائج تحظى بثقة عامة. وتتناول هذه الموسوعة الموضوع من زاوية حماية الشخصيات العامة، واستقلال التحقيقات، وشفافية القضاء، ومنع الإفلات من العقاب. لا تتنبأ الموسوعة باغتيال أشخاص محددين ولا تتهم أفراداً أو جهات بتنفيذ جرائم."],
+ ["الانفجارات والحوادث العامة",
+ "تتعامل المدن مع الحوادث الصناعية والحرائق والانفجارات العرضية والبلاغات الأمنية من خلال أنظمة الطوارئ والتحقيق الفني. ويكون التركيز على حماية المدنيين، وتقييم سلامة المنشآت، ومراجعة إجراءات الوقاية، ونشر النتائج الرسمية. لا تُعرض الحوادث هنا كوقائع مستقبلية مؤكدة أو كإنذارات بشأن مواقع محددة."],
+ ["السفارات والشخصيات العامة",
+ "تراجع الدول إجراءات حماية البعثات الدبلوماسية والشخصيات الرسمية عند ارتفاع مستوى التوتر. وتشمل الإدارة الأمنية التنسيق المؤسسي والتدريب وتقييم المخاطر وحماية الجمهور. كما تبرز أهمية عدم تداول الشائعات أو المعلومات غير المؤكدة عن تحركات الشخصيات أو الإجراءات الأمنية."],
+ ["التفسير العام",
+ "التوتر السياسي لا يعني حتمية العنف. المؤسسات القوية والقضاء المستقل والإعلام المسؤول وقنوات الحوار تقلل فرص التصعيد. أما التعامل مع كل إشاعة باعتبارها حقيقة فيزيد القلق ويضعف الثقة العامة."]
+ ]
+},
+{
+ id:"economy",
+ icon:"$",
+ category:"الاقتصاد والمال",
+ title:"الاقتصاد العالمي 2027… الذهب والطاقة والمصارف",
+ subtitle:"التضخم والديون والأسواق والودائع وكلفة المعيشة",
+ deTitle:"Weltwirtschaft 2027 – Gold, Energie und Banken",
+ deSubtitle:"Inflation, Schulden, Märkte und Lebenshaltungskosten",
+ tags:"اقتصاد ذهب دولار يورو نفط بنوك مصارف تضخم",
+ sections:[
+ ["الأسواق والعملات",
+ "تتأثر الأسواق العالمية بقرارات المصارف المركزية ومستويات التضخم والنمو والبطالة والديون. وتتحرك العملات مع اختلاف أسعار الفائدة وتوقعات المستثمرين والسياسات التجارية. وتبقى تقلبات الأسواق جزءاً من طبيعة الاقتصاد، ولا يمكن تحديد سعر مستقبلي ثابت للذهب أو الدولار أو اليورو من دون بيانات جديدة."],
+ ["الذهب والطاقة",
+ "يحظى الذهب باهتمام المستثمرين عند ارتفاع عدم اليقين أو تغير توقعات الفائدة. أما أسعار النفط والغاز فتتأثر بالإنتاج والطلب والنقل والتوترات الجيوسياسية والاستثمار في الطاقة. وتنعكس هذه التغيرات على كلفة النقل والصناعة والتدفئة والكهرباء."],
+ ["المصارف والودائع",
+ "تواجه المصارف تحديات مرتبطة بالسيولة وجودة الأصول والديون والامتثال وحماية بيانات العملاء. وتحتاج الأنظمة المصرفية إلى رقابة مستقلة وشفافية وإدارة مخاطر فعالة. أما حقوق المودعين فتتطلب قوانين واضحة وإجراءات عادلة ومعلومات دقيقة حول وضع المؤسسات المالية."],
+ ["كلفة المعيشة",
+ "تبقى أسعار الغذاء والسكن والطاقة والنقل من أكثر الملفات تأثيراً في الأسر. وتواجه الحكومات ضغطاً لتحقيق التوازن بين الإنفاق العام والاستثمار والخدمات والدعم الاجتماعي. ويؤدي ارتفاع الأسعار إلى مطالبات بزيادة الأجور وتحسين الحماية الاجتماعية."],
+ ["التفسير العام",
+ "تتشكل صورة الاقتصاد من تفاعل عوامل كثيرة، وليس من حدث واحد. لذلك يجب قراءة المؤشرات الرسمية والبيانات المصرفية والتقارير الاقتصادية قبل اتخاذ قرارات مالية. السيناريوهات الواردة في هذا الملف لا تمثل توصية استثمارية ولا ضماناً لحركة الأسعار."]
+ ]
+},
+{
+ id:"rights",
+ icon:"⚖",
+ category:"الحقوق والمجتمع",
+ title:"الحقوق والحريات والتحولات الاجتماعية حتى 2028",
+ subtitle:"الكرامة والخصوصية والمساواة والحماية القانونية",
+ deTitle:"Rechte und gesellschaftlicher Wandel bis 2028",
+ deSubtitle:"Würde, Privatsphäre, Gleichberechtigung und Rechtsschutz",
+ tags:"حقوق الإنسان الميم مجتمع الميم العابرين جندرياً لبنان قانون",
+ sections:[
+ ["الحقوق والحريات",
+ "تتواصل النقاشات حول حرية التعبير والخصوصية والمساواة والحماية من التمييز. وتظهر أهمية استقلال القضاء وتطبيق القوانين بصورة عادلة، وضمان وصول الأفراد إلى الخدمات الأساسية من دون إهانة أو استبعاد. كما تلعب المؤسسات التعليمية والإعلامية والمدنية دوراً في تعزيز الحوار العام."],
+ ["حقوق مجتمع الميم في لبنان",
+ "يبقى وضع مجتمع الميم والأشخاص العابرين جندرياً في لبنان موضوعاً حقوقياً وقانونياً واجتماعياً. تتناول المطالبات حماية الخصوصية والكرامة، والحد من التمييز، وضمان الوصول إلى الرعاية الصحية والخدمات الإدارية، وحماية الأفراد من العنف والتحريض. كما يستمر النقاش القانوني حول المادة 534 من قانون العقوبات وتفسيرها وتطبيقها."],
+ ["الوثائق والخصوصية",
+ "تواجه بعض الفئات صعوبات في الوثائق الرسمية والمعاملات الإدارية والوصول إلى الخدمات. وتبرز أهمية حماية البيانات الشخصية وتطوير الإجراءات بما يحترم الهوية والكرامة ويمنع الكشف غير الضروري عن المعلومات الحساسة. كما يحتاج العاملون في الخدمات العامة إلى تدريب يضمن المعاملة المهنية وغير التمييزية."],
+ ["التفسير العام",
+ "التقدم الحقوقي لا يقاس بالتصريحات فقط، بل بالقوانين والإجراءات اليومية وإمكانية الوصول إلى العدالة والخدمات. وتبقى الحماية القانونية والخصوصية والتعليم والحوار عناصر أساسية لبناء مجتمع أكثر أماناً ومساواة."]
+ ]
+},
+{
+ id:"europe",
+ icon:"🇪🇺",
+ category:"أوروبا",
+ title:"أوروبا 2027… السياسة والاقتصاد والطاقة",
+ subtitle:"ألمانيا وفرنسا وبريطانيا وإيطاليا وإسبانيا والاتحاد الأوروبي",
+ deTitle:"Europa 2027 – Politik, Wirtschaft und Energie",
+ deSubtitle:"Deutschland, Frankreich, Großbritannien und die EU",
+ tags:"أوروبا ألمانيا فرنسا بريطانيا إيطاليا إسبانيا بروكسل",
+ sections:[
+ ["ألمانيا",
+ "تواجه ألمانيا تحديات تتعلق بالصناعة والطاقة والتنافسية والوظائف وكلفة المعيشة. وتبقى قطاعات السيارات والكيماويات والتكنولوجيا والصناعات الثقيلة مرتبطة بالتحول الرقمي والبيئي وأسعار الطاقة. كما يستمر النقاش حول الهجرة والإصلاح الإداري والأمن والخدمات العامة."],
+ ["فرنسا",
+ "تستمر الخلافات السياسية حول الموازنة والإصلاحات والضرائب والخدمات العامة. وتبقى الاحتجاجات الاجتماعية والنقاش حول الأمن والهجرة والقدرة الشرائية جزءاً من المشهد. وتحتاج الحكومة إلى بناء توافق سياسي لتطبيق قرارات اقتصادية واجتماعية."],
+ ["بريطانيا",
+ "تتداخل ملفات الاقتصاد والخدمات الصحية والإسكان والهجرة والعلاقة مع الاتحاد الأوروبي في النقاش السياسي البريطاني. كما تتأثر حركة الأعمال والتجارة بالقرارات التنظيمية والظروف الاقتصادية. وتبقى حماية البنية التحتية والنقل والخدمات الرقمية من أولويات المؤسسات."],
+ ["إيطاليا وإسبانيا واليونان",
+ "تواجه دول جنوب أوروبا تحديات مرتبطة بالحرارة والجفاف والحرائق والضغط على السياحة والزراعة. وتبرز الحاجة إلى إدارة المياه وحماية الغابات وتطوير شبكات الكهرباء والنقل. كما يستمر النقاش حول الديون العامة وفرص العمل والهجرة."],
+ ["التفسير العام",
+ "يعتمد مستقبل أوروبا على قدرتها على التوفيق بين النمو الاقتصادي والحماية الاجتماعية والتحول الطاقي والأمن. وتبقى قدرة الاتحاد الأوروبي على التنسيق بين الدول عاملاً مؤثراً في التعامل مع الأزمات المشتركة."]
+ ]
+},
+{
+ id:"middleeast",
+ icon:"✦",
+ category:"الشرق الأوسط",
+ title:"الشرق الأوسط 2027… الطاقة والحدود والدبلوماسية",
+ subtitle:"إيران وتركيا والخليج ومصر والسودان وليبيا",
+ deTitle:"Naher Osten 2027 – Energie, Grenzen und Diplomatie",
+ deSubtitle:"Iran, Türkei, Golfstaaten, Ägypten und Nordafrika",
+ tags:"إيران تركيا الخليج السعودية الإمارات قطر مصر السودان ليبيا",
+ sections:[
+ ["إيران",
+ "تواجه إيران ملفات اقتصادية واجتماعية مرتبطة بالتضخم والعملة والطاقة والعقوبات والعلاقات الإقليمية. ويظل الملف النووي والعلاقات مع الولايات المتحدة وأوروبا ودول المنطقة محوراً أساسياً للدبلوماسية. كما تؤثر التطورات الداخلية في قدرة الحكومة على إدارة الاقتصاد والخدمات."],
+ ["تركيا",
+ "تستمر تركيا في مواجهة تحديات اقتصادية تتعلق بالعملة والتضخم والاستثمار والتجارة. كما تبقى ملفات الحدود والأمن والعلاقات مع أوروبا والشرق الأوسط حاضرة في السياسة الخارجية. ويؤثر الوضع الاقتصادي في حياة الأسر وفي قرارات الشركات والاستثمارات."],
+ ["دول الخليج",
+ "تواصل السعودية والإمارات وقطر الاستثمار في الطاقة والتكنولوجيا والسياحة والبنية التحتية. وتعمل هذه الدول على تنويع الاقتصاد وتقوية دور القطاع الخاص وجذب الاستثمارات. كما تبقى أسواق الطاقة والممرات البحرية والتوازنات الإقليمية ملفات مهمة."],
+ ["مصر والسودان وليبيا",
+ "تواجه مصر تحديات تتعلق بالعملة والديون والاستثمار وقناة السويس والبحر الأحمر. ويحتاج السودان إلى معالجة الأزمة الإنسانية والنزوح واستعادة الخدمات والتوصل إلى تسويات سياسية. أما ليبيا فتظل ملفات المؤسسات والانتخابات والنفط وتوحيد الإدارة من أبرز عناصر المشهد."],
+ ["التفسير العام",
+ "تتشابك ملفات الشرق الأوسط بين الطاقة والحدود والتجارة والمياه والأمن والدبلوماسية. ويظل التعاون الإقليمي وإدارة الخلافات بالوسائل السياسية عاملاً أساسياً لحماية الاقتصاد والسكان."]
+ ]
+},
+{
+ id:"asia",
+ icon:"🌏",
+ category:"آسيا",
+ title:"آسيا 2027… الصين واليابان وكوريا والهند",
+ subtitle:"التجارة والتكنولوجيا والتوترات الإقليمية والمناخ",
+ deTitle:"Asien 2027 – China, Japan, Korea und Indien",
+ deSubtitle:"Handel, Technologie, regionale Spannungen und Klima",
+ tags:"آسيا الصين اليابان كوريا الهند تايوان الفلبين إندونيسيا",
+ sections:[
+ ["الصين وتايوان",
+ "تواصل الصين تعزيز قدراتها الصناعية والتكنولوجية والتجارية، فيما يبقى ملف تايوان من أكثر القضايا حساسية في العلاقات الدولية. وتؤثر المناورات والتصريحات الدبلوماسية في حسابات الأمن والتجارة، بينما تسعى الدول المعنية إلى منع التصعيد وحماية الممرات البحرية."],
+ ["اليابان وكوريا الجنوبية",
+ "تواجه اليابان وكوريا الجنوبية تحديات تتعلق بالشيخوخة السكانية والطاقة والتكنولوجيا والأمن الإقليمي. وتبقى سلاسل توريد أشباه الموصلات والاتصالات والصناعة من العناصر المهمة في الاقتصاد. كما تحتاج المدن إلى الاستعداد للزلازل والعواصف والفيضانات وفق خطط علمية."],
+ ["الهند وجنوب شرق آسيا",
+ "تواصل الهند توسيع دورها الاقتصادي والتكنولوجي، مع تحديات تتعلق بالوظائف والبنية التحتية والطاقة والمياه. أما إندونيسيا والفلبين وبنغلادش فتواجه ملفات التنمية الحضرية والفيضانات والمناخ والنقل. وتبقى التجارة البحرية عاملاً رئيسياً في اقتصاد المنطقة."],
+ ["التفسير العام",
+ "تجمع آسيا بين النمو الصناعي السريع والتنافس التكنولوجي والتحديات المناخية. وتحتاج المنطقة إلى استقرار الممرات التجارية والتعاون في إدارة الكوارث وحماية البنية التحتية."]
+ ]
 }
 ];
 
-/* LANGUAGE */
-let currentLang='ar';
-const languageBtn=document.getElementById('languageBtn');
+const countries = [
+"لبنان","سوريا","العراق","الكويت","السعودية","الإمارات","قطر","البحرين","عُمان","اليمن",
+"الأردن","فلسطين","مصر","السودان","ليبيا","تونس","الجزائر","المغرب","موريتانيا",
+"ألمانيا","فرنسا","بريطانيا","إيطاليا","إسبانيا","اليونان","سويسرا","النمسا","هولندا",
+"بلجيكا","السويد","النرويج","فنلندا","بولندا","أوكرانيا","روسيا","تركيا",
+"الولايات المتحدة","كندا","المكسيك","البرازيل","الأرجنتين","تشيلي","فنزويلا",
+"الصين","اليابان","كوريا الجنوبية","كوريا الشمالية","الهند","باكستان","بنغلادش",
+"إندونيسيا","الفلبين","أستراليا","نيوزيلندا","جنوب أفريقيا","نيجيريا","كينيا","إثيوبيا"
+];
+
+let currentLanguage = "ar";
+let currentArticle = null;
+
+const ui = {
+ ar:{
+  search:"ابحث عن دولة أو موضوع...",
+  clear:"مسح البحث",
+  read:"اقرأ الملف ←",
+  back:"← العودة إلى الموسوعة",
+  noResults:"لا توجد نتائج مطابقة.",
+  articleMeta:"ELIAS SPIRIT • 2027",
+  library:"الموسوعة"
+ },
+ de:{
+  search:"Land oder Thema suchen...",
+  clear:"Suche löschen",
+  read:"Dossier lesen →",
+  back:"← Zurück zur Enzyklopädie",
+  noResults:"Keine passenden Ergebnisse.",
+  articleMeta:"ELIAS SPIRIT • 2027",
+  library:"Enzyklopädie"
+ }
+};
 
 function setLanguage(lang){
-  currentLang=lang;
-  document.documentElement.lang=lang;
-  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  document.querySelectorAll('[data-ar]').forEach(el=>{
-    el.textContent=el.dataset[lang];
-  });
-  languageBtn.textContent=lang==='ar'?'Deutsch':'العربية';
-  document.getElementById('searchInput').placeholder=
-    lang==='ar'?'ابحث عن بلد أو موضوع...':'Land oder Thema suchen...';
-  renderCovers(document.getElementById('searchInput').value);
+ currentLanguage=lang;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.getElementById("languageScreen").style.display="none";
+ document.getElementById("site").style.display="block";
+
+ document.querySelectorAll("[data-ar][data-de]").forEach(el=>{
+  el.textContent=el.dataset[lang];
+ });
+ document.querySelectorAll("[data-go]").forEach(el=>{
+  el.textContent=el.dataset[lang];
+ });
+ document.getElementById("switchLanguage").textContent=lang==="ar"?"Deutsch":"العربية";
+ document.getElementById("searchInput").placeholder=ui[lang].search;
+ document.getElementById("clearSearch").textContent=ui[lang].clear;
+ document.getElementById("backToLibrary").textContent=ui[lang].back;
+ renderCards();
+ renderIndex();
+ if(currentArticle) openArticle(currentArticle.id);
 }
-languageBtn.addEventListener('click',()=>setLanguage(currentLang==='ar'?'de':'ar'));
 
-/* COVERS */
-const coverGrid=document.getElementById('coverGrid');
-
-function renderCovers(query=''){
-  coverGrid.innerHTML='';
-  const q=query.trim().toLowerCase();
-  dossiers.filter(d=>{
-    return (d.title+' '+d.deTitle+' '+d.desc+' '+d.deDesc).toLowerCase().includes(q);
-  }).forEach((d,index)=>{
-    const card=document.createElement('article');
-    card.className='cover';
-    card.style.background=d.color;
-    card.innerHTML=`
-      <div class="cover-art"></div>
-      <div class="cover-symbol">${d.icon}</div>
-      <div class="cover-content">
-        <span class="cover-tag">${d.tag}</span>
-        <h3>${currentLang==='ar'?d.title:d.deTitle}</h3>
-        <p>${currentLang==='ar'?d.desc:d.deDesc}</p>
-        <span class="cover-open">${currentLang==='ar'?'افتح الملف ←':'Dossier öffnen →'}</span>
-      </div>`;
-    card.addEventListener('click',()=>openArticle(d.id));
-    coverGrid.appendChild(card);
-  });
+function getTitle(a){
+ return currentLanguage==="ar"?a.title:a.deTitle;
 }
-renderCovers();
+function getSubtitle(a){
+ return currentLanguage==="ar"?a.subtitle:a.deSubtitle;
+}
 
-document.getElementById('searchInput').addEventListener('input',e=>{
-  renderCovers(e.target.value);
-});
+function renderCards(filter=""){
+ const holder=document.getElementById("topicCards");
+ holder.innerHTML="";
+ const q=filter.trim().toLowerCase();
+ const found=articles.filter(a=>{
+  const hay=(a.title+" "+a.category+" "+a.tags+" "+a.deTitle).toLowerCase();
+  return hay.includes(q);
+ });
+ if(!found.length){
+  holder.textContent=ui[currentLanguage].noResults;
+  return;
+ }
+ found.forEach(a=>{
+  const card=document.createElement("div");
+  card.className="topic-card";
+  const symbol=document.createElement("div");
+  symbol.className="card-symbol";
+  symbol.textContent=a.icon;
+  const kicker=document.createElement("div");
+  kicker.className="card-kicker";
+  kicker.textContent=a.category.toUpperCase();
+  const title=document.createElement("h3");
+  title.textContent=getTitle(a);
+  const desc=document.createElement("p");
+  desc.textContent=getSubtitle(a);
+  const read=document.createElement("div");
+  read.className="read";
+  read.textContent=ui[currentLanguage].read;
+  card.append(symbol,kicker,title,desc,read);
+  card.addEventListener("click",()=>openArticle(a.id));
+  holder.appendChild(card);
+ });
+}
 
-/* ARTICLES */
-const home=document.getElementById('home');
-const articleView=document.getElementById('articleView');
+function renderIndex(){
+ const list=document.getElementById("indexList");
+ list.innerHTML="";
+ articles.forEach(a=>{
+  const b=document.createElement("button");
+  b.textContent=a.icon+"  "+getTitle(a);
+  b.addEventListener("click",()=>openArticle(a.id));
+  list.appendChild(b);
+ });
+ countries.forEach(country=>{
+  const b=document.createElement("button");
+  b.textContent="🌐  "+country;
+  b.addEventListener("click",()=>{
+   const match=articles.find(a=>a.category===country || a.title.includes(country));
+   if(match)openArticle(match.id);
+   else{
+    const global=articles.find(a=>a.id==="world");
+    openArticle(global.id);
+   }
+  });
+  list.appendChild(b);
+ });
+}
 
 function openArticle(id){
-  const d=dossiers.find(x=>x.id===id);
-  if(!d)return;
-  document.getElementById('articleTitle').textContent=
-    currentLang==='ar'?d.title:d.deTitle;
-  document.getElementById('articleMeta').textContent=
-    'ELIAS SPIRIT • 2027 • '+d.tag;
-  document.getElementById('articleBody').textContent=
-    currentLang==='ar'?d.body:
-    'Dieses Dossier ist derzeit auf Arabisch verfügbar.\n\n'+d.body;
-  home.classList.add('hidden');
-  articleView.classList.remove('hidden');
-  window.scrollTo({top:0,behavior:'smooth'});
+ const a=articles.find(x=>x.id===id);
+ if(!a)return;
+ currentArticle=a;
+ document.getElementById("homeContent").style.display="none";
+ document.getElementById("articleView").style.display="block";
+ document.getElementById("articleTitle").textContent=getTitle(a);
+ document.getElementById("articleSubtitle").textContent=getSubtitle(a);
+
+ const body=document.getElementById("articleBody");
+ body.innerHTML="";
+ a.sections.forEach(section=>{
+  const h=document.createElement("h2");
+  h.textContent=section[0];
+  const p=document.createElement("p");
+  p.textContent=section[1];
+  body.append(h,p);
+ });
+ const note=document.createElement("div");
+ note.className="interpretation";
+ note.textContent=currentLanguage==="ar"
+ ? "التفسير: هذا الملف يقدم قراءة تحليلية وسيناريوهات عامة. الوقائع المستقبلية لا تصبح مؤكدة إلا بعد حدوثها والتحقق منها عبر مصادر موثوقة."
+ : "Einordnung: Dieses Dossier bietet eine analytische Betrachtung und allgemeine Szenarien. Zukünftige Ereignisse gelten erst nach ihrem Eintritt und einer Überprüfung durch verlässliche Quellen als bestätigt.";
+ body.appendChild(note);
+ window.scrollTo({top:0,behavior:"smooth"});
 }
 
-function goHome(){
-  articleView.classList.add('hidden');
-  home.classList.remove('hidden');
-  window.scrollTo({top:0,behavior:'smooth'});
+function showLibrary(){
+ document.getElementById("articleView").style.display="none";
+ document.getElementById("homeContent").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
 }
-document.getElementById('backBtn').addEventListener('click',goHome);
-document.getElementById('homeLink').addEventListener('click',e=>{
-  e.preventDefault();goHome();
+
+document.getElementById("arabicChoice").addEventListener("click",()=>setLanguage("ar"));
+document.getElementById("germanChoice").addEventListener("click",()=>setLanguage("de"));
+document.getElementById("switchLanguage").addEventListener("click",()=>{
+ setLanguage(currentLanguage==="ar"?"de":"ar");
 });
-
-/* AGE AND ZODIAC */
-function calculateAge(y,m,d){
-  const today=new Date();
-  let age=today.getFullYear()-y;
-  const birthdayPassed=
-    today.getMonth()+1>m ||
-    (today.getMonth()+1===m && today.getDate()>=d);
-  if(!birthdayPassed)age--;
-  return age;
-}
-function zodiacSign(m,d){
-  const dates=[
-    ['الجدي','Steinbock',1222,119],
-    ['الدلو','Wassermann',120,218],
-    ['الحوت','Fische',219,320],
-    ['الحمل','Widder',321,419],
-    ['الثور','Stier',420,520],
-    ['الجوزاء','Zwillinge',521,620],
-    ['السرطان','Krebs',621,722],
-    ['الأسد','Löwe',723,822],
-    ['العذراء','Jungfrau',823,922],
-    ['الميزان','Waage',923,1022],
-    ['العقرب','Skorpion',1023,1121],
-    ['القوس','Schütze',1122,1221]
-  ];
-  const md=m*100+d;
-  for(let i=0;i<dates.length;i++){
-    const [ar,de,start,end]=dates[i];
-    if(start>end){
-      if(md>=start||md<=end)return currentLang==='ar'?ar:de;
-    }else if(md>=start&&md<=end){
-      return currentLang==='ar'?ar:de;
-    }
-  }
-  return currentLang==='ar'?'الجدي':'Steinbock';
-}
-
-/* WAITING SCREENS */
-const ageGate=document.getElementById('ageGate');
-const loading=document.getElementById('loading');
-const verifyBtn=document.getElementById('verifyBtn');
-const ageError=document.getElementById('ageError');
-const birthDate=document.getElementById('birthDate');
-const loaderMessage=document.getElementById('loaderMessage');
-const progressBar=document.getElementById('progressBar');
-
-const messages=[
-  'إلياس عم يحضّر التوقعات...',
-  'إلياس حاط هاد النظام...',
-  'شكراً لأنك زرت الصفحة...',
-  'إلياس عارف إنك بدك تعرف كل شي... طول بالك',
-  'خد نفس...',
-  'وهي التوقعات... تفضل!'
-];
-
-function runLoader(duration,done){
-  loading.classList.remove('hidden');
-  let elapsed=0;
-  const step=100;
-  const interval=setInterval(()=>{
-    elapsed+=step;
-    const percent=Math.min(100,elapsed/duration*100);
-    progressBar.style.width=percent+'%';
-    const index=Math.min(messages.length-1,Math.floor(elapsed/duration*messages.length));
-    loaderMessage.textContent=messages[index];
-    if(elapsed>=duration){
-      clearInterval(interval);
-      progressBar.style.width='100%';
-      setTimeout(()=>{
-        loading.classList.add('hidden');
-        done();
-      },350);
-    }
-  },step);
-}
-
-verifyBtn.addEventListener('click',()=>{
-  ageError.textContent='';
-  const value=birthDate.value;
-  if(!value){
-    ageError.textContent='يرجى إدخال تاريخ الميلاد.';
-    return;
-  }
-  const parts=value.split('-').map(Number);
-  const [y,m,d]=parts;
-  const date=new Date(y,m-1,d);
-  const valid=date.getFullYear()===y &&
-    date.getMonth()===m-1 &&
-    date.getDate()===d;
-  if(!valid || date>new Date()){
-    ageError.textContent='تاريخ الميلاد غير صحيح.';
-    return;
-  }
-  const age=calculateAge(y,m,d);
-  if(age<18){
-    ageError.textContent='الدخول مخصص لمن يبلغ 18 عاماً أو أكثر.';
-    return;
-  }
-  const sign=zodiacSign(m,d);
-  verifyBtn.disabled=true;
-  ageGate.classList.add('hidden');
-
-  runLoader(10000,()=>{
-    const welcome=currentLang==='ar'
-      ?`تم التحقق بنجاح. عمرك ${age} سنة، وبرجك ${sign}.`
-      :`Verifiziert. Du bist ${age} Jahre alt. Dein Sternzeichen: ${sign}.`;
-    loaderMessage.textContent=welcome;
-    loading.classList.remove('hidden');
-    progressBar.style.width='100%';
-    setTimeout(()=>{
-      runLoader(30000,()=>{
-        document.getElementById('home').scrollIntoView();
-        verifyBtn.disabled=false;
-      });
-    },2200);
-  });
+document.getElementById("enterLibrary").addEventListener("click",()=>{
+ document.getElementById("library").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("goIndex").addEventListener("click",()=>{
+ document.getElementById("index").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("backToLibrary").addEventListener("click",showLibrary);
+document.getElementById("clearSearch").addEventListener("click",()=>{
+ document.getElementById("searchInput").value="";
+ renderCards();
+});
+document.getElementById("searchInput").addEventListener("input",e=>{
+ renderCards(e.target.value);
+});
+document.querySelectorAll("[data-go]").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  const target=btn.dataset.go;
+  if(target==="home")window.scrollTo({top:0,behavior:"smooth"});
+  if(target==="library")document.getElementById("library").scrollIntoView({behavior:"smooth"});
+  if(target==="index")document.getElementById("index").scrollIntoView({behavior:"smooth"});
+  if(target==="about")document.getElementById("about").scrollIntoView({behavior:"smooth"});
+ });
 });
 </script>
 </body>
