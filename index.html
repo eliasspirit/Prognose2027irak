@@ -4,737 +4,487 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#070b18">
-<title>توقعات إلياس الشخصية 2027</title>
+<title>توقعات العراق 2027</title>
 <style>
 :root{
-  --bg:#070b18;--panel:#111a2e;--gold:#e5c477;--gold2:#ffe6a3;
-  --text:#f4f0e7;--muted:#b9c1d0;--line:rgba(229,196,119,.25);
+ --bg:#080d16;--panel:#111d2d;--gold:#d8b66a;
+ --white:#f4f0e7;--muted:#aab5c5;--line:#344157;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+*{box-sizing:border-box;scroll-behavior:smooth}
 body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Tahoma,Arial,sans-serif;line-height:1.9;min-height:100vh;
- overflow-x:hidden;
+ margin:0;background:var(--bg);color:var(--white);
+ font-family:Tahoma,Arial,sans-serif;line-height:1.9;
 }
-body:before{
- content:"";position:fixed;inset:-30%;z-index:-2;
- background:
- radial-gradient(ellipse at 20% 20%,rgba(33,76,130,.32),transparent 40%),
- radial-gradient(ellipse at 80% 65%,rgba(132,91,35,.18),transparent 38%),
- radial-gradient(ellipse at 50% 100%,rgba(42,65,112,.25),transparent 40%);
- animation:sky 16s ease-in-out infinite alternate;
-}
-body:after{
- content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
- background-image:radial-gradient(2px 2px at 15% 20%,#fff8 50%,transparent),
- radial-gradient(1px 1px at 75% 30%,#fff8 50%,transparent),
- radial-gradient(2px 2px at 45% 80%,#fff7 50%,transparent),
- radial-gradient(1px 1px at 90% 85%,#fff8 50%,transparent);
- background-size:250px 250px;animation:stars 35s linear infinite;
-}
-@keyframes sky{to{transform:translate(5%,3%) scale(1.12)}}
-@keyframes stars{to{background-position:250px 500px}}
-@keyframes pulse{50%{box-shadow:0 0 35px #e5c47755}}
-@keyframes flash{0%,94%,100%{opacity:0}95%{opacity:.5}96%{opacity:0}97%{opacity:.25}}
-@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-*{scroll-margin-top:100px}
+body.de{direction:ltr;font-family:Arial,Helvetica,sans-serif}
+button{font:inherit;cursor:pointer}
 .hidden{display:none!important}
-header{
- position:sticky;top:0;z-index:20;background:#080d1bea;
- border-bottom:1px solid var(--line);backdrop-filter:blur(14px);
- padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px;
+#language{
+ position:fixed;top:15px;left:15px;z-index:100;
+ background:#101a29;color:var(--gold);
+ border:1px solid var(--gold);border-radius:25px;
+ padding:8px 17px;
 }
-.brand{font-weight:bold;color:var(--gold);font-size:17px}
-.clock{font-size:13px;color:var(--muted);text-align:center}
-.langs{display:flex;gap:6px}
-button{
- cursor:pointer;border:1px solid var(--line);border-radius:12px;
- background:#18233a;color:var(--text);padding:10px 15px;font:inherit;
- transition:.2s;
+body.de #language{left:auto;right:15px}
+#intro{
+ min-height:100vh;position:relative;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ padding:75px 18px 35px;
+ background:
+ radial-gradient(ellipse at 50% 20%,#66502b44,transparent 55%),
+ linear-gradient(180deg,#101d30,#080d16 85%);
 }
-button:hover{border-color:var(--gold);transform:translateY(-1px)}
-button.primary{background:linear-gradient(120deg,#b58a3d,#f1d58e);color:#17120a;font-weight:bold;border:0}
-.langs button{padding:6px 11px;font-size:13px}
-.langs button.active{background:var(--gold);color:#15110a}
-.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:35px 16px}
-.panel{
- width:min(760px,100%);background:linear-gradient(145deg,#111b30ed,#0c1325f2);
- border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,48px);
- box-shadow:0 20px 70px #0008;animation:fade .7s ease;
+.stars{
+ position:absolute;inset:0;pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 10% 20%,#fff9,transparent),
+ radial-gradient(2px 2px at 70% 15%,#d8b66aaa,transparent),
+ radial-gradient(1px 1px at 40% 60%,#fff9,transparent),
+ radial-gradient(2px 2px at 85% 75%,#fff8,transparent),
+ radial-gradient(1px 1px at 20% 85%,#d8b66a99,transparent);
+ background-size:230px 190px;
+ animation:stars 18s linear infinite;
 }
-.center{text-align:center}
-.eyebrow{color:var(--gold);letter-spacing:2px;font-size:13px}
-h1,h2,h3{line-height:1.5}
-h1{font-size:clamp(28px,6vw,48px);color:var(--gold2);margin:10px 0}
-h2{color:var(--gold);font-size:25px}
-p{color:#e1e4eb}
-.muted{color:var(--muted)}
-input{
- width:100%;padding:15px;border-radius:12px;border:1px solid var(--line);
- background:#080f20;color:white;font:inherit;margin:12px 0 18px;
+@keyframes stars{to{background-position:230px 190px}}
+.intro-inner{
+ position:relative;z-index:1;width:100%;max-width:900px;
+ text-align:center;
 }
-input:focus{outline:2px solid #e5c47788}
-.bigclock{font-size:22px;color:var(--gold2);margin:10px}
-.progress{height:10px;background:#26334a;border-radius:20px;overflow:hidden;margin:22px 0}
-.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#9e742d,#ffe6a3);transition:width .2s}
-.joke{min-height:65px;color:var(--gold2);font-size:18px;margin:18px 0}
-.lightning{position:fixed;inset:0;background:#dcecff;pointer-events:none;z-index:30;opacity:0;animation:flash 5s infinite}
-#stormScreen{background:radial-gradient(ellipse at 50% 20%,#263d5b,#080b17 70%)}
-#site{display:none}
-.hero{padding:45px 18px 25px;text-align:center;max-width:950px;margin:auto}
-.hero p{max-width:760px;margin:10px auto;color:var(--muted)}
-.section-nav{
- position:sticky;top:65px;z-index:15;background:#0b1222f2;
- border-block:1px solid var(--line);padding:10px 12px;
- display:flex;gap:8px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;
+.flag{
+ width:112px;height:68px;margin:0 auto 20px;
+ border-radius:5px;overflow:hidden;
+ box-shadow:0 8px 30px #0008;
+ display:flex;flex-direction:column;
 }
-.section-nav button{flex:0 0 auto;font-size:13px;padding:8px 13px}
-main{width:min(1000px,94%);margin:25px auto 70px}
-.chapter{
- background:linear-gradient(145deg,#111b30f2,#0c1426f5);
- border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,36px);
- margin:22px 0;animation:fade .5s ease;
+.flag span{height:33.333%}
+.flag .red{background:#ce292e}
+.flag .white{background:#fff;display:flex;align-items:center;justify-content:center;color:#16834b;font-weight:bold}
+.flag .black{background:#111}
+.kicker{color:var(--gold);letter-spacing:4px;font-size:13px}
+h1{
+ color:var(--gold);font-size:clamp(35px,7vw,65px);
+ line-height:1.3;margin:10px 0;
+ text-shadow:0 0 30px #d8b66a33;
 }
-.chapter h2{border-bottom:1px solid var(--line);padding-bottom:12px}
-.chapter h3{color:var(--gold2);font-size:19px;margin-top:27px}
-.chapter p{margin:12px 0}
-.backtop{display:block;margin:22px auto}
-footer{text-align:center;padding:30px 15px;color:var(--muted);border-top:1px solid var(--line);font-size:13px}
-.notice{color:var(--gold2);font-size:13px}
+.intro-sub{color:#d5d9df;font-size:17px}
+.clock-card{
+ margin:25px auto;width:min(100%,390px);
+ padding:17px;border:1px solid #d8b66a66;
+ border-radius:17px;background:#0d1728cc;
+}
+.clock-label{color:var(--muted);font-size:13px}
+#clock{font-size:34px;color:var(--gold);font-weight:bold;direction:ltr}
+#date{font-size:14px;color:#e5e1d8}
+.heritage{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:12px;margin:30px 0 24px;
+}
+.heritage-card{
+ border:1px solid #ffffff20;border-radius:14px;
+ padding:17px 8px;background:#ffffff09;
+ backdrop-filter:blur(8px);
+ transition:.3s;
+}
+.heritage-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.heritage-card .symbol{font-size:34px;display:block;margin-bottom:5px}
+.heritage-card strong{color:var(--gold);font-size:14px}
+.heritage-card small{display:block;color:var(--muted);font-size:12px}
+.quote{
+ max-width:700px;margin:20px auto;color:#e9e4d8;
+ font-size:16px;
+}
+.progress-wrap{max-width:390px;margin:25px auto 10px}
+.progress-info{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.progress{
+ height:6px;border-radius:20px;background:#26344a;overflow:hidden;margin-top:8px;
+}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#98743b,var(--gold));transition:width .15s}
+#countdown{color:var(--gold);font-size:13px;margin-top:8px}
+#predictions{display:none;min-height:100vh;background:
+ radial-gradient(ellipse at top,#17243a 0%,#080d16 65%)}
+.page-header{
+ text-align:center;padding:65px 18px 35px;
+ border-bottom:1px solid var(--line);
+}
+.page-header h1{font-size:clamp(34px,6vw,55px)}
+.page-header p{color:var(--muted)}
+nav{
+ position:sticky;top:0;z-index:20;display:flex;
+ justify-content:center;flex-wrap:wrap;gap:8px;
+ padding:12px;background:#080d16ed;
+ border-bottom:1px solid var(--line);backdrop-filter:blur(12px);
+}
+nav a{
+ color:var(--white);text-decoration:none;
+ border:1px solid var(--line);border-radius:20px;
+ padding:6px 12px;font-size:13px;
+}
+nav a:hover{color:var(--gold);border-color:var(--gold)}
+main{max-width:950px;margin:auto;padding:20px 16px 55px}
+.intro-box,.section{
+ background:linear-gradient(145deg,#142137,#0e1726);
+ border:1px solid var(--line);border-radius:17px;
+ padding:23px;margin:20px 0;box-shadow:0 12px 35px #0003;
+}
+.intro-box{border-inline-start:3px solid var(--gold)}
+.section h2{color:var(--gold);font-size:23px;margin:0 0 15px}
+.section p{margin:0 0 17px;color:#e3e7ed}
+.section p:last-child{margin-bottom:0}
+.number{color:var(--gold);font-size:13px;letter-spacing:1px}
+footer{
+ text-align:center;padding:25px;color:var(--gold);
+ border-top:1px solid var(--line);font-size:13px
+}
+.top{
+ position:fixed;bottom:18px;left:18px;width:43px;height:43px;
+ border-radius:50%;border:1px solid var(--gold);
+ background:#111b2c;color:var(--gold);font-size:20px;
+}
+body.de .top{left:auto;right:18px}
 @media(max-width:600px){
- header{flex-wrap:wrap;justify-content:center}
- .section-nav{top:100px}
- .clock{order:3;width:100%}
- .panel{border-radius:17px}
+ .heritage{grid-template-columns:repeat(2,1fr);gap:9px}
+ .heritage-card{padding:13px 6px}
+ .section,.intro-box{padding:17px}
+ .section h2{font-size:20px}
+ nav{gap:5px}
+ nav a{font-size:11px;padding:5px 8px}
 }
 </style>
 </head>
 <body>
-<div class="lightning"></div>
 
-<header id="topHeader" class="hidden">
- <div class="brand" data-i18n="brand">إلياس سبيريت 2027</div>
- <div class="clock" id="clock">--:--:--</div>
- <div class="langs">
-  <button id="arBtn" class="active" onclick="setLanguage('ar')">العربية</button>
-  <button id="deBtn" onclick="setLanguage('de')">Deutsch</button>
- </div>
-</header>
+<button id="language" onclick="toggleLanguage()">Deutsch</button>
 
-<section id="entryScreen" class="screen">
- <div class="panel center">
-  <div class="eyebrow" data-i18n="eyebrow">ELIAS SPIRIT · 2027</div>
-  <h1 data-i18n="mainTitle">توقعات إلياس الشخصية 2027</h1>
-  <p data-i18n="intro">افتح صفحتك الخاصة، واكتشف توقعات إلياس الشخصية لعام 2027.</p>
-  <div class="bigclock" id="entryClock">--:--:--</div>
-  <p class="muted" id="greeting">أهلاً وسهلاً</p>
-  <label for="visitorName" data-i18n="nameLabel">شو بتحب نناديك؟</label>
-  <input id="visitorName" maxlength="24" autocomplete="nickname" placeholder="اكتب اسمك أو لقبك">
-  <button class="primary" style="width:100%" onclick="startWaiting()" data-i18n="enter">ادخل إلى التوقعات</button>
-  <p class="notice" data-i18n="onlyName">ما في داعي لأي معلومات شخصية إضافية.</p>
-  <div class="langs" style="justify-content:center;margin-top:15px">
-   <button id="entryAr" class="active" onclick="setLanguage('ar')">العربية</button>
-   <button id="entryDe" onclick="setLanguage('de')">Deutsch</button>
+<!-- مقدمة الانتظار -->
+<section id="intro">
+ <div class="stars"></div>
+ <div class="intro-inner">
+  <div class="flag">
+   <span class="red"></span>
+   <span class="white">الله أكبر</span>
+   <span class="black"></span>
+  </div>
+  <div class="kicker" id="introKicker">رحلة إلى بلاد الرافدين</div>
+  <h1 id="introTitle">العراق 2027</h1>
+  <div class="intro-sub" id="introSubtitle">أرض الحضارة والتاريخ والمستقبل</div>
+
+  <div class="clock-card">
+   <div class="clock-label" id="clockLabel">الوقت والتاريخ في بغداد – العراق</div>
+   <div id="clock">00:00:00</div>
+   <div id="date"></div>
+  </div>
+
+  <div class="heritage">
+   <div class="heritage-card">
+    <span class="symbol">🏛️</span>
+    <strong id="babylon">بابل</strong>
+    <small id="babylonSub">حضارة عريقة</small>
+   </div>
+   <div class="heritage-card">
+    <span class="symbol">🌊</span>
+    <strong id="rivers">دجلة والفرات</strong>
+    <small id="riversSub">شريان بلاد الرافدين</small>
+   </div>
+   <div class="heritage-card">
+    <span class="symbol">🌴</span>
+    <strong id="marshes">الأهوار</strong>
+    <small id="marshesSub">جمال الطبيعة العراقية</small>
+   </div>
+   <div class="heritage-card">
+    <span class="symbol">🕌</span>
+    <strong id="heritage">تراث العراق</strong>
+    <small id="heritageSub">تاريخ وهوية</small>
+   </div>
+  </div>
+
+  <p class="quote" id="introQuote">
+   من أرض الحضارات، تبدأ حكاية سنة جديدة... العراق بتاريخه وشعبه وتحدياته.
+  </p>
+
+  <div class="progress-wrap">
+   <div class="progress-info">
+    <span id="loadingText">تحضير صفحة العراق...</span>
+    <span id="percent">0%</span>
+   </div>
+   <div class="progress"><div id="bar"></div></div>
+   <div id="countdown">20 ثانية</div>
   </div>
  </div>
 </section>
 
-<section id="waitingScreen" class="screen hidden">
- <div class="panel center">
-  <div class="eyebrow" data-i18n="loadingTitle">تحضير الصفحة</div>
-  <h2 data-i18n="waitHeading">لحظات يا صديقي...</h2>
-  <div class="bigclock" id="waitClock">--:--:--</div>
-  <p id="waitGreeting"></p>
-  <p id="waitMessage" class="joke"></p>
-  <div class="progress"><span id="progressBar"></span></div>
-  <p id="progressText">0%</p>
-  <p class="muted" data-i18n="waitExact">إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية</p>
- </div>
+<!-- صفحة التوقعات -->
+<section id="predictions">
+ <header class="page-header">
+  <div class="kicker" id="pageKicker">ملف خاص • بلاد الرافدين</div>
+  <h1 id="pageTitle">توقعات العراق 2027</h1>
+  <p id="pageSubtitle">السياسة • الأمن • الاقتصاد • المجتمع • المستقبل</p>
+ </header>
+ <nav id="navigation"></nav>
+ <main id="content"></main>
+ <footer id="footer">توقعات إلياس الشخصية</footer>
 </section>
 
-<section id="stormScreen" class="screen hidden">
- <div class="panel center">
-  <div class="eyebrow">ELIAS SPIRIT · 2027</div>
-  <h1 data-i18n="readyTitle">هلق تقدر تقرأ التوقعات، تفضل</h1>
-  <p id="readyName"></p>
-  <button class="primary" onclick="showPredictions()" data-i18n="openPredictions">افتح التوقعات</button>
- </div>
-</section>
-
-<div id="site">
- <div class="hero">
-  <div class="eyebrow">ELIAS SPIRIT · 2027</div>
-  <h1 data-i18n="mainTitle">توقعات إلياس الشخصية 2027</h1>
-  <p id="welcomeName"></p>
-  <p data-i18n="heroIntro">قراءة عامة لأبرز الملفات والأحداث التي قد تشغل العالم خلال عام 2027.</p>
- </div>
-
- <nav class="section-nav" id="sectionNav" aria-label="Prediction sections">
-  <button onclick="goTo('general')" data-i18n="navGeneral">التوقعات العامة</button>
-  <button onclick="goTo('scandals')" data-i18n="navScandals">الفضائح والصدمات</button>
-  <button onclick="goTo('security')" data-i18n="navSecurity">الأحداث الأمنية</button>
-  <button onclick="goTo('regions')" data-i18n="navRegions">الدول والمناطق</button>
-  <button onclick="goTo('economy')" data-i18n="navEconomy">الاقتصاد والمناخ</button>
- </nav>
-
- <main>
-  <section class="chapter" id="general">
-   <h2 data-i18n="generalTitle">التوقعات العامة لعام 2027</h2>
-   <div data-lang="ar">
-    <p>يا ترى شو مخبّيلنا عام 2027؟ إلياس بشوف إنو هالسنة ممكن تكون مليانة مفاجآت وتغييرات كبيرة، ورح تتداخل فيها الملفات السياسية والأمنية والاقتصادية والمناخية. في دول رح تواجه ضغوط داخلية، وحكومات رح تضطر تاخد قرارات صعبة، وشخصيات معروفة رح ترجع إلى الواجهة بسبب خلافات أو تسريبات أو تغييرات بمواقع المسؤولية.</p>
-    <p>على المستوى الدولي، رح يبقى التوتر بين القوى الكبرى حاضر، ورح نشهد مفاوضات وضغوط متبادلة حول الحروب والحدود والتجارة والطاقة. بعض الأزمات ممكن تهدأ لفترة، لكن ملفات تانية رح ترجع تنفتح بطريقة مفاجئة وتفرض نفسها على الأخبار.</p>
-    <p>إلياس بشوف إنو عام 2027 ممكن يحمل تغييرات سياسية داخل عدد من الدول، واستقالات أو تعديلات حكومية، وخلافات بين مؤسسات رسمية. وفي دول رح تشهد احتجاجات مرتبطة بالغلاء والبطالة والخدمات، بينما رح تحاول الحكومات تقديم حلول اقتصادية وإصلاحات لاحتواء الغضب الشعبي.</p>
-    <p>رح يكون في اهتمام كبير بأخبار الشخصيات السياسية المعروفة، ومن بينها دونالد ترامب وفلاديمير بوتين وفولوديمير زيلينسكي وبنيامين نتنياهو ورجب طيب أردوغان وشي جين بينغ. إلياس بشوف إنو قرارات هالشخصيات ومواقفها رح تترك تأثيراً على النقاش الدولي، خصوصاً بملفات الأمن والعلاقات الخارجية.</p>
-    <p>وبالشرق الأوسط، رح تبقى ملفات لبنان وسوريا والعراق وإيران وإسرائيل حاضرة بقوة. الحدود والتفاهمات الإقليمية والاقتصاد وإعادة الإعمار والطاقة رح تكون من أبرز المواضيع، مع تحركات دبلوماسية ومحاولات لتخفيف التوتر، مقابل أحداث مفاجئة ممكن تعيد بعض الملفات إلى نقطة الصفر.</p>
-    <p>أما أوروبا، فرح تواجه تحديات اقتصادية وسياسية، خصوصاً بموضوع الطاقة والهجرة والصناعة وتكاليف المعيشة. وفي دول ممكن تشهد احتجاجات وإضرابات وتغييرات حكومية، بينما رح تحاول المؤسسات الأوروبية المحافظة على الاستقرار والتنسيق بين الدول.</p>
-    <p>وعلى مستوى العالم، رح يكون في تركيز على الأمن الغذائي والمياه والتغير المناخي، مع موجات حر وجفاف وفيضانات وحرائق بمناطق مختلفة. هالأحداث رح تطرح أسئلة عن جاهزية المدن والبنية التحتية وقدرة الحكومات على حماية السكان.</p>
-    <p>الخلاصة إنو 2027 ممكن تكون سنة تغيّر بالموازين، مش بالضرورة بسبب حدث واحد، بل بسبب تراكم ملفات سياسية واقتصادية وأمنية. والسؤال الأهم: أي دولة رح تنجح بتجاوز أزماتها، وأي ملف رح يتحول إلى المفاجأة الأكبر؟</p>
-   </div>
-   <div data-lang="de" class="hidden">
-    <p>Was wird das Jahr 2027 bringen? Elias sieht ein Jahr voller möglicher Überraschungen und Veränderungen. Politische, sicherheitspolitische, wirtschaftliche und klimatische Themen könnten sich überschneiden. Einige Staaten werden möglicherweise mit innenpolitischem Druck konfrontiert, während Regierungen schwierige Entscheidungen treffen müssen.</p>
-    <p>International könnten die Spannungen zwischen großen Mächten anhalten. Verhandlungen und gegenseitiger Druck könnten sich um Kriege, Grenzen, Handel und Energie drehen. Manche Krisen könnten vorübergehend nachlassen, während andere unerwartet wieder in den Mittelpunkt rücken.</p>
-    <p>In mehreren Ländern könnten politische Veränderungen, Rücktritte, Regierungsumbildungen und Konflikte zwischen staatlichen Institutionen eine Rolle spielen. Proteste wegen hoher Lebenshaltungskosten, Arbeitslosigkeit und mangelnder öffentlicher Dienstleistungen könnten ebenfalls zunehmen.</p>
-    <p>Die Entscheidungen bekannter Politiker wie Donald Trump, Wladimir Putin, Wolodymyr Selenskyj, Benjamin Netanjahu, Recep Tayyip Erdoğan und Xi Jinping könnten die internationale Debatte beeinflussen, insbesondere in den Bereichen Sicherheit und Außenpolitik.</p>
-    <p>Im Nahen Osten bleiben Libanon, Syrien, Irak, Iran und Israel wichtige Themen. Grenzfragen, regionale Absprachen, Wirtschaft, Wiederaufbau und Energie könnten die Nachrichten prägen. Diplomatische Bemühungen zur Entspannung könnten neben unerwarteten Entwicklungen stehen.</p>
-    <p>Europa könnte wirtschaftliche und politische Herausforderungen erleben, besonders bei Energie, Migration, Industrie und Lebenshaltungskosten. Auch Streiks, Proteste und Regierungsveränderungen sind denkbar.</p>
-    <p>Weltweit könnten Ernährungssicherheit, Wasserknappheit und Klimawandel stärker in den Fokus rücken. Hitzewellen, Dürren, Überschwemmungen und Waldbrände könnten die Widerstandsfähigkeit von Städten und Infrastruktur auf die Probe stellen.</p>
-    <p>Insgesamt könnte 2027 ein Jahr der Verschiebungen werden – nicht unbedingt wegen eines einzigen Ereignisses, sondern durch das Zusammentreffen vieler politischer, wirtschaftlicher und sicherheitspolitischer Entwicklungen.</p>
-   </div>
-  </section>
-
-  <section class="chapter" id="scandals">
-   <h2 data-i18n="scandalsTitle">2027 – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
-   <div data-lang="ar">
-    <p>رح تكون سنة 2027 سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشك بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.</p>
-    <p>رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية.</p>
-    <p>رح نشهد تسريبات محرجة لشخصيات نافذة، ورح يكون في تسجيلات ووثائق رح تعمل بلبلة، بس مش كل شي رح ينتشر رح يكون صحيح، ورح يصير في معركة كبيرة لإثبات الحقيقة وكشف التزوير.</p>
-    <p>رح يكون في دولة رح تتعرّض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة بتقلب حسابات الناس، وممكن نشوف احتجاجات واسعة بسبب الغلاء وتراجع القدرة الشرائية.</p>
-    <p>رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. وفي احتمال إنو بعض الملفات توصل إلى المحاكم وتتحول لقضايا رأي عام.</p>
-    <p>رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصاً بعد انكشاف أساليب جديدة لجمع بيانات الناس ومراقبة نشاطهم. ورح ينطرح سؤال خطير: هل صار الإنسان مكشوف أكتر مما بيتخيّل؟</p>
-    <p>رح نشهد أزمة ثقة بالإعلام، لأنو ممكن تنتشر مواد مصوّرة ومقاطع صوتية مفبركة بطريقة احترافية، وتكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها.</p>
-    <p>رح يكون في صراع كبير على الذكاء الاصطناعي، ومش بس على مين بيطوّره، بل على مين بيملك المعلومات، ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر.</p>
-    <p>رح نشهد توتراً بين دول بسبب النفط والغاز والممرات البحرية، وممكن تتحول حركة السفن والتجارة إلى ورقة ضغط، وتنعكس الأزمة على أسعار المحروقات والمواد الأساسية.</p>
-    <p>رح يكون في ملف دولي حساس متعلق بالحروب والتسليح، ورح تنفتح أسئلة عن صفقات ومعدات وتقنيات وصلت إلى جهات ما كان مفروض توصلها. وهالملف ممكن يعمل إحراج لأكتر من طرف.</p>
-    <p>رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات.</p>
-    <p>رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية.</p>
-    <p>رح ينفتح جدل حساس حول الثروات الطبيعية، ومين إلو الحق يستفيد منها، خصوصاً المياه والمعادن والطاقة. ورح نشهد خلافات بين دول ومجتمعات محلية بسبب مشاريع استثمارية كبيرة.</p>
-    <p>رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تعتبر قوية، ورح نشهد أسئلة حول الديون والودائع والاستثمارات، ومخاوف من تأثير أي انهيار مالي على حياة الناس.</p>
-    <p>رح يكون في فضيحة مرتبطة بعالم المشاهير، مش بس من الناحية الشخصية، بل ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. ورح يصير في انقسام بين جمهور يطالب بالمحاسبة وجمهور يعتبر إنو في استهداف.</p>
-    <p>رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية ليصل إلى سؤال مين عنده سلطة أكبر: الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟</p>
-    <p>رح يكون في جدل حول استخدام التكنولوجيا في المدارس والجامعات، وممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم والتعليم التقليدية.</p>
-    <p>رح نشهد ملفات بيئية خطيرة ترجع إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. وفي مناطق ممكن يطالب سكانها بتحقيقات ومحاسبة بعد ظهور معلومات جديدة.</p>
-    <p>رح يكون في توتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة، وهالشي رح يثير غضب دول تعتمد على الاستيراد.</p>
-    <p>رح نشهد جدلاً كبيراً حول الخصوصية والهواتف الذكية، وممكن تطلع معلومات عن طرق جديدة لتحليل سلوك المستخدمين والتنبؤ بتحركاتهم واهتماماتهم، من دون ما يكونوا واعيين بحجم البيانات اللي عم يشاركوها.</p>
-    <p>رح يكون في ملف قضائي دولي يثير انقساماً واسعاً، لأنو رح تتعارض فيه مصالح الدول مع حقوق الأفراد، ورح نشهد نقاشات حادة حول المحاسبة والعدالة وتطبيق القوانين على الجميع.</p>
-    <p>رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، وممكن يصير في نقاش كبير حول تجميد الحسابات والرقابة على التحويلات، وحدود سيطرة المؤسسات على أموال الأفراد.</p>
-    <p>رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصاً بالجينات والبيانات البيولوجية، ورح تنطرح أسئلة عن الخط الأحمر بين التقدم العلمي والتدخل بحياة الإنسان.</p>
-    <p>رح نشهد أحداث مناخية قاسية، وفي مناطق رح تواجه فيضانات وحرائق وموجات حر غير اعتيادية، ورح ترجع الاتهامات بالتقصير والإهمال إلى الواجهة بعد كل كارثة.</p>
-    <p>ورح يكون في صراع كبير حول مستقبل الطاقة النووية، بين جهات بتعتبرها ضرورة اقتصادية وجهات بتخاف من مخاطرها، ورح يرجع ملف السلامة والتخزين والنفايات النووية إلى دائرة الجدل.</p>
-    <p>رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه تغييرات جذرية أو خسائر أو إعادة هيكلة، ورح يكون في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات.</p>
-    <p>رح يكون في ملف متعلق بالهجرة الرقمية والهوية الإلكترونية، وممكن نشهد نقاشات حول ربط الخدمات الأساسية بالأنظمة الرقمية، ومخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدامها.</p>
-    <p>رح نشهد قضية عالمية بتتعلق بالتلاعب بالرأي العام، ورح يصير في اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات العامة، وهالشي رح يفتح مواجهة حول مصداقية المنصات.</p>
-    <p>ورح يكون في سؤال رح يرافق العالم طول السنة: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟</p>
-    <p>والأخطر إنو سنة 2027 ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل.</p>
-   </div>
-   <div data-lang="de" class="hidden">
-    <p>2027 könnte ein Jahr voller Überraschungen werden. Alte Akten könnten wieder geöffnet werden, vertrauliche Informationen könnten öffentlich diskutiert werden und manche Institutionen könnten unter erheblichen Erklärungsdruck geraten.</p>
-    <p>Ein internationaler Skandal könnte geheime Vereinbarungen und gemeinsame Interessen zwischen Akteuren betreffen, die öffentlich als Gegner auftreten. Dabei könnten auch Personen oder Organisationen erwähnt werden, von denen man es zunächst nicht erwartet hätte.</p>
-    <p>Vertrauliche Dokumente, Aufnahmen und Aussagen könnten für Aufsehen sorgen. Allerdings wäre nicht jede Veröffentlichung automatisch echt. Die Überprüfung von Quellen und die Unterscheidung zwischen authentischen Informationen und Fälschungen könnten zu einem zentralen Thema werden.</p>
-    <p>Ein Staat könnte unter starkem wirtschaftlichem und politischem Druck stehen. Neue Entscheidungen könnten Proteste auslösen, insbesondere wegen steigender Preise und sinkender Kaufkraft.</p>
-    <p>Fragen zu illegal transferiertem Vermögen und umstrittenen Geschäftsabschlüssen könnten erneut in den Mittelpunkt rücken. Einige Vorwürfe könnten Gerichte beschäftigen. Dabei wären Anschuldigungen sorgfältig von nachgewiesenen Tatsachen zu unterscheiden.</p>
-    <p>Technologieunternehmen könnten wegen der Sammlung und Nutzung persönlicher Daten stärker unter Druck geraten. Die Öffentlichkeit könnte zunehmend fragen, wie transparent digitale Dienste tatsächlich mit Nutzerdaten umgehen.</p>
-    <p>Auch das Vertrauen in Medien könnte leiden. Manipulierte Videos und künstlich erzeugte Stimmen könnten politische und gesellschaftliche Debatten beeinflussen, bevor ihre Echtheit überprüft ist.</p>
-    <p>Der Wettbewerb um künstliche Intelligenz könnte sich verschärfen. Dabei ginge es nicht nur um technische Entwicklung, sondern auch um Datenbesitz, Verantwortung und den Einfluss automatisierter Entscheidungen auf Millionen Menschen.</p>
-    <p>Spannungen um Öl, Gas und wichtige Seewege könnten Handel und Energiepreise beeinflussen. Gleichzeitig könnten Fragen zu internationalen Rüstungsgeschäften und zur Kontrolle sensibler Technologien aufkommen.</p>
-    <p>In einigen Ländern könnten neue Regeln für Internetplattformen und soziale Medien diskutiert oder eingeführt werden. Das könnte eine Debatte über Sicherheit, Desinformation, Meinungsfreiheit und staatliche Kontrolle auslösen.</p>
-    <p>Migration, Identität und Bürgerrechte könnten gesellschaftliche Konflikte verstärken. Auch der Zugang zu Wasser, Energie und Bodenschätzen könnte Streit zwischen Staaten und lokalen Gemeinschaften auslösen.</p>
-    <p>Finanzielle Schwierigkeiten könnten Schwächen bisher als stabil geltender Institutionen offenlegen. Schulden, Einlagen und Investitionen könnten erneut Fragen nach dem Schutz privater Ersparnisse aufwerfen.</p>
-    <p>Im Unterhaltungsbereich könnten bekannte Persönlichkeiten wegen geschäftlicher Verträge, finanzieller Interessen oder bezahlter Kampagnen in öffentliche Diskussionen geraten. Vorwürfe wären jedoch nicht mit erwiesener Schuld gleichzusetzen.</p>
-    <p>Große Technologieunternehmen könnten mit Regierungen über Wettbewerb, Daten und die Kontrolle wichtiger digitaler Dienstleistungen streiten. Auch Schulen und Universitäten könnten über den Einsatz digitaler Werkzeuge, Prüfungen und wissenschaftliche Integrität diskutieren.</p>
-    <p>Umweltfragen könnten durch neue Berichte über Verschmutzung und industrielle Schäden erneut Aufmerksamkeit erhalten. Gleichzeitig könnten Exportbeschränkungen für Lebensmittel die Versorgung importabhängiger Staaten belasten.</p>
-    <p>Datenschutz bei Smartphones, digitale Finanzsysteme und die Überwachung von Überweisungen könnten zu wichtigen Debatten werden. Internationale Gerichtsverfahren könnten außerdem Fragen nach Gerechtigkeit und der Gleichheit vor dem Gesetz aufwerfen.</p>
-    <p>Neue Forschungen zu Genetik und biologischen Daten könnten ethische Fragen auslösen. Extreme Wetterereignisse, die Zukunft der Kernenergie und mögliche Veränderungen großer Unternehmen könnten ebenfalls die öffentliche Debatte prägen.</p>
-    <p>Ein weiteres Thema könnte die digitale Identität sein: Wenn öffentliche Dienstleistungen zunehmend online angeboten werden, stellt sich die Frage, wie Menschen ohne ausreichenden Zugang zu Technik einbezogen bleiben.</p>
-    <p>Auch koordinierte Online-Kampagnen und gefälschte Konten könnten das Vertrauen in öffentliche Diskussionen erschüttern. Die zentrale Frage des Jahres könnte lauten: Wer sagt die Wahrheit, wer hält Informationen zurück und wem nützt eine bestimmte Darstellung?</p>
-    <p>2027 könnte damit zu einem Jahr werden, in dem das Image von Institutionen, Unternehmen und politischen Systemen auf die Probe gestellt wird.</p>
-   </div>
-  </section>
-
-  <section class="chapter" id="security">
-   <h2 data-i18n="securityTitle">الأحداث الأمنية والاستنفار حول العالم</h2>
-   <div data-lang="ar">
-    <p>إلياس بشوف إنو الملف الأمني رح يكون حاضر بقوة خلال 2027. رح نسمع عن إنذارات أمنية وإخلاء مواقع عامة وتعليق فعاليات وتشديد إجراءات الحماية حول المؤسسات الرسمية. بعض الحوادث ممكن تكون خطيرة، وبعضها ممكن ينتهي بعد ما يتبيّن إنو الإنذار غير مؤكد.</p>
-    <p>بألمانيا، ممكن تشهد إحدى المدن حادثاً أمنياً داخل مؤسسة تعليمية، ويصير إخلاء احترازي للطلاب والعاملين، مع مراجعة إجراءات حماية المدارس وطرق التواصل مع الأهالي.</p>
-    <p>بفرنسا، ممكن يقع حادث أمني في منطقة عامة بمدينة كبرى، فتتدخل فرق الطوارئ وتُغلق بعض الشوارع مؤقتاً، بينما تبدأ التحقيقات وتنتشر معلومات متضاربة على مواقع التواصل.</p>
-    <p>ببريطانيا، ممكن يؤدي إنذار أمني في مرفق نقل رئيسي إلى إخلاء جزء من الموقع وتعليق الخدمات لفترة محدودة، قبل عودة الحركة تدريجياً بعد انتهاء الفحوصات.</p>
-    <p>بإيطاليا وإسبانيا واليونان، ممكن نشهد حوادث أو إنذارات في مواقع تجارية وسياحية، تؤدي إلى إخلاء مؤقت وتشديد الإجراءات خلال التجمعات العامة.</p>
-    <p>ببلجيكا وهولندا، ممكن تتصدر أخبار الأمن الرقمي المشهد، مع اختراقات أو أعطال تستهدف خدمات عامة، وتفتح نقاشاً حول حماية بيانات المواطنين والبنية التحتية الرقمية.</p>
-    <p>بالولايات المتحدة وكندا، ممكن نشهد تهديدات أمنية خلال فعاليات عامة أو حوادث في مناطق مدنية، تتبعها تحقيقات ومراجعة لإجراءات الحماية. وفي بعض الحالات قد تنتشر أخبار غير دقيقة قبل صدور المعلومات الرسمية.</p>
-    <p>بتركيا ومصر والأردن، ممكن نشهد تشديداً أمنياً حول المرافق العامة والمناسبات الكبيرة، مع إلغاء بعض التجمعات أو تأجيلها عند ظهور إنذارات تستدعي التحقق.</p>
-    <p>بلبنان والعراق، رح يبقى الوضع الأمني مرتبطاً بالتطورات الإقليمية والداخلية. ممكن نشهد حوادث متفرقة وتحقيقات وإجراءات حماية إضافية حول المؤسسات العامة، بالتزامن مع دعوات للتهدئة وعدم تداول الأخبار غير المؤكدة.</p>
-    <p>باليابان وكوريا الجنوبية وأستراليا، ممكن تبرز حوادث وإنذارات في مرافق النقل أو الجامعات أو الفعاليات العامة، وتدفع السلطات إلى مراجعة خطط الاستجابة والطوارئ.</p>
-    <p>وبعدد من الدول الأفريقية، ممكن تواجه بعض المدن تحديات أمنية حول مرافق عامة ومؤسسات حكومية ومعابر، مع إجراءات احترازية وتحركات دبلوماسية للحد من التوتر.</p>
-    <p>كمان ممكن نشهد إنذارات كاذبة وأجساماً مشبوهة تؤدي إلى إغلاق مؤقت لبعض المواقع، قبل أن تعلن الجهات المختصة نتائج الفحص. ورح يكون التحدي الأكبر هو منع انتشار الشائعات وحماية الناس من الهلع.</p>
-    <p>المستشفيات والجامعات والمدارس والمراكز التجارية والمطارات ومحطات القطارات رح تكون من الأماكن اللي قد تشهد مراجعة لإجراءات السلامة والطوارئ. ورح يكون في اهتمام أكبر بالتوعية والتواصل السريع مع الجمهور.</p>
-    <p>وبملف الاغتيالات السياسية، ممكن تنتشر خلال السنة أخبار عن تهديدات أو محاولات استهداف مزعومة أو حوادث تطال شخصيات عامة، وتتحول إلى قضايا رأي عام وتحقيقات واسعة. إلياس بشوف إنو حماية الشخصيات العامة وأمن المؤسسات رح يكونوا من أبرز عناوين النقاش السياسي.</p>
-    <p>ورح نسمع عن إغلاق مؤقت لبعض السفارات أو تقليص خدمات قنصلية أو إصدار تحذيرات سفر بسبب توترات أمنية. أما الحدود والمعابر، فممكن تشهد تشديداً أو إغلاقاً مؤقتاً أو تغييرات بإجراءات العبور تبعاً للتطورات السياسية.</p>
-   </div>
-   <div data-lang="de" class="hidden">
-    <p>Die Sicherheitslage könnte 2027 in vielen Ländern ein wichtiges Thema bleiben. Denkbar sind Warnmeldungen, vorsorgliche Evakuierungen öffentlicher Einrichtungen, abgesagte Veranstaltungen und verstärkte Schutzmaßnahmen rund um staatliche Institutionen.</p>
-    <p>In Deutschland könnte ein Vorfall an einer Bildungseinrichtung zu einer vorsorglichen Räumung und einer Überprüfung der Sicherheitsabläufe führen. In Frankreich könnten Ermittlungen nach einem Zwischenfall in einem öffentlichen Bereich die Nachrichten bestimmen.</p>
-    <p>In Großbritannien könnten Warnmeldungen an Verkehrseinrichtungen vorübergehende Einschränkungen auslösen. In Italien, Spanien und Griechenland könnten Sicherheitsvorfälle oder Warnungen an touristischen und kommerziellen Orten zu zeitweisen Evakuierungen führen.</p>
-    <p>In Belgien und den Niederlanden könnten Cyberangriffe oder technische Störungen öffentlicher Dienste die Debatte über Datenschutz und digitale Infrastruktur verstärken.</p>
-    <p>In den USA und Kanada könnten Sicherheitswarnungen bei öffentlichen Veranstaltungen oder Vorfälle in städtischen Gebieten Ermittlungen und eine Überprüfung von Schutzmaßnahmen nach sich ziehen.</p>
-    <p>In der Türkei, Ägypten und Jordanien könnten öffentliche Einrichtungen und größere Veranstaltungen zeitweise stärker geschützt werden. Im Libanon und Irak könnten innenpolitische und regionale Entwicklungen zusätzliche Sicherheitsmaßnahmen auslösen.</p>
-    <p>In Japan, Südkorea und Australien könnten Vorfälle oder Warnmeldungen an Verkehrseinrichtungen, Universitäten oder öffentlichen Veranstaltungen die Notfallplanung in den Mittelpunkt rücken. Auch in mehreren afrikanischen Staaten könnten öffentliche Einrichtungen und Grenzübergänge vor Herausforderungen stehen.</p>
-    <p>Falsche Warnmeldungen und verdächtige Gegenstände könnten zeitweise Sperrungen auslösen, bis zuständige Stellen Entwarnung geben. Eine wichtige Aufgabe wäre dabei, Gerüchte und Panik zu vermeiden.</p>
-    <p>Auch mögliche Drohungen gegen öffentliche Persönlichkeiten, Berichte über mutmaßliche Anschlagsversuche und ungeklärte Vorfälle könnten politische Debatten auslösen. Der Schutz öffentlicher Personen und staatlicher Einrichtungen könnte stärker in den Fokus rücken.</p>
-    <p>Einige Botschaften könnten ihre Dienstleistungen vorübergehend einschränken oder Reisehinweise aktualisieren. Grenzübergänge könnten je nach politischer Lage verstärkt kontrolliert oder zeitweise geschlossen werden.</p>
-   </div>
-  </section>
-
-  <section class="chapter" id="regions">
-   <h2 data-i18n="regionsTitle">الدول والمناطق – أبرز الملفات</h2>
-   <div data-lang="ar">
-    <h3>الولايات المتحدة وروسيا وأوكرانيا</h3>
-    <p>بالولايات المتحدة، اسم دونالد ترامب رح يظل حاضراً بقوة، ورح نشهد تطورات سياسية وأمنية مثيرة للجدل، وخلافات داخلية حول القرارات الحكومية والاقتصاد والهجرة. وممكن تنتشر أخبار عن حادث أمني يطال شخصية سياسية بارزة، من دون ما تكون التفاصيل المتداولة مؤكدة قبل التحقيقات.</p>
-    <p>أما روسيا، فاسم فلاديمير بوتين رح يبقى مرتبطاً بالتوتر مع الغرب وبالتطورات المتعلقة بأوكرانيا. وممكن نشهد أخباراً عن حوادث أمنية داخل مناطق روسية وتغييرات بالمواقف السياسية والمفاوضات.</p>
-    <p>بأوكرانيا، اسم فولوديمير زيلينسكي رح يرجع إلى الواجهة مع ضغوط سياسية ومفاوضات وتطورات على الأرض. ومستقبل الحرب وإعادة الإعمار والعلاقات مع أوروبا رح يبقوا من أبرز الملفات.</p>
-    <h3>إسرائيل وإيران وسوريا</h3>
-    <p>بإسرائيل، رح يواجه بنيامين نتنياهو تحديات سياسية وخلافات داخلية، وممكن نشهد تغييرات حكومية وأحداثاً أمنية ترفع مستوى التوتر. أما إيران، فرح تواجه ملفات اقتصادية واحتجاجات مرتبطة بالمعيشة، مع استمرار الجدل حول المنشآت الحيوية والعلاقات الإقليمية.</p>
-    <p>بسوريا، ممكن نشهد تغييرات سياسية وإدارية وتحركات على مستوى العلاقات الإقليمية والحدود، ورح يبقى ملف إعادة الإعمار والاقتصاد من أكثر الملفات حساسية.</p>
-    <h3>تركيا والصين وكوريا الشمالية</h3>
-    <p>تركيا ورجب طيب أردوغان رح يكونوا أمام تحديات سياسية واقتصادية، وممكن تعود الاحتجاجات والخلافات الداخلية إلى الواجهة، بينما تبقى الليرة والأسواق تحت ضغط التقلبات.</p>
-    <p>بالصين، اسم شي جين بينغ رح يكون حاضراً مع استمرار التوتر حول تايوان، وممكن نشهد مناورات وتحركات بحرية وجوية تثير قلق دول المنطقة. ورح يبقى احتمال وقوع حادث بحري أو أزمة دبلوماسية موضع متابعة.</p>
-    <p>أما كوريا الشمالية، فرح تستمر أخبار التجارب الصاروخية والتصريحات العسكرية، ورح تبقى شبه الجزيرة الكورية أمام توتر يحتاج إلى قنوات دبلوماسية لتخفيفه.</p>
-    <h3>أوروبا</h3>
-    <p>بفرنسا، إيمانويل ماكرون رح يواجه تحديات سياسية واحتجاجات ومطالبات بتغييرات حكومية. وبألمانيا، ممكن نشهد ضغوطاً على الصناعة وإغلاق بعض الشركات وتسريح موظفين، مع نقاشات حول الهجرة والطاقة والأمن.</p>
-    <p>ببريطانيا، رح تستمر النقاشات حول الاقتصاد والعلاقات الأوروبية ومستقبل الحكومة، وممكن نشهد إضرابات أو حوادث طارئة بمرافق عامة وتجارية.</p>
-    <p>أما إسبانيا وإيطاليا واليونان، فرح تواجه مناطق منها تحديات مناخية، خصوصاً موجات الحر والحرائق والجفاف، مع احتمال إخلاء مناطق سكنية وسياحية عند الضرورة.</p>
-    <h3>الخليج ومصر والسودان وليبيا</h3>
-    <p>بالخليج العربي، رح تكون أسعار النفط والطاقة والاستثمارات من أبرز الملفات. السعودية والإمارات وقطر رح تكون حاضرة بمشاريع واتفاقيات اقتصادية كبيرة، بالتزامن مع متابعة التوترات الإقليمية وتأثيرها على التجارة.</p>
-    <p>بمصر، رح تستمر التحديات الاقتصادية المرتبطة بالأسعار والعملة والاستثمارات، مع تطورات حول البحر الأحمر وقناة السويس. وبالسودان، رح يبقى الملف الإنساني والأمني من أكثر الملفات إلحاحاً، مع استمرار محاولات الوصول إلى تسوية.</p>
-    <p>بليبيا، رح نسمع عن خلافات سياسية وتحركات تتعلق بالانتخابات والمؤسسات والموارد النفطية، ورح يبقى توحيد المؤسسات من أبرز الملفات المطروحة.</p>
-    <h3>فنزويلا والبرازيل ومناطق أخرى</h3>
-    <p>بفنزويلا، رح تستمر النقاشات حول النفط والعقوبات ومستقبل العلاقات مع الولايات المتحدة. وبالبرازيل، رح تكون ملفات الاقتصاد والأمن والبيئة حاضرة، مع احتمال حرائق بمناطق طبيعية وأمطار غزيرة وفيضانات بمناطق أخرى.</p>
-   </div>
-   <div data-lang="de" class="hidden">
-    <h3>USA, Russland und Ukraine</h3>
-    <p>In den USA dürfte Donald Trump weiterhin eine zentrale politische Rolle spielen. Innenpolitische Debatten über Regierungspolitik, Wirtschaft und Migration könnten für Spannungen sorgen. Berichte über Sicherheitsvorfälle mit Bezug zu bekannten Politikern könnten große Aufmerksamkeit erhalten; Einzelheiten müssten jedoch durch Ermittlungen bestätigt werden.</p>
-    <p>Russland und Wladimir Putin könnten weiterhin im Mittelpunkt der Spannungen mit westlichen Staaten stehen. Entwicklungen im Zusammenhang mit der Ukraine, diplomatische Gespräche und innenpolitische Sicherheitsfragen könnten die Nachrichten prägen.</p>
-    <p>In der Ukraine könnte Wolodymyr Selenskyj mit politischem Druck, Verhandlungen und neuen Entwicklungen konfrontiert sein. Die Zukunft des Krieges, der Wiederaufbau und die Beziehungen zu Europa bleiben wichtige Themen.</p>
-    <h3>Israel, Iran und Syrien</h3>
-    <p>In Israel könnte Benjamin Netanjahu innenpolitische Konflikte und Herausforderungen erleben. Im Iran könnten wirtschaftliche Belastungen und Proteste die Lage prägen, während regionale Beziehungen und strategische Einrichtungen weiter diskutiert werden.</p>
-    <p>In Syrien könnten politische und administrative Veränderungen sowie neue regionale Kontakte eine Rolle spielen. Wiederaufbau und wirtschaftliche Stabilisierung bleiben zentrale Herausforderungen.</p>
-    <h3>Türkei, China und Nordkorea</h3>
-    <p>Die Türkei und Recep Tayyip Erdoğan könnten vor wirtschaftlichen und politischen Herausforderungen stehen. Proteste und innenpolitische Auseinandersetzungen könnten erneut Aufmerksamkeit erhalten; die Entwicklung der Lira bleibt ein wichtiges Wirtschaftsthema.</p>
-    <p>In China könnte Xi Jinping weiterhin mit Spannungen rund um Taiwan konfrontiert sein. Militärische Übungen und maritime Aktivitäten könnten Sorgen in der Region auslösen. Ein Zwischenfall auf See könnte diplomatische Spannungen verstärken.</p>
-    <p>Nordkorea könnte mit Raketentests und militärischen Erklärungen erneut Schlagzeilen machen. Die Lage auf der koreanischen Halbinsel könnte angespannt bleiben.</p>
-    <h3>Europa</h3>
-    <p>In Frankreich könnte Emmanuel Macron mit Protesten und politischen Forderungen konfrontiert werden. Deutschland könnte unter Druck in der Industrie stehen; Unternehmensschließungen, Stellenabbau und Debatten über Energie und Migration wären mögliche Themen.</p>
-    <p>In Großbritannien könnten Wirtschaft, Beziehungen zu Europa und die Zukunft der Regierung im Mittelpunkt stehen. Spanien, Italien und Griechenland könnten in einigen Regionen mit Hitze, Waldbränden und Dürre zu kämpfen haben.</p>
-    <h3>Golfregion, Ägypten, Sudan und Libyen</h3>
-    <p>In den Golfstaaten könnten Ölpreise, Energie und Investitionen wichtige Themen bleiben. Saudi-Arabien, die Vereinigten Arabischen Emirate und Katar könnten mit großen Wirtschaftsprojekten und Abkommen in den Nachrichten sein.</p>
-    <p>Ägypten könnte weiterhin wirtschaftliche Herausforderungen erleben. Im Sudan bleibt die humanitäre und sicherheitspolitische Lage dringend. In Libyen könnten politische Konflikte, Wahlen, staatliche Institutionen und Öleinnahmen im Mittelpunkt stehen.</p>
-    <h3>Venezuela, Brasilien und weitere Regionen</h3>
-    <p>In Venezuela könnten Öl, Sanktionen und die Beziehungen zu den USA wichtige Themen bleiben. Brasilien könnte wirtschaftliche, sicherheitspolitische und ökologische Herausforderungen erleben, darunter Waldbrände und starke Regenfälle mit Überschwemmungen.</p>
-   </div>
-  </section>
-
-  <section class="chapter" id="economy">
-   <h2 data-i18n="economyTitle">الاقتصاد والمناخ والطاقة</h2>
-   <div data-lang="ar">
-    <p>اقتصادياً، الذهب رح يبقى من أكثر الأصول متابعة، ورح نشهد تقلبات بالأسعار بالتزامن مع تغيرات بأسعار النفط والغاز والعملات. وممكن تظهر أزمة مصرفية بإحدى الدول أو مخاوف حول مؤسسات مالية، بينما رح تزيد الضغوط على الأسر بسبب تكاليف المعيشة.</p>
-    <p>رح تكون المياه والغذاء من الملفات الأكثر حساسية، خصوصاً مع استمرار الجفاف بمناطق والفيضانات بمناطق تانية. المحاصيل الزراعية ممكن تتضرر، وأسعار بعض المواد الغذائية ممكن ترتفع، وأزمات المياه رح تضغط على المدن والقرى.</p>
-    <p>على المستوى المناخي، موجات الحر الشديد رح تكون من أبرز الأحداث، مع حرائق غابات وأمطار غزيرة وفيضانات مفاجئة. هالأحداث ممكن تتسبب بإجلاء سكان وتعطيل طرق ومرافق عامة، ورح تعيد ملف الاستعداد للكوارث إلى الواجهة.</p>
-    <p>أما الزلازل، فما فينا نحدد موعد أو مكان زلزال قبل وقوعه. لكن ممكن تستمر الهزات الأرضية بمناطق مختلفة، ورح يبقى الاستعداد الهندسي وخطط الطوارئ والتوعية من أهم وسائل تقليل المخاطر.</p>
-    <p>ورح يكون في جدل حول مستقبل الطاقة النووية، بين جهات بتعتبرها خياراً لتأمين الطاقة وجهات بتخاف من مخاطرها، مع نقاشات حول السلامة والتخزين والنفايات النووية.</p>
-    <p>ورح نشهد مفاجآت بعالم المال والأعمال، وممكن شركات كبيرة تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. كما رح يكون في نقاش حول الهوية الرقمية وربط الخدمات الأساسية بالأنظمة الإلكترونية، وكيفية حماية الأشخاص اللي ما عندهم وصول كافٍ للتكنولوجيا.</p>
-    <p>وبالنهاية، رح يضل السؤال: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 ممكن تكون سنة سقوط الأقنعة عن مؤسسات وشركات وأنظمة، وامتحان كبير للثقة والمصداقية.</p>
-   </div>
-   <div data-lang="de" class="hidden">
-    <p>Wirtschaftlich könnte Gold weiterhin stark beobachtet werden. Schwankungen bei Gold, Öl, Gas und Währungen könnten die Märkte beschäftigen. In einzelnen Ländern könnten Banken oder Finanzinstitute unter Druck geraten, während steigende Lebenshaltungskosten Haushalte belasten.</p>
-    <p>Wasser- und Lebensmittelversorgung könnten zu besonders wichtigen Themen werden. Dürren in einigen Regionen und Überschwemmungen in anderen könnten Ernten beeinträchtigen und Lebensmittelpreise erhöhen.</p>
-    <p>Extreme Hitze, Waldbrände, Starkregen und plötzliche Überschwemmungen könnten die Klimadebatte verstärken. Solche Ereignisse könnten Evakuierungen und Einschränkungen im Verkehr erforderlich machen.</p>
-    <p>Erdbeben lassen sich nicht zuverlässig im Voraus nach Zeitpunkt und Ort bestimmen. Dennoch bleiben erdbebensicheres Bauen, Notfallpläne und öffentliche Information wichtige Maßnahmen zur Risikominderung.</p>
-    <p>Auch die Zukunft der Kernenergie könnte umstritten bleiben. Befürworter könnten ihre Bedeutung für die Energieversorgung betonen, während Kritiker Sicherheitsfragen, Lagerung und radioaktive Abfälle hervorheben.</p>
-    <p>Große Unternehmen könnten Verluste, Umstrukturierungen oder grundlegende Veränderungen erleben. Gleichzeitig könnte die digitale Identität stärker diskutiert werden, insbesondere wenn öffentliche Dienstleistungen zunehmend an elektronische Systeme gebunden werden.</p>
-    <p>Am Ende bleibt die Frage: Wer sagt die Wahrheit, wer hält Informationen zurück und wem nützt eine bestimmte Darstellung? 2027 könnte ein Prüfstein für das Vertrauen in Institutionen, Unternehmen und politische Systeme werden.</p>
-   </div>
-  </section>
-  <button class="backtop" onclick="window.scrollTo({top:0,behavior:'smooth'})" data-i18n="backTop">العودة إلى الأعلى ↑</button>
- </main>
- <footer>
-  <p id="footerDisclaimer">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</p>
-  <p>ELIAS SPIRIT · 2027</p>
- </footer>
-</div>
+<button class="top hidden" id="topButton"
+ onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script>
 const translations={
- ar:{
-  brand:"إلياس سبيريت 2027",eyebrow:"ELIAS SPIRIT · 2027",
-  mainTitle:"توقعات إلياس الشخصية 2027",
-  intro:"افتح صفحتك الخاصة، واكتشف توقعات إلياس الشخصية لعام 2027.",
-  nameLabel:"شو بتحب نناديك؟",enter:"ادخل إلى التوقعات",
-  onlyName:"ما في داعي لأي معلومات شخصية إضافية.",
-  loadingTitle:"تحضير الصفحة",waitHeading:"لحظات يا صديقي...",
-  waitExact:"إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية",
-  readyTitle:"هلق تقدر تقرأ التوقعات، تفضل",
-  openPredictions:"افتح التوقعات",
-  heroIntro:"قراءة عامة لأبرز الملفات والأحداث التي قد تشغل العالم خلال عام 2027.",
-  navGeneral:"التوقعات العامة",navScandals:"الفضائح والصدمات",
-  navSecurity:"الأحداث الأمنية",navRegions:"الدول والمناطق",
-  navEconomy:"الاقتصاد والمناخ",
-  generalTitle:"التوقعات العامة لعام 2027",
-  scandalsTitle:"2027 – سنة الفضائح والصدمات والانقلابات بالموازين",
-  securityTitle:"الأحداث الأمنية والاستنفار حول العالم",
-  regionsTitle:"الدول والمناطق – أبرز الملفات",
-  economyTitle:"الاقتصاد والمناخ والطاقة",
-  backTop:"العودة إلى الأعلى ↑",
-  footer:"التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل",
-  greetings:["صباح الخير","نهارك سعيد","مسا الخير","سهرة هنية"],
-  jokes:[
-   "إلياس عم يجهّز الملفات... بس القهوة خلصت بالنص ☕",
-   "دقيقة صبر! حتى التوقعات بدها نفس طويل 😄",
-   "الملفات عم تترتب... واحد عم يفتش على الشاحن 🔌",
-   "إلياس قال قربنا... بس الساعة عنده غير الساعة عنا 😂",
-   "عم نراجع آخر التفاصيل... ممنوع حدا يسرّب النهاية 🤫",
-   "إذا طولنا شوي، اعتبرها استراحة إعلانية بلا إعلانات 😎"
-  ]
- },
- de:{
-  brand:"ELIAS SPIRIT 2027",eyebrow:"ELIAS SPIRIT · 2027",
-  mainTitle:"Elias’ persönliche Vorhersagen 2027",
-  intro:"Öffne deine persönliche Seite und entdecke Elias’ Vorhersagen für 2027.",
-  nameLabel:"Wie dürfen wir dich nennen?",enter:"Zu den Vorhersagen",
-  onlyName:"Weitere persönliche Angaben sind nicht erforderlich.",
-  loadingTitle:"Die Seite wird vorbereitet",waitHeading:"Einen kleinen Moment...",
-  waitExact:"Elias bereitet die Dateien vor – es sind persönliche Vorhersagen.",
-  readyTitle:"Jetzt kannst du die Vorhersagen lesen. Bitte schön!",
-  openPredictions:"Vorhersagen öffnen",
-  heroIntro:"Ein allgemeiner Überblick über Themen und Ereignisse, die die Welt 2027 beschäftigen könnten.",
-  navGeneral:"Allgemeine Vorhersagen",navScandals:"Skandale und Überraschungen",
-  navSecurity:"Sicherheitslage",navRegions:"Länder und Regionen",
-  navEconomy:"Wirtschaft und Klima",
-  generalTitle:"Allgemeine Vorhersagen für 2027",
-  scandalsTitle:"2027 – Ein Jahr der Skandale und überraschenden Veränderungen",
-  securityTitle:"Sicherheitsereignisse und erhöhte Alarmbereitschaft weltweit",
-  regionsTitle:"Länder und Regionen – wichtige Themen",
-  economyTitle:"Wirtschaft, Klima und Energie",
-  backTop:"Nach oben ↑",
-  footer:"Elias’ persönliche Vorhersagen – das bedeutet nicht, dass diese Ereignisse tatsächlich eintreten werden.",
-  greetings:["Guten Morgen","Einen schönen Tag","Guten Abend","Gute Nacht"],
-  jokes:[
-   "Elias sortiert noch die Unterlagen. Der Kaffee ist inzwischen leer. ☕",
-   "Nur einen Moment – sogar Vorhersagen brauchen etwas Geduld. 😄",
-   "Die Dateien werden sortiert. Jemand sucht noch das Ladekabel. 🔌",
-   "Elias sagt, wir sind fast fertig. Seine Uhr geht wohl anders. 😂",
-   "Die letzten Details werden geprüft. Keine Spoiler bitte! 🤫",
-   "Falls es etwas länger dauert: eine kleine Pause ohne Werbung. 😎"
-  ]
- }
+ar:{
+ button:"Deutsch",
+ introKicker:"رحلة إلى بلاد الرافدين",
+ introTitle:"العراق 2027",
+ introSubtitle:"أرض الحضارة والتاريخ والمستقبل",
+ clockLabel:"الوقت والتاريخ في بغداد – العراق",
+ babylon:"بابل",babylonSub:"حضارة عريقة",
+ rivers:"دجلة والفرات",riversSub:"شريان بلاد الرافدين",
+ marshes:"الأهوار",marshesSub:"جمال الطبيعة العراقية",
+ heritage:"تراث العراق",heritageSub:"تاريخ وهوية",
+ introQuote:"من أرض الحضارات، تبدأ حكاية سنة جديدة... العراق بتاريخه وشعبه وتحدياته.",
+ loadingText:"تحضير صفحة العراق...",
+ seconds:"ثانية",
+ pageKicker:"ملف خاص • بلاد الرافدين",
+ pageTitle:"توقعات العراق 2027",
+ pageSubtitle:"السياسة • الأمن • الاقتصاد • المجتمع • المستقبل",
+ footer:"توقعات إلياس الشخصية",
+ nav:[
+ ["security","الأمن والحدود"],["baghdad","بغداد والحكومة"],
+ ["regions","المحافظات"],["economy","الاقتصاد والنفط"],
+ ["society","الشارع والمجتمع"],["weather","الطقس والخدمات"],
+ ["ending","نهاية السنة"]
+ ],
+ introText:"بشوف إنّ العراق بسنة 2027 رح يدخل بمرحلة دقيقة، عنوانها الأساسي الأمن والسيادة والاقتصاد. رح تكون الملفات الحدودية والعلاقات الإقليمية والفساد والخدمات حاضرة بقوة، ورح تواجه الحكومة اختبارات صعبة أمام الرأي العام. وفي قضايا رح تتجاوز حدود محافظة واحدة وتتحول إلى نقاش وطني واسع.",
+ sections:[
+ {id:"security",num:"01 • الملف الأمني",title:"الأمن والحدود والتوترات الإقليمية",p:[
+ "بشوف إنّ الملف الأمني رح يكون من أثقل ملفات العراق خلال 2027. رح ترتفع أهمية حماية المؤسسات الحكومية والمنشآت الحيوية، ورح نشوف نقاشاً واسعاً حول جاهزية الأجهزة الأمنية وقدرتها على التعامل مع التهديدات. وأي حادث أمني كبير رح يفتح أسئلة حول المسؤوليات والتنسيق والتحقيقات والشفافية.",
+ "ملف الضربات الجوية وانتهاك الأجواء رح يكون من أكثر الملفات حساسية. رح تواجه الحكومة ضغوطاً سياسية وشعبية للمحافظة على سيادة العراق ومنع تحويل أراضيه إلى ساحة لتصفية الحسابات. وبشوف إنّ الاتصالات العسكرية والدبلوماسية رح تتكثف، مع خلافات حول طريقة التعامل مع التطورات الإقليمية.",
+ "الحدود العراقية السورية رح تبقى تحت اهتمام كبير، وخصوصاً المناطق القريبة من القائم وربيعة. رح تتصدر قضايا ضبط الحدود ومكافحة التهريب وتحركات الجماعات المسلحة النقاشات الأمنية. وبشوف إنّ التنسيق بين بغداد ودمشق رح يأخذ مساحة أكبر، مع اجتماعات ولقاءات رسمية تبحث تبادل المعلومات وإدارة المعابر.",
+ "رح يكون للزيارات العسكرية العراقية إلى دمشق أهمية خاصة، ورح تشمل النقاشات ملفات الاستخبارات والتنسيق الحدودي ومواجهة نشاط الجماعات المتطرفة. وبشوف إنّ بعض التفاهمات رح تبقى بعيدة عن التفاصيل الإعلامية، بينما تظهر نتائجها في تصريحات رسمية وإجراءات تعاون جديدة.",
+ "وعلى الحدود مع إيران، رح يبرز موضوع أمن المناطق الحدودية ومنع التصعيد والتهريب. رح تستمر اللقاءات بين المسؤولين العسكريين، وبنفس الوقت رح تظهر اختلافات حول بعض الإجراءات وطريقة إدارة الملفات المشتركة. وديالى رح تكون من المحافظات التي تحظى باهتمام أمني ورقابي واضح.",
+ "أما الحدود مع تركيا، فبشوف إنّها رح تجمع بين الملفات الأمنية والسياسية والمائية. رح تتجدد النقاشات حول الوجود العسكري والتطورات الحدودية، ورح تكون هناك زيارات ولقاءات بين بغداد وأنقرة. ودهوك رح تبقى حاضرة في النقاش المتعلق بأوضاع القرى الحدودية وحماية السكان وتعويض المتضررين.",
+ "ملف الجماعات المتطرفة وخلايا داعش رح يظل من الملفات التي تحتاج متابعة مستمرة، خصوصاً في المناطق التي تتطلب تنسيقاً بين أكثر من جهاز أمني. وبشوف إنّ التركيز رح يكون على منع عودة النشاط المسلح، وملاحقة شبكات التمويل والتهريب، وتعزيز الاستقرار في المناطق التي عانت سابقاً من الاضطرابات."
+ ]},
+ {id:"baghdad",num:"02 • العاصمة والقرار السياسي",title:"بغداد والحكومة والمؤسسات",p:[
+ "بغداد رح تكون مركز الأحداث السياسية خلال 2027. بشوف إنّ الحكومة رح تواجه ضغوطاً متزايدة بسبب ملفات الأمن والمال والخدمات والعلاقة بين القوى السياسية. ورح تظهر خلافات حول بعض القرارات الحكومية، مع مطالبات بتوضيح المسؤوليات ومحاسبة المقصرين.",
+ "المؤسسات الحكومية رح تواجه نقاشاً حول مستوى الحماية والإدارة والرقابة. وأي خلل أمني أو إداري في مؤسسة عامة رح يتحول إلى قضية رأي عام، خصوصاً عندما يتعلق الأمر بأموال الدولة أو سلامة المواطنين. ورح تكون التحقيقات الرسمية تحت متابعة الإعلام والشارع.",
+ "مطار بغداد الدولي رح يبقى ضمن الملفات الحساسة بسبب ارتباطه بحركة السفر والبعثات الدبلوماسية. بشوف إنّ إجراءات أمن المطارات والمنشآت الجوية رح تخضع لمراجعات وتحديثات، ورح تبرز أهمية التنسيق بين الجهات المسؤولة عن الطيران والأمن والنقل.",
+ "وعلى المستوى الدبلوماسي، رح تصدر مواقف وتحذيرات سفر مرتبطة بتقييم الأوضاع الأمنية. ورح تكون حركة البعثات الأجنبية والاجتماعات الرسمية موضع اهتمام، مع زيارات دبلوماسية تبحث الاستقرار والعلاقات الاقتصادية والأمنية.",
+ "بشوف إنّ بغداد رح تشهد نقاشات واسعة حول إدارة المؤسسات ومكافحة الفساد. ورح تكون التقارير الرقابية والوثائق والعقود الحكومية موضع متابعة، خصوصاً عندما تتعلق بمشاريع متعثرة أو أموال عامة. والملف القضائي رح يكون أساسياً في تحديد المسؤوليات."
+ ]},
+ {id:"regions",num:"03 • المحافظات العراقية",title:"أربيل ودهوك وكركوك ونينوى والأنبار وديالى",p:[
+ "بأربيل، بشوف إنّ حماية المنشآت الحيوية والمرافق العامة رح تكون من الأولويات. ورح تتزايد النقاشات حول التنسيق الأمني بين المؤسسات الاتحادية وإقليم كردستان، إضافة إلى الملفات الاقتصادية والسياسية العالقة.",
+ "بدهوك، رح يستمر الاهتمام بأوضاع السكان في المناطق الحدودية وتأثير التوترات على الحياة اليومية. ورح تكون مطالب التعويضات وتحسين الخدمات وحماية القرى حاضرة في اللقاءات الرسمية والنقاشات المحلية.",
+ "بكركوك، بشوف إنّ ملفات الإدارة المحلية والنفط والعقود والخدمات رح تثير جدلاً واسعاً. ورح تظهر مطالبات بالكشف عن تفاصيل المشاريع والمبالغ المصروفة، مع اهتمام أكبر بالشفافية ومراقبة الأداء الإداري.",
+ "بنينوى والموصل، رح يكون ملف إعادة تأهيل المناطق المتضررة والخدمات والبنية التحتية أساسياً. وبشوف إنّ الحرائق في المنشآت التجارية والمخازن والتحقيقات المتعلقة بالسلامة رح تثير اهتمام السكان، إلى جانب تحديات تصريف مياه الأمطار وحماية الأحياء.",
+ "بصلاح الدين، رح يبقى الاستقرار الأمني وملاحقة الشبكات الإجرامية والتهريب من الملفات المهمة. ورح تكون هناك مطالبات بتحسين الخدمات وفرص العمل ودعم المناطق التي تحتاج إلى إعادة تأهيل.",
+ "بالأنبار، رح يتصدر ملف المعابر والتجارة وحركة الشاحنات النقاشات المحلية. وبشوف إنّ الإجراءات الحدودية رح تؤثر على النشاط التجاري ومعيشة السكان، ورح تكون هناك مطالبات بتحقيق توازن بين الرقابة الأمنية وتسهيل حركة التجارة.",
+ "بديالى، رح يجتمع الملف الأمني مع قضايا المياه والزراعة والتهريب. ورح تبرز أهمية التحقيقات في المخالفات المالية والتجارية، ومراقبة الشبكات التي تستغل المعابر والطرق التجارية.",
+ "وبالبصرة، رح تكون المطالب الخدمية والاقتصادية حاضرة بقوة، خصوصاً ما يتعلق بفرص العمل والمياه وحماية المنشآت. ورح تستمر المطالبات بتحسين الخدمات وتوفير فرص حقيقية للشباب."
+ ]},
+ {id:"economy",num:"04 • المال والطاقة",title:"الاقتصاد والنفط والفساد والموانئ",p:[
+ "بشوف إنّ الفساد المالي والإداري رح يكون من أكثر الملفات إثارة للجدل. رح تظهر نقاشات حول العقود الحكومية والمشاريع المتعثرة وأوجه صرف الأموال. ورح تتجه الأنظار إلى دور الجهات الرقابية والقضائية في فحص الوثائق ومراجعة الصفقات.",
+ "ورح يكون ملف المصارف والتحويلات والودائع والإصلاح المالي حاضراً بقوة. المواطن رح يراقب أي تغيير يطال الأسعار والرواتب والقوة الشرائية، ورح ترتفع المطالبات بإصلاحات واضحة تعيد الثقة بالمؤسسات المالية.",
+ "بالبصرة، قطاع النفط رح يبقى محوراً أساسياً في الاقتصاد العراقي. بشوف إنّ حماية المنشآت النفطية واستمرار الإنتاج والاستثمار رح تكون من الأولويات، ورح تظهر نقاشات حول العقود والتكاليف والرقابة الإدارية والأمنية.",
+ "بميناء أم قصر، رح يستمر الاهتمام بملفات الاستيراد والتخليص الجمركي ومكافحة التهريب. ورح تكون الشفافية في المستندات التجارية ومسؤولية الشركات والجهات الرقابية موضوعاً مهماً في النقاش العام.",
+ "أما مشروع ميناء الفاو، فبشوف إنّه رح يبقى من أبرز الملفات الاقتصادية والاستراتيجية. رح تتواصل النقاشات حول العقود والاستثمارات والجداول التنفيذية، ورح تظهر خلافات سياسية وإدارية حول الأولويات والتكاليف والنتائج المنتظرة من المشروع.",
+ "وبشوف إنّ أي فضيحة مالية كبيرة مرتبطة بمؤسسة أو عقد حكومي رح تتحول إلى قضية وطنية، خصوصاً إذا دخلت الوثائق والتقارير الرقابية على الخط. رح تكون المطالب الأساسية هي التحقيق المستقل ونشر النتائج ومحاسبة كل من تثبت مسؤوليته.",
+ "ورح يكون ملف الكهرباء والطاقة والاستثمار محور نقاش اقتصادي مهم. رح تظهر مطالبات بتطوير المحطات وشبكات النقل وتقليل الهدر، ورح تخضع الاتفاقات الجديدة للنقاش حول تكلفتها وجدواها والنتائج التي تقدمها للمواطن."
+ ]},
+ {id:"society",num:"05 • المجتمع والرأي العام",title:"الاحتجاجات والقضاء والحياة اليومية",p:[
+ "بشوف إنّ الشارع العراقي رح يكون أكثر حساسية تجاه القرارات التي تمس الرواتب والأسعار والخدمات وفرص العمل. ورح تتجدد الاحتجاجات في بغداد والبصرة والنجف ومحافظات الجنوب عند تصاعد الخلاف حول ملفات معيشية مهمة.",
+ "بالمحافظات الجنوبية، رح تكون المياه والكهرباء والتوظيف والخدمات من أبرز أسباب الاعتراض. وبميسان، رح يستمر الضغط الشعبي لتحسين الخدمات وإيجاد حلول لأزمة المياه. وبذي قار، رح تبرز قضايا إدارية وقضائية ومطالبات بكشف الحقائق وتعزيز المحاسبة.",
+ "وبشوف إنّ قضايا الاغتيالات والاعتداءات على الشخصيات العامة رح تثير اهتماماً واسعاً كلما ظهرت قضية جديدة. ورح تكون المطالب واضحة: تحقيقات مهنية، حماية الشهود، وكشف النتائج أمام الرأي العام من دون اتهامات غير مثبتة.",
+ "وعلى مواقع التواصل، رح تنتشر أخبار وشائعات بسرعة كبيرة، خصوصاً في القضايا المتعلقة بالشخصيات المعروفة والوفاة والملفات القضائية. ورح تظهر أهمية انتظار المعلومات الرسمية والتقارير الموثوقة قبل تداول الروايات غير المؤكدة.",
+ "ورح يكون للشباب دور بارز في النقاش العام، خصوصاً حول فرص العمل والتعليم والخدمات الرقمية. وبشوف إنّ المطالب بتطوير المؤسسات وتوفير فرص اقتصادية رح تستمر، ورح تتزايد أهمية المشاريع الصغيرة والاستثمار المحلي."
+ ]},
+ {id:"weather",num:"06 • الطقس والبنية التحتية",title:"المياه والكهرباء والحرارة والعواصف",p:[
+ "الطقس رح يضيف تحديات مهمة خلال 2027. بشوف إنّ الأمطار الغزيرة والسيول رح تضع البنية التحتية وشبكات التصريف أمام اختبار، خصوصاً في المناطق التي تعاني من ضعف الخدمات. ورح تكون نينوى وصلاح الدين ضمن المناطق التي تحتاج استعداداً جيداً لمواسم الأمطار.",
+ "وموجات الغبار رح تظل تحدياً للمواصلات والصحة وحركة الطيران. بغداد والأنبار ومناطق الجنوب رح تحتاج إلى خطط أفضل للتعامل مع العواصف الترابية وتقليل تأثيرها على الحياة اليومية.",
+ "أما أزمة المياه، فبشوف إنّها رح تكون من أخطر التحديات طويلة الأمد، خصوصاً في الجنوب. ارتفاع الملوحة وتراجع الموارد المائية رح يضغطان على الزراعة ومصادر الشرب ومعيشة السكان، ورح تتزايد المطالبات بحلول حكومية واتفاقات مائية أكثر فاعلية.",
+ "وبالكهرباء، رح يبقى استقرار التجهيز من أهم مطالب المواطنين. ورح تظهر نقاشات حول المحطات وخطوط النقل والصيانة والوقود، مع مطالبات بتحقيقات فنية شفافة عند حصول أعطال واسعة. وملف الطاقة والاستثمار رح يثير نقاشاً حول كلفة الاتفاقات وشروطها ومدى فائدتها للمواطن.",
+ "وبالزراعة، رح تكون حماية الأراضي ومواجهة الجفاف والملوحة ودعم المزارعين من الملفات الضرورية. وبشوف إنّ أي تراجع في الإنتاج الزراعي رح ينعكس على الأسعار والأمن الغذائي وحركة الأسواق المحلية."
+ ]},
+ {id:"ending",num:"07 • الخلاصة",title:"كيف تنتهي سنة 2027 في العراق؟",p:[
+ "بشوف إنّ العراق رح يصل إلى نهاية 2027 وهو أمام مجموعة ملفات مترابطة: الأمن والسيادة، العلاقات مع دول الجوار، الاقتصاد والفساد، والمياه والخدمات. رح تكون بغداد مركز القرار السياسي، بينما تبقى المحافظات أمام تحديات تختلف من منطقة إلى أخرى.",
+ "السنة رح تضع المؤسسات الحكومية والرقابية والأمنية أمام اختبار مهم: القدرة على حماية الاستقرار، إدارة الخلافات، وتحقيق نتائج ملموسة يشعر بها المواطن. وأبرز عنوان رح يرافق العراق هو البحث عن الاستقرار وسط ضغوط سياسية واقتصادية وأمنية متداخلة."
+ ]}
+ ]
+},
+de:{
+ button:"العربية",
+ introKicker:"Eine Reise ins Zweistromland",
+ introTitle:"Irak 2027",
+ introSubtitle:"Ein Land voller Geschichte, Kultur und Zukunft",
+ clockLabel:"Uhrzeit und Datum in Bagdad – Irak",
+ babylon:"Babylon",babylonSub:"Eine antike Hochkultur",
+ rivers:"Tigris und Euphrat",riversSub:"Die Lebensadern Mesopotamiens",
+ marshes:"Die Marschen",marshesSub:"Die Natur des Irak",
+ heritage:"Irakisches Erbe",heritageSub:"Geschichte und Identität",
+ introQuote:"Im Land der Zivilisationen beginnt ein neues Kapitel: der Irak mit seiner Geschichte, seinen Menschen und seinen Herausforderungen.",
+ loadingText:"Die Irak-Seite wird vorbereitet...",
+ seconds:"Sekunden",
+ pageKicker:"Sonderausgabe • Mesopotamien",
+ pageTitle:"Irak-Prognosen 2027",
+ pageSubtitle:"Politik • Sicherheit • Wirtschaft • Gesellschaft • Zukunft",
+ footer:"Elias' persönliche Vorhersagen",
+ nav:[
+ ["security","Sicherheit und Grenzen"],["baghdad","Bagdad und Regierung"],
+ ["regions","Regionen"],["economy","Wirtschaft und Öl"],
+ ["society","Gesellschaft"],["weather","Wetter und Infrastruktur"],
+ ["ending","Jahresausblick"]
+ ],
+ introText:"Ich sehe, dass der Irak 2027 in eine sensible Phase eintritt. Im Mittelpunkt stehen Sicherheit, staatliche Souveränität und Wirtschaft. Grenzfragen, regionale Beziehungen, Korruption und öffentliche Dienstleistungen werden stark in den Vordergrund rücken. Die Regierung wird vor schwierigen Aufgaben stehen, die landesweit diskutiert werden.",
+ sections:[
+ {id:"security",num:"01 • Sicherheitslage",title:"Sicherheit, Grenzen und regionale Spannungen",p:[
+ "Ich sehe, dass die Sicherheitslage 2027 zu den wichtigsten Herausforderungen des Irak gehören wird. Der Schutz staatlicher Einrichtungen und wichtiger Infrastruktur wird stärker in den Mittelpunkt rücken. Die Einsatzbereitschaft der Sicherheitskräfte, die Zusammenarbeit der Behörden und die Transparenz von Untersuchungen werden intensiv diskutiert.",
+ "Das Thema Luftangriffe und Verletzungen des irakischen Luftraums wird besonders sensibel bleiben. Die Regierung wird politisch und gesellschaftlich unter Druck stehen, die Souveränität des Landes zu schützen und eine Ausweitung regionaler Konflikte auf irakisches Gebiet zu verhindern. Militärische und diplomatische Kontakte werden an Bedeutung gewinnen.",
+ "Die irakisch-syrische Grenze, insbesondere die Gebiete nahe al-Qa'im und Rabia, wird weiterhin große Aufmerksamkeit erhalten. Grenzkontrollen, Schmuggelbekämpfung und die Aktivitäten bewaffneter Gruppen werden wichtige Themen bleiben. Ich sehe eine intensivere Abstimmung zwischen Bagdad und Damaskus sowie weitere Gespräche über Grenzübergänge und Informationsaustausch.",
+ "Irakische Militärbesuche in Damaskus werden eine besondere Bedeutung haben. Im Mittelpunkt stehen Nachrichtendienste, Grenzkoordination und die Bekämpfung extremistischer Aktivitäten. Einige Vereinbarungen werden nicht vollständig öffentlich erläutert, während ihre Ergebnisse in offiziellen Erklärungen und neuen Kooperationsmaßnahmen sichtbar werden.",
+ "An der Grenze zum Iran werden Grenzsicherheit, Deeskalation und die Bekämpfung des Schmuggels wichtige Themen sein. Treffen zwischen militärischen Verantwortlichen werden fortgesetzt. Gleichzeitig werden unterschiedliche Auffassungen über einzelne Maßnahmen und die Verwaltung gemeinsamer Fragen sichtbar. Diyala wird dabei sicherheitspolitisch besonders beachtet.",
+ "An der türkischen Grenze werden Sicherheits-, Politik- und Wasserfragen miteinander verbunden sein. Die Diskussion über militärische Präsenz und Entwicklungen im Grenzgebiet wird erneut an Bedeutung gewinnen. Gespräche zwischen Bagdad und Ankara werden fortgesetzt. Dohuk bleibt im Zusammenhang mit der Lage der Grenzdörfer und dem Schutz der Bevölkerung ein wichtiges Thema.",
+ "Die Aktivitäten extremistischer Gruppen und verbliebener IS-Zellen werden weiterhin Aufmerksamkeit erfordern. Besonders wichtig bleibt die Zusammenarbeit verschiedener Sicherheitsbehörden. Im Mittelpunkt stehen die Verhinderung neuer bewaffneter Aktivitäten, die Bekämpfung von Finanzierungs- und Schmuggelnetzwerken sowie die Stabilisierung betroffener Gebiete."
+ ]},
+ {id:"baghdad",num:"02 • Hauptstadt und Politik",title:"Bagdad, Regierung und staatliche Institutionen",p:[
+ "Bagdad wird 2027 das politische Zentrum des Landes bleiben. Ich sehe wachsenden Druck auf die Regierung in den Bereichen Sicherheit, Finanzen, öffentliche Dienstleistungen und Beziehungen zwischen politischen Kräften. Umstrittene Regierungsentscheidungen werden Debatten auslösen, begleitet von Forderungen nach klaren Zuständigkeiten und Rechenschaft.",
+ "Der Schutz, die Verwaltung und die Kontrolle staatlicher Einrichtungen werden stärker diskutiert. Sicherheitsbezogene oder administrative Mängel in öffentlichen Institutionen werden schnell zu Themen der öffentlichen Debatte, besonders wenn staatliche Gelder oder die Sicherheit der Bevölkerung betroffen sind. Offizielle Untersuchungen werden genau verfolgt.",
+ "Der internationale Flughafen Bagdad wird wegen des Reiseverkehrs und der diplomatischen Vertretungen ein sensibles Thema bleiben. Ich sehe Überprüfungen und Aktualisierungen der Sicherheitsverfahren an Flughäfen und wichtigen Luftverkehrseinrichtungen. Die Zusammenarbeit zwischen Luftfahrt-, Sicherheits- und Verkehrsbehörden wird wichtiger.",
+ "Auf diplomatischer Ebene werden Reisehinweise und Stellungnahmen zur Sicherheitslage Aufmerksamkeit erhalten. Die Aktivitäten ausländischer Vertretungen und offizielle Treffen werden beobachtet. Diplomatische Besuche werden sich mit Stabilität sowie wirtschaftlichen und sicherheitspolitischen Beziehungen befassen.",
+ "Ich sehe in Bagdad intensive Diskussionen über institutionelle Reformen und Korruptionsbekämpfung. Berichte von Kontrollbehörden, Dokumente und öffentliche Aufträge werden besonders bei stockenden Projekten oder der Verwendung staatlicher Gelder im Mittelpunkt stehen. Die Justiz wird bei der Klärung von Verantwortlichkeiten eine zentrale Rolle spielen."
+ ]},
+ {id:"regions",num:"03 • Irakische Regionen",title:"Erbil, Dohuk, Kirkuk, Ninive, Anbar und Diyala",p:[
+ "In Erbil wird der Schutz wichtiger Einrichtungen und öffentlicher Infrastruktur zu den Prioritäten gehören. Die Sicherheitskoordination zwischen den Bundesinstitutionen und der Autonomieregion Kurdistan wird ebenso diskutiert wie offene politische und wirtschaftliche Fragen.",
+ "In Dohuk wird die Lage der Bevölkerung in den Grenzgebieten weiterhin Aufmerksamkeit erhalten. Die Auswirkungen regionaler Spannungen auf den Alltag, Entschädigungen, öffentliche Dienstleistungen und der Schutz der Dörfer werden bei offiziellen Gesprächen eine wichtige Rolle spielen.",
+ "In Kirkuk werden lokale Verwaltung, Ölverträge und öffentliche Dienstleistungen intensive Debatten auslösen. Forderungen nach Offenlegung von Projektinformationen und Ausgaben werden lauter. Transparenz und administrative Kontrolle gewinnen an Bedeutung.",
+ "In Ninive und Mossul werden der Wiederaufbau beschädigter Gebiete, öffentliche Dienstleistungen und Infrastruktur zentrale Themen bleiben. Brände in gewerblichen Anlagen und Lagern sowie Untersuchungen zu Sicherheitsstandards werden Aufmerksamkeit erhalten. Auch die Entwässerung bei starkem Regen bleibt eine Herausforderung.",
+ "In Salah ad-Din bleiben Stabilität, die Bekämpfung krimineller Netzwerke und Schmuggel wichtige Themen. Gleichzeitig werden bessere Dienstleistungen, Arbeitsplätze und Unterstützung für Gebiete mit Wiederaufbaubedarf gefordert.",
+ "In Anbar werden Grenzübergänge, Handel und Lastwagenverkehr die lokale Diskussion prägen. Ich sehe, dass Grenzmaßnahmen den Handel und den Alltag der Bevölkerung beeinflussen. Gefordert wird ein Gleichgewicht zwischen Sicherheitskontrollen und einem reibungslosen Warenverkehr.",
+ "In Diyala treffen Sicherheitsfragen auf Herausforderungen bei Wasser, Landwirtschaft und Schmuggel. Untersuchungen zu finanziellen und wirtschaftlichen Unregelmäßigkeiten sowie die Kontrolle grenzüberschreitender Handelsnetzwerke werden wichtiger.",
+ "In Basra werden wirtschaftliche und soziale Forderungen stark präsent sein, insbesondere bei Arbeitsplätzen, Wasser und dem Schutz wichtiger Anlagen. Forderungen nach besseren Dienstleistungen und echten Perspektiven für junge Menschen werden anhalten."
+ ]},
+ {id:"economy",num:"04 • Finanzen und Energie",title:"Wirtschaft, Öl, Korruption und Häfen",p:[
+ "Ich sehe, dass finanzielle und administrative Korruption zu den umstrittensten Themen gehören wird. Öffentliche Aufträge, verzögerte Projekte und die Verwendung staatlicher Mittel werden intensiv diskutiert. Die Rolle der Kontroll- und Justizbehörden bei der Prüfung von Dokumenten und Verträgen wird stärker beachtet.",
+ "Banken, Überweisungen, Einlagen und Finanzreformen werden wichtige Themen bleiben. Die Bevölkerung wird Preisentwicklung, Gehälter und Kaufkraft genau beobachten. Der Druck auf die Regierung, klare Reformen umzusetzen und Vertrauen in das Finanzsystem zurückzugewinnen, wird wachsen.",
+ "In Basra bleibt die Ölindustrie ein zentraler Bestandteil der irakischen Wirtschaft. Der Schutz der Ölanlagen, die Aufrechterhaltung der Produktion und Investitionen werden Priorität haben. Verträge, Kosten sowie administrative und sicherheitsbezogene Kontrollen werden diskutiert.",
+ "Im Hafen Umm Qasr bleiben Einfuhr, Zollabfertigung und Schmuggelbekämpfung wichtige Themen. Transparenz bei Handelsdokumenten und die Verantwortung von Unternehmen und Kontrollbehörden werden in der öffentlichen Debatte eine größere Rolle spielen.",
+ "Das Projekt des Hafens al-Faw wird eines der wichtigsten strategischen Wirtschaftsprojekte bleiben. Verträge, Investitionen und Baufortschritte werden weiter diskutiert. Politische und administrative Meinungsverschiedenheiten über Prioritäten, Kosten und erwartete Ergebnisse werden sichtbar bleiben.",
+ "Ich sehe, dass ein größerer Finanzskandal im Zusammenhang mit einer staatlichen Institution oder einem öffentlichen Auftrag landesweite Aufmerksamkeit erhalten wird. Besonders wichtig werden unabhängige Untersuchungen, die Veröffentlichung von Ergebnissen und die Rechenschaftspflicht bei nachgewiesener Verantwortung sein.",
+ "Stromversorgung, Energie und Investitionen werden zentrale wirtschaftliche Themen bleiben. Forderungen nach besseren Kraftwerken, Übertragungsnetzen und weniger Verlusten werden lauter. Neue Energievereinbarungen werden hinsichtlich Kosten, Bedingungen und Nutzen für die Bevölkerung geprüft."
+ ]},
+ {id:"society",num:"05 • Gesellschaft und öffentliche Meinung",title:"Proteste, Justiz und Alltag",p:[
+ "Ich sehe, dass die Bevölkerung empfindlicher auf Entscheidungen reagieren wird, die Gehälter, Preise, Dienstleistungen und Arbeitsplätze betreffen. In Bagdad, Basra, Nadschaf und anderen südlichen Provinzen werden Proteste bei wichtigen sozialen und wirtschaftlichen Streitfragen erneut eine Rolle spielen.",
+ "In den südlichen Provinzen werden Wasser, Strom, Beschäftigung und öffentliche Dienstleistungen zu den wichtigsten Gründen für Unzufriedenheit gehören. In Maysan wird der Druck für bessere Dienstleistungen und Lösungen der Wasserkrise anhalten. In Dhi Qar werden Verwaltungs- und Justizfälle sowie Forderungen nach Transparenz Aufmerksamkeit erhalten.",
+ "Fälle von Attentaten und Angriffen auf öffentliche Persönlichkeiten werden große Aufmerksamkeit auslösen, wenn neue Fälle bekannt werden. Im Mittelpunkt stehen professionelle Ermittlungen, der Schutz von Zeugen und die Veröffentlichung verlässlicher Ergebnisse, ohne unbelegte Anschuldigungen gegen Einzelpersonen zu erheben.",
+ "In sozialen Medien werden Nachrichten und Gerüchte schnell verbreitet, besonders bei Themen rund um bekannte Persönlichkeiten, Todesfälle und Gerichtsverfahren. Die Bedeutung offizieller Informationen und verlässlicher Berichte wird deshalb zunehmen.",
+ "Junge Menschen werden eine wichtige Rolle in der öffentlichen Debatte spielen, insbesondere bei Arbeitsplätzen, Bildung und digitalen Dienstleistungen. Forderungen nach institutioneller Modernisierung und wirtschaftlichen Chancen werden anhalten. Kleine Unternehmen und lokale Investitionen gewinnen an Bedeutung."
+ ]},
+ {id:"weather",num:"06 • Wetter und Infrastruktur",title:"Wasser, Strom, Hitze und Unwetter",p:[
+ "Das Wetter wird 2027 zusätzliche Herausforderungen mit sich bringen. Ich sehe, dass starke Regenfälle und Überschwemmungen die Infrastruktur und Entwässerungssysteme auf die Probe stellen werden, besonders in Gebieten mit schwachen Dienstleistungen. Ninive und Salah ad-Din benötigen eine gute Vorbereitung auf die Regenzeit.",
+ "Staubstürme bleiben eine Herausforderung für Verkehr, Gesundheit und Luftfahrt. Bagdad, Anbar und die südlichen Regionen benötigen bessere Pläne, um die Auswirkungen von Staub und Sand auf den Alltag zu verringern.",
+ "Die Wasserkrise wird zu den größten langfristigen Herausforderungen gehören, besonders im Süden. Steigende Versalzung und knappe Wasserressourcen belasten Landwirtschaft, Trinkwasserversorgung und den Alltag der Bevölkerung. Forderungen nach wirksamen staatlichen Lösungen und besseren Wasservereinbarungen werden zunehmen.",
+ "Eine stabile Stromversorgung bleibt eine der wichtigsten Forderungen der Bevölkerung. Kraftwerke, Übertragungsleitungen, Wartung und Brennstoffversorgung werden intensiv diskutiert. Bei größeren Ausfällen werden transparente technische Untersuchungen gefordert. Energieabkommen werden hinsichtlich ihrer Kosten und ihres Nutzens geprüft.",
+ "In der Landwirtschaft werden der Schutz von Anbauflächen, die Bekämpfung von Dürre und Versalzung sowie die Unterstützung der Landwirte entscheidend sein. Ein Rückgang der landwirtschaftlichen Produktion wird sich auf Preise, Ernährungssicherheit und lokale Märkte auswirken."
+ ]},
+ {id:"ending",num:"07 • Jahresausblick",title:"Wie endet das Jahr 2027 im Irak?",p:[
+ "Ich sehe, dass der Irak Ende 2027 vor mehreren miteinander verbundenen Herausforderungen stehen wird: Sicherheit und Souveränität, Beziehungen zu den Nachbarstaaten, Wirtschaft und Korruption sowie Wasser und öffentliche Dienstleistungen. Bagdad bleibt das politische Entscheidungszentrum, während die Provinzen mit unterschiedlichen regionalen Herausforderungen konfrontiert sind.",
+ "Das Jahr wird staatliche, kontrollierende und sicherheitsrelevante Institutionen auf die Probe stellen. Entscheidend wird sein, Stabilität zu schützen, Konflikte zu bewältigen und spürbare Verbesserungen für die Bevölkerung zu erreichen. Das wichtigste Thema bleibt die Suche nach Stabilität unter gleichzeitigem politischen, wirtschaftlichen und sicherheitspolitischen Druck."
+ ]}
+ ]
+}
 };
-let language="ar",visitor="",waitTimer=null,jokeTimer=null,startTime=0;
-const $=id=>document.getElementById(id);
-function setLanguage(lang){
- language=lang;
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.querySelectorAll("[data-i18n]").forEach(el=>{
-  const key=el.dataset.i18n;
-  if(translations[lang][key])el.textContent=translations[lang][key];
- });
- document.querySelectorAll("[data-lang]").forEach(el=>{
-  el.classList.toggle("hidden",el.dataset.lang!==lang);
- });
- ["arBtn","entryAr"].forEach(id=>$(id)?.classList.toggle("active",lang==="ar"));
- ["deBtn","entryDe"].forEach(id=>$(id)?.classList.toggle("active",lang==="de"));
- $("visitorName").placeholder=lang==="ar"?"اكتب اسمك أو لقبك":"Gib deinen Namen oder Spitznamen ein";
- updateGreeting();
- if(visitor){
-  $("welcomeName").textContent=lang==="ar"?"أهلاً "+visitor+"، هاي توقعاتك الشخصية لعام 2027.":"Willkommen, "+visitor+"! Hier sind deine persönlichen Vorhersagen für 2027.";
-  $("readyName").textContent=lang==="ar"?"أهلاً "+visitor:"Willkommen, "+visitor;
- }
- $("footerDisclaimer").textContent=translations[lang].footer;
-}
-function greetingIndex(){
- const h=new Date().getHours();
- return h>=5&&h<12?0:h>=12&&h<17?1:h>=17&&h<22?2:3;
-}
-function updateGreeting(){
- const t=translations[language].greetings[greetingIndex()];
- $("greeting").textContent=t;
- $("waitGreeting").textContent=t+(language==="ar"?"، نورتنا!":" – schön, dass du da bist!");
-}
-function updateClocks(){
- const now=new Date();
- const time=now.toLocaleTimeString(language==="ar"?"ar-LB":"de-DE");
- const date=now.toLocaleDateString(language==="ar"?"ar-LB":"de-DE",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
- $("clock").textContent=date+" · "+time;
- $("entryClock").textContent=time;
- $("waitClock").textContent=time;
- updateGreeting();
-}
-setInterval(updateClocks,1000);updateClocks();
 
-function startWaiting(){
- const value=$("visitorName").value.trim();
- if(!value){
-  $("visitorName").focus();
-  $("visitorName").placeholder=language==="ar"?"اكتب اسمك أولاً":"Bitte gib zuerst deinen Namen ein.";
-  return;
+let language="ar";
+let started=false;
+let remaining=20;
+let timer=null;
+
+function toggleLanguage(){
+ language=language==="ar"?"de":"ar";
+ renderLanguage();
+}
+
+function renderLanguage(){
+ const t=translations[language];
+ document.documentElement.lang=language;
+ document.documentElement.dir=language==="ar"?"rtl":"ltr";
+ document.body.classList.toggle("de",language==="de");
+ document.getElementById("language").textContent=t.button;
+ document.getElementById("introKicker").textContent=t.introKicker;
+ document.getElementById("introTitle").textContent=t.introTitle;
+ document.getElementById("introSubtitle").textContent=t.introSubtitle;
+ document.getElementById("clockLabel").textContent=t.clockLabel;
+ document.getElementById("babylon").textContent=t.babylon;
+ document.getElementById("babylonSub").textContent=t.babylonSub;
+ document.getElementById("rivers").textContent=t.rivers;
+ document.getElementById("riversSub").textContent=t.riversSub;
+ document.getElementById("marshes").textContent=t.marshes;
+ document.getElementById("marshesSub").textContent=t.marshesSub;
+ document.getElementById("heritage").textContent=t.heritage;
+ document.getElementById("heritageSub").textContent=t.heritageSub;
+ document.getElementById("introQuote").textContent=t.introQuote;
+ document.getElementById("loadingText").textContent=t.loadingText;
+ document.getElementById("countdown").textContent=remaining+" "+t.seconds;
+ document.getElementById("pageKicker").textContent=t.pageKicker;
+ document.getElementById("pageTitle").textContent=t.pageTitle;
+ document.getElementById("pageSubtitle").textContent=t.pageSubtitle;
+ document.getElementById("footer").textContent=t.footer;
+
+ document.getElementById("navigation").innerHTML=t.nav.map(item=>
+  `<a href="#${item[0]}">${item[1]}</a>`
+ ).join("");
+
+ let html=`<div class="intro-box"><p>${t.introText}</p></div>`;
+ t.sections.forEach(section=>{
+  html+=`<section class="section" id="${section.id}">
+   <div class="number">${section.num}</div>
+   <h2>${section.title}</h2>
+   ${section.p.map(p=>`<p>${p}</p>`).join("")}
+  </section>`;
+ });
+ document.getElementById("content").innerHTML=html;
+}
+
+function updateClock(){
+ const now=new Date();
+ const time=new Intl.DateTimeFormat(language==="ar"?"ar-IQ":"de-DE",{
+  timeZone:"Asia/Baghdad",hour:"2-digit",minute:"2-digit",second:"2-digit",
+  hour12:false
+ }).format(now);
+ const date=new Intl.DateTimeFormat(language==="ar"?"ar-IQ":"de-DE",{
+  timeZone:"Asia/Baghdad",weekday:"long",year:"numeric",
+  month:"long",day:"numeric"
+ }).format(now);
+ document.getElementById("clock").textContent=time;
+ document.getElementById("date").textContent=date;
+}
+setInterval(updateClock,1000);
+updateClock();
+
+function updateProgress(){
+ const elapsed=20-remaining;
+ const percent=Math.min(100,elapsed*5);
+ document.getElementById("bar").style.width=percent+"%";
+ document.getElementById("percent").textContent=percent+"%";
+ document.getElementById("countdown").textContent=
+  remaining+" "+translations[language].seconds;
+}
+
+function finishIntro(){
+ document.getElementById("intro").classList.add("hidden");
+ document.getElementById("predictions").style.display="block";
+ document.getElementById("topButton").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+renderLanguage();
+updateProgress();
+
+timer=setInterval(()=>{
+ remaining--;
+ updateProgress();
+ if(remaining<=0){
+  clearInterval(timer);
+  finishIntro();
  }
- visitor=value.slice(0,24);
- $("entryScreen").classList.add("hidden");
- $("topHeader").classList.remove("hidden");
- $("waitingScreen").classList.remove("hidden");
- $("waitGreeting").textContent=(language==="ar"?"أهلاً "+visitor+"! ":"Hallo "+visitor+"! ")+translations[language].greetings[greetingIndex()];
- startTime=Date.now();
- let lastJoke=-1;
- function changeJoke(){
-  const arr=translations[language].jokes;
-  let index=Math.floor(Math.random()*arr.length);
-  if(index===lastJoke)index=(index+1)%arr.length;
-  lastJoke=index;$("waitMessage").textContent=arr[index];
- }
- changeJoke();jokeTimer=setInterval(changeJoke,3500);
- waitTimer=setInterval(()=>{
-  const elapsed=Date.now()-startTime;
-  const percent=Math.min(100,elapsed/25000*100);
-  $("progressBar").style.width=percent+"%";
-  $("progressText").textContent=Math.floor(percent)+"%";
-  if(elapsed>=25000){
-   clearInterval(waitTimer);clearInterval(jokeTimer);
-   $("waitingScreen").classList.add("hidden");
-   $("stormScreen").classList.remove("hidden");
-   $("readyName").textContent=language==="ar"?"أهلاً "+visitor:"Willkommen, "+visitor;
-  }
- },100);
-}
-function showPredictions(){
- $("stormScreen").classList.add("hidden");
- $("site").style.display="block";
- $("welcomeName").textContent=language==="ar"?"أهلاً "+visitor+"، هاي توقعاتك الشخصية لعام 2027.":"Willkommen, "+visitor+"! Hier sind deine persönlichen Vorhersagen für 2027.";
- window.scrollTo({top:0,behavior:"instant"});
-}
-function goTo(id){
- const target=$(id);
- if(target)target.scrollIntoView({behavior:"smooth",block:"start"});
-}
+},1000);
 </script>
 </body>
 </html>
-```
-```html
-<!-- أضف الرابط داخل قائمة الاختيارات الموجودة أعلى الصفحة -->
-<a href="#iraq-2027-extra" class="nav-link"
-   data-ar="العراق 2027"
-   data-de="Irak 2027">
-  العراق 2027
-</a>
-
-<section id="iraq-2027-extra" class="prediction-section">
-
-  <h2 data-ar="توقعات العراق 2027"
-      data-de="Vorhersagen für den Irak 2027">
-    توقعات العراق 2027
-  </h2>
-
-  <div data-lang="ar">
-    <p>
-      العراق بسنة 2027 رح يدخل بمرحلة أمنية وسياسية حساسة، وفي أحداث رح تكون أكبر من مجرد أخبار عابرة. بشوف تطورات أمنية متفرقة في بغداد ومناطق أخرى، رح تترافق مع استنفار وإجراءات احترازية، وفتح تحقيقات رسمية واجتماعات أمنية طارئة. بعض البيانات الرسمية رح تترك أسئلة من دون أجوبة واضحة، ورح يكون في نقاش واسع حول حماية المؤسسات العامة وسيادة العراق.
-    </p>
-
-    <p>
-      وبشوف إن ملف الضربات الجوية والتوترات الحدودية رح يكون من أخطر ملفات السنة. رح تظهر تقارير عن حوادث جوية وأمنية في مناطق مختلفة، وتتضارب المواقف والتصريحات، وتطالب جهات سياسية بتوضيحات. الحكومة العراقية رح تكون أمام تحدّي حماية سيادة البلد ومنع توسّع المواجهات إلى الأراضي العراقية.
-    </p>
-
-    <p>
-      الحدود العراقية السورية رح تكون من أكثر الملفات حضوراً بالإعلام. منشوف تطورات أمنية قرب مناطق العبور الحدودية، وتشديداً على حركة التنقل، واجتماعات بين قيادات أمنية عراقية ومسؤولين سوريين لبحث ضبط الحدود والتنسيق بين الطرفين. كما بشوف زيارة وفد عسكري عراقي إلى دمشق، وطرح ملفات الحدود والاستخبارات والتعاون الأمني، مع تفاهمات جديدة قد لا تُعلن جميع تفاصيلها.
-    </p>
-
-    <p>
-      وعلى الحدود العراقية الإيرانية، منشوف لقاءً عسكرياً رفيع المستوى بين مسؤولين من البلدين، والموضوع الأساسي رح يكون أمن الحدود ومنع التصعيد. اللقاء رح يجي وسط قلق من بعض التطورات الحدودية، وبتطلع تصريحات عن احترام السيادة والتنسيق المشترك، لكن قد تظهر خلافات حول بعض الإجراءات.
-    </p>
-
-    <p>
-      وبمحافظة ديالى، رح يكون في خبر أمني مفاجئ يسلّط الضوء على المناطق القريبة من الحدود. منشوف استنفاراً وإجراءات تفتيش، وبعدها تظهر قضية تهريب كبيرة مرتبطة بشبكة تجارية عابرة للحدود، وتبدأ تحقيقات حول المخالفات والشركات المعنية.
-    </p>
-
-    <p>
-      أما الحدود مع تركيا، فالتطورات رح تكون مختلفة. منشوف اجتماعات عراقية تركية على مستوى رفيع، وبيكون ملف الوجود العسكري والعمليات الحدودية والمياه حاضراً بقوة. وبعدها منشوف وفداً عراقياً يزور أنقرة بزيارة تحمل طابعاً أمنياً وسياسياً واقتصادياً.
-    </p>
-
-    <p>
-      وفي دهوك وأربيل، منشوف تطورات أمنية واحترازية تتعلق بالمناطق الحدودية والمنشآت الحيوية والمرافق الدبلوماسية. كما قد يتأثر مطار أربيل بحركة الرحلات نتيجة إجراءات احترازية أو تغييرات تشغيلية.
-    </p>
-
-    <p>
-      ومطار بغداد الدولي رح يشهد تطورات تتعلق بتقييم إجراءات الأمن والسلامة، وقد تتأخر بعض الرحلات نتيجة إجراءات احترازية. كما بشوف تحذيرات سفر جديدة من بعض السفارات، واجتماعات دبلوماسية في بغداد تتناول ملفات أمنية وسياسية.
-    </p>
-
-    <p>
-      وبالبصرة، منشوف حادثاً يؤثر على العمل في منشأة مرتبطة بقطاع النفط، وتتجه الأنظار إلى الشركات العاملة وإجراءات حماية المنشآت. وقد تظهر قضية إدارية أو مالية مرتبطة بعقد خدمي أو أمني.
-    </p>
-
-    <p>
-      وفي ميناء أم قصر، بشوف قضية شحنة تجارية كبيرة يتم إيقافها بعد اكتشاف مخالفات في الأوراق والمستندات. واسم ميناء الفاو رح يكون حاضراً أيضاً بعد خلاف حول عقد أو مشروع استثماري كبير يتحول إلى سجال سياسي وإعلامي.
-    </p>
-
-    <p>
-      كركوك رح تشهد تطورات أمنية وإدارية، وقد تظهر قضية مالية مرتبطة بمشروع خدمي أو نفطي، مع وثائق تفتح أسئلة حول العقود والمبالغ المصروفة.
-    </p>
-
-    <p>
-      وفي نينوى، منشوف حريقاً كبيراً في منطقة مخازن أو منشآت تجارية، ويثير الحادث نقاشاً حول إجراءات السلامة والتراخيص. وبالموصل، بشوف سيولاً مفاجئة بعد أمطار قوية، تتأثر فيها بعض الأحياء والطرق.
-    </p>
-
-    <p>
-      أما في صلاح الدين، منشوف حادثاً أمنياً يثير حالة استنفار، وتبدأ الجهات المختصة تحقيقاتها. وفي ديالى، بشوف حريقاً في أراضٍ زراعية يمتد إلى مساحات واسعة، مع مطالبات بتعويض أصحاب الأراضي.
-    </p>
-
-    <p>
-      وبالأنبار، منشوف احتجاجات على ملفات الحدود والتجارة والتهريب، وتكون المطالب مرتبطة بحركة المعابر وتأثير الإجراءات على حياة السكان.
-    </p>
-
-    <p>
-      ومن الملفات اللي رح تثير الجدل، قضية مالية مرتبطة بشخصية عراقية بارزة، وتبدأ القصة بوثائق متداولة على الإنترنت. بعدها منشوف تصريحات ونفياً واعتراضات، وتدخل جهات رقابية على الخط.
-    </p>
-
-    <p>
-      وبشوف إن ملف الاعتداءات على الشخصيات العامة رح يثير قلقاً واسعاً خلال السنة، مع مطالبات بكشف المسؤوليات ومحاسبة المتورطين إذا ثبتت الوقائع. كما قد تنتشر أخبار عن وفاة شخصية عراقية معروفة بظروف غير واضحة، وتظهر روايات متناقضة حول الموضوع.
-    </p>
-
-    <p>
-      أما الشارع العراقي، فرح يشهد مظاهرات كبيرة بسبب ملف مالي أو قرار حكومي يمس حياة المواطنين. منشوف تجمعات في بغداد واعتراضات في البصرة والنجف، ومطالبات بإلغاء القرار أو تعديله.
-    </p>
-
-    <p>
-      وبالجنوب، رح يكون في حريق كبير بموقع تجاري أو صناعي. وفي محافظة ميسان، منشوف احتجاجات مرتبطة بالمياه والخدمات، أما ذي قار فبشوف فيها ملفاً قضائياً أو إدارياً يثير غضب السكان.
-    </p>
-
-    <p>
-      الطقس رح يضيف أحداثاً قوية على المشهد. منشوف سيولاً في مناطق من نينوى وصلاح الدين بعد أمطار غزيرة، وموجات غبار كثيفة تضرب بغداد والأنبار والجنوب. وفي الجنوب، رح تكون أزمة المياه والملوحة من أخطر الملفات على المزارعين.
-    </p>
-
-    <p>
-      وبالكهرباء، منشوف عطلاً كبيراً بمحطة أو خط نقل رئيسي، وتنقطع الكهرباء عن مناطق واسعة. وفي ملف الطاقة، منشوف اتفاقاً جديداً مع جهة أجنبية، لكن رح تظهر اعتراضات حول كلفته وشروطه.
-    </p>
-
-    <p>
-      ومنشوف وفداً عسكرياً عراقياً يشارك باجتماع إقليمي يضم مسؤولين من دول مجاورة، والموضوع رح يكون أمن الحدود ومراقبة التطورات العسكرية ومنع انتقال المواجهات إلى الأراضي العراقية.
-    </p>
-
-    <p>
-      وبآخر السنة، منشوف العراق أمام تطورات أمنية وسياسية متزامنة: إنذارات احترازية، اجتماعات عسكرية، تحذيرات سفر، وبيانات سياسية متلاحقة. سنة 2027 رح تحمل ملفات ثقيلة ومفاجآت كبيرة بالعراق.
-    </p>
-  </div>
-
-  <div data-lang="de" hidden>
-    <p>
-      Im Jahr 2027 könnte der Irak in eine sensible sicherheitspolitische und politische Phase eintreten. Ich sehe mögliche Entwicklungen in Bagdad und anderen Regionen, die von erhöhter Alarmbereitschaft, vorsorglichen Maßnahmen, offiziellen Untersuchungen und dringenden Sicherheitstreffen begleitet werden könnten. Einige offizielle Erklärungen könnten Fragen offenlassen und eine breite Diskussion über den Schutz öffentlicher Einrichtungen und die Souveränität des Irak auslösen.
-    </p>
-
-    <p>
-      Das Thema Luftangriffe und Grenzspannungen könnte zu den wichtigsten Herausforderungen des Jahres gehören. Es könnten Berichte über Zwischenfälle in verschiedenen Regionen auftauchen. Unterschiedliche Stellungnahmen und politische Forderungen nach Aufklärung könnten die Regierung unter Druck setzen, die staatliche Souveränität zu schützen und eine Ausweitung regionaler Konflikte auf irakisches Gebiet zu verhindern.
-    </p>
-
-    <p>
-      Die irakisch-syrische Grenze könnte besonders häufig in den Nachrichten erscheinen. Ich sehe mögliche Sicherheitsentwicklungen in der Nähe der Grenzübergänge, strengere Kontrollen und Treffen zwischen irakischen Sicherheitsvertretern und Verantwortlichen aus Syrien. Auch ein Besuch einer irakischen Militärdelegation in Damaskus könnte Gespräche über Grenzsicherheit, Nachrichtendienste und gemeinsame Koordination mit sich bringen.
-    </p>
-
-    <p>
-      An der Grenze zum Iran könnte ein hochrangiges militärisches Treffen stattfinden. Im Mittelpunkt könnten Grenzsicherheit und die Vermeidung einer Eskalation stehen. Erklärungen zur Achtung der Souveränität und zur Zusammenarbeit wären möglich, während unterschiedliche Auffassungen über einzelne Maßnahmen politische Gespräche erforderlich machen könnten.
-    </p>
-
-    <p>
-      In der Provinz Diyala könnte ein Sicherheitsereignis die Aufmerksamkeit auf die Grenzregion lenken. Es könnte zu verstärkten Kontrollen und Ermittlungen kommen. Außerdem könnte ein größerer Fall von grenzüberschreitendem Schmuggel bekannt werden, bei dem Unternehmen und Handelsstrukturen überprüft werden.
-    </p>
-
-    <p>
-      An der Grenze zur Türkei könnten hochrangige irakisch-türkische Gespräche stattfinden. Dabei könnten die militärische Präsenz, die Grenzsituation und die Wasserfrage eine wichtige Rolle spielen. Anschließend könnte eine irakische Delegation Ankara besuchen, um sicherheitspolitische, politische und wirtschaftliche Themen zu besprechen.
-    </p>
-
-    <p>
-      In Dohuk und Erbil könnten Sicherheitsentwicklungen und vorsorgliche Maßnahmen im Zusammenhang mit Grenzgebieten, wichtigen Einrichtungen und diplomatischen Gebäuden für Aufmerksamkeit sorgen. Auch der Flughafen Erbil könnte aufgrund vorsorglicher Maßnahmen oder betrieblicher Änderungen von Flugplananpassungen betroffen sein.
-    </p>
-
-    <p>
-      Am internationalen Flughafen Bagdad könnten Sicherheits- und Schutzmaßnahmen überprüft werden. Vorsorgliche Maßnahmen könnten zu Verspätungen einzelner Flüge führen. Einige Botschaften könnten neue Reisehinweise veröffentlichen, während diplomatische Treffen in Bagdad wichtige Sicherheits- und Politikfragen behandeln könnten.
-    </p>
-
-    <p>
-      In Basra könnte ein Vorfall den Betrieb einer Einrichtung im Ölsektor vorübergehend beeinträchtigen. Die Aufmerksamkeit könnte sich auf die dort tätigen Unternehmen und den Schutz wichtiger Anlagen richten. Danach könnte eine administrative oder finanzielle Angelegenheit im Zusammenhang mit einem Dienstleistungs- oder Sicherheitsvertrag bekannt werden.
-    </p>
-
-    <p>
-      Im Hafen Umm Qasr könnte eine größere Handelssendung wegen Unregelmäßigkeiten in den Dokumenten überprüft oder vorübergehend gestoppt werden. Auch der Hafen Al-Faw könnte wegen eines größeren Vertrags oder Investitionsprojekts in den Mittelpunkt einer politischen und medialen Diskussion geraten.
-    </p>
-
-    <p>
-      Kirkuk könnte sicherheitspolitische und administrative Entwicklungen erleben. Gleichzeitig könnte eine finanzielle Angelegenheit im Zusammenhang mit einem Infrastruktur- oder Ölprojekt Fragen zu Verträgen und Ausgaben aufwerfen.
-    </p>
-
-    <p>
-      In Ninive könnte ein größerer Brand in einem Lager- oder Gewerbegebiet Diskussionen über Sicherheitsvorschriften und Genehmigungen auslösen. In Mossul könnten starke Regenfälle örtlich zu Überschwemmungen führen und Straßen sowie Wohngebiete beeinträchtigen.
-    </p>
-
-    <p>
-      In Salah ad-Din könnte ein Sicherheitsvorfall eine erhöhte Alarmbereitschaft und offizielle Ermittlungen auslösen. In Diyala könnte ein größerer Brand landwirtschaftliche Flächen beschädigen und Forderungen nach Entschädigungen hervorrufen.
-    </p>
-
-    <p>
-      In al-Anbar könnten Proteste zu Grenzhandel, Schmuggel und den Auswirkungen von Kontrollen auf das tägliche Leben der Bevölkerung stattfinden.
-    </p>
-
-    <p>
-      Eine finanzielle Angelegenheit im Zusammenhang mit einer bekannten irakischen Persönlichkeit könnte für öffentliche Diskussionen sorgen. Im Internet verbreitete Dokumente könnten Stellungnahmen, Dementis und Untersuchungen durch Kontrollbehörden auslösen. Die Echtheit der Unterlagen und die Ergebnisse offizieller Ermittlungen würden dabei entscheidend sein.
-    </p>
-
-    <p>
-      Auch mögliche Übergriffe auf Persönlichkeiten des öffentlichen Lebens könnten im Laufe des Jahres Besorgnis auslösen. Es könnte Forderungen nach Aufklärung und rechtlicher Verantwortung geben. Außerdem könnten Nachrichten über den ungeklärten Tod einer bekannten irakischen Persönlichkeit verbreitet werden, begleitet von unterschiedlichen Darstellungen und Forderungen nach offiziellen Untersuchungsergebnissen.
-    </p>
-
-    <p>
-      Die irakische Bevölkerung könnte größere Proteste erleben, ausgelöst durch finanzielle Fragen oder staatliche Entscheidungen, die den Alltag der Menschen betreffen. In Bagdad, Basra und Nadschaf könnten Demonstrationen und Forderungen nach einer Änderung bestimmter Entscheidungen stattfinden.
-    </p>
-
-    <p>
-      Im Süden könnte ein größerer Brand in einem Gewerbe- oder Industriegebiet für Aufmerksamkeit sorgen. In der Provinz Maysan könnten Proteste wegen Wasser- und Versorgungsproblemen stattfinden. In Dhi Qar könnte ein juristischer oder administrativer Fall öffentliche Kritik hervorrufen.
-    </p>
-
-    <p>
-      Auch das Wetter könnte das Jahr prägen. Starke Regenfälle könnten in Teilen von Ninive und Salah ad-Din Überschwemmungen verursachen. Dichte Staubstürme könnten Bagdad, al-Anbar und den Süden beeinträchtigen. Im Süden könnten Wasserknappheit und zunehmende Versalzung zu den wichtigsten Problemen für die Landwirtschaft gehören.
-    </p>
-
-    <p>
-      Im Stromsektor könnte ein größerer technischer Ausfall an einem Kraftwerk oder einer wichtigen Übertragungsleitung zu Unterbrechungen führen. Ein neues Energieabkommen mit einem ausländischen Partner könnte angekündigt werden, zugleich aber Diskussionen über Kosten und Bedingungen auslösen.
-    </p>
-
-    <p>
-      Eine irakische Militärdelegation könnte an einem regionalen Treffen mit Vertretern benachbarter Staaten teilnehmen. Im Mittelpunkt könnten Grenzsicherheit, militärische Entwicklungen und die Verhinderung einer Ausweitung regionaler Konflikte auf irakisches Gebiet stehen.
-    </p>
-
-    <p>
-      Gegen Ende des Jahres könnten mehrere politische und sicherheitspolitische Entwicklungen gleichzeitig auftreten: vorsorgliche Warnungen, militärische Gespräche, Reisehinweise und zahlreiche politische Stellungnahmen. Das Jahr 2027 könnte für den Irak wichtige Herausforderungen und unerwartete Entwicklungen mit sich bringen.
-    </p>
-  </div>
-
-</section>
-
-<!-- أضف هذا الجزء داخل دالة تغيير اللغة الحالية -->
-<script>
-function setIraqLanguage(lang) {
-  document.querySelectorAll('#iraq-2027-extra [data-lang]').forEach(el => {
-    el.hidden = el.dataset.lang !== lang;
-  });
-
-  document.querySelectorAll('#iraq-2027-extra [data-ar][data-de]').forEach(el => {
-    el.textContent = lang === 'de' ? el.dataset.de : el.dataset.ar;
-  });
-}
-</script>
 ```
