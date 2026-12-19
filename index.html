@@ -1,448 +1,305 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d18">
-<title>العراق 2027 | توقعات إلياس الشخصية</title>
+<title>توقعات إلياس الشخصية 2027</title>
 <style>
 :root{
- --bg:#080d18;
- --panel:#111d30;
- --gold:#d8b46a;
- --gold-light:#f3d99b;
- --text:#f4f0e7;
- --muted:#a9b1bf;
- --line:rgba(216,180,106,.24);
+  --bg:#07111f;
+  --panel:#112238;
+  --panel2:#172d45;
+  --gold:#e5bd69;
+  --text:#f4f1e9;
+  --muted:#aab8c8;
+  --line:rgba(229,189,105,.25);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
- margin:0;
- color:var(--text);
- background:
- radial-gradient(ellipse at 50% 0%,rgba(38,63,100,.32),transparent 55%),
- linear-gradient(180deg,#080d18,#0b1220 55%,#080d18);
- font-family:Tahoma,Arial,sans-serif;
- line-height:2;
+  margin:0;
+  background:radial-gradient(circle at top,#1b3450,#07111f 60%);
+  color:var(--text);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.9;
 }
-body:before{
- content:"";
- position:fixed;inset:0;pointer-events:none;z-index:-1;
- background-image:
- radial-gradient(1px 1px at 10% 20%,#fff8 99%,transparent),
- radial-gradient(1px 1px at 70% 30%,#e9c77c99 99%,transparent),
- radial-gradient(2px 2px at 40% 75%,#fff6 99%,transparent),
- radial-gradient(1px 1px at 90% 80%,#fff8 99%,transparent);
- background-size:240px 240px,310px 310px,370px 370px,280px 280px;
- animation:stars 30s linear infinite;
-}
-@keyframes stars{
- to{background-position:240px 480px,310px 620px,370px 740px,280px 560px}
-}
-.hidden{display:none!important}
+button{font:inherit}
 #intro{
- position:fixed;inset:0;z-index:1000;
- display:flex;align-items:center;justify-content:center;
- text-align:center;padding:24px;
- background:
- radial-gradient(ellipse at center,rgba(37,56,83,.75),transparent 65%),
- #080d18;
+  position:fixed;inset:0;z-index:10;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:24px;
+  background:radial-gradient(circle,#193653,#050b14 75%);
+  transition:opacity .8s,visibility .8s;
 }
-.intro-content{max-width:740px;width:100%}
-.flag{
- width:150px;height:95px;margin:0 auto 24px;
- border-radius:5px;overflow:hidden;
- box-shadow:0 12px 40px #0008;
- display:flex;flex-direction:column;
-}
-.flag span{height:33.333%;display:flex;align-items:center;justify-content:center}
-.flag .red{background:#ce293d}
-.flag .white{background:#fff;color:#16834c;font-weight:bold}
-.flag .black{background:#111}
-.ornament{color:var(--gold);font-size:30px;letter-spacing:12px}
-#intro h1{
- font-size:clamp(34px,6vw,60px);
- color:var(--gold-light);margin:8px 0;
-}
-#intro .description{color:var(--muted);font-size:17px}
-.notice{
- border:1px solid rgba(216,180,106,.55);
- background:rgba(216,180,106,.09);
- color:var(--gold-light);
- border-radius:13px;
- padding:13px 18px;
- margin:22px auto;
- max-width:560px;
- font-size:17px;
- font-weight:bold;
-}
-.intro-clock{font-size:17px;color:var(--gold-light);margin:18px 0}
-.progress-wrap{
- height:5px;background:#ffffff18;border-radius:20px;
- overflow:hidden;margin:28px auto 12px;max-width:440px;
-}
-#progress{
- height:100%;width:0;
- background:linear-gradient(90deg,#98743b,#f3d99b);
- transition:width 1s linear;
-}
-#countdown{color:var(--gold);font-size:14px}
+#intro.hide{opacity:0;visibility:hidden}
+.intro-content{max-width:650px;width:100%}
+.flag{font-size:65px}
+.intro-title{font-size:clamp(27px,6vw,43px);color:var(--gold)}
+.intro-sub{color:var(--muted)}
+.count{font-size:48px;color:var(--gold);font-weight:bold;direction:ltr}
+.progress{height:6px;background:#29384b;border-radius:20px;overflow:hidden;margin-top:20px}
+.progress span{display:block;height:100%;width:0;background:var(--gold)}
 header{
- padding:55px 20px 35px;text-align:center;
- border-bottom:1px solid var(--line);
- background:linear-gradient(180deg,#111d30aa,transparent);
+  text-align:center;padding:24px 16px;
+  border-bottom:1px solid var(--line);
+  background:rgba(5,12,22,.55)
 }
-.kicker{color:var(--gold);letter-spacing:3px;font-size:12px}
-header h1{
- font-size:clamp(34px,6vw,65px);
- margin:8px 0;color:var(--gold-light);
+.languages{display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+.languages button{
+  border:1px solid var(--line);border-radius:25px;
+  padding:7px 17px;background:transparent;color:var(--muted);
+  cursor:pointer
 }
-header p{color:var(--muted);margin:5px}
-.header-clock{color:var(--gold);font-size:14px;margin-top:12px}
-.notice-main{
- max-width:850px;margin:25px auto 0;
- padding:13px 18px;
- border:1px solid rgba(216,180,106,.5);
- border-radius:12px;
- background:rgba(216,180,106,.08);
- color:var(--gold-light);
- font-weight:bold;
+.languages button.active{background:var(--gold);color:#142238;font-weight:bold}
+h1{color:var(--gold);font-size:clamp(26px,5vw,39px);margin:5px}
+.subtitle{color:var(--muted);margin:5px}
+.notice{
+  display:inline-block;margin:13px auto 0;padding:7px 16px;
+  border:1px solid var(--line);border-radius:8px;color:var(--gold);
+  background:rgba(229,189,105,.06)
 }
-.controls{
- position:sticky;top:0;z-index:50;
- display:flex;justify-content:center;align-items:center;gap:10px;
- flex-wrap:wrap;padding:12px;
- background:rgba(8,13,24,.94);
- border-bottom:1px solid var(--line);
- backdrop-filter:blur(14px);
-}
-.controls a,.controls button{
- color:var(--text);text-decoration:none;
- background:#142138;border:1px solid var(--line);
- padding:8px 14px;border-radius:30px;
- font-size:13px;cursor:pointer;
-}
-.controls a:hover,.controls button:hover{
- background:#263751;color:var(--gold-light);
-}
-main{max-width:1050px;margin:35px auto;padding:0 18px}
-.intro-note{
- text-align:center;padding:22px;margin-bottom:28px;
- border:1px solid var(--line);border-radius:16px;
- background:linear-gradient(135deg,#17243a,#0d1524);
-}
-.intro-note h2{color:var(--gold-light);margin:0 0 8px}
-.intro-note p{color:var(--muted);margin:0}
+.clock{margin-top:12px;color:var(--muted);direction:ltr}
+main{width:min(1100px,93%);margin:28px auto 55px}
 .section-title{
- color:var(--gold-light);font-size:23px;
- border-bottom:1px solid var(--line);
- padding-bottom:12px;margin:38px 0 20px;
+  color:var(--gold);font-size:23px;margin:35px 0 15px;
+  padding-bottom:8px;border-bottom:1px solid var(--line)
 }
-.prediction{
- position:relative;
- background:linear-gradient(145deg,rgba(20,32,51,.96),rgba(12,20,34,.96));
- border:1px solid var(--line);
- border-radius:14px;padding:22px 24px;
- margin:15px 0;
- box-shadow:0 12px 35px #0002;
- transition:transform .25s,border-color .25s;
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:15px}
+.card{
+  background:linear-gradient(145deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:14px;padding:18px;
+  box-shadow:0 10px 28px rgba(0,0,0,.15)
 }
-.prediction:hover{transform:translateY(-3px);border-color:#d8b46a88}
-.prediction:before{
- content:"";position:absolute;right:0;top:18px;bottom:18px;
- width:3px;border-radius:5px;background:var(--gold);
-}
-.prediction h3{margin:0 0 8px;color:var(--gold-light);font-size:18px}
-.prediction p{margin:0;color:#e3e5e9;font-size:15px}
-footer{
- text-align:center;padding:35px 15px;
- border-top:1px solid var(--line);
- color:var(--gold);margin-top:60px;font-size:14px;
-}
-#topButton{
- position:fixed;bottom:20px;left:20px;
- width:45px;height:45px;border-radius:50%;
- border:1px solid var(--line);background:#17243a;
- color:var(--gold-light);font-size:20px;cursor:pointer;
-}
-@media(max-width:600px){
- header{padding:38px 15px 25px}
- .controls{gap:7px}
- .controls a,.controls button{padding:7px 10px;font-size:12px}
- .prediction{padding:18px 19px}
- .prediction p{font-size:14px}
- .notice{font-size:15px}
-}
+.card h3{color:var(--gold);font-size:18px;margin:0 0 8px}
+.card p{margin:0;color:#e0e6ed}
+footer{text-align:center;padding:24px;border-top:1px solid var(--line);color:var(--gold)}
+[dir="ltr"] header,[dir="ltr"] .card,[dir="ltr"] .section-title{text-align:left}
+@media(max-width:500px){main{width:94%}.card{padding:15px}}
 </style>
 </head>
 <body>
 
 <div id="intro">
- <div class="intro-content">
-  <div class="ornament">✦ ✧ ✦</div>
-  <div class="flag" aria-label="علم العراق">
-   <span class="red"></span>
-   <span class="white">الله أكبر</span>
-   <span class="black"></span>
+  <div class="intro-content">
+    <div class="flag">🇮🇶</div>
+    <div class="intro-title" data-i18n="introTitle">توقعات العراق 2027</div>
+    <p class="intro-sub" data-i18n="introSub">قراءة شخصية للأحداث المحتملة خلال العام</p>
+    <div class="count" id="count">20</div>
+    <div class="progress"><span id="bar"></span></div>
   </div>
-  <div class="kicker">ملف خاص | العراق</div>
-  <h1>العراق 2027</h1>
-  <p class="description">قراءة شخصية في أبرز الملفات والأحداث المنتظرة</p>
-
-  <div class="notice">كل ما يلي توقعات فقط — توقعات إلياس الشخصية</div>
-
-  <div class="intro-clock" id="introClock">توقيت بغداد</div>
-  <div class="progress-wrap"><div id="progress"></div></div>
-  <div id="countdown">سيبدأ العرض بعد 20 ثانية</div>
-  <div style="margin-top:25px;color:#8e9bad;font-size:12px">
-   بغداد • دجلة والفرات • تاريخ وحضارة
-  </div>
- </div>
 </div>
 
-<div id="site" class="hidden">
- <header>
-  <div class="kicker">ملف خاص • قراءة شخصية</div>
-  <h1>العراق 2027</h1>
-  <p>أبرز الملفات والتطورات المنتظرة خلال العام</p>
-  <div class="header-clock" id="baghdadClock"></div>
-  <div class="notice-main">كل ما يلي توقعات فقط — توقعات إلياس الشخصية</div>
- </header>
-
- <nav class="controls">
-  <a href="#security">الأمن والحدود</a>
-  <a href="#cities">المحافظات والمدن</a>
-  <a href="#public">الشارع والملفات العامة</a>
-  <a href="#weather">الطقس والخدمات</a>
- </nav>
-
- <main>
-  <div class="intro-note">
-   <h2>العراق خلال عام 2027</h2>
-   <p>توقعات إلياس الشخصية حول أبرز الملفات الأمنية والسياسية والخدمية والاجتماعية التي رح تشغل المشهد العراقي خلال السنة.</p>
+<header>
+  <div class="languages">
+    <button class="active" id="btn-ar" onclick="setLanguage('ar')">العربية</button>
+    <button id="btn-en" onclick="setLanguage('en')">English</button>
+    <button id="btn-de" onclick="setLanguage('de')">Deutsch</button>
   </div>
+  <h1 data-i18n="mainTitle">العراق 2027</h1>
+  <p class="subtitle" data-i18n="subtitle">قراءة في التطورات الأمنية والسياسية والخدمية المحتملة</p>
+  <div class="notice" data-i18n="notice">كل ما يلي توقعات فقط — توقعات إلياس الشخصية</div>
+  <div class="clock"><span data-i18n="baghdad">توقيت بغداد:</span> <span id="clock">--:--:--</span></div>
+</header>
 
-  <h2 class="section-title" id="security">الأمن والحدود</h2>
-  <div id="securityContent"></div>
+<main id="mainContent"></main>
 
-  <h2 class="section-title" id="cities">المحافظات والمدن العراقية</h2>
-  <div id="citiesContent"></div>
-
-  <h2 class="section-title" id="public">الشارع والملفات العامة</h2>
-  <div id="publicContent"></div>
-
-  <h2 class="section-title" id="weather">الطقس والخدمات والطاقة</h2>
-  <div id="weatherContent"></div>
- </main>
-
- <footer>توقعات إلياس الشخصية</footer>
- <button id="topButton" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
-</div>
+<footer data-i18n="footer">توقعات إلياس الشخصية</footer>
 
 <script>
-const entries = [
-{
-section:"security",
-title:"بغداد والملف الأمني",
-text:`العراق بسنة 2027 رح يدخل بمرحلة أمنية حساسة، وفي أحداث رح تكون أكبر من مجرد أخبار عابرة. منشوف انفجار يهزّ محيط مؤسسة حكومية في بغداد، وبتنتشر الأخبار بسرعة، وبتصير حالة استنفار وإغلاق لبعض الطرق، وبتتجه الأنظار إلى طبيعة المؤسسة والجهة اللي كانت مسؤولة عن حمايتها. وبعد ساعات، منشوف اجتماعاً أمنياً طارئاً وبياناً رسمياً ما رح يجاوب عن كل الأسئلة.`
+const translations = {
+ar:{
+ introTitle:"توقعات العراق 2027",
+ introSub:"قراءة شخصية للأحداث المحتملة خلال العام",
+ mainTitle:"العراق 2027",
+ subtitle:"قراءة في التطورات الأمنية والسياسية والخدمية المحتملة",
+ notice:"كل ما يلي توقعات فقط — توقعات إلياس الشخصية",
+ baghdad:"توقيت بغداد:",
+ footer:"توقعات إلياس الشخصية",
+ sections:[
+  "أولاً: المشهد الأمني والحدود",
+  "ثانياً: المحافظات والمدن العراقية",
+  "ثالثاً: الشارع والملفات العامة",
+  "رابعاً: الطقس والخدمات والطاقة"
+ ],
+ cards:[
+ ["انفجار في بغداد","بشوف إنّ عام 2027 قد يشهد مرحلة أمنية حساسة في بغداد، مع احتمال وقوع انفجار قرب مؤسسة حكومية، يتبعه استنفار أمني وإغلاق بعض الطرق. وقد تثار أسئلة حول طبيعة المؤسسة ومسؤولية حمايتها، مع عقد اجتماع أمني طارئ وإصدار بيان رسمي لا يجيب عن جميع التساؤلات."],
+ ["ملف الضربات الجوية","قد نشهد ضربة جوية لموقع عسكري في منطقة حدودية، ثم تظهر معلومات عن ضربة ثانية في مكان مختلف. وقد تتضارب المواقف والتصريحات، وتتصاعد المطالبات بتوضيحات رسمية، بينما تجد الحكومة نفسها أمام تحدي حماية السيادة ومنع توسع المواجهة."],
+ ["الحدود العراقية السورية","بشوف احتمال وقوع حادث أمني قرب القائم، يتبعه تشديد حركة العبور وإجراءات استثنائية في معبر القائم. وقد يعقد اجتماع بين قيادات أمنية عراقية ومسؤولين سوريين لبحث المراقبة والتعاون والحد من المخاطر على جانبي الحدود."],
+ ["وفد عسكري عراقي إلى دمشق","قد يتوجه وفد عسكري عراقي إلى دمشق، يضم مسؤولين عن الحدود والاستخبارات والتنسيق الأمني. وقد تتناول المباحثات تحركات مسلحة ومخاطر الحدود، وتنتهي بتفاهمات جديدة لا تعلن تفاصيلها كاملة للرأي العام."],
+ ["ربيعة والأنبار","قد يشهد محيط ربيعة نشاطاً أمنياً غير اعتيادي وتشديداً للإجراءات ومراجعة للانتشار الحدودي. كما قد يقع حريق كبير في منشأة قريبة من منطقة تجارية حدودية في الأنبار، مع فتح تحقيق لمعرفة ما إذا كان عرضياً أو مرتبطاً بخلل أمني."],
+ ["العلاقات الأمنية العراقية الإيرانية","قد يعقد لقاء عسكري عراقي إيراني رفيع لبحث أمن الحدود ومنع التصعيد بعد حادث أمني. وقد تتضمن التصريحات تأكيداً على السيادة والتنسيق، مع خلاف حول بعض الإجراءات واتصالات سياسية لمعالجة التباينات."],
+ ["ديالى وملف التهريب","قد يظهر خبر أمني في ديالى يتبعه استنفار وتفتيش. وقد تكشف قضية تهريب كبيرة مرتبطة بشبكة تعمل عبر الحدود عن شركات وواجهات تجارية، لتتحول القضية إلى ملف يتجاوز حدود المحافظة."],
+ ["الحدود العراقية التركية","قد يعقد اجتماع عسكري عراقي تركي حول الوجود العسكري والعمليات الحدودية وملف المياه. وقد تظهر اعتراضات عراقية وتصريحات سياسية، يتبعها توجه وفد عراقي إلى أنقرة في زيارة أمنية وسياسية واقتصادية."],
+ ["دهوك والقرى الحدودية","قد يقع حادث أمني يثير قلق سكان القرى الحدودية في دهوك. وقد تتبعه زيارة رسمية للاستماع إلى الأهالي، مع مطالبات بالتعويض وحماية الحياة اليومية للسكان."],
+ ["أربيل والمنشآت الحيوية","قد يصدر إنذار أمني يتعلق بمنشأة حيوية في أربيل، مع إجراءات احترازية وتهديدات في محيط منشآت دبلوماسية. وقد تتعزز حماية المواقع، ويصدر تنبيه أمني في مطار أربيل يؤثر على الرحلات ويسبب تغييرات وتأخيرات."],
+ ["مطار بغداد","قد يواجه مطار بغداد تهديداً أمنياً يؤدي إلى إجراءات مشددة وتأخير بعض الرحلات. وقد يضطر المسافرون إلى الانتظار، فيما تصدر سفارات تعليمات سفر وتتم مراجعة إجراءات حماية المرافق الجوية."],
+ ["السفارات والبعثات الدبلوماسية","قد تحذر سفارة أجنبية مواطنيها، فيما تعلق سفارة أخرى بعض خدماتها مؤقتاً بعد تقييم أمني. وقد تقل حركة الدبلوماسيين خارج المنطقة الخضراء، ويصل وفد دبلوماسي غربي بزيارة غير معلنة مسبقاً لعقد اجتماعات بعيدة عن الإعلام."],
+ ["حادث قرب منشأة خدمية في بغداد","قد يقع انفجار في محيط منشأة خدمية في بغداد، وتتداول مواقع التواصل مقاطع وصوراً قبل صدور الرواية الرسمية. وقد تتضارب المعلومات ويفتح تحقيق موسع، مع نقاش حول حماية المؤسسات واستدعاء مسؤولين لمراجعة الإجراءات الأمنية."],
+ ["ضربة جوية ثانية في غرب العراق","قد تظهر معلومات عن ضربة جوية ثانية في غرب العراق، يتبعها استنفار وبيانات سياسية واعتراض رسمي على انتهاك الأجواء. وقد يتحول الملف إلى تحرك دبلوماسي ولقاءات عسكرية وسياسية لبحث الرد ومنع التكرار."],
+ ["البصرة والمنشآت النفطية","قد يقع حادث أمني قرب منشأة نفطية في البصرة يؤدي إلى توقف بعض الأعمال. وقد تترافق التطورات مع تحقيق في عقد أمني أو إداري، وأسئلة حول الأموال والجهات المسؤولة عن إدارة الملف."],
+ ["أم قصر وميناء الفاو","قد يتم توقيف شحنة كبيرة في أم قصر بسبب مخالفات خطيرة في الأوراق، مع مطالبات بكشف أسماء الشركات والجهات التي سهلت مرورها. وقد يظهر خلاف حول عقد أو مشروع استثماري كبير في ميناء الفاو ويتحول إلى سجال سياسي وإعلامي."],
+ ["كركوك","قد تشهد كركوك حادثاً أمنياً ورفعاً للتأهب واجتماعات محلية وأمنية. وقد تظهر فضيحة مالية في مشروع خدمي أو نفطي، مع وثائق وأسئلة عن العقود والمبالغ واعتراضات من السكان ومطالبات بالمحاسبة."],
+ ["نينوى والموصل","قد يقع حريق كبير في منطقة مخازن أو منشآت تجارية في نينوى، مع تحقيق في شروط السلامة والتراخيص. وفي الموصل، قد تؤدي أمطار قوية إلى سيول مفاجئة تؤثر على أحياء وطرق، وتثير أسئلة حول تصريف مياه الأمطار."],
+ ["صلاح الدين وديالى","قد يقع حادث انفجار في صلاح الدين يتبعه استنفار وعمليات أمنية واسعة في المنطقة المحيطة وتوقيف أشخاص على صلة بملف أمني. وفي ديالى، قد يؤدي حريق في أراضٍ زراعية إلى مطالبات بالتعويض وفتح تحقيق."],
+ ["الأنبار والمعابر الحدودية","قد تشهد الأنبار احتجاجات تتعلق بالحدود والتجارة والتهريب وتأثير المعابر على السكان. وقد يصل وفد حكومي لبحث مطالب الأهالي واتخاذ قرارات تتعلق برقابة الشاحنات والطرق."],
+ ["فضيحة مالية لشخصية عراقية بارزة","قد تظهر فضيحة مالية مرتبطة بشخصية عراقية بارزة، مع تسريب مستندات وتصريحات ونفي واعتراضات. وقد تدخل جهات رقابية على خط التحقيق، وتظهر أسماء شركات ومسؤولين محتملين ضمن المعلومات المتداولة."],
+ ["اغتيال شخصية محلية معروفة","قد يؤدي اغتيال شخصية محلية معروفة إلى صدمة في الرأي العام ومطالبات بكشف المسؤول ومحاسبته. وقد تظهر معلومات جديدة خلال التحقيق، في اختبار للأجهزة الأمنية والقضاء، وسط مخاوف من تكرار استهداف الشخصيات العامة."],
+ ["وفاة شخصية عراقية معروفة","قد تثير وفاة شخصية عراقية معروفة في ظروف غامضة جدلاً واسعاً، مع روايات متناقضة ومطالبة العائلة بتوضيحات. وقد يبقى الرأي العام بانتظار نتائج التحقيق وسط تداول واسع للمعلومات."],
+ ["مظاهرات وقرارات حكومية","قد تشهد البلاد مظاهرات كبيرة بسبب ملف مالي أو قرار حكومي يمس المواطنين. وقد تظهر تجمعات في بغداد واعتراضات في البصرة والنجف، مع مطالب بإلغاء القرار أو تعديله ومراجعة آثاره، بينما يستمر الخلاف حوله."],
+ ["أحداث الجنوب","قد يقع حريق كبير في موقع تجاري أو صناعي في الجنوب، مع مطالب بتعويض المتضررين. وقد تشهد ميسان احتجاجات على المياه والخدمات وتدخلاً حكومياً، فيما يثير ملف قضائي أو إداري في ذي قار غضب السكان وتجمعات للمطالبة بالتفاصيل."],
+ ["السيول والغبار وأزمة المياه","قد تشهد نينوى وصلاح الدين سيولاً بعد أمطار غزيرة تؤثر على الطرق. وقد تضرب موجة غبار بغداد والأنبار والجنوب وتؤثر على الطيران والمواصلات. كما قد تتفاقم أزمة المياه والملوحة في الجنوب وتظهر احتجاجات للمزارعين."],
+ ["الكهرباء والطاقة","قد يتسبب عطل كبير في محطة أو خط نقل بانقطاع واسع للكهرباء، مع اتهامات وتوضيحات وتحقيق فني مستقل. وقد يعلن اتفاق طاقة جديد مع جهة أجنبية، لكنه يواجه اعتراضات على التكلفة والشروط ويتحول إلى قضية سياسية."],
+ ["اجتماع أمني إقليمي","قد يشارك وفد عسكري عراقي في اجتماع إقليمي مع مسؤولين من دول مجاورة لبحث أمن الحدود ومراقبة التحركات العسكرية ومنع انتقال المواجهات إلى العراق. وقد تتبع الاجتماع زيارات واتصالات وخلافات حول آليات التنفيذ."],
+ ["نهاية السنة","قد تشهد نهاية السنة تطوراً أمنياً مفاجئاً يجمع بين إنذار أمني واجتماع عسكري وتحذيرات سفر وبيانات سياسية. وقد تكون بغداد محور الاهتمام، مع استمرار مراقبة الحدود ورفع الحذر في المطارات والسفارات، لتكون سنة ثقيلة تترك أثراً على المشهد العراقي."]
+ ]
 },
-{
-section:"security",
-title:"ملف الضربات الجوية",
-text:`وبشوف إن ملف الضربات الجوية رح يكون من أخطر ملفات السنة. منشوف ضربة تستهدف موقعاً عسكرياً في منطقة حدودية، وبعدها بساعات بتطلع معلومات عن ضربة ثانية بمكان مختلف. رح يصير في تضارب بالمواقف، وجهات بتطالب بتوضيحات، والحكومة العراقية رح تكون أمام موقف صعب بين حماية سيادة البلد ومنع توسّع المواجهة.`
+en:{
+ introTitle:"Iraq Forecasts 2027",
+ introSub:"A personal outlook on possible developments during the year",
+ mainTitle:"Iraq 2027",
+ subtitle:"A look at possible security, political and public-service developments",
+ notice:"Everything below is a forecast only — Elias's personal predictions",
+ baghdad:"Baghdad time:",
+ footer:"Elias's personal predictions",
+ sections:["1. Security and Border Situation","2. Iraqi Provinces and Cities","3. Public Affairs and National Issues","4. Weather, Public Services and Energy"],
+ cards:[
+ ["Explosion in Baghdad","I believe 2027 could bring a sensitive security period in Baghdad, including the possibility of an explosion near a government institution, followed by heightened security and road closures. Questions may arise about the institution and its protection, followed by an emergency security meeting and an official statement that may not answer every question."],
+ ["Airstrike File","An airstrike on a military site in a border area could be followed by reports of a second strike elsewhere. Positions and statements may conflict, with growing calls for official clarification. The government may face the challenge of defending national sovereignty while preventing the confrontation from expanding."],
+ ["Iraqi-Syrian Border","I consider a security incident near Al-Qaim possible, followed by tighter border-crossing procedures and exceptional measures at the Al-Qaim crossing. Iraqi security leaders may meet Syrian officials to discuss monitoring, cooperation and reducing risks along the border."],
+ ["Iraqi Military Delegation to Damascus","An Iraqi military delegation may travel to Damascus, including officials responsible for border security, intelligence and security coordination. Discussions could cover armed movements and border risks, ending with new understandings whose details are not fully disclosed to the public."],
+ ["Rabia and Anbar","Unusual security activity may occur around Rabia, leading to tighter measures and a review of border deployments. A major fire could also occur at a facility near a border commercial area in Anbar, prompting an investigation into whether it was accidental or related to a security failure."],
+ ["Iraqi-Iranian Security Relations","A high-level Iraqi-Iranian military meeting may take place to discuss border security and preventing escalation after a security incident. Statements may emphasize sovereignty and coordination, while disagreements over certain measures lead to political contacts."],
+ ["Diyala and Smuggling","A security report in Diyala may be followed by heightened alert and searches. A major smuggling case involving a cross-border network could reveal companies and commercial fronts, turning the case into an issue extending beyond the province."],
+ ["Iraqi-Turkish Border","An Iraqi-Turkish military meeting may address the military presence, border operations and water issues. Iraqi objections and political statements may follow, along with an Iraqi delegation's security, political and economic visit to Ankara."],
+ ["Dohuk and Border Villages","A security incident may alarm residents of border villages in Dohuk. An official visit could follow to hear residents' concerns, including demands for compensation and protection of everyday life."],
+ ["Erbil and Vital Facilities","A security alert may concern a vital facility in Erbil, leading to precautionary measures and threats around diplomatic facilities. Security around key sites may be reinforced, while an alert at Erbil Airport could affect flights and cause changes or delays."],
+ ["Baghdad Airport","A security threat at Baghdad Airport may lead to tighter procedures and flight delays. Passengers may face extended waiting times, while embassies issue travel instructions and aviation facility security is reviewed."],
+ ["Embassies and Diplomatic Missions","A foreign embassy may warn its citizens, while another temporarily suspends some services following a security assessment. Diplomatic movement outside the Green Zone may be reduced, and a Western diplomatic delegation may arrive for an unannounced visit and meetings away from the media."],
+ ["Incident Near a Service Facility in Baghdad","An explosion may occur near a service facility in Baghdad, with videos and images circulating online before an official account is released. Conflicting information may lead to a wider investigation and renewed debate about institutional protection and security procedures."],
+ ["Second Airstrike in Western Iraq","Reports of a second airstrike in western Iraq may lead to heightened alert, political statements and an official objection to an airspace violation. The issue could move into diplomatic channels and military-political meetings aimed at considering a response and preventing recurrence."],
+ ["Basra and Oil Facilities","A security incident near an oil facility in Basra may interrupt some operations. An investigation into a security or administrative contract could follow, raising questions about funds and the officials responsible."],
+ ["Umm Qasr and Al-Faw Port","A large shipment at Umm Qasr may be detained over serious paperwork violations, prompting demands to disclose the companies involved and those who facilitated its passage. A dispute over a major contract or investment project at Al-Faw Port may become a political and media controversy."],
+ ["Kirkuk","Kirkuk may experience a security incident, heightened alert and local security meetings. A financial scandal involving a service or oil project may emerge, with documents raising questions about contracts, sums of money, public objections and accountability."],
+ ["Nineveh and Mosul","A major fire may occur in a warehouse or commercial facility area in Nineveh, prompting an investigation into safety standards and permits. In Mosul, heavy rain may cause sudden flooding that affects neighborhoods and roads, raising questions about drainage systems."],
+ ["Salah al-Din and Diyala","An explosion in Salah al-Din may lead to heightened alert, extensive security operations in the surrounding area and the detention of people connected to a security case. In Diyala, a fire affecting agricultural land may prompt compensation demands and an investigation."],
+ ["Anbar and Border Crossings","Anbar may see protests related to borders, trade, smuggling and the impact of border crossings on residents. A government delegation may visit to discuss local demands and introduce measures to monitor trucks and roads."],
+ ["Financial Scandal Involving a Prominent Iraqi Figure","A financial scandal linked to a prominent Iraqi figure may emerge, involving leaked documents, statements, denials and objections. Oversight bodies may become involved, while company names and potential officials appear in the information under investigation."],
+ ["Assassination of a Well-Known Local Figure","The assassination of a well-known local figure may shock public opinion and lead to demands to identify and hold those responsible accountable. New information may emerge during the investigation, testing security agencies and the judiciary amid concerns about further attacks on public figures."],
+ ["Death of a Well-Known Iraqi Figure","The death of a well-known Iraqi figure under unclear circumstances may cause widespread debate, with conflicting accounts and the family requesting clarification. The public may await the investigation's findings as information circulates widely."],
+ ["Protests and Government Decisions","Large demonstrations may take place over a financial issue or government decision affecting citizens. Gatherings may occur in Baghdad, with objections in Basra and Najaf, and demands to cancel or amend the decision and review its impact, while disagreement continues."],
+ ["Developments in Southern Iraq","A major fire may occur at a commercial or industrial site in the south, with demands to compensate those affected. Maysan may see protests over water and services and government intervention, while a judicial or administrative issue in Dhi Qar may prompt public anger and gatherings demanding details."],
+ ["Floods, Dust Storms and Water Shortages","Heavy rain may cause flooding in Nineveh and Salah al-Din, affecting roads. A dust storm may hit Baghdad, Anbar and the south, disrupting aviation and transport. Water shortages and salinity in the south may worsen, prompting farmers to protest."],
+ ["Electricity and Energy","A major failure at a power station or transmission line may cause widespread outages, followed by accusations, explanations and an independent technical investigation. A new energy agreement with a foreign party may be announced but face objections over costs and terms, becoming a political issue."],
+ ["Regional Security Meeting","An Iraqi military delegation may take part in a regional meeting with neighboring countries to discuss border security, monitoring military movements and preventing conflicts from spreading into Iraq. Visits, calls and disagreements over implementation may follow."],
+ ["End of the Year","An unexpected security development may occur toward the end of the year, combining a security alert, military meeting, travel warnings and political statements. Baghdad may become the focus, while borders remain under surveillance and airports and embassies exercise caution, making it a difficult year with lasting effects."]
+ ]
 },
-{
-section:"security",
-title:"الحدود العراقية السورية والقائم",
-text:`الحدود العراقية السورية رح تكون من أكثر المناطق اللي رح تنذكر بالإعلام. منشوف حادثاً أمنياً خطيراً بالقرب من القائم، وبعده تشديداً واسعاً على حركة العبور. معبر القائم رح يشهد إجراءات استثنائية، ورح يكون في اجتماع بين قيادات أمنية عراقية ومسؤولين عن الجانب السوري لبحث ضبط الحدود والتنسيق بين الطرفين. واللافت إن الاجتماع رح يضم شخصيات عسكرية وأمنية رفيعة، ورح تتبعه قرارات جديدة تتعلق بالمراقبة والتعاون الحدودي.`
-},
-{
-section:"security",
-title:"الوفد العسكري العراقي إلى دمشق",
-text:`ومنشوف وفداً عسكرياً عراقياً يتوجه إلى دمشق، وبيكون معه مسؤولون عن ملفات الحدود والاستخبارات والتنسيق الأمني. الزيارة رح تجي بعد تطورات مقلقة، ورح تنطرح خلالها معلومات عن تحركات مسلحة ومخاطر تهدد المناطق الحدودية. وبعد عودة الوفد، منشوف تصريحات عن تفاهمات أمنية جديدة، لكن رح يبقى في ملف حساس ما رح يتم الإعلان عن كل تفاصيله.`
-},
-{
-section:"security",
-title:"ربيعة والأنبار",
-text:`أما على الحدود مع سوريا، فبشوف حادثة ثانية بمنطقة قريبة من ربيعة، وبتتحول إلى محور اهتمام بعد ورود أخبار عن نشاط أمني غير اعتيادي. رح يتم تشديد الإجراءات، وبتصير مراجعة للانتشار الأمني على طول الشريط الحدودي. وفي الأنبار، منشوف حريقاً كبيراً في منشأة قريبة من منطقة تجارية حدودية، وبتبدأ التحقيقات لمعرفة إذا كان الحادث عرضياً أو مرتبطاً بخلل أمني.`
-},
-{
-section:"security",
-title:"الحدود العراقية الإيرانية",
-text:`على الحدود العراقية الإيرانية، منشوف لقاء عسكري رفيع المستوى بين مسؤولين من البلدين، والموضوع الأساسي رح يكون أمن الحدود ومنع التصعيد. اللقاء رح يجي بعد حادث أمني يثير القلق في المناطق الحدودية، وبتطلع بعده تصريحات عن احترام السيادة والتنسيق المشترك. لكن منشوف خلافاً حول بعض الإجراءات، وبتصير اتصالات سياسية لاحتواء الموضوع.`
-},
-{
-section:"security",
-title:"ديالى وملف التهريب",
-text:`وبمحافظة ديالى، رح يكون في خبر أمني مفاجئ يسلّط الضوء على المناطق القريبة من الحدود الإيرانية. منشوف استنفاراً أمنياً وعمليات تفتيش واسعة، وبعدها بتظهر قضية تهريب كبيرة مرتبطة بشبكة عابرة للحدود. التحقيق رح يكشف أسماء شركات وواجهات تجارية، وبتصير القضية فضيحة تتجاوز المحافظة.`
-},
-{
-section:"security",
-title:"الحدود مع تركيا",
-text:`أما الحدود مع تركيا، فالتطورات رح تكون مختلفة. منشوف اجتماعاً عسكرياً عراقياً تركياً على مستوى رفيع، وبيكون ملف الوجود العسكري والعمليات الحدودية والمياه حاضراً بقوة. رح يترافق اللقاء مع اعتراضات عراقية على بعض التطورات الميدانية، وبتطلع تصريحات حادة من شخصيات سياسية. وبعدها منشوف وفداً عراقياً يزور أنقرة، والزيارة رح تحمل طابعاً أمنياً وسياسياً واقتصادياً بنفس الوقت.`
-},
-{
-section:"security",
-title:"دهوك والقرى الحدودية",
-text:`وفي دهوك، منشوف حادثاً أمنياً يثير قلق السكان بالمناطق الحدودية، وبتتجه الأنظار إلى القرى القريبة من مناطق التوتر. رح يكون في تحرك رسمي لزيارة المنطقة والاستماع إلى الأهالي، وبتطلع مطالبات بتعويض المتضررين وضمان عدم تأثر حياتهم اليومية بالتطورات العسكرية.`
-},
-{
-section:"security",
-title:"أربيل والمنشآت الحيوية",
-text:`وبأربيل، منشوف إنذاراً أمنياً يتعلق بمنشأة حيوية، وبتتخذ إجراءات احترازية واسعة. وبعدها رح ينتشر خبر عن رصد تهديدات مرتبطة بمحيط منشآت دبلوماسية، وبتزيد الحماية حول بعض المواقع. اسم مطار أربيل رح يرجع إلى الواجهة بعد تنبيه أمني يؤثر على حركة الرحلات، وبتصدر شركات طيران إشعارات للمسافرين عن تغييرات وتأخيرات.`
-},
-{
-section:"security",
-title:"مطار بغداد الدولي",
-text:`مطار بغداد الدولي رح يشهد حدثاً لافتاً بعد تلقي تهديد أمني، وبتتخذ السلطات إجراءات مشددة حول المطار. منشوف رحلات تتأخر، ومسافرين ينتظرون توضيحات، وسفارات تطلب من رعاياها متابعة تعليمات السفر. وبعدها رح تنفتح قضية حول أمن المرافق الجوية، وبتصير مراجعة للإجراءات المعتمدة بالمطار.`
-},
-{
-section:"security",
-title:"السفارات والتطورات الدبلوماسية",
-text:`أما السفارات، فبشوف إن سنة 2027 رح تحمل أكثر من تطور دبلوماسي حساس. منشوف سفارة أجنبية تصدر تحذيراً جديداً لمواطنيها، وسفارة ثانية تعلّق بعض خدماتها لفترة قصيرة بعد تقييم أمني. ورح يكون في حديث عن تقليص حركة الموظفين الدبلوماسيين خارج المنطقة الخضراء. وفي تطور آخر، منشوف وفداً دبلوماسياً غربياً يصل إلى بغداد بزيارة غير معلنة مسبقاً، وبتكون الاجتماعات بعيدة عن الإعلام.`
-},
-{
-section:"security",
-title:"بغداد والمنشآت الخدمية",
-text:`وببغداد، منشوف انفجاراً في محيط منشأة خدمية، وبتنتشر مقاطع وصور للحادث على مواقع التواصل قبل صدور الرواية الرسمية. رح يكون في تضارب كبير بالمعلومات، وبعدها بتعلن الجهات المختصة عن فتح تحقيق موسع. هالحدث رح يفتح نقاشاً حول حماية المؤسسات العامة، وبيصير في استدعاء مسؤولين لمراجعة إجراءات الأمن.`
-},
-{
-section:"security",
-title:"التطورات الجوية في غرب العراق",
-text:`ومنشوف ضربة جوية ثانية في منطقة غرب العراق، وبتترافق مع حالة استنفار وبيانات سياسية متلاحقة. رح يكون في اعتراض رسمي على انتهاك الأجواء، وبتتحول القضية إلى ملف دبلوماسي. وفي اليوم التالي منشوف لقاء بين مسؤولين عسكريين وسياسيين لبحث الرد المناسب ومنع تكرار الحادث.`
-},
-{
-section:"cities",
-title:"البصرة وقطاع النفط",
-text:`وبالبصرة، منشوف حادثاً أمنياً قرب منشأة مرتبطة بقطاع النفط، وبتتوقف بعض الأعمال لفترة قصيرة. رح تكون الأنظار على الشركات العاملة بالموقع، وبتطلع مطالبات بتشديد حماية المنشآت النفطية. وبعدها بتظهر فضيحة تتعلق بعقد أمني أو إداري خاص بإحدى المنشآت، وبتبدأ التحقيقات حول الأموال المصروفة والجهات المسؤولة.`
-},
-{
-section:"cities",
-title:"أم قصر وميناء الفاو",
-text:`وفي ميناء أم قصر، منشوف قضية شحنة كبيرة يتم توقيفها بعد اكتشاف مخالفات خطيرة بالأوراق والمستندات. الموضوع رح يكبر، وبتظهر أسماء شركات تجارية، وبتصير مطالبات بكشف طريقة دخول الشحنة والجهات اللي سهّلت مرورها. واسم ميناء الفاو رح يكون حاضراً أيضاً بعد خلاف حول عقد أو مشروع استثماري كبير، وبتتحول القضية إلى سجال سياسي وإعلامي.`
-},
-{
-section:"cities",
-title:"كركوك والملفات المالية",
-text:`كركوك رح تشهد حادثاً أمنياً يرفع مستوى التأهب، وبعده منشوف اجتماعات بين مسؤولين محليين وقيادات أمنية. وبنفس الوقت، رح تنفجر فضيحة مالية مرتبطة بمشروع خدمي أو نفطي، وبتظهر وثائق تفتح باب الأسئلة حول العقود والمبالغ المصروفة. رح يكون في اعتراضات من السكان ومطالبات بكشف الحقيقة ومحاسبة المسؤولين.`
-},
-{
-section:"cities",
-title:"نينوى والموصل",
-text:`وفي نينوى، منشوف حريقاً كبيراً بمنطقة مخازن أو منشآت تجارية، وبتكون ألسنة النيران واضحة من مسافة بعيدة. الحادث رح يثير خوف السكان، وبعده منشوف تحقيقاً حول إجراءات السلامة والتراخيص. وبالموصل، منشوف سيولاً مفاجئة بعد أمطار قوية، وبتتأثر أحياء وطرق، وبتتحول الأزمة إلى ملف خدمات ومحاسبة للمسؤولين عن تصريف المياه.`
-},
-{
-section:"cities",
-title:"صلاح الدين وديالى",
-text:`أما في صلاح الدين، منشوف حادث انفجار يثير حالة استنفار، وبتبدأ عمليات أمنية واسعة بالمنطقة المحيطة. وبعدها منشوف معلومات عن توقيف أشخاص على صلة بملف أمني، ورح تكون هناك بيانات متتالية من الجهات المختصة. وفي ديالى، منشوف حريقاً بأراضٍ زراعية يمتد إلى مناطق واسعة، وبتطلع مطالبات بتعويض أصحاب الأراضي والتحقيق بأسباب الحادث.`
-},
-{
-section:"cities",
-title:"الأنبار والحدود والتجارة",
-text:`وبالأنبار، منشوف احتجاجات على ملف الحدود والتجارة والتهريب، وبتكون المطالب مرتبطة بحركة المعابر وتأثير الإجراءات على حياة السكان. ورح يكون في وفد حكومي يزور المحافظة، وبعد الزيارة منشوف قرارات جديدة تخص الرقابة على الشاحنات والطرق التجارية.`
-},
-{
-section:"public",
-title:"الفضيحة المالية المرتبطة بشخصية بارزة",
-text:`ومن أخطر الملفات اللي رح تثير الجدل، فضيحة مالية مرتبطة بشخصية عراقية بارزة، وبتبدأ القصة بتسريب مستندات على الإنترنت. بعدها منشوف تصريحات ونفي واعتراضات، وبتدخل جهات رقابية على الخط. رح تكون القضية حديث الشارع، وبتنقسم الآراء حولها، خصوصاً إذا ظهرت أسماء شركات أو مسؤولين ضمن التحقيقات.`
-},
-{
-section:"public",
-title:"ملف اغتيال شخصية محلية",
-text:`وبشوف كمان إن ملف اغتيال شخصية محلية معروفة رح يهزّ الرأي العام خلال السنة، ورح تكون هناك مطالبات بكشف الجهة المسؤولة ومحاسبة المتورطين. القضية رح تتطور مع ظهور معلومات جديدة، وبتتحول إلى اختبار كبير للأجهزة الأمنية والقضائية. ورح يكون في خوف واسع من تكرار حوادث استهداف الشخصيات العامة.`
-},
-{
-section:"public",
-title:"وفاة شخصية عراقية معروفة",
-text:`وعلى السوشيل ميديا، منشوف وفاة شخصية عراقية معروفة بحالة غامضة، والخبر رح ينتشر بسرعة كبيرة، وبتظهر روايات متناقضة حول ظروف الوفاة. العائلة رح تطالب بتوضيحات، والناس رح تنتظر نتائج التحقيق، وبتتحول القضية إلى واحدة من أكثر المواضيع تداولاً.`
-},
-{
-section:"public",
-title:"المظاهرات والقرارات الحكومية",
-text:`أما الشارع العراقي، فرح يشهد مظاهرات كبيرة بسبب ملف مالي أو قرار حكومي يمسّ حياة المواطنين. منشوف تجمعات في بغداد، واعتراضات بالبصرة والنجف، ومطالبات بإلغاء القرار أو تعديله. وفي تطور مفاجئ، منشوف إعلاناً عن مراجعة القرار بعد اتساع الاعتراضات، لكن الخلاف رح يستمر حول الجهة المسؤولة عن الأزمة.`
-},
-{
-section:"cities",
-title:"الجنوب وميسان وذي قار",
-text:`وبالجنوب، رح يكون في حريق كبير بموقع تجاري أو صناعي، وبعده منشوف أزمة تتعلق بتعويض المتضررين. وفي محافظة ميسان، منشوف احتجاجات مرتبطة بالمياه والخدمات، وبتطلع مطالبات بتدخل حكومي عاجل. أما ذي قار، فبشوف فيها ملفاً قضائياً أو إدارياً يثير غضب السكان، وبتصير تجمعات للمطالبة بكشف تفاصيله.`
-},
-{
-section:"weather",
-title:"الطقس والسيول والغبار",
-text:`الطقس رح يضيف أحداثاً قوية على المشهد. منشوف سيولاً في مناطق من نينوى وصلاح الدين بعد أمطار غزيرة، وبتتأثر الطرق بين المحافظات. وبفترة ثانية، منشوف موجة غبار كثيفة تضرب بغداد والأنبار والجنوب، وبتتأثر حركة الطيران والمواصلات. وفي الجنوب، رح تكون أزمة المياه والملوحة من أخطر الملفات على المزارعين، وبتصير احتجاجات بسبب تراجع الأراضي الصالحة للزراعة.`
-},
-{
-section:"weather",
-title:"الكهرباء والطاقة",
-text:`وبالكهرباء، منشوف عطلاً كبيراً بمحطة أو خط نقل رئيسي، وبتنقطع الكهرباء عن مناطق واسعة. رح تنتشر الاتهامات والتوضيحات، وبتطلع مطالبات بتحقيق فني مستقل. وفي ملف الطاقة، منشوف اتفاقاً جديداً مع جهة أجنبية، لكن رح تظهر اعتراضات حول كلفته وشروطه، وبتتحول الصفقة إلى قضية سياسية.`
-},
-{
-section:"security",
-title:"الاجتماع العسكري الإقليمي",
-text:`ومنشوف وفداً عسكرياً عراقياً يشارك باجتماع إقليمي يضم مسؤولين من أكثر من دولة مجاورة، والموضوع رح يكون أمن الحدود ومراقبة التحركات العسكرية ومنع انتقال المواجهات إلى الأراضي العراقية. الاجتماع رح يحمل أهمية كبيرة، وبتتبعه زيارات واتصالات بين القيادات العسكرية. لكن في ملف رح يضل عالقاً، ورح تظهر خلافات حول طريقة تنفيذه.`
-},
-{
-section:"public",
-title:"نهاية عام 2027",
-text:`وبآخر السنة، منشوف العراق أمام تطور أمني مفاجئ يجمع أكثر من ملف بنفس الوقت: إنذار أمني، اجتماع عسكري، تحذيرات سفر، وبيانات سياسية متلاحقة. رح تكون بغداد محط الأنظار، والحدود رح تبقى تحت المراقبة، والمطارات والسفارات رح تتعامل بحذر مع المستجدات. سنة 2027 رح تكون سنة أحداث ثقيلة ومفاجآت كبيرة بالعراق، وفي قضايا رح تترك أثرها لفترة طويلة بعد انتهائها.`
+de:{
+ introTitle:"Irak-Prognosen 2027",
+ introSub:"Eine persönliche Einschätzung möglicher Entwicklungen im Laufe des Jahres",
+ mainTitle:"Irak 2027",
+ subtitle:"Ein Blick auf mögliche sicherheitspolitische, politische und gesellschaftliche Entwicklungen",
+ notice:"Alles Folgende sind ausschließlich Prognosen – persönliche Prognosen von Elias",
+ baghdad:"Bagdad-Zeit:",
+ footer:"Elias' persönliche Prognosen",
+ sections:["Erstens: Sicherheitslage und Grenzen","Zweitens: Irakische Provinzen und Städte","Drittens: Gesellschaft und öffentliche Angelegenheiten","Viertens: Wetter, Versorgung und Energie"],
+ cards:[
+ ["Explosion in Bagdad","Ich halte es für möglich, dass Bagdad im Jahr 2027 eine sensible Sicherheitsphase erlebt. Dazu könnte eine Explosion in der Nähe einer staatlichen Einrichtung gehören, gefolgt von erhöhter Alarmbereitschaft und Straßensperrungen. Fragen zum Schutz der Einrichtung und zur Verantwortung könnten aufkommen. Eine Krisensitzung und eine offizielle Erklärung, die nicht alle Fragen beantwortet, wären denkbar."],
+ ["Thema der Luftangriffe","Ein Luftangriff auf einen militärischen Standort in einem Grenzgebiet könnte von Berichten über einen zweiten Angriff an einem anderen Ort gefolgt werden. Unterschiedliche Stellungnahmen und Forderungen nach Aufklärung könnten zunehmen. Die Regierung müsste dabei die staatliche Souveränität schützen und eine Ausweitung der Konfrontation verhindern."],
+ ["Irakisch-syrische Grenze","Ich halte einen möglichen Sicherheitsvorfall nahe Al-Qa'im für denkbar. Darauf könnten strengere Grenzübertrittsregeln und Sondermaßnahmen am Grenzübergang folgen. Irakische Sicherheitsvertreter könnten mit syrischen Verantwortlichen über Überwachung, Zusammenarbeit und die Verringerung der Risiken entlang der Grenze beraten."],
+ ["Irakische Militärdelegation in Damaskus","Eine irakische Militärdelegation könnte nach Damaskus reisen. Ihr könnten Vertreter für Grenzschutz, Nachrichtendienste und Sicherheitskoordination angehören. Gespräche könnten bewaffnete Bewegungen und Grenzrisiken betreffen und mit neuen Vereinbarungen enden, deren Einzelheiten nicht vollständig veröffentlicht werden."],
+ ["Rabia und Anbar","Im Raum Rabia könnte es ungewöhnliche Sicherheitsaktivitäten geben, die zu strengeren Maßnahmen und einer Überprüfung der Grenzstationierung führen. Außerdem könnte in Anbar ein größerer Brand in einer Einrichtung nahe einem grenznahen Handelsgebiet ausbrechen. Eine Untersuchung müsste klären, ob es sich um einen Unfall oder ein Sicherheitsproblem handelt."],
+ ["Irakisch-iranische Sicherheitsbeziehungen","Ein hochrangiges irakisch-iranisches Militärtreffen könnte sich mit der Grenzsicherheit und der Verhinderung einer Eskalation nach einem Sicherheitsvorfall befassen. Erklärungen könnten Souveränität und Zusammenarbeit betonen. Gleichzeitig könnten Meinungsverschiedenheiten über bestimmte Maßnahmen politische Kontakte erforderlich machen."],
+ ["Diyala und Schmuggel","Eine Sicherheitsmeldung in Diyala könnte zu erhöhter Alarmbereitschaft und Durchsuchungen führen. Ein größerer Schmuggelfall mit einem grenzüberschreitenden Netzwerk könnte Unternehmen und kommerzielle Tarnstrukturen aufdecken und damit über die Provinz hinaus Bedeutung gewinnen."],
+ ["Irakisch-türkische Grenze","Ein irakisch-türkisches Militärtreffen könnte die militärische Präsenz, Grenzoperationen und Wasserfragen behandeln. Irakische Einwände und politische Stellungnahmen könnten folgen. Außerdem könnte eine irakische Delegation Ankara zu Gesprächen über Sicherheit, Politik und Wirtschaft besuchen."],
+ ["Dohuk und Grenzdörfer","Ein Sicherheitsvorfall könnte die Bewohner der Grenzdörfer in Dohuk beunruhigen. Ein offizieller Besuch könnte folgen, um die Anliegen der Bevölkerung anzuhören. Dabei könnten Entschädigungen und der Schutz des Alltagslebens gefordert werden."],
+ ["Erbil und wichtige Einrichtungen","Eine Sicherheitswarnung könnte eine wichtige Einrichtung in Erbil betreffen und Vorsichtsmaßnahmen auslösen. Auch Bedrohungen im Umfeld diplomatischer Einrichtungen könnten eine Rolle spielen. Am Flughafen Erbil könnte eine Sicherheitswarnung den Flugverkehr beeinträchtigen und Änderungen oder Verspätungen verursachen."],
+ ["Flughafen Bagdad","Eine Sicherheitsbedrohung am Flughafen Bagdad könnte zu verschärften Kontrollen und Flugverspätungen führen. Reisende müssten möglicherweise länger warten. Botschaften könnten Reisehinweise herausgeben, während die Sicherheitsmaßnahmen an Luftverkehrseinrichtungen überprüft werden."],
+ ["Botschaften und diplomatische Vertretungen","Eine ausländische Botschaft könnte ihre Staatsangehörigen warnen, während eine andere nach einer Sicherheitsbewertung vorübergehend bestimmte Dienstleistungen einstellt. Die Bewegungen von Diplomaten außerhalb der Grünen Zone könnten eingeschränkt werden. Eine westliche Delegation könnte unangekündigt eintreffen und Gespräche abseits der Medien führen."],
+ ["Vorfall nahe einer Versorgungseinrichtung in Bagdad","In der Nähe einer Versorgungseinrichtung in Bagdad könnte es zu einer Explosion kommen. Videos und Bilder könnten bereits vor einer offiziellen Darstellung in sozialen Medien verbreitet werden. Widersprüchliche Informationen könnten eine umfassende Untersuchung und eine Debatte über den Schutz staatlicher Einrichtungen auslösen."],
+ ["Zweiter Luftangriff im Westen des Irak","Berichte über einen zweiten Luftangriff im Westen des Irak könnten erhöhte Alarmbereitschaft, politische Erklärungen und einen offiziellen Protest wegen einer Verletzung des Luftraums auslösen. Das Thema könnte diplomatische Schritte und militärisch-politische Gespräche über eine Reaktion und die Verhinderung weiterer Vorfälle nach sich ziehen."],
+ ["Basra und Ölanlagen","Ein Sicherheitsvorfall in der Nähe einer Ölanlage in Basra könnte zu einer Unterbrechung einiger Arbeiten führen. Eine Untersuchung zu einem Sicherheits- oder Verwaltungsvertrag könnte Fragen über Geldmittel und die verantwortlichen Stellen aufwerfen."],
+ ["Umm Qasr und der Hafen Al-Faw","Eine große Lieferung in Umm Qasr könnte wegen schwerwiegender Unregelmäßigkeiten in den Dokumenten gestoppt werden. Forderungen nach der Offenlegung der beteiligten Unternehmen und derjenigen, die die Durchfahrt ermöglichten, könnten folgen. Ein Streit über einen großen Vertrag oder ein Investitionsprojekt im Hafen Al-Faw könnte zu einer politischen und medialen Kontroverse werden."],
+ ["Kirkuk","In Kirkuk könnte es zu einem Sicherheitsvorfall, erhöhter Alarmbereitschaft und lokalen Sicherheitssitzungen kommen. Ein Finanzskandal um ein Infrastruktur- oder Ölprojekt könnte mit Dokumenten Fragen zu Verträgen und Geldsummen aufwerfen. Einwohner könnten Rechenschaft und Aufklärung fordern."],
+ ["Nineveh und Mossul","In Nineveh könnte ein großer Brand in einem Lager- oder Gewerbegebiet ausbrechen. Eine Untersuchung der Sicherheitsstandards und Genehmigungen wäre denkbar. In Mossul könnten starke Regenfälle plötzliche Überschwemmungen verursachen, die Wohngebiete und Straßen beeinträchtigen und Fragen zur Entwässerung aufwerfen."],
+ ["Salah ad-Din und Diyala","Eine Explosion in Salah ad-Din könnte zu erhöhter Alarmbereitschaft, umfangreichen Sicherheitsoperationen und Festnahmen im Zusammenhang mit einem Sicherheitsfall führen. In Diyala könnte ein Brand auf landwirtschaftlichen Flächen Entschädigungsforderungen und eine Untersuchung nach sich ziehen."],
+ ["Anbar und Grenzübergänge","In Anbar könnten Proteste zu Grenzen, Handel, Schmuggel und den Auswirkungen der Grenzübergänge auf die Bevölkerung stattfinden. Eine Regierungsdelegation könnte die Forderungen der Einwohner anhören und Maßnahmen zur Kontrolle von Lastwagen und Straßen beschließen."],
+ ["Finanzskandal um eine bekannte irakische Persönlichkeit","Ein Finanzskandal im Zusammenhang mit einer bekannten irakischen Persönlichkeit könnte durch geleakte Dokumente, Stellungnahmen, Dementis und Einwände bekannt werden. Kontrollbehörden könnten Ermittlungen aufnehmen. Dabei könnten Namen von Unternehmen und möglicherweise beteiligten Verantwortlichen auftauchen."],
+ ["Ermordung einer bekannten Persönlichkeit vor Ort","Die Ermordung einer bekannten lokalen Persönlichkeit könnte die öffentliche Meinung erschüttern und Forderungen nach Aufklärung und Rechenschaft auslösen. Während der Ermittlungen könnten neue Informationen bekannt werden. Dies wäre eine Bewährungsprobe für Sicherheitsbehörden und Justiz, begleitet von Sorgen über weitere Angriffe auf Persönlichkeiten des öffentlichen Lebens."],
+ ["Tod einer bekannten irakischen Persönlichkeit","Der Tod einer bekannten irakischen Persönlichkeit unter ungeklärten Umständen könnte eine breite Debatte auslösen. Widersprüchliche Darstellungen und Forderungen der Familie nach Klarheit wären möglich. Die Öffentlichkeit könnte auf die Ergebnisse der Untersuchung warten, während zahlreiche Informationen verbreitet werden."],
+ ["Proteste und Regierungsentscheidungen","Wegen eines Finanzthemas oder einer Regierungsentscheidung, die Bürger betrifft, könnten große Demonstrationen stattfinden. In Bagdad könnten Menschen zusammenkommen, während es in Basra und Nadschaf Proteste gibt. Gefordert werden könnten die Aufhebung oder Änderung der Entscheidung und eine Überprüfung ihrer Folgen."],
+ ["Entwicklungen im Süden des Irak","An einem Handels- oder Industriestandort im Süden könnte ein großer Brand ausbrechen, woraufhin Entschädigungen gefordert werden. In Maysan könnten Proteste wegen Wasser und öffentlicher Dienstleistungen stattfinden und staatliche Maßnahmen nach sich ziehen. Ein Gerichts- oder Verwaltungsthema in Dhi Qar könnte ebenfalls Unmut und öffentliche Versammlungen auslösen."],
+ ["Überschwemmungen, Staub und Wasserknappheit","Starke Regenfälle könnten in Nineveh und Salah ad-Din Überschwemmungen verursachen und Straßen beeinträchtigen. Eine Staubwelle könnte Bagdad, Anbar und den Süden treffen und Luftverkehr sowie Transport stören. Wasserknappheit und Versalzung im Süden könnten sich verschärfen und Proteste von Landwirten auslösen."],
+ ["Stromversorgung und Energie","Ein größerer Defekt in einem Kraftwerk oder einer Übertragungsleitung könnte weitreichende Stromausfälle verursachen. Vorwürfe, Stellungnahmen und eine unabhängige technische Untersuchung könnten folgen. Ein neues Energieabkommen mit einem ausländischen Partner könnte wegen Kosten und Bedingungen auf Widerstand stoßen und zum politischen Streitpunkt werden."],
+ ["Regionales Sicherheitstreffen","Eine irakische Militärdelegation könnte an einem regionalen Treffen mit Vertretern benachbarter Staaten teilnehmen. Themen könnten Grenzsicherheit, die Überwachung militärischer Bewegungen und die Verhinderung einer Ausweitung von Konflikten auf den Irak sein. Weitere Besuche, Gespräche und Meinungsverschiedenheiten über die Umsetzung könnten folgen."],
+ ["Jahresende","Gegen Jahresende könnte eine unerwartete Sicherheitsentwicklung mehrere Ereignisse verbinden: eine Sicherheitswarnung, ein Militärtreffen, Reisehinweise und politische Erklärungen. Bagdad könnte im Mittelpunkt stehen, während die Grenzen überwacht und Flughäfen sowie Botschaften besonders vorsichtig bleiben. Es könnte ein schwieriges Jahr werden, dessen Folgen lange spürbar sind."]
+ ]
 }
-];
+};
 
-function renderEntries(){
- const sections=["security","cities","public","weather"];
- sections.forEach(section=>{
-  const target=document.getElementById(section+"Content");
-  target.replaceChildren();
-  entries.filter(item=>item.section===section).forEach(item=>{
+function setLanguage(lang){
+ const t=translations[lang];
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const key=el.dataset.i18n;
+  el.textContent=t[key];
+ });
+ ["ar","en","de"].forEach(x=>{
+  document.getElementById("btn-"+x).classList.toggle("active",x===lang);
+ });
+ const main=document.getElementById("mainContent");
+ main.innerHTML="";
+ let index=0;
+ t.sections.forEach((section,sectionIndex)=>{
+  const heading=document.createElement("h2");
+  heading.className="section-title";
+  heading.textContent=section;
+  main.appendChild(heading);
+  const grid=document.createElement("div");
+  grid.className="grid";
+  const start=sectionIndex*7;
+  const end=sectionIndex===3?t.cards.length:start+7;
+  t.cards.slice(start,end).forEach(card=>{
+   index++;
    const article=document.createElement("article");
-   article.className="prediction";
-   const heading=document.createElement("h3");
-   const paragraph=document.createElement("p");
-   heading.textContent=item.title;
-   paragraph.textContent=item.text;
-   article.append(heading,paragraph);
-   target.appendChild(article);
+   article.className="card";
+   const h=document.createElement("h3");
+   h.textContent=index+". "+card[0];
+   const p=document.createElement("p");
+   p.textContent=card[1];
+   article.append(h,p);
+   grid.appendChild(article);
   });
- }
- );
+  main.appendChild(grid);
+ });
 }
-renderEntries();
+setLanguage("ar");
 
 function updateClock(){
- const now=new Date();
- const formatted=new Intl.DateTimeFormat("ar-IQ",{
+ document.getElementById("clock").textContent=
+ new Intl.DateTimeFormat("en-GB",{
   timeZone:"Asia/Baghdad",
-  weekday:"long",
-  year:"numeric",
-  month:"long",
-  day:"numeric",
-  hour:"2-digit",
-  minute:"2-digit",
-  second:"2-digit"
- }).format(now);
- document.getElementById("introClock").textContent="توقيت بغداد • "+formatted;
- document.getElementById("baghdadClock").textContent="توقيت بغداد: "+formatted;
+  hour:"2-digit",minute:"2-digit",second:"2-digit",
+  hour12:false
+ }).format(new Date());
 }
 updateClock();
 setInterval(updateClock,1000);
 
 let remaining=20;
-const progress=document.getElementById("progress");
-const countdown=document.getElementById("countdown");
-
-const timer=setInterval(()=>{
+const count=document.getElementById("count");
+const bar=document.getElementById("bar");
+const introTimer=setInterval(()=>{
  remaining--;
- progress.style.width=((20-remaining)/20*100)+"%";
- countdown.textContent="سيبدأ العرض بعد "+remaining+" ثانية";
-
+ count.textContent=remaining;
+ bar.style.width=((20-remaining)/20*100)+"%";
  if(remaining<=0){
-  clearInterval(timer);
-  document.getElementById("intro").classList.add("hidden");
-  document.getElementById("site").classList.remove("hidden");
-  window.scrollTo(0,0);
+  clearInterval(introTimer);
+  document.getElementById("intro").classList.add("hide");
  }
 },1000);
 </script>
 </body>
 </html>
+```
