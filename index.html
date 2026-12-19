@@ -5,555 +5,524 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#070b18">
-<title>ELIAS SPIRIT – توقعات إلياس الشخصية 2027</title>
-
+<title>توقعات إلياس الشخصية 2027</title>
 <style>
 :root{
-  --gold:#e5c477;
-  --gold2:#ffe6a3;
-  --bg:#070b18;
-  --panel:rgba(13,20,39,.88);
-  --muted:#b9c1d3;
+  --bg:#070b18;--panel:#111a2e;--gold:#e5c477;--gold2:#ffe6a3;
+  --text:#f4f0e7;--muted:#b9c1d0;--line:rgba(229,196,119,.25);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;
-  color:#f5f2e9;
-  background:var(--bg);
-  font-family:Tahoma,Arial,sans-serif;
-  min-height:100vh;
-  overflow-x:hidden;
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Tahoma,Arial,sans-serif;line-height:1.9;min-height:100vh;
+ overflow-x:hidden;
 }
 body:before{
-  content:"";
-  position:fixed;inset:-40%;
-  z-index:-3;
-  background:
-    radial-gradient(ellipse at 20% 30%,rgba(38,70,130,.35),transparent 40%),
-    radial-gradient(ellipse at 80% 70%,rgba(126,79,31,.2),transparent 38%),
-    radial-gradient(ellipse at 50% 50%,rgba(24,36,72,.5),transparent 55%);
-  animation:sky 18s ease-in-out infinite alternate;
+ content:"";position:fixed;inset:-30%;z-index:-2;
+ background:
+ radial-gradient(ellipse at 20% 20%,rgba(33,76,130,.32),transparent 40%),
+ radial-gradient(ellipse at 80% 65%,rgba(132,91,35,.18),transparent 38%),
+ radial-gradient(ellipse at 50% 100%,rgba(42,65,112,.25),transparent 40%);
+ animation:sky 16s ease-in-out infinite alternate;
 }
 body:after{
-  content:"";
-  position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background-image:
-    radial-gradient(1px 1px at 10% 20%,#fff,transparent),
-    radial-gradient(2px 2px at 80% 35%,#e5c477,transparent),
-    radial-gradient(1px 1px at 45% 80%,#fff,transparent),
-    radial-gradient(1px 1px at 65% 12%,#fff,transparent),
-    radial-gradient(2px 2px at 25% 65%,#e5c477,transparent);
-  background-size:300px 300px;
-  opacity:.45;
-  animation:stars 35s linear infinite;
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background-image:radial-gradient(2px 2px at 15% 20%,#fff8 50%,transparent),
+ radial-gradient(1px 1px at 75% 30%,#fff8 50%,transparent),
+ radial-gradient(2px 2px at 45% 80%,#fff7 50%,transparent),
+ radial-gradient(1px 1px at 90% 85%,#fff8 50%,transparent);
+ background-size:250px 250px;animation:stars 35s linear infinite;
 }
-@keyframes sky{to{transform:translate(5%,3%) scale(1.12);filter:hue-rotate(25deg)}}
-@keyframes stars{to{transform:translateY(-100px)}}
-@keyframes pulse{50%{opacity:.55;transform:scale(1.04)}}
-@keyframes flash{0%,94%,100%{opacity:0}95%{opacity:.9}96%{opacity:.1}97%{opacity:.7}}
+@keyframes sky{to{transform:translate(5%,3%) scale(1.12)}}
+@keyframes stars{to{background-position:250px 500px}}
+@keyframes pulse{50%{box-shadow:0 0 35px #e5c47755}}
+@keyframes flash{0%,94%,100%{opacity:0}95%{opacity:.5}96%{opacity:0}97%{opacity:.25}}
 @keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-header{
-  position:sticky;top:0;z-index:10;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:12px;padding:13px 5%;
-  background:rgba(5,9,20,.88);
-  border-bottom:1px solid rgba(229,196,119,.25);
-  backdrop-filter:blur(14px);
-}
-.logo{color:var(--gold);font-weight:bold;letter-spacing:2px}
-.langs{display:flex;gap:7px}
-button{
-  font:inherit;cursor:pointer;
-}
-.langs button,.small-btn{
-  background:transparent;color:var(--gold);
-  border:1px solid rgba(229,196,119,.5);
-  border-radius:20px;padding:7px 13px;
-}
-.langs button.active{background:var(--gold);color:#171421}
-.clock{
-  text-align:center;color:var(--gold2);
-  font-size:14px;line-height:1.8;
-}
-.page{
-  width:min(950px,92%);
-  margin:35px auto 70px;
-  animation:fade .7s ease both;
-}
-.hero{
-  text-align:center;padding:45px 20px 30px;
-}
-.kicker{
-  color:var(--gold);letter-spacing:4px;
-  font-size:12px;margin-bottom:15px;
-}
-h1{
-  color:var(--gold2);
-  font-size:clamp(29px,6vw,52px);
-  line-height:1.4;margin:8px 0;
-  text-shadow:0 0 25px rgba(229,196,119,.2);
-}
-.subtitle{color:var(--muted);font-size:17px;line-height:1.9}
-.panel{
-  background:var(--panel);
-  border:1px solid rgba(229,196,119,.25);
-  border-radius:22px;padding:28px;
-  box-shadow:0 15px 55px rgba(0,0,0,.28);
-  margin:22px 0;
-}
-.entry{max-width:570px;margin:15px auto;text-align:center}
-.entry input{
-  width:100%;padding:16px;border-radius:12px;
-  border:1px solid rgba(229,196,119,.5);
-  background:#080e1d;color:white;
-  font-size:17px;text-align:center;outline:none;
-}
-.entry input:focus{border-color:var(--gold)}
-.main-btn{
-  margin-top:17px;padding:14px 30px;
-  color:#171421;background:linear-gradient(120deg,var(--gold),var(--gold2));
-  border:0;border-radius:30px;font-weight:bold;
-  box-shadow:0 5px 25px rgba(229,196,119,.18);
-}
-.main-btn:hover{transform:translateY(-2px)}
-.note{font-size:13px;color:var(--muted);line-height:1.8}
+*{scroll-margin-top:100px}
 .hidden{display:none!important}
-#loadingPage,#readyPage,#predictionsPage{display:none}
-.loader{
-  width:68px;height:68px;border-radius:50%;
-  border:3px solid rgba(229,196,119,.15);
-  border-top-color:var(--gold);
-  animation:spin 1s linear infinite;margin:25px auto;
+header{
+ position:sticky;top:0;z-index:20;background:#080d1bea;
+ border-bottom:1px solid var(--line);backdrop-filter:blur(14px);
+ padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
-.progress{
-  height:9px;background:#1b2338;border-radius:20px;
-  overflow:hidden;margin:22px 0;
+.brand{font-weight:bold;color:var(--gold);font-size:17px}
+.clock{font-size:13px;color:var(--muted);text-align:center}
+.langs{display:flex;gap:6px}
+button{
+ cursor:pointer;border:1px solid var(--line);border-radius:12px;
+ background:#18233a;color:var(--text);padding:10px 15px;font:inherit;
+ transition:.2s;
 }
-.progress span{
-  display:block;height:100%;width:0%;
-  background:linear-gradient(90deg,#9b7536,var(--gold2));
-  transition:width .2s linear;
+button:hover{border-color:var(--gold);transform:translateY(-1px)}
+button.primary{background:linear-gradient(120deg,#b58a3d,#f1d58e);color:#17120a;font-weight:bold;border:0}
+.langs button{padding:6px 11px;font-size:13px}
+.langs button.active{background:var(--gold);color:#15110a}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:35px 16px}
+.panel{
+ width:min(760px,100%);background:linear-gradient(145deg,#111b30ed,#0c1325f2);
+ border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,48px);
+ box-shadow:0 20px 70px #0008;animation:fade .7s ease;
 }
-.wait-joke{color:var(--gold2);min-height:55px;line-height:1.8}
-.wait-status{color:var(--muted);font-size:14px}
-#readyPage{text-align:center;min-height:65vh;justify-content:center;align-items:center;position:relative;overflow:hidden}
-#readyPage.show{display:flex}
-.lightning{
-  position:absolute;inset:0;background:#dce8ff;
-  opacity:0;pointer-events:none;animation:flash 5s infinite;
+.center{text-align:center}
+.eyebrow{color:var(--gold);letter-spacing:2px;font-size:13px}
+h1,h2,h3{line-height:1.5}
+h1{font-size:clamp(28px,6vw,48px);color:var(--gold2);margin:10px 0}
+h2{color:var(--gold);font-size:25px}
+p{color:#e1e4eb}
+.muted{color:var(--muted)}
+input{
+ width:100%;padding:15px;border-radius:12px;border:1px solid var(--line);
+ background:#080f20;color:white;font:inherit;margin:12px 0 18px;
 }
-.ready-content{position:relative;z-index:1}
-.ready-title{font-size:clamp(27px,6vw,43px);color:var(--gold2);line-height:1.7}
-#predictionsPage{animation:fade .8s ease}
-.welcome{
-  text-align:center;color:var(--gold2);
-  font-size:22px;margin:20px 0;
+input:focus{outline:2px solid #e5c47788}
+.bigclock{font-size:22px;color:var(--gold2);margin:10px}
+.progress{height:10px;background:#26334a;border-radius:20px;overflow:hidden;margin:22px 0}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#9e742d,#ffe6a3);transition:width .2s}
+.joke{min-height:65px;color:var(--gold2);font-size:18px;margin:18px 0}
+.lightning{position:fixed;inset:0;background:#dcecff;pointer-events:none;z-index:30;opacity:0;animation:flash 5s infinite}
+#stormScreen{background:radial-gradient(ellipse at 50% 20%,#263d5b,#080b17 70%)}
+#site{display:none}
+.hero{padding:45px 18px 25px;text-align:center;max-width:950px;margin:auto}
+.hero p{max-width:760px;margin:10px auto;color:var(--muted)}
+.section-nav{
+ position:sticky;top:65px;z-index:15;background:#0b1222f2;
+ border-block:1px solid var(--line);padding:10px 12px;
+ display:flex;gap:8px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;
 }
+.section-nav button{flex:0 0 auto;font-size:13px;padding:8px 13px}
+main{width:min(1000px,94%);margin:25px auto 70px}
 .chapter{
-  margin:25px 0;padding:25px;
-  border-radius:18px;
-  background:rgba(13,20,39,.83);
-  border:1px solid rgba(229,196,119,.2);
+ background:linear-gradient(145deg,#111b30f2,#0c1426f5);
+ border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,36px);
+ margin:22px 0;animation:fade .5s ease;
 }
-.chapter h2{
-  color:var(--gold);font-size:24px;
-  border-bottom:1px solid rgba(229,196,119,.25);
-  padding-bottom:14px;line-height:1.6;
-}
-.chapter h3{color:var(--gold2);font-size:19px;margin-top:25px}
-.chapter p{
-  color:#e0e4ed;font-size:16px;
-  line-height:2.05;margin:14px 0;
-}
-.tag{
-  display:inline-block;color:var(--gold);
-  border:1px solid rgba(229,196,119,.35);
-  border-radius:30px;padding:5px 12px;font-size:12px;
-}
-footer{
-  text-align:center;color:var(--muted);
-  font-size:13px;line-height:2;
-  padding:35px 15px;border-top:1px solid rgba(229,196,119,.2);
-}
-.flash-overlay{
-  position:fixed;inset:0;background:#000;z-index:50;
-  opacity:0;pointer-events:none;transition:opacity .7s;
-}
-.flash-overlay.on{opacity:1}
-[dir="ltr"] .chapter{text-align:left}
-[dir="ltr"] .chapter h2{border-bottom:1px solid rgba(229,196,119,.25)}
+.chapter h2{border-bottom:1px solid var(--line);padding-bottom:12px}
+.chapter h3{color:var(--gold2);font-size:19px;margin-top:27px}
+.chapter p{margin:12px 0}
+.backtop{display:block;margin:22px auto}
+footer{text-align:center;padding:30px 15px;color:var(--muted);border-top:1px solid var(--line);font-size:13px}
+.notice{color:var(--gold2);font-size:13px}
 @media(max-width:600px){
-  header{padding:10px 3%;flex-wrap:wrap}
-  .logo{font-size:13px}
-  .clock{font-size:12px}
-  .page{width:94%;margin-top:15px}
-  .panel,.chapter{padding:19px}
-  .chapter p{font-size:15px}
+ header{flex-wrap:wrap;justify-content:center}
+ .section-nav{top:100px}
+ .clock{order:3;width:100%}
+ .panel{border-radius:17px}
 }
 </style>
 </head>
-
 <body>
-<header>
-  <div class="logo">ELIAS SPIRIT</div>
-  <div class="clock" id="clock">--:--:--</div>
-  <div class="langs">
-    <button id="arBtn" class="active" onclick="setLanguage('ar')">عربي</button>
-    <button id="deBtn" onclick="setLanguage('de')">Deutsch</button>
-  </div>
+<div class="lightning"></div>
+
+<header id="topHeader" class="hidden">
+ <div class="brand" data-i18n="brand">إلياس سبيريت 2027</div>
+ <div class="clock" id="clock">--:--:--</div>
+ <div class="langs">
+  <button id="arBtn" class="active" onclick="setLanguage('ar')">العربية</button>
+  <button id="deBtn" onclick="setLanguage('de')">Deutsch</button>
+ </div>
 </header>
 
-<main class="page" id="entryPage">
-  <section class="hero">
-    <div class="kicker">ELIAS SPIRIT · 2027</div>
-    <h1 data-ar="توقعات إلياس الشخصية 2027" data-de="ELIAS' PERSÖNLICHE VORHERSAGEN 2027">توقعات إلياس الشخصية 2027</h1>
-    <p class="subtitle" data-ar="افتح صفحة عام 2027، واكتشف الملفات والأحداث التي يتناولها إلياس." data-de="Entdecke die Themen und Ereignisse, die Elias für das Jahr 2027 beschreibt.">افتح صفحة عام 2027، واكتشف الملفات والأحداث التي يتناولها إلياس.</p>
+<section id="entryScreen" class="screen">
+ <div class="panel center">
+  <div class="eyebrow" data-i18n="eyebrow">ELIAS SPIRIT · 2027</div>
+  <h1 data-i18n="mainTitle">توقعات إلياس الشخصية 2027</h1>
+  <p data-i18n="intro">افتح صفحتك الخاصة، واكتشف توقعات إلياس الشخصية لعام 2027.</p>
+  <div class="bigclock" id="entryClock">--:--:--</div>
+  <p class="muted" id="greeting">أهلاً وسهلاً</p>
+  <label for="visitorName" data-i18n="nameLabel">شو بتحب نناديك؟</label>
+  <input id="visitorName" maxlength="24" autocomplete="nickname" placeholder="اكتب اسمك أو لقبك">
+  <button class="primary" style="width:100%" onclick="startWaiting()" data-i18n="enter">ادخل إلى التوقعات</button>
+  <p class="notice" data-i18n="onlyName">ما في داعي لأي معلومات شخصية إضافية.</p>
+  <div class="langs" style="justify-content:center;margin-top:15px">
+   <button id="entryAr" class="active" onclick="setLanguage('ar')">العربية</button>
+   <button id="entryDe" onclick="setLanguage('de')">Deutsch</button>
+  </div>
+ </div>
+</section>
+
+<section id="waitingScreen" class="screen hidden">
+ <div class="panel center">
+  <div class="eyebrow" data-i18n="loadingTitle">تحضير الصفحة</div>
+  <h2 data-i18n="waitHeading">لحظات يا صديقي...</h2>
+  <div class="bigclock" id="waitClock">--:--:--</div>
+  <p id="waitGreeting"></p>
+  <p id="waitMessage" class="joke"></p>
+  <div class="progress"><span id="progressBar"></span></div>
+  <p id="progressText">0%</p>
+  <p class="muted" data-i18n="waitExact">إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية</p>
+ </div>
+</section>
+
+<section id="stormScreen" class="screen hidden">
+ <div class="panel center">
+  <div class="eyebrow">ELIAS SPIRIT · 2027</div>
+  <h1 data-i18n="readyTitle">هلق تقدر تقرأ التوقعات، تفضل</h1>
+  <p id="readyName"></p>
+  <button class="primary" onclick="showPredictions()" data-i18n="openPredictions">افتح التوقعات</button>
+ </div>
+</section>
+
+<div id="site">
+ <div class="hero">
+  <div class="eyebrow">ELIAS SPIRIT · 2027</div>
+  <h1 data-i18n="mainTitle">توقعات إلياس الشخصية 2027</h1>
+  <p id="welcomeName"></p>
+  <p data-i18n="heroIntro">قراءة عامة لأبرز الملفات والأحداث التي قد تشغل العالم خلال عام 2027.</p>
+ </div>
+
+ <nav class="section-nav" id="sectionNav" aria-label="Prediction sections">
+  <button onclick="goTo('general')" data-i18n="navGeneral">التوقعات العامة</button>
+  <button onclick="goTo('scandals')" data-i18n="navScandals">الفضائح والصدمات</button>
+  <button onclick="goTo('security')" data-i18n="navSecurity">الأحداث الأمنية</button>
+  <button onclick="goTo('regions')" data-i18n="navRegions">الدول والمناطق</button>
+  <button onclick="goTo('economy')" data-i18n="navEconomy">الاقتصاد والمناخ</button>
+ </nav>
+
+ <main>
+  <section class="chapter" id="general">
+   <h2 data-i18n="generalTitle">التوقعات العامة لعام 2027</h2>
+   <div data-lang="ar">
+    <p>يا ترى شو مخبّيلنا عام 2027؟ إلياس بشوف إنو هالسنة ممكن تكون مليانة مفاجآت وتغييرات كبيرة، ورح تتداخل فيها الملفات السياسية والأمنية والاقتصادية والمناخية. في دول رح تواجه ضغوط داخلية، وحكومات رح تضطر تاخد قرارات صعبة، وشخصيات معروفة رح ترجع إلى الواجهة بسبب خلافات أو تسريبات أو تغييرات بمواقع المسؤولية.</p>
+    <p>على المستوى الدولي، رح يبقى التوتر بين القوى الكبرى حاضر، ورح نشهد مفاوضات وضغوط متبادلة حول الحروب والحدود والتجارة والطاقة. بعض الأزمات ممكن تهدأ لفترة، لكن ملفات تانية رح ترجع تنفتح بطريقة مفاجئة وتفرض نفسها على الأخبار.</p>
+    <p>إلياس بشوف إنو عام 2027 ممكن يحمل تغييرات سياسية داخل عدد من الدول، واستقالات أو تعديلات حكومية، وخلافات بين مؤسسات رسمية. وفي دول رح تشهد احتجاجات مرتبطة بالغلاء والبطالة والخدمات، بينما رح تحاول الحكومات تقديم حلول اقتصادية وإصلاحات لاحتواء الغضب الشعبي.</p>
+    <p>رح يكون في اهتمام كبير بأخبار الشخصيات السياسية المعروفة، ومن بينها دونالد ترامب وفلاديمير بوتين وفولوديمير زيلينسكي وبنيامين نتنياهو ورجب طيب أردوغان وشي جين بينغ. إلياس بشوف إنو قرارات هالشخصيات ومواقفها رح تترك تأثيراً على النقاش الدولي، خصوصاً بملفات الأمن والعلاقات الخارجية.</p>
+    <p>وبالشرق الأوسط، رح تبقى ملفات لبنان وسوريا والعراق وإيران وإسرائيل حاضرة بقوة. الحدود والتفاهمات الإقليمية والاقتصاد وإعادة الإعمار والطاقة رح تكون من أبرز المواضيع، مع تحركات دبلوماسية ومحاولات لتخفيف التوتر، مقابل أحداث مفاجئة ممكن تعيد بعض الملفات إلى نقطة الصفر.</p>
+    <p>أما أوروبا، فرح تواجه تحديات اقتصادية وسياسية، خصوصاً بموضوع الطاقة والهجرة والصناعة وتكاليف المعيشة. وفي دول ممكن تشهد احتجاجات وإضرابات وتغييرات حكومية، بينما رح تحاول المؤسسات الأوروبية المحافظة على الاستقرار والتنسيق بين الدول.</p>
+    <p>وعلى مستوى العالم، رح يكون في تركيز على الأمن الغذائي والمياه والتغير المناخي، مع موجات حر وجفاف وفيضانات وحرائق بمناطق مختلفة. هالأحداث رح تطرح أسئلة عن جاهزية المدن والبنية التحتية وقدرة الحكومات على حماية السكان.</p>
+    <p>الخلاصة إنو 2027 ممكن تكون سنة تغيّر بالموازين، مش بالضرورة بسبب حدث واحد، بل بسبب تراكم ملفات سياسية واقتصادية وأمنية. والسؤال الأهم: أي دولة رح تنجح بتجاوز أزماتها، وأي ملف رح يتحول إلى المفاجأة الأكبر؟</p>
+   </div>
+   <div data-lang="de" class="hidden">
+    <p>Was wird das Jahr 2027 bringen? Elias sieht ein Jahr voller möglicher Überraschungen und Veränderungen. Politische, sicherheitspolitische, wirtschaftliche und klimatische Themen könnten sich überschneiden. Einige Staaten werden möglicherweise mit innenpolitischem Druck konfrontiert, während Regierungen schwierige Entscheidungen treffen müssen.</p>
+    <p>International könnten die Spannungen zwischen großen Mächten anhalten. Verhandlungen und gegenseitiger Druck könnten sich um Kriege, Grenzen, Handel und Energie drehen. Manche Krisen könnten vorübergehend nachlassen, während andere unerwartet wieder in den Mittelpunkt rücken.</p>
+    <p>In mehreren Ländern könnten politische Veränderungen, Rücktritte, Regierungsumbildungen und Konflikte zwischen staatlichen Institutionen eine Rolle spielen. Proteste wegen hoher Lebenshaltungskosten, Arbeitslosigkeit und mangelnder öffentlicher Dienstleistungen könnten ebenfalls zunehmen.</p>
+    <p>Die Entscheidungen bekannter Politiker wie Donald Trump, Wladimir Putin, Wolodymyr Selenskyj, Benjamin Netanjahu, Recep Tayyip Erdoğan und Xi Jinping könnten die internationale Debatte beeinflussen, insbesondere in den Bereichen Sicherheit und Außenpolitik.</p>
+    <p>Im Nahen Osten bleiben Libanon, Syrien, Irak, Iran und Israel wichtige Themen. Grenzfragen, regionale Absprachen, Wirtschaft, Wiederaufbau und Energie könnten die Nachrichten prägen. Diplomatische Bemühungen zur Entspannung könnten neben unerwarteten Entwicklungen stehen.</p>
+    <p>Europa könnte wirtschaftliche und politische Herausforderungen erleben, besonders bei Energie, Migration, Industrie und Lebenshaltungskosten. Auch Streiks, Proteste und Regierungsveränderungen sind denkbar.</p>
+    <p>Weltweit könnten Ernährungssicherheit, Wasserknappheit und Klimawandel stärker in den Fokus rücken. Hitzewellen, Dürren, Überschwemmungen und Waldbrände könnten die Widerstandsfähigkeit von Städten und Infrastruktur auf die Probe stellen.</p>
+    <p>Insgesamt könnte 2027 ein Jahr der Verschiebungen werden – nicht unbedingt wegen eines einzigen Ereignisses, sondern durch das Zusammentreffen vieler politischer, wirtschaftlicher und sicherheitspolitischer Entwicklungen.</p>
+   </div>
   </section>
 
-  <div class="panel entry">
-    <div class="tag" data-ar="الدخول الشخصي" data-de="Persönlicher Zugang">الدخول الشخصي</div>
-    <h2 data-ar="شو بتحب نناديك؟" data-de="Wie dürfen wir dich nennen?">شو بتحب نناديك؟</h2>
-    <p class="note" data-ar="اكتب اسمك أو اللقب اللي بتحب يظهر مع التوقعات." data-de="Gib deinen Namen oder Spitznamen ein.">اكتب اسمك أو اللقب اللي بتحب يظهر مع التوقعات.</p>
-    <input id="visitorName" maxlength="28" autocomplete="nickname" placeholder="اكتب اسمك هون">
-    <button class="main-btn" onclick="startExperience()" data-ar="ابدأ الرحلة" data-de="Jetzt starten">ابدأ الرحلة</button>
-    <p class="note" data-ar="ما في داعي لأي معلومات شخصية إضافية." data-de="Weitere persönliche Angaben sind nicht erforderlich.">ما في داعي لأي معلومات شخصية إضافية.</p>
-  </div>
-</main>
-
-<section class="page panel" id="loadingPage">
-  <div class="hero">
-    <div class="kicker">ELIAS SPIRIT · 2027</div>
-    <h1 data-ar="لحظات قبل فتح التوقعات" data-de="Einen Moment vor dem Start">لحظات قبل فتح التوقعات</h1>
-    <div class="loader"></div>
-    <p class="wait-status" id="loadingMessage">إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية</p>
-    <div class="progress"><span id="progressBar"></span></div>
-    <p class="wait-joke" id="joke">إلياس عم يفتّش على ملف 2027... شكله حاطّه بين ملفات 2026!</p>
-    <p class="wait-status" id="seconds">25</p>
-  </div>
-</section>
-
-<section class="page panel" id="readyPage">
-  <div class="lightning"></div>
-  <div class="ready-content">
-    <div class="kicker">ELIAS SPIRIT · 2027</div>
-    <div class="ready-title" id="readyText">هلق تقدر تقرأ التوقعات، تفضل</div>
-    <p class="subtitle" id="readyGreeting"></p>
-    <button class="main-btn" onclick="openPredictions()" data-ar="افتح التوقعات" data-de="Vorhersagen öffnen">افتح التوقعات</button>
-  </div>
-</section>
-
-<section class="page" id="predictionsPage">
-  <div class="hero">
-    <div class="kicker">ELIAS SPIRIT · 2027</div>
-    <h1 data-ar="توقعات إلياس الشخصية 2027" data-de="ELIAS' PERSÖNLICHE VORHERSAGEN 2027">توقعات إلياس الشخصية 2027</h1>
-    <p class="welcome" id="personalWelcome"></p>
-    <p class="subtitle" id="todayGreeting"></p>
-  </div>
-
-  <article class="chapter">
-    <span class="tag">01 · 2027</span>
-    <h2>توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
-
-    <p>رح تكون سنة 2027 سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشكّ بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.</p>
-
+  <section class="chapter" id="scandals">
+   <h2 data-i18n="scandalsTitle">2027 – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
+   <div data-lang="ar">
+    <p>رح تكون سنة 2027 سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشك بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.</p>
     <p>رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية.</p>
-
     <p>رح نشهد تسريبات محرجة لشخصيات نافذة، ورح يكون في تسجيلات ووثائق رح تعمل بلبلة، بس مش كل شي رح ينتشر رح يكون صحيح، ورح يصير في معركة كبيرة لإثبات الحقيقة وكشف التزوير.</p>
-
     <p>رح يكون في دولة رح تتعرّض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة بتقلب حسابات الناس، وممكن نشوف احتجاجات واسعة بسبب الغلاء وتراجع القدرة الشرائية.</p>
-
     <p>رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. وفي احتمال إنو بعض الملفات توصل إلى المحاكم وتتحول لقضايا رأي عام.</p>
-
     <p>رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصاً بعد انكشاف أساليب جديدة لجمع بيانات الناس ومراقبة نشاطهم. ورح ينطرح سؤال خطير: هل صار الإنسان مكشوف أكتر مما بيتخيّل؟</p>
-
     <p>رح نشهد أزمة ثقة بالإعلام، لأنو ممكن تنتشر مواد مصوّرة ومقاطع صوتية مفبركة بطريقة احترافية، وتكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها.</p>
-
     <p>رح يكون في صراع كبير على الذكاء الاصطناعي، ومش بس على مين بيطوّره، بل على مين بيملك المعلومات، ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر.</p>
-
     <p>رح نشهد توتراً بين دول بسبب النفط والغاز والممرات البحرية، وممكن تتحول حركة السفن والتجارة إلى ورقة ضغط، وتنعكس الأزمة على أسعار المحروقات والمواد الأساسية.</p>
-
     <p>رح يكون في ملف دولي حساس متعلق بالحروب والتسليح، ورح تنفتح أسئلة عن صفقات ومعدات وتقنيات وصلت إلى جهات ما كان مفروض توصلها. وهالملف ممكن يعمل إحراج لأكتر من طرف.</p>
-
     <p>رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات.</p>
-
     <p>رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية.</p>
-
     <p>رح ينفتح جدل حساس حول الثروات الطبيعية، ومين إلو الحق يستفيد منها، خصوصاً المياه والمعادن والطاقة. ورح نشهد خلافات بين دول ومجتمعات محلية بسبب مشاريع استثمارية كبيرة.</p>
-
     <p>رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تعتبر قوية، ورح نشهد أسئلة حول الديون والودائع والاستثمارات، ومخاوف من تأثير أي انهيار مالي على حياة الناس.</p>
-
     <p>رح يكون في فضيحة مرتبطة بعالم المشاهير، مش بس من الناحية الشخصية، بل ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. ورح يصير في انقسام بين جمهور يطالب بالمحاسبة وجمهور يعتبر إنو في استهداف.</p>
-
     <p>رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية ليصل إلى سؤال مين عنده سلطة أكبر: الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟</p>
-
     <p>رح يكون في جدل حول استخدام التكنولوجيا في المدارس والجامعات، وممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم والتعليم التقليدية.</p>
-
     <p>رح نشهد ملفات بيئية خطيرة ترجع إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. وفي مناطق ممكن يطالب سكانها بتحقيقات ومحاسبة بعد ظهور معلومات جديدة.</p>
-
     <p>رح يكون في توتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة، وهالشي رح يثير غضب دول تعتمد على الاستيراد.</p>
-
     <p>رح نشهد جدلاً كبيراً حول الخصوصية والهواتف الذكية، وممكن تطلع معلومات عن طرق جديدة لتحليل سلوك المستخدمين والتنبؤ بتحركاتهم واهتماماتهم، من دون ما يكونوا واعيين بحجم البيانات اللي عم يشاركوها.</p>
-
     <p>رح يكون في ملف قضائي دولي يثير انقساماً واسعاً، لأنو رح تتعارض فيه مصالح الدول مع حقوق الأفراد، ورح نشهد نقاشات حادة حول المحاسبة والعدالة وتطبيق القوانين على الجميع.</p>
-
     <p>رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، وممكن يصير في نقاش كبير حول تجميد الحسابات والرقابة على التحويلات، وحدود سيطرة المؤسسات على أموال الأفراد.</p>
-
     <p>رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصاً بالجينات والبيانات البيولوجية، ورح تنطرح أسئلة عن الخط الأحمر بين التقدم العلمي والتدخل بحياة الإنسان.</p>
-
-    <p>رح نشهد أحداث مناخية قاسية، وفي مناطق رح تواجه فيضانات وحرائق وموجات حرّ غير اعتيادية، ورح ترجع الاتهامات بالتقصير والإهمال إلى الواجهة بعد كل كارثة.</p>
-
+    <p>رح نشهد أحداث مناخية قاسية، وفي مناطق رح تواجه فيضانات وحرائق وموجات حر غير اعتيادية، ورح ترجع الاتهامات بالتقصير والإهمال إلى الواجهة بعد كل كارثة.</p>
     <p>ورح يكون في صراع كبير حول مستقبل الطاقة النووية، بين جهات بتعتبرها ضرورة اقتصادية وجهات بتخاف من مخاطرها، ورح يرجع ملف السلامة والتخزين والنفايات النووية إلى دائرة الجدل.</p>
-
     <p>رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه تغييرات جذرية أو خسائر أو إعادة هيكلة، ورح يكون في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات.</p>
-
     <p>رح يكون في ملف متعلق بالهجرة الرقمية والهوية الإلكترونية، وممكن نشهد نقاشات حول ربط الخدمات الأساسية بالأنظمة الرقمية، ومخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدامها.</p>
-
     <p>رح نشهد قضية عالمية بتتعلق بالتلاعب بالرأي العام، ورح يصير في اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات العامة، وهالشي رح يفتح مواجهة حول مصداقية المنصات.</p>
-
     <p>ورح يكون في سؤال رح يرافق العالم طول السنة: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟</p>
-
     <p>والأخطر إنو سنة 2027 ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل.</p>
-  </article>
+   </div>
+   <div data-lang="de" class="hidden">
+    <p>2027 könnte ein Jahr voller Überraschungen werden. Alte Akten könnten wieder geöffnet werden, vertrauliche Informationen könnten öffentlich diskutiert werden und manche Institutionen könnten unter erheblichen Erklärungsdruck geraten.</p>
+    <p>Ein internationaler Skandal könnte geheime Vereinbarungen und gemeinsame Interessen zwischen Akteuren betreffen, die öffentlich als Gegner auftreten. Dabei könnten auch Personen oder Organisationen erwähnt werden, von denen man es zunächst nicht erwartet hätte.</p>
+    <p>Vertrauliche Dokumente, Aufnahmen und Aussagen könnten für Aufsehen sorgen. Allerdings wäre nicht jede Veröffentlichung automatisch echt. Die Überprüfung von Quellen und die Unterscheidung zwischen authentischen Informationen und Fälschungen könnten zu einem zentralen Thema werden.</p>
+    <p>Ein Staat könnte unter starkem wirtschaftlichem und politischem Druck stehen. Neue Entscheidungen könnten Proteste auslösen, insbesondere wegen steigender Preise und sinkender Kaufkraft.</p>
+    <p>Fragen zu illegal transferiertem Vermögen und umstrittenen Geschäftsabschlüssen könnten erneut in den Mittelpunkt rücken. Einige Vorwürfe könnten Gerichte beschäftigen. Dabei wären Anschuldigungen sorgfältig von nachgewiesenen Tatsachen zu unterscheiden.</p>
+    <p>Technologieunternehmen könnten wegen der Sammlung und Nutzung persönlicher Daten stärker unter Druck geraten. Die Öffentlichkeit könnte zunehmend fragen, wie transparent digitale Dienste tatsächlich mit Nutzerdaten umgehen.</p>
+    <p>Auch das Vertrauen in Medien könnte leiden. Manipulierte Videos und künstlich erzeugte Stimmen könnten politische und gesellschaftliche Debatten beeinflussen, bevor ihre Echtheit überprüft ist.</p>
+    <p>Der Wettbewerb um künstliche Intelligenz könnte sich verschärfen. Dabei ginge es nicht nur um technische Entwicklung, sondern auch um Datenbesitz, Verantwortung und den Einfluss automatisierter Entscheidungen auf Millionen Menschen.</p>
+    <p>Spannungen um Öl, Gas und wichtige Seewege könnten Handel und Energiepreise beeinflussen. Gleichzeitig könnten Fragen zu internationalen Rüstungsgeschäften und zur Kontrolle sensibler Technologien aufkommen.</p>
+    <p>In einigen Ländern könnten neue Regeln für Internetplattformen und soziale Medien diskutiert oder eingeführt werden. Das könnte eine Debatte über Sicherheit, Desinformation, Meinungsfreiheit und staatliche Kontrolle auslösen.</p>
+    <p>Migration, Identität und Bürgerrechte könnten gesellschaftliche Konflikte verstärken. Auch der Zugang zu Wasser, Energie und Bodenschätzen könnte Streit zwischen Staaten und lokalen Gemeinschaften auslösen.</p>
+    <p>Finanzielle Schwierigkeiten könnten Schwächen bisher als stabil geltender Institutionen offenlegen. Schulden, Einlagen und Investitionen könnten erneut Fragen nach dem Schutz privater Ersparnisse aufwerfen.</p>
+    <p>Im Unterhaltungsbereich könnten bekannte Persönlichkeiten wegen geschäftlicher Verträge, finanzieller Interessen oder bezahlter Kampagnen in öffentliche Diskussionen geraten. Vorwürfe wären jedoch nicht mit erwiesener Schuld gleichzusetzen.</p>
+    <p>Große Technologieunternehmen könnten mit Regierungen über Wettbewerb, Daten und die Kontrolle wichtiger digitaler Dienstleistungen streiten. Auch Schulen und Universitäten könnten über den Einsatz digitaler Werkzeuge, Prüfungen und wissenschaftliche Integrität diskutieren.</p>
+    <p>Umweltfragen könnten durch neue Berichte über Verschmutzung und industrielle Schäden erneut Aufmerksamkeit erhalten. Gleichzeitig könnten Exportbeschränkungen für Lebensmittel die Versorgung importabhängiger Staaten belasten.</p>
+    <p>Datenschutz bei Smartphones, digitale Finanzsysteme und die Überwachung von Überweisungen könnten zu wichtigen Debatten werden. Internationale Gerichtsverfahren könnten außerdem Fragen nach Gerechtigkeit und der Gleichheit vor dem Gesetz aufwerfen.</p>
+    <p>Neue Forschungen zu Genetik und biologischen Daten könnten ethische Fragen auslösen. Extreme Wetterereignisse, die Zukunft der Kernenergie und mögliche Veränderungen großer Unternehmen könnten ebenfalls die öffentliche Debatte prägen.</p>
+    <p>Ein weiteres Thema könnte die digitale Identität sein: Wenn öffentliche Dienstleistungen zunehmend online angeboten werden, stellt sich die Frage, wie Menschen ohne ausreichenden Zugang zu Technik einbezogen bleiben.</p>
+    <p>Auch koordinierte Online-Kampagnen und gefälschte Konten könnten das Vertrauen in öffentliche Diskussionen erschüttern. Die zentrale Frage des Jahres könnte lauten: Wer sagt die Wahrheit, wer hält Informationen zurück und wem nützt eine bestimmte Darstellung?</p>
+    <p>2027 könnte damit zu einem Jahr werden, in dem das Image von Institutionen, Unternehmen und politischen Systemen auf die Probe gestellt wird.</p>
+   </div>
+  </section>
 
-  <article class="chapter">
-    <span class="tag">02 · الأمن حول العالم</span>
-    <h2>2027 – سنة الأحداث الأمنية المفاجئة والاستنفار الدولي</h2>
+  <section class="chapter" id="security">
+   <h2 data-i18n="securityTitle">الأحداث الأمنية والاستنفار حول العالم</h2>
+   <div data-lang="ar">
+    <p>إلياس بشوف إنو الملف الأمني رح يكون حاضر بقوة خلال 2027. رح نسمع عن إنذارات أمنية وإخلاء مواقع عامة وتعليق فعاليات وتشديد إجراءات الحماية حول المؤسسات الرسمية. بعض الحوادث ممكن تكون خطيرة، وبعضها ممكن ينتهي بعد ما يتبيّن إنو الإنذار غير مؤكد.</p>
+    <p>بألمانيا، ممكن تشهد إحدى المدن حادثاً أمنياً داخل مؤسسة تعليمية، ويصير إخلاء احترازي للطلاب والعاملين، مع مراجعة إجراءات حماية المدارس وطرق التواصل مع الأهالي.</p>
+    <p>بفرنسا، ممكن يقع حادث أمني في منطقة عامة بمدينة كبرى، فتتدخل فرق الطوارئ وتُغلق بعض الشوارع مؤقتاً، بينما تبدأ التحقيقات وتنتشر معلومات متضاربة على مواقع التواصل.</p>
+    <p>ببريطانيا، ممكن يؤدي إنذار أمني في مرفق نقل رئيسي إلى إخلاء جزء من الموقع وتعليق الخدمات لفترة محدودة، قبل عودة الحركة تدريجياً بعد انتهاء الفحوصات.</p>
+    <p>بإيطاليا وإسبانيا واليونان، ممكن نشهد حوادث أو إنذارات في مواقع تجارية وسياحية، تؤدي إلى إخلاء مؤقت وتشديد الإجراءات خلال التجمعات العامة.</p>
+    <p>ببلجيكا وهولندا، ممكن تتصدر أخبار الأمن الرقمي المشهد، مع اختراقات أو أعطال تستهدف خدمات عامة، وتفتح نقاشاً حول حماية بيانات المواطنين والبنية التحتية الرقمية.</p>
+    <p>بالولايات المتحدة وكندا، ممكن نشهد تهديدات أمنية خلال فعاليات عامة أو حوادث في مناطق مدنية، تتبعها تحقيقات ومراجعة لإجراءات الحماية. وفي بعض الحالات قد تنتشر أخبار غير دقيقة قبل صدور المعلومات الرسمية.</p>
+    <p>بتركيا ومصر والأردن، ممكن نشهد تشديداً أمنياً حول المرافق العامة والمناسبات الكبيرة، مع إلغاء بعض التجمعات أو تأجيلها عند ظهور إنذارات تستدعي التحقق.</p>
+    <p>بلبنان والعراق، رح يبقى الوضع الأمني مرتبطاً بالتطورات الإقليمية والداخلية. ممكن نشهد حوادث متفرقة وتحقيقات وإجراءات حماية إضافية حول المؤسسات العامة، بالتزامن مع دعوات للتهدئة وعدم تداول الأخبار غير المؤكدة.</p>
+    <p>باليابان وكوريا الجنوبية وأستراليا، ممكن تبرز حوادث وإنذارات في مرافق النقل أو الجامعات أو الفعاليات العامة، وتدفع السلطات إلى مراجعة خطط الاستجابة والطوارئ.</p>
+    <p>وبعدد من الدول الأفريقية، ممكن تواجه بعض المدن تحديات أمنية حول مرافق عامة ومؤسسات حكومية ومعابر، مع إجراءات احترازية وتحركات دبلوماسية للحد من التوتر.</p>
+    <p>كمان ممكن نشهد إنذارات كاذبة وأجساماً مشبوهة تؤدي إلى إغلاق مؤقت لبعض المواقع، قبل أن تعلن الجهات المختصة نتائج الفحص. ورح يكون التحدي الأكبر هو منع انتشار الشائعات وحماية الناس من الهلع.</p>
+    <p>المستشفيات والجامعات والمدارس والمراكز التجارية والمطارات ومحطات القطارات رح تكون من الأماكن اللي قد تشهد مراجعة لإجراءات السلامة والطوارئ. ورح يكون في اهتمام أكبر بالتوعية والتواصل السريع مع الجمهور.</p>
+    <p>وبملف الاغتيالات السياسية، ممكن تنتشر خلال السنة أخبار عن تهديدات أو محاولات استهداف مزعومة أو حوادث تطال شخصيات عامة، وتتحول إلى قضايا رأي عام وتحقيقات واسعة. إلياس بشوف إنو حماية الشخصيات العامة وأمن المؤسسات رح يكونوا من أبرز عناوين النقاش السياسي.</p>
+    <p>ورح نسمع عن إغلاق مؤقت لبعض السفارات أو تقليص خدمات قنصلية أو إصدار تحذيرات سفر بسبب توترات أمنية. أما الحدود والمعابر، فممكن تشهد تشديداً أو إغلاقاً مؤقتاً أو تغييرات بإجراءات العبور تبعاً للتطورات السياسية.</p>
+   </div>
+   <div data-lang="de" class="hidden">
+    <p>Die Sicherheitslage könnte 2027 in vielen Ländern ein wichtiges Thema bleiben. Denkbar sind Warnmeldungen, vorsorgliche Evakuierungen öffentlicher Einrichtungen, abgesagte Veranstaltungen und verstärkte Schutzmaßnahmen rund um staatliche Institutionen.</p>
+    <p>In Deutschland könnte ein Vorfall an einer Bildungseinrichtung zu einer vorsorglichen Räumung und einer Überprüfung der Sicherheitsabläufe führen. In Frankreich könnten Ermittlungen nach einem Zwischenfall in einem öffentlichen Bereich die Nachrichten bestimmen.</p>
+    <p>In Großbritannien könnten Warnmeldungen an Verkehrseinrichtungen vorübergehende Einschränkungen auslösen. In Italien, Spanien und Griechenland könnten Sicherheitsvorfälle oder Warnungen an touristischen und kommerziellen Orten zu zeitweisen Evakuierungen führen.</p>
+    <p>In Belgien und den Niederlanden könnten Cyberangriffe oder technische Störungen öffentlicher Dienste die Debatte über Datenschutz und digitale Infrastruktur verstärken.</p>
+    <p>In den USA und Kanada könnten Sicherheitswarnungen bei öffentlichen Veranstaltungen oder Vorfälle in städtischen Gebieten Ermittlungen und eine Überprüfung von Schutzmaßnahmen nach sich ziehen.</p>
+    <p>In der Türkei, Ägypten und Jordanien könnten öffentliche Einrichtungen und größere Veranstaltungen zeitweise stärker geschützt werden. Im Libanon und Irak könnten innenpolitische und regionale Entwicklungen zusätzliche Sicherheitsmaßnahmen auslösen.</p>
+    <p>In Japan, Südkorea und Australien könnten Vorfälle oder Warnmeldungen an Verkehrseinrichtungen, Universitäten oder öffentlichen Veranstaltungen die Notfallplanung in den Mittelpunkt rücken. Auch in mehreren afrikanischen Staaten könnten öffentliche Einrichtungen und Grenzübergänge vor Herausforderungen stehen.</p>
+    <p>Falsche Warnmeldungen und verdächtige Gegenstände könnten zeitweise Sperrungen auslösen, bis zuständige Stellen Entwarnung geben. Eine wichtige Aufgabe wäre dabei, Gerüchte und Panik zu vermeiden.</p>
+    <p>Auch mögliche Drohungen gegen öffentliche Persönlichkeiten, Berichte über mutmaßliche Anschlagsversuche und ungeklärte Vorfälle könnten politische Debatten auslösen. Der Schutz öffentlicher Personen und staatlicher Einrichtungen könnte stärker in den Fokus rücken.</p>
+    <p>Einige Botschaften könnten ihre Dienstleistungen vorübergehend einschränken oder Reisehinweise aktualisieren. Grenzübergänge könnten je nach politischer Lage verstärkt kontrolliert oder zeitweise geschlossen werden.</p>
+   </div>
+  </section>
 
-    <p>سنة 2027 رح تشهد أحداث أمنية مفاجئة بدول مختلفة حول العالم. مدارس رح تتحوّل إلى مواقع استنفار، ومراكز تجارية رح تشهد عمليات إخلاء، ومحطات قطارات ومطارات رح تعيش ساعات من الارتباك. ورح نسمع عن انفجارات وحوادث أمنية ضمن هالتوقعات، بتخلي مدن تعيش حالة من الخوف والقلق.</p>
+  <section class="chapter" id="regions">
+   <h2 data-i18n="regionsTitle">الدول والمناطق – أبرز الملفات</h2>
+   <div data-lang="ar">
+    <h3>الولايات المتحدة وروسيا وأوكرانيا</h3>
+    <p>بالولايات المتحدة، اسم دونالد ترامب رح يظل حاضراً بقوة، ورح نشهد تطورات سياسية وأمنية مثيرة للجدل، وخلافات داخلية حول القرارات الحكومية والاقتصاد والهجرة. وممكن تنتشر أخبار عن حادث أمني يطال شخصية سياسية بارزة، من دون ما تكون التفاصيل المتداولة مؤكدة قبل التحقيقات.</p>
+    <p>أما روسيا، فاسم فلاديمير بوتين رح يبقى مرتبطاً بالتوتر مع الغرب وبالتطورات المتعلقة بأوكرانيا. وممكن نشهد أخباراً عن حوادث أمنية داخل مناطق روسية وتغييرات بالمواقف السياسية والمفاوضات.</p>
+    <p>بأوكرانيا، اسم فولوديمير زيلينسكي رح يرجع إلى الواجهة مع ضغوط سياسية ومفاوضات وتطورات على الأرض. ومستقبل الحرب وإعادة الإعمار والعلاقات مع أوروبا رح يبقوا من أبرز الملفات.</p>
+    <h3>إسرائيل وإيران وسوريا</h3>
+    <p>بإسرائيل، رح يواجه بنيامين نتنياهو تحديات سياسية وخلافات داخلية، وممكن نشهد تغييرات حكومية وأحداثاً أمنية ترفع مستوى التوتر. أما إيران، فرح تواجه ملفات اقتصادية واحتجاجات مرتبطة بالمعيشة، مع استمرار الجدل حول المنشآت الحيوية والعلاقات الإقليمية.</p>
+    <p>بسوريا، ممكن نشهد تغييرات سياسية وإدارية وتحركات على مستوى العلاقات الإقليمية والحدود، ورح يبقى ملف إعادة الإعمار والاقتصاد من أكثر الملفات حساسية.</p>
+    <h3>تركيا والصين وكوريا الشمالية</h3>
+    <p>تركيا ورجب طيب أردوغان رح يكونوا أمام تحديات سياسية واقتصادية، وممكن تعود الاحتجاجات والخلافات الداخلية إلى الواجهة، بينما تبقى الليرة والأسواق تحت ضغط التقلبات.</p>
+    <p>بالصين، اسم شي جين بينغ رح يكون حاضراً مع استمرار التوتر حول تايوان، وممكن نشهد مناورات وتحركات بحرية وجوية تثير قلق دول المنطقة. ورح يبقى احتمال وقوع حادث بحري أو أزمة دبلوماسية موضع متابعة.</p>
+    <p>أما كوريا الشمالية، فرح تستمر أخبار التجارب الصاروخية والتصريحات العسكرية، ورح تبقى شبه الجزيرة الكورية أمام توتر يحتاج إلى قنوات دبلوماسية لتخفيفه.</p>
+    <h3>أوروبا</h3>
+    <p>بفرنسا، إيمانويل ماكرون رح يواجه تحديات سياسية واحتجاجات ومطالبات بتغييرات حكومية. وبألمانيا، ممكن نشهد ضغوطاً على الصناعة وإغلاق بعض الشركات وتسريح موظفين، مع نقاشات حول الهجرة والطاقة والأمن.</p>
+    <p>ببريطانيا، رح تستمر النقاشات حول الاقتصاد والعلاقات الأوروبية ومستقبل الحكومة، وممكن نشهد إضرابات أو حوادث طارئة بمرافق عامة وتجارية.</p>
+    <p>أما إسبانيا وإيطاليا واليونان، فرح تواجه مناطق منها تحديات مناخية، خصوصاً موجات الحر والحرائق والجفاف، مع احتمال إخلاء مناطق سكنية وسياحية عند الضرورة.</p>
+    <h3>الخليج ومصر والسودان وليبيا</h3>
+    <p>بالخليج العربي، رح تكون أسعار النفط والطاقة والاستثمارات من أبرز الملفات. السعودية والإمارات وقطر رح تكون حاضرة بمشاريع واتفاقيات اقتصادية كبيرة، بالتزامن مع متابعة التوترات الإقليمية وتأثيرها على التجارة.</p>
+    <p>بمصر، رح تستمر التحديات الاقتصادية المرتبطة بالأسعار والعملة والاستثمارات، مع تطورات حول البحر الأحمر وقناة السويس. وبالسودان، رح يبقى الملف الإنساني والأمني من أكثر الملفات إلحاحاً، مع استمرار محاولات الوصول إلى تسوية.</p>
+    <p>بليبيا، رح نسمع عن خلافات سياسية وتحركات تتعلق بالانتخابات والمؤسسات والموارد النفطية، ورح يبقى توحيد المؤسسات من أبرز الملفات المطروحة.</p>
+    <h3>فنزويلا والبرازيل ومناطق أخرى</h3>
+    <p>بفنزويلا، رح تستمر النقاشات حول النفط والعقوبات ومستقبل العلاقات مع الولايات المتحدة. وبالبرازيل، رح تكون ملفات الاقتصاد والأمن والبيئة حاضرة، مع احتمال حرائق بمناطق طبيعية وأمطار غزيرة وفيضانات بمناطق أخرى.</p>
+   </div>
+   <div data-lang="de" class="hidden">
+    <h3>USA, Russland und Ukraine</h3>
+    <p>In den USA dürfte Donald Trump weiterhin eine zentrale politische Rolle spielen. Innenpolitische Debatten über Regierungspolitik, Wirtschaft und Migration könnten für Spannungen sorgen. Berichte über Sicherheitsvorfälle mit Bezug zu bekannten Politikern könnten große Aufmerksamkeit erhalten; Einzelheiten müssten jedoch durch Ermittlungen bestätigt werden.</p>
+    <p>Russland und Wladimir Putin könnten weiterhin im Mittelpunkt der Spannungen mit westlichen Staaten stehen. Entwicklungen im Zusammenhang mit der Ukraine, diplomatische Gespräche und innenpolitische Sicherheitsfragen könnten die Nachrichten prägen.</p>
+    <p>In der Ukraine könnte Wolodymyr Selenskyj mit politischem Druck, Verhandlungen und neuen Entwicklungen konfrontiert sein. Die Zukunft des Krieges, der Wiederaufbau und die Beziehungen zu Europa bleiben wichtige Themen.</p>
+    <h3>Israel, Iran und Syrien</h3>
+    <p>In Israel könnte Benjamin Netanjahu innenpolitische Konflikte und Herausforderungen erleben. Im Iran könnten wirtschaftliche Belastungen und Proteste die Lage prägen, während regionale Beziehungen und strategische Einrichtungen weiter diskutiert werden.</p>
+    <p>In Syrien könnten politische und administrative Veränderungen sowie neue regionale Kontakte eine Rolle spielen. Wiederaufbau und wirtschaftliche Stabilisierung bleiben zentrale Herausforderungen.</p>
+    <h3>Türkei, China und Nordkorea</h3>
+    <p>Die Türkei und Recep Tayyip Erdoğan könnten vor wirtschaftlichen und politischen Herausforderungen stehen. Proteste und innenpolitische Auseinandersetzungen könnten erneut Aufmerksamkeit erhalten; die Entwicklung der Lira bleibt ein wichtiges Wirtschaftsthema.</p>
+    <p>In China könnte Xi Jinping weiterhin mit Spannungen rund um Taiwan konfrontiert sein. Militärische Übungen und maritime Aktivitäten könnten Sorgen in der Region auslösen. Ein Zwischenfall auf See könnte diplomatische Spannungen verstärken.</p>
+    <p>Nordkorea könnte mit Raketentests und militärischen Erklärungen erneut Schlagzeilen machen. Die Lage auf der koreanischen Halbinsel könnte angespannt bleiben.</p>
+    <h3>Europa</h3>
+    <p>In Frankreich könnte Emmanuel Macron mit Protesten und politischen Forderungen konfrontiert werden. Deutschland könnte unter Druck in der Industrie stehen; Unternehmensschließungen, Stellenabbau und Debatten über Energie und Migration wären mögliche Themen.</p>
+    <p>In Großbritannien könnten Wirtschaft, Beziehungen zu Europa und die Zukunft der Regierung im Mittelpunkt stehen. Spanien, Italien und Griechenland könnten in einigen Regionen mit Hitze, Waldbränden und Dürre zu kämpfen haben.</p>
+    <h3>Golfregion, Ägypten, Sudan und Libyen</h3>
+    <p>In den Golfstaaten könnten Ölpreise, Energie und Investitionen wichtige Themen bleiben. Saudi-Arabien, die Vereinigten Arabischen Emirate und Katar könnten mit großen Wirtschaftsprojekten und Abkommen in den Nachrichten sein.</p>
+    <p>Ägypten könnte weiterhin wirtschaftliche Herausforderungen erleben. Im Sudan bleibt die humanitäre und sicherheitspolitische Lage dringend. In Libyen könnten politische Konflikte, Wahlen, staatliche Institutionen und Öleinnahmen im Mittelpunkt stehen.</p>
+    <h3>Venezuela, Brasilien und weitere Regionen</h3>
+    <p>In Venezuela könnten Öl, Sanktionen und die Beziehungen zu den USA wichtige Themen bleiben. Brasilien könnte wirtschaftliche, sicherheitspolitische und ökologische Herausforderungen erleben, darunter Waldbrände und starke Regenfälle mit Überschwemmungen.</p>
+   </div>
+  </section>
 
-    <h3>ألمانيا</h3>
-    <p>بألمانيا، مدرسة بإحدى المدن رح تشهد حادثاً أمنياً خطيراً، ورح يتم إخلاء الطلاب والمدرّسين، وتنتشر الشرطة بمحيط المبنى، وتعيش المنطقة حالة استنفار كبيرة. الخبر رح ينتشر بسرعة، ورح يرجع ملف أمن المدارس وحماية الطلاب إلى الواجهة.</p>
-
-    <h3>فرنسا</h3>
-    <p>بفرنسا، حادث انفجار بمنطقة عامة داخل مدينة كبرى رح يؤدي إلى إغلاق الطرق المحيطة وانتشار فرق الطوارئ والشرطة. ورح تبدأ التحقيقات لمعرفة خلفية الحادث، وسط انتشار أخبار متضاربة على مواقع التواصل.</p>
-
-    <h3>بريطانيا</h3>
-    <p>ببريطانيا، إنذار أمني داخل محطة قطارات رئيسية رح يؤدي إلى إخلاء أجزاء من المحطة وتعليق حركة القطارات مؤقتاً. المسافرون رح يعيشوا حالة من الارتباك، والسلطات رح تتابع الإجراءات والفحوصات اللازمة.</p>
-
-    <h3>إيطاليا وإسبانيا واليونان</h3>
-    <p>بإيطاليا، حادث أمني داخل مركز تجاري رح يثير حالة هلع بين الزوار والعاملين، ورح يتم إخلاء المبنى وإغلاقه مؤقتاً إلى حين انتهاء الإجراءات.</p>
-    <p>بإسبانيا، مدينة سياحية رح تشهد تهديداً أمنياً خلال تجمع عام، ورح تتدخل الشرطة لتأمين الموجودين وإخلاء المنطقة عند الضرورة.</p>
-    <p>باليونان، إنذار أمني داخل موقع سياحي رح يؤدي إلى تعليق الزيارات مؤقتاً، ورح تتدخل الجهات المختصة لتأمين المكان وحماية الزوار.</p>
-
-    <h3>بلجيكا وهولندا</h3>
-    <p>ببلجيكا، إنذار أمني قرب مؤسسة رسمية رح يؤدي إلى إغلاق الشوارع المحيطة وتشديد الإجراءات حول المباني الحكومية.</p>
-    <p>بهولندا، اختراق إلكتروني يستهدف مؤسسة عامة ممكن يؤدي إلى تعطّل عدد من الخدمات الرقمية، ويفتح تحقيقاً واسعاً حول أمن المعلومات وحماية بيانات المواطنين.</p>
-
-    <h3>الولايات المتحدة وكندا</h3>
-    <p>بالولايات المتحدة، مدينة كبرى رح تشهد حادث انفجار ضمن هالتوقعات، ورح يتم إخلاء مبانٍ قريبة وإغلاق شوارع رئيسية، بينما تنتظر المنطقة نتائج التحقيق.</p>
-    <p>وبكندا، تهديد أمني خلال فعالية عامة رح يؤدي إلى إلغاء المناسبة وإخلاء الموقع، ورح ترتفع الإجراءات الأمنية حول المراكز العامة.</p>
-
-    <h3>تركيا ومصر والأردن</h3>
-    <p>بتركيا، حادث أمني داخل منشأة عامة رح يفرض استنفاراً واسعاً وإجراءات حول المنطقة، ورح تكون التحقيقات محور اهتمام إعلامي.</p>
-    <p>بمصر، إنذار أمني داخل منطقة مزدحمة رح يؤدي إلى إخلاء المكان وتشديد الإجراءات حول المرافق العامة، مع تحذيرات من تداول الأخبار غير المؤكدة.</p>
-    <p>بالأردن، تهديد أمني خلال مناسبة عامة رح يؤدي إلى إلغاء التجمع وإخلاء الموقع، ورح تنتشر القوى الأمنية لتأمين المنطقة.</p>
-
-    <h3>العراق ولبنان وسوريا</h3>
-    <p>بالعراق، مبنى خدمي رح يشهد حادثاً أمنياً، ورح يتم إغلاق المنطقة ورفع مستوى الحماية حول المؤسسات المجاورة، وتبدأ تحقيقات واسعة.</p>
-    <p>بلبنان، حادث انفجار ضمن منطقة مدنية رح يثير حالة من الخوف والاستنفار، ورح تتجمع فرق الإسعاف والدفاع المدني، وتبدأ التحقيقات وسط انتشار واسع للأخبار والتكهنات.</p>
-    <p>بسوريا، رح نشهد إجراءات أمنية إضافية ببعض المناطق، وتحركات مرتبطة بالحدود والمؤسسات العامة، بالتزامن مع تطورات سياسية وإدارية.</p>
-
-    <h3>اليابان وكوريا الجنوبية وأستراليا</h3>
-    <p>باليابان، حادث أمني داخل محطة نقل عامة رح يفرض إغلاقاً مؤقتاً للموقع وإخلاء المسافرين، ورح تتحول الحادثة إلى موضوع رئيسي بالإعلام المحلي.</p>
-    <p>بكوريا الجنوبية، إنذار أمني داخل مبنى جامعي رح يثير القلق بين الطلاب، ورح يتم إخلاء المبنى وتعليق الأنشطة مؤقتاً إلى حين انتهاء التحقيقات.</p>
-    <p>بأستراليا، فعالية عامة رح تتوقف بعد تهديد أمني، ورح يتم إبعاد الزوار عن الموقع وإغلاق المنطقة المحيطة مؤقتاً.</p>
-
-    <h3>أفريقيا والتهديدات العابرة للحدود</h3>
-    <p>وبأفريقيا، رح نشهد حوادث أمنية تطال مرافق عامة ومبانٍ حكومية بعدد من المدن، مع إغلاق طرقات ومعابر وتشديد الحماية حول المؤسسات الحيوية.</p>
-
-    <p>ومن أبرز السيناريوهات الأمنية ظهور تهديدات متزامنة بأكثر من دولة. رح يتم إخلاء مواقع عامة وإلغاء فعاليات ورفع مستوى التأهب بالمطارات ومحطات النقل. ورح تنتشر أخبار عن توقيف مشتبه فيهم وفتح تحقيقات، إلى جانب سلسلة إنذارات كاذبة وأجسام مشبوهة بمناطق عامة تتسبب بإغلاق شوارع ومبانٍ لساعات.</p>
-
-    <p>المستشفيات كمان رح تكون جزءاً من المشهد الأمني، مع تشديد الحماية حول أقسام الطوارئ بعد حوادث عنف، وإخلاء بعض المباني خلال إنذارات أمنية. والجامعات رح ترفع إجراءات الحماية، والمدارس رح تراجع أنظمة الدخول والخروج، والمراكز التجارية رح تشدد مراقبة المداخل.</p>
-
-    <p>عام 2027 رح يكون الأمن عنواناً حاضراً بكل مكان: من المدارس والجامعات إلى المطارات ومحطات القطارات، ومن المراكز التجارية إلى السفارات والمباني الحكومية. أحداث مفاجئة وإنذارات وإخلاءات وتحقيقات أمنية رح ترسم صورة سنة مليانة توتر وترقّب.</p>
-  </article>
-
-  <article class="chapter">
-    <span class="tag">03 · السياسة والحدود</span>
-    <h2>2027 – سنة التوترات السياسية وإغلاق السفارات وتغيّر موازين النفوذ</h2>
-
-    <p>رح تحمل سنة 2027 تطورات أمنية وسياسية حساسة، ورح نشهد تشديد الحماية حول الرؤساء والمسؤولين، وتغييرات بمواقع قيادية داخل مؤسسات رسمية وأمنية. ورح تكون أخبار محاولات استهداف شخصيات عامة وحوادث أمنية مرتبطة بالمشهد السياسي من الملفات اللي تثير اهتماماً واسعاً.</p>
-
-    <p>رح نشهد حوادث أمنية بمناطق حساسة داخل عواصم مختلفة، ومبانٍ رسمية ممكن يتم إخلاؤها مؤقتاً، وطرقات رح تتسكر خلال إجراءات الطوارئ. التحقيقات رح تكون معقدة، والاتهامات رح تتبادلها أطراف سياسية، فيما رح تبقى بعض الملفات بلا إجابات واضحة لفترات طويلة.</p>
-
-    <p>السفارات رح تكون من أبرز عناوين السنة. رح نشهد إغلاق سفارات بشكل مؤقت، وتعليق خدمات قنصلية، وإجلاء موظفين دبلوماسيين من بعض المناطق عند ارتفاع التوتر. ورح تصدر تحذيرات سفر رسمية لمواطنين أجانب، وتتحول بعض المباني الدبلوماسية إلى مواقع تخضع لإجراءات أمنية مشددة.</p>
-
-    <p>الحدود كمان رح تكون بواجهة الأحداث. رح نشهد تحركات عسكرية وتبدلات بمناطق السيطرة، ومعابر ممكن تغلق لفترات، ومناطق حدودية رح تتحول إلى نقاط توتر. الحدود بين لبنان وإسرائيل، والمناطق المحيطة بسوريا، والجبهات المرتبطة بروسيا وأوكرانيا رح تبقى حاضرة بقوة ضمن المشهد السياسي والأمني.</p>
-
-    <p>رح نشهد تشديداً أمنياً حول المطارات والمرافئ ومحطات القطارات والمنشآت الحكومية. إنذارات أمنية ممكن تفرض إخلاء مواقع عامة، ورح تتوقف حركة بعض المرافق مؤقتاً، ورح يرتفع الاهتمام بملف الاختراقات الأمنية والتجسس الإلكتروني.</p>
-
-    <p>بواشنطن وموسكو وتل أبيب وطهران وبيروت وأنقرة، رح تكون حماية القيادات والمؤسسات الرسمية عنواناً أساسياً. ورح نشهد استنفاراً خلال الزيارات الرسمية وتحقيقات مرتبطة بتسريبات ومعلومات أمنية حساسة.</p>
-
-    <p>ورح نشهد كمان أزمات داخل أجهزة أمنية وعسكرية، وتغييرات مفاجئة بمواقع قيادية، وتحقيقات بقضايا تجسس وتسريب معلومات. بعض الشخصيات السياسية ممكن تختفي عن المشهد الإعلامي لفترات، ورح تتحول مسألة الخلافة ومراكز القرار إلى محور اهتمام داخل عدد من الدول.</p>
-
-    <p>2027 رح تكون سنة الحدود المتوترة والسفارات المغلقة مؤقتاً والمباني الرسمية التي تخضع لإجراءات مشددة والإنذارات الأمنية. سنة رح يكون فيها الأمن السياسي وحماية المؤسسات بصلب الأحداث، ورح تبقى خرائط النفوذ تحت ضغط التطورات الإقليمية والدولية.</p>
-  </article>
-
-  <article class="chapter">
-    <span class="tag">04 · الاقتصاد والمناخ</span>
-    <h2>الاقتصاد والطاقة والمياه والكوارث الطبيعية</h2>
-
-    <p>اقتصادياً، الذهب رح يبقى من أكثر الأصول متابعة، ورح نشهد تقلبات بالأسعار بالتزامن مع تغيرات بأسعار النفط والغاز والعملات. ورح تسمع الأسواق عن أزمة مصرفية محتملة بإحدى الدول، ومخاوف من تعثر مؤسسات مالية، بينما رح تتزايد الضغوط على الأسر بسبب تكاليف المعيشة.</p>
-
-    <p>رح تكون المياه والغذاء من الملفات الأكثر حساسية، خصوصاً مع استمرار الجفاف بمناطق والفيضانات بمناطق تانية. ورح نشهد محاصيل زراعية تتضرر، وارتفاعاً بأسعار بعض المواد الغذائية، وأزمات مائية تضغط على المدن والقرى.</p>
-
-    <p>وعلى المستوى المناخي، موجات الحر الشديد رح تكون من أبرز الأحداث، ورح نشهد درجات حرارة مرتفعة بمناطق مختلفة، وحرائق غابات وفيضانات مفاجئة ممكن تتسبب بإجلاء السكان وتعطيل بعض المرافق والطرق.</p>
-
-    <p>أما الزلازل، فرح تستمر بمفاجأة العالم، ورح نسمع عن هزات أرضية قوية بمناطق مختلفة، مع أضرار بالمباني والبنية التحتية وحالة استنفار بالمناطق المتأثرة. وما فينا نحدد موعد أو مكان أي زلزال قبل وقوعه، لكن الاستعداد لمخاطره رح يظل ضرورياً.</p>
-
-    <p>رح يكون في توتر حول النفط والغاز والممرات البحرية، وممكن تتحول حركة السفن والتجارة إلى ورقة ضغط، وتنعكس التطورات على أسعار الطاقة والمواد الأساسية. ورح ترجع ملفات الأمن الغذائي والتجارة الدولية إلى الواجهة، خصوصاً إذا فرضت دول قيوداً على تصدير بعض المواد.</p>
-  </article>
-
-  <article class="chapter">
-    <span class="tag">05 · الخلاصة</span>
-    <h2>2027... سنة الأسئلة الكبيرة</h2>
-
-    <p>عام 2027 رح يكون مليان ملفات مفتوحة وأحداث تستحق المتابعة، من واشنطن وموسكو إلى بكين والشرق الأوسط وأوروبا، ومن أسواق المال إلى المدن اللي رح تواجه تحديات مناخية وأمنية.</p>
-
-    <p>والسؤال اللي رح يرافقنا طوال هالسنة: أي حدث رح يكون المفاجأة الأكبر؟ وأي دولة رح تجد نفسها أمام واقع جديد ما كانت مستعدة له؟</p>
-
-    <p>2027... سنة تتزاحم فيها السيناريوهات، وتبقى الحقيقة دائماً مرتبطة بما يحدث على أرض الواقع.</p>
-  </article>
-
-  <footer id="footerText">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</footer>
-</section>
-
-<div class="flash-overlay" id="blackout"></div>
+  <section class="chapter" id="economy">
+   <h2 data-i18n="economyTitle">الاقتصاد والمناخ والطاقة</h2>
+   <div data-lang="ar">
+    <p>اقتصادياً، الذهب رح يبقى من أكثر الأصول متابعة، ورح نشهد تقلبات بالأسعار بالتزامن مع تغيرات بأسعار النفط والغاز والعملات. وممكن تظهر أزمة مصرفية بإحدى الدول أو مخاوف حول مؤسسات مالية، بينما رح تزيد الضغوط على الأسر بسبب تكاليف المعيشة.</p>
+    <p>رح تكون المياه والغذاء من الملفات الأكثر حساسية، خصوصاً مع استمرار الجفاف بمناطق والفيضانات بمناطق تانية. المحاصيل الزراعية ممكن تتضرر، وأسعار بعض المواد الغذائية ممكن ترتفع، وأزمات المياه رح تضغط على المدن والقرى.</p>
+    <p>على المستوى المناخي، موجات الحر الشديد رح تكون من أبرز الأحداث، مع حرائق غابات وأمطار غزيرة وفيضانات مفاجئة. هالأحداث ممكن تتسبب بإجلاء سكان وتعطيل طرق ومرافق عامة، ورح تعيد ملف الاستعداد للكوارث إلى الواجهة.</p>
+    <p>أما الزلازل، فما فينا نحدد موعد أو مكان زلزال قبل وقوعه. لكن ممكن تستمر الهزات الأرضية بمناطق مختلفة، ورح يبقى الاستعداد الهندسي وخطط الطوارئ والتوعية من أهم وسائل تقليل المخاطر.</p>
+    <p>ورح يكون في جدل حول مستقبل الطاقة النووية، بين جهات بتعتبرها خياراً لتأمين الطاقة وجهات بتخاف من مخاطرها، مع نقاشات حول السلامة والتخزين والنفايات النووية.</p>
+    <p>ورح نشهد مفاجآت بعالم المال والأعمال، وممكن شركات كبيرة تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. كما رح يكون في نقاش حول الهوية الرقمية وربط الخدمات الأساسية بالأنظمة الإلكترونية، وكيفية حماية الأشخاص اللي ما عندهم وصول كافٍ للتكنولوجيا.</p>
+    <p>وبالنهاية، رح يضل السؤال: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 ممكن تكون سنة سقوط الأقنعة عن مؤسسات وشركات وأنظمة، وامتحان كبير للثقة والمصداقية.</p>
+   </div>
+   <div data-lang="de" class="hidden">
+    <p>Wirtschaftlich könnte Gold weiterhin stark beobachtet werden. Schwankungen bei Gold, Öl, Gas und Währungen könnten die Märkte beschäftigen. In einzelnen Ländern könnten Banken oder Finanzinstitute unter Druck geraten, während steigende Lebenshaltungskosten Haushalte belasten.</p>
+    <p>Wasser- und Lebensmittelversorgung könnten zu besonders wichtigen Themen werden. Dürren in einigen Regionen und Überschwemmungen in anderen könnten Ernten beeinträchtigen und Lebensmittelpreise erhöhen.</p>
+    <p>Extreme Hitze, Waldbrände, Starkregen und plötzliche Überschwemmungen könnten die Klimadebatte verstärken. Solche Ereignisse könnten Evakuierungen und Einschränkungen im Verkehr erforderlich machen.</p>
+    <p>Erdbeben lassen sich nicht zuverlässig im Voraus nach Zeitpunkt und Ort bestimmen. Dennoch bleiben erdbebensicheres Bauen, Notfallpläne und öffentliche Information wichtige Maßnahmen zur Risikominderung.</p>
+    <p>Auch die Zukunft der Kernenergie könnte umstritten bleiben. Befürworter könnten ihre Bedeutung für die Energieversorgung betonen, während Kritiker Sicherheitsfragen, Lagerung und radioaktive Abfälle hervorheben.</p>
+    <p>Große Unternehmen könnten Verluste, Umstrukturierungen oder grundlegende Veränderungen erleben. Gleichzeitig könnte die digitale Identität stärker diskutiert werden, insbesondere wenn öffentliche Dienstleistungen zunehmend an elektronische Systeme gebunden werden.</p>
+    <p>Am Ende bleibt die Frage: Wer sagt die Wahrheit, wer hält Informationen zurück und wem nützt eine bestimmte Darstellung? 2027 könnte ein Prüfstein für das Vertrauen in Institutionen, Unternehmen und politische Systeme werden.</p>
+   </div>
+  </section>
+  <button class="backtop" onclick="window.scrollTo({top:0,behavior:'smooth'})" data-i18n="backTop">العودة إلى الأعلى ↑</button>
+ </main>
+ <footer>
+  <p id="footerDisclaimer">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</p>
+  <p>ELIAS SPIRIT · 2027</p>
+ </footer>
+</div>
 
 <script>
-let currentLang="ar";
-let visitor="";
-let timerInterval=null;
-let elapsed=0;
-const totalSeconds=25;
-
-const jokes={
- ar:[
-  "إلياس عم يفتّش على ملف 2027... شكله حاطّه بين ملفات 2026!",
-  "لحظة، القهوة بعدها ما وصلت لمكتب التوقعات!",
-  "إلياس عم يرتّب الأحداث... وكل حدث عم يقول أنا الأول!",
-  "الملفات كتيرة لدرجة إنو الكمبيوتر طلب إجازة!",
-  "إلياس عم يتأكد إنو ما نسي شي... حتى النكتة!",
-  "بعد شوي منفتح الملف... بس خلّينا نعمل جو درامي!",
-  "الساعة عم تمشي، وإلياس بعده عم يقلّب الصفحات!",
-  "إذا طولنا شوي، معناتها إلياس عم يعمل فهرس!"
- ],
- de:[
-  "Elias sucht noch die Datei für 2027. Vielleicht liegt sie bei 2026!",
-  "Einen Moment – der Kaffee für das Vorhersagebüro ist noch unterwegs!",
-  "Elias sortiert die Ereignisse. Jedes möchte an erster Stelle stehen!",
-  "So viele Dateien, dass der Computer eine Pause verlangt!",
-  "Elias prüft noch einmal, ob auch kein Detail fehlt!",
-  "Gleich geht es los. Ein bisschen Spannung muss sein!",
-  "Die Uhr läuft, Elias blättert noch durch die Seiten!",
-  "Vielleicht erstellt Elias gerade ein Inhaltsverzeichnis!"
- ]
+const translations={
+ ar:{
+  brand:"إلياس سبيريت 2027",eyebrow:"ELIAS SPIRIT · 2027",
+  mainTitle:"توقعات إلياس الشخصية 2027",
+  intro:"افتح صفحتك الخاصة، واكتشف توقعات إلياس الشخصية لعام 2027.",
+  nameLabel:"شو بتحب نناديك؟",enter:"ادخل إلى التوقعات",
+  onlyName:"ما في داعي لأي معلومات شخصية إضافية.",
+  loadingTitle:"تحضير الصفحة",waitHeading:"لحظات يا صديقي...",
+  waitExact:"إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية",
+  readyTitle:"هلق تقدر تقرأ التوقعات، تفضل",
+  openPredictions:"افتح التوقعات",
+  heroIntro:"قراءة عامة لأبرز الملفات والأحداث التي قد تشغل العالم خلال عام 2027.",
+  navGeneral:"التوقعات العامة",navScandals:"الفضائح والصدمات",
+  navSecurity:"الأحداث الأمنية",navRegions:"الدول والمناطق",
+  navEconomy:"الاقتصاد والمناخ",
+  generalTitle:"التوقعات العامة لعام 2027",
+  scandalsTitle:"2027 – سنة الفضائح والصدمات والانقلابات بالموازين",
+  securityTitle:"الأحداث الأمنية والاستنفار حول العالم",
+  regionsTitle:"الدول والمناطق – أبرز الملفات",
+  economyTitle:"الاقتصاد والمناخ والطاقة",
+  backTop:"العودة إلى الأعلى ↑",
+  footer:"التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل",
+  greetings:["صباح الخير","نهارك سعيد","مسا الخير","سهرة هنية"],
+  jokes:[
+   "إلياس عم يجهّز الملفات... بس القهوة خلصت بالنص ☕",
+   "دقيقة صبر! حتى التوقعات بدها نفس طويل 😄",
+   "الملفات عم تترتب... واحد عم يفتش على الشاحن 🔌",
+   "إلياس قال قربنا... بس الساعة عنده غير الساعة عنا 😂",
+   "عم نراجع آخر التفاصيل... ممنوع حدا يسرّب النهاية 🤫",
+   "إذا طولنا شوي، اعتبرها استراحة إعلانية بلا إعلانات 😎"
+  ]
+ },
+ de:{
+  brand:"ELIAS SPIRIT 2027",eyebrow:"ELIAS SPIRIT · 2027",
+  mainTitle:"Elias’ persönliche Vorhersagen 2027",
+  intro:"Öffne deine persönliche Seite und entdecke Elias’ Vorhersagen für 2027.",
+  nameLabel:"Wie dürfen wir dich nennen?",enter:"Zu den Vorhersagen",
+  onlyName:"Weitere persönliche Angaben sind nicht erforderlich.",
+  loadingTitle:"Die Seite wird vorbereitet",waitHeading:"Einen kleinen Moment...",
+  waitExact:"Elias bereitet die Dateien vor – es sind persönliche Vorhersagen.",
+  readyTitle:"Jetzt kannst du die Vorhersagen lesen. Bitte schön!",
+  openPredictions:"Vorhersagen öffnen",
+  heroIntro:"Ein allgemeiner Überblick über Themen und Ereignisse, die die Welt 2027 beschäftigen könnten.",
+  navGeneral:"Allgemeine Vorhersagen",navScandals:"Skandale und Überraschungen",
+  navSecurity:"Sicherheitslage",navRegions:"Länder und Regionen",
+  navEconomy:"Wirtschaft und Klima",
+  generalTitle:"Allgemeine Vorhersagen für 2027",
+  scandalsTitle:"2027 – Ein Jahr der Skandale und überraschenden Veränderungen",
+  securityTitle:"Sicherheitsereignisse und erhöhte Alarmbereitschaft weltweit",
+  regionsTitle:"Länder und Regionen – wichtige Themen",
+  economyTitle:"Wirtschaft, Klima und Energie",
+  backTop:"Nach oben ↑",
+  footer:"Elias’ persönliche Vorhersagen – das bedeutet nicht, dass diese Ereignisse tatsächlich eintreten werden.",
+  greetings:["Guten Morgen","Einen schönen Tag","Guten Abend","Gute Nacht"],
+  jokes:[
+   "Elias sortiert noch die Unterlagen. Der Kaffee ist inzwischen leer. ☕",
+   "Nur einen Moment – sogar Vorhersagen brauchen etwas Geduld. 😄",
+   "Die Dateien werden sortiert. Jemand sucht noch das Ladekabel. 🔌",
+   "Elias sagt, wir sind fast fertig. Seine Uhr geht wohl anders. 😂",
+   "Die letzten Details werden geprüft. Keine Spoiler bitte! 🤫",
+   "Falls es etwas länger dauert: eine kleine Pause ohne Werbung. 😎"
+  ]
+ }
 };
-
+let language="ar",visitor="",waitTimer=null,jokeTimer=null,startTime=0;
+const $=id=>document.getElementById(id);
 function setLanguage(lang){
- currentLang=lang;
+ language=lang;
  document.documentElement.lang=lang;
  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.getElementById("arBtn").classList.toggle("active",lang==="ar");
- document.getElementById("deBtn").classList.toggle("active",lang==="de");
-
- document.querySelectorAll("[data-ar]").forEach(el=>{
-  el.textContent=el.dataset[lang];
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const key=el.dataset.i18n;
+  if(translations[lang][key])el.textContent=translations[lang][key];
  });
- const input=document.getElementById("visitorName");
- input.placeholder=lang==="ar"?"اكتب اسمك هون":"Deinen Namen eingeben";
- document.getElementById("loadingMessage").textContent=
-  lang==="ar"?"إلياس عم يجهّز الملفات بس هي مجرد توقعات شخصية":"Elias bereitet die Dateien vor – persönliche Vorhersagen für 2027.";
- document.getElementById("readyText").textContent=
-  lang==="ar"?"هلق تقدر تقرأ التوقعات، تفضل":"Jetzt kannst du die Vorhersagen lesen. Bitte schön!";
- document.getElementById("footerText").textContent=
-  lang==="ar"?"التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل":"Dies sind Elias' persönliche Vorhersagen. Das bedeutet nicht, dass sie tatsächlich eintreten werden.";
+ document.querySelectorAll("[data-lang]").forEach(el=>{
+  el.classList.toggle("hidden",el.dataset.lang!==lang);
+ });
+ ["arBtn","entryAr"].forEach(id=>$(id)?.classList.toggle("active",lang==="ar"));
+ ["deBtn","entryDe"].forEach(id=>$(id)?.classList.toggle("active",lang==="de"));
+ $("visitorName").placeholder=lang==="ar"?"اكتب اسمك أو لقبك":"Gib deinen Namen oder Spitznamen ein";
  updateGreeting();
-}
-
-function updateClock(){
- const now=new Date();
- const locale=currentLang==="ar"?"ar-LB":"de-DE";
- document.getElementById("clock").textContent=
-  now.toLocaleDateString(locale,{weekday:"long",year:"numeric",month:"long",day:"numeric"})+
-  " · "+now.toLocaleTimeString(locale);
- updateGreeting();
-}
-function timeGreeting(){
- const h=new Date().getHours();
- if(currentLang==="ar"){
-  if(h>=5&&h<12)return "صباح الخير";
-  if(h>=12&&h<17)return "نهارك سعيد";
-  if(h>=17&&h<21)return "مسا الخير";
-  return "سهرة هنيّة";
+ if(visitor){
+  $("welcomeName").textContent=lang==="ar"?"أهلاً "+visitor+"، هاي توقعاتك الشخصية لعام 2027.":"Willkommen, "+visitor+"! Hier sind deine persönlichen Vorhersagen für 2027.";
+  $("readyName").textContent=lang==="ar"?"أهلاً "+visitor:"Willkommen, "+visitor;
  }
- if(h>=5&&h<12)return "Guten Morgen";
- if(h>=12&&h<17)return "Schönen Tag";
- if(h>=17&&h<21)return "Guten Abend";
- return "Gute Nacht";
+ $("footerDisclaimer").textContent=translations[lang].footer;
+}
+function greetingIndex(){
+ const h=new Date().getHours();
+ return h>=5&&h<12?0:h>=12&&h<17?1:h>=17&&h<22?2:3;
 }
 function updateGreeting(){
- const greeting=timeGreeting();
- const el=document.getElementById("todayGreeting");
- if(el)el.textContent=greeting;
+ const t=translations[language].greetings[greetingIndex()];
+ $("greeting").textContent=t;
+ $("waitGreeting").textContent=t+(language==="ar"?"، نورتنا!":" – schön, dass du da bist!");
 }
-setInterval(updateClock,1000);
-updateClock();
+function updateClocks(){
+ const now=new Date();
+ const time=now.toLocaleTimeString(language==="ar"?"ar-LB":"de-DE");
+ const date=now.toLocaleDateString(language==="ar"?"ar-LB":"de-DE",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+ $("clock").textContent=date+" · "+time;
+ $("entryClock").textContent=time;
+ $("waitClock").textContent=time;
+ updateGreeting();
+}
+setInterval(updateClocks,1000);updateClocks();
 
-function startExperience(){
- const value=document.getElementById("visitorName").value.trim();
+function startWaiting(){
+ const value=$("visitorName").value.trim();
  if(!value){
-  alert(currentLang==="ar"?"اكتب اسمك أو لقبك أولاً.":"Bitte gib zuerst deinen Namen oder Spitznamen ein.");
+  $("visitorName").focus();
+  $("visitorName").placeholder=language==="ar"?"اكتب اسمك أولاً":"Bitte gib zuerst deinen Namen ein.";
   return;
  }
- visitor=value;
- document.getElementById("entryPage").style.display="none";
- document.getElementById("loadingPage").style.display="block";
- document.getElementById("readyPage").classList.remove("show");
- document.getElementById("predictionsPage").style.display="none";
- elapsed=0;
- document.getElementById("progressBar").style.width="0%";
- document.getElementById("seconds").textContent="25";
- document.getElementById("joke").textContent=jokes[currentLang][0];
-
- let jokeIndex=0;
- timerInterval=setInterval(()=>{
-  elapsed++;
-  const remaining=totalSeconds-elapsed;
-  document.getElementById("seconds").textContent=remaining;
-  document.getElementById("progressBar").style.width=(elapsed/totalSeconds*100)+"%";
-  if(elapsed%4===0){
-   jokeIndex=(jokeIndex+1)%jokes[currentLang].length;
-   document.getElementById("joke").textContent=jokes[currentLang][jokeIndex];
+ visitor=value.slice(0,24);
+ $("entryScreen").classList.add("hidden");
+ $("topHeader").classList.remove("hidden");
+ $("waitingScreen").classList.remove("hidden");
+ $("waitGreeting").textContent=(language==="ar"?"أهلاً "+visitor+"! ":"Hallo "+visitor+"! ")+translations[language].greetings[greetingIndex()];
+ startTime=Date.now();
+ let lastJoke=-1;
+ function changeJoke(){
+  const arr=translations[language].jokes;
+  let index=Math.floor(Math.random()*arr.length);
+  if(index===lastJoke)index=(index+1)%arr.length;
+  lastJoke=index;$("waitMessage").textContent=arr[index];
+ }
+ changeJoke();jokeTimer=setInterval(changeJoke,3500);
+ waitTimer=setInterval(()=>{
+  const elapsed=Date.now()-startTime;
+  const percent=Math.min(100,elapsed/25000*100);
+  $("progressBar").style.width=percent+"%";
+  $("progressText").textContent=Math.floor(percent)+"%";
+  if(elapsed>=25000){
+   clearInterval(waitTimer);clearInterval(jokeTimer);
+   $("waitingScreen").classList.add("hidden");
+   $("stormScreen").classList.remove("hidden");
+   $("readyName").textContent=language==="ar"?"أهلاً "+visitor:"Willkommen, "+visitor;
   }
-  if(elapsed>=totalSeconds){
-   clearInterval(timerInterval);
-   showReady();
-  }
- },1000);
+ },100);
 }
-
-function showReady(){
- document.getElementById("loadingPage").style.display="none";
- const ready=document.getElementById("readyPage");
- ready.classList.add("show");
- document.getElementById("readyGreeting").textContent=
-  currentLang==="ar"?"أهلاً "+visitor+"، صار كل شي جاهز.":"Willkommen "+visitor+", alles ist bereit.";
- const blackout=document.getElementById("blackout");
- blackout.classList.add("on");
- setTimeout(()=>blackout.classList.remove("on"),850);
+function showPredictions(){
+ $("stormScreen").classList.add("hidden");
+ $("site").style.display="block";
+ $("welcomeName").textContent=language==="ar"?"أهلاً "+visitor+"، هاي توقعاتك الشخصية لعام 2027.":"Willkommen, "+visitor+"! Hier sind deine persönlichen Vorhersagen für 2027.";
+ window.scrollTo({top:0,behavior:"instant"});
 }
-
-function openPredictions(){
- document.getElementById("readyPage").classList.remove("show");
- document.getElementById("predictionsPage").style.display="block";
- document.getElementById("personalWelcome").textContent=
-  currentLang==="ar"?"أهلاً فيك يا "+visitor+"، هاي توقعات إلياس الشخصية لعام 2027":"Willkommen, "+visitor+"! Hier sind Elias' persönliche Vorhersagen für 2027.";
- document.getElementById("predictionsPage").scrollIntoView({behavior:"smooth"});
- updateGreeting();
+function goTo(id){
+ const target=$(id);
+ if(target)target.scrollIntoView({behavior:"smooth",block:"start"});
 }
 </script>
 </body>
