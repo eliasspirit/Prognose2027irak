@@ -4,404 +4,252 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ELIAS SPIRIT — 2027</title>
+<title>ELIAS SPIRIT | توقعات إلياس الشخصية 2027</title>
 <style>
 *{box-sizing:border-box}
-:root{--gold:#e8c879;--dark:#070b15}
-body{margin:0;background:var(--dark);color:#f4f1e9;font-family:Arial,Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 50% 20%,#263b58,#101626 48%,#03050a 100%)}
-body:after{content:"";position:fixed;inset:-50%;z-index:-2;pointer-events:none;background:linear-gradient(115deg,transparent 42%,#9bd8ff0b 48%,transparent 54%);animation:cloud 18s linear infinite}
-@keyframes cloud{to{transform:translate(18%,12%)}}
-@keyframes pulse{50%{opacity:.3;transform:scale(1.05)}}
-@keyframes flash{0%,94%,100%{background-color:transparent}95%{background-color:#dcecff35}96%{background-color:transparent}97%{background-color:#dcecff18}}
-@keyframes stars{to{background-position:100px 200px}}
-@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-#sky{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(2px 2px at 20% 30%,#fff8 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,#fff9 50%,transparent 60%),radial-gradient(2px 2px at 80% 75%,#fff6 50%,transparent 60%);background-size:190px 180px;animation:stars 35s linear infinite}
-body.night{animation:flash 13s infinite}
-body.morning:before{background:radial-gradient(ellipse at 50% 0%,#584c49,#182438 55%,#080b13)}
-body.noon:before{background:radial-gradient(ellipse at 50% 0%,#354d62,#15243a 55%,#080b13)}
-body.evening:before{background:radial-gradient(ellipse at 50% 0%,#633c43,#202038 55%,#080b13)}
-header{position:sticky;top:0;z-index:10;background:#080d18eF;backdrop-filter:blur(12px);border-bottom:1px solid #d5b66b55;padding:10px 4%;display:flex;justify-content:space-between;align-items:center}
-.logo{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:13px}
-button,input{font:inherit}
-button{cursor:pointer;border:1px solid #c6a45e;background:#172238;color:#f5e5bb;border-radius:25px;padding:10px 17px}
-button:disabled{opacity:.5;cursor:default}
-.lang button.active{background:var(--gold);color:#101522}
-.screen{min-height:calc(100vh - 55px);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 17px}
-.panel{width:min(100%,680px);padding:clamp(20px,5vw,42px);border:1px solid #c4a35c77;border-radius:20px;background:linear-gradient(145deg,#17243bdc,#080d19ed);box-shadow:0 20px 80px #0009;animation:appear .8s ease}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}
-h1{font-size:clamp(30px,7vw,54px);line-height:1.3;color:var(--gold);margin:8px 0}
-h2{color:var(--gold);font-size:clamp(22px,5vw,30px)}
-.sub{color:#d5dbe5}
-input{width:100%;max-width:380px;padding:13px 15px;border-radius:10px;border:1px solid #c6a45e;background:#080e1a;color:white;text-align:center;margin:10px 0}
-.gold{background:linear-gradient(120deg,#f0d48f,#a77b35);color:#15110a;font-weight:bold;border:0;padding:13px 25px}
-.small{font-size:12px;color:#b9c0cc}
-.clock{font-size:23px;color:#f3d58c;direction:ltr}
-.location{font-size:13px;color:#c5d0dc;margin:8px}
-.progress{height:9px;background:#ffffff20;border-radius:20px;overflow:hidden;margin:22px 0}
-.bar{height:100%;width:0;background:linear-gradient(90deg,#98713a,#f3d58c);transition:width .2s}
-#loadingText{min-height:70px;color:#f3d58c}
-#count{font-size:32px;color:white}
-#content{display:none;max-width:950px;margin:auto;padding:20px}
-.card{background:linear-gradient(135deg,#17243a,#0e1420);border:1px solid #ffffff20;border-right:3px solid #b99853;border-radius:12px;padding:16px;margin:13px 0}
-[dir=ltr] .card{border-right:1px solid #ffffff20;border-left:3px solid #b99853}
-.card h3{margin:0 0 6px;color:#f0d99e}
-.card p{margin:0;color:#e3e5e9}
-.section{color:var(--gold);border-bottom:1px solid #b9985366;padding-bottom:7px;margin-top:35px}
-footer{text-align:center;border-top:1px solid #b9985366;color:var(--gold);padding:25px;margin-top:35px}
-.hidden{display:none!important}
-#joke{color:#c6b98f;font-size:13px;min-height:28px}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080d18;color:#eee;font-family:Arial,Tahoma,sans-serif;line-height:1.95}
+header{position:sticky;top:0;z-index:10;background:#090e1bf2;border-bottom:1px solid #b99853;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(12px)}
+.logo{color:#e5c477;font-weight:bold;letter-spacing:2px}
+button{cursor:pointer;border:1px solid #c7a65b;border-radius:25px;padding:9px 16px;background:#172238;color:#f5dfaa;font-size:14px}
+button.active,.enter{background:#d6b66e;color:#101522}
+.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 18px 45px;background:radial-gradient(ellipse at 50% 30%,#344b68 0%,#17263b 35%,#080d18 75%);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #c7a65b35;border-radius:50%;width:480px;height:480px;animation:rotate 35s linear infinite}
+.hero:after{width:650px;height:650px;animation-direction:reverse}
+.hero-content{position:relative;z-index:1;max-width:850px}
+.hero-mark{font-size:13px;letter-spacing:5px;color:#d9bd7a}
+h1{font-size:clamp(30px,6vw,58px);color:#e8c879;margin:16px 0;line-height:1.4;text-shadow:0 4px 25px #000}
+.hero p{color:#d7dce5;font-size:17px}
+.enter{font-size:17px;font-weight:bold;margin:20px 0;padding:13px 27px}
+.date{font-size:13px;color:#c5b88f;margin-top:12px}
+main{max-width:1000px;margin:auto;padding:22px}
+.intro,.item,.chapter-intro{background:linear-gradient(130deg,#17253a,#101725);border:1px solid #ffffff20;border-right:3px solid #b99853;border-radius:12px;padding:18px;margin:15px 0;box-shadow:0 9px 25px #0002}
+h2{color:#e5c477;border-bottom:1px solid #a98a4b;padding-bottom:9px;margin-top:48px;font-size:clamp(22px,4vw,30px)}
+h3{color:#f0d99e;margin:0 0 7px;font-size:19px}
+.item p{margin:0;color:#e0e3e9}
+.chapter-intro{color:#e2d4ad;text-align:center;padding:25px}
+footer{text-align:center;color:#e5c477;border-top:1px solid #a98a4b;margin-top:45px;padding:25px}
+[dir=ltr] body{text-align:left}
+[dir=ltr] .item,[dir=ltr] .intro,[dir=ltr] .chapter-intro{border-right:1px solid #ffffff20;border-left:3px solid #b99853}
+[dir=ltr] header{direction:ltr}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@media(max-width:600px){header{padding:10px}.logo{font-size:12px}.hero{min-height:78vh}.hero p{font-size:15px}main{padding:13px}.item{padding:15px}}
 </style>
 </head>
-<body class="night">
-<div id="sky"></div>
+<body>
 
 <header>
 <div class="logo">ELIAS SPIRIT · 2027</div>
-<div class="lang">
-<button id="arBtn" class="active" onclick="setLang('ar')">العربية</button>
-<button id="deBtn" onclick="setLang('de')">Deutsch</button>
+<div>
+<button id="ar" class="active" onclick="language('ar')">العربية</button>
+<button id="de" onclick="language('de')">Deutsch</button>
 </div>
 </header>
 
-<section class="screen" id="welcome">
-<div class="panel">
-<div class="eyebrow">THE 2027 PERSONAL DOSSIER</div>
+<section class="hero">
+<div class="hero-content">
+<div class="hero-mark">ELIAS SPIRIT · PERSONAL DOSSIER</div>
 <h1 data-ar="توقعات إلياس الشخصية 2027" data-de="ELIAS’ PERSÖNLICHE PROGNOSEN 2027">توقعات إلياس الشخصية 2027</h1>
-<p class="sub" data-ar="ملف خاص عن أحداث وتطورات متخيّلة حول العالم. حضّر قهوتك... يمكن الملف أطول من نهارك!" data-de="Ein persönliches Dossier über mögliche Ereignisse und Entwicklungen weltweit. Mach dir einen Kaffee – vielleicht ist dieses Dossier länger als dein Tag!">ملف خاص عن أحداث وتطورات متخيّلة حول العالم. حضّر قهوتك... يمكن الملف أطول من نهارك!</p>
-<div class="clock" id="clock">--:--:--</div>
-<div id="greeting" class="small"></div>
-<div class="location" id="zone"></div>
-<input id="nickname" maxlength="24" autocomplete="nickname" placeholder="اكتب اسمك المستعار">
-<br>
-<button class="gold" onclick="startEntry()" data-ar="ادخل إلى الملف" data-de="Dossier betreten">ادخل إلى الملف</button>
-<p class="small" data-ar="اسم مستعار فقط. ما منطلب اسمك الحقيقي." data-de="Nur ein Spitzname. Dein echter Name wird nicht benötigt.">اسم مستعار فقط. ما منطلب اسمك الحقيقي.</p>
-<div id="joke"></div>
+<p data-ar="ملف خاص عن العالم، الأمن، السياسة، المفاجآت، العراق ولبنان" data-de="Ein persönliches Dossier über Weltgeschehen, Sicherheit, Politik, Überraschungen, Irak und Libanon">ملف خاص عن العالم، الأمن، السياسة، المفاجآت، العراق ولبنان</p>
+<button class="enter" onclick="document.getElementById('predictions').scrollIntoView({behavior:'smooth'})" data-ar="افتح ملف التوقعات" data-de="Prognosen öffnen">افتح ملف التوقعات</button>
+<div class="date" data-ar="ELIAS SPIRIT · 2027" data-de="ELIAS SPIRIT · 2027">ELIAS SPIRIT · 2027</div>
 </div>
 </section>
 
-<section class="screen hidden" id="waiting">
-<div class="panel">
-<div class="eyebrow">ELIAS SPIRIT · PRIVATE FILE</div>
-<h2 data-ar="عم نحضّر ملفك..." data-de="Dein Dossier wird vorbereitet...">عم نحضّر ملفك...</h2>
-<p id="welcomeName"></p>
-<p id="loadingText">إلياس عم يجهّز الملفات... بس تذكّر، هي مجرد توقعات شخصية!</p>
-<div class="progress"><div class="bar" id="bar"></div></div>
-<div id="count">25</div>
-<p class="small" data-ar="خليك معنا... إلياس بعده عم يفتّش بين الأوراق!" data-de="Bleib dran ... Elias sucht noch zwischen den Akten!">خليك معنا... إلياس بعده عم يفتّش بين الأوراق!</p>
-</div>
-</section>
+<main id="predictions">
 
-<section class="screen hidden" id="ready">
-<div class="panel">
-<div class="eyebrow">FILE READY</div>
-<h1 data-ar="صار الملف جاهز!" data-de="Das Dossier ist bereit!">صار الملف جاهز!</h1>
-<p data-ar="أهلا فيك. بس تذكير صغير: هيدي توقعات شخصية، مش أخبار مؤكدة." data-de="Willkommen! Eine kleine Erinnerung: Dies sind persönliche Prognosen, keine bestätigten Nachrichten.">أهلا فيك. بس تذكير صغير: هيدي توقعات شخصية، مش أخبار مؤكدة.</p>
-<button class="gold" onclick="openFile()" data-ar="افتح التوقعات" data-de="Prognosen ansehen">افتح التوقعات</button>
-</div>
-</section>
-
-<main id="content">
-<div class="panel">
-<div class="eyebrow">ELIAS SPIRIT · 2027</div>
-<h1 data-ar="ملف الأحداث الأمنية حول العالم" data-de="Das internationale Sicherheitsdossier">ملف الأحداث الأمنية حول العالم</h1>
-<p data-ar="إلياس بشوف إنو سنة 2027 رح تحمل أحداث أمنية مفاجئة بعدد من الدول، من إنذارات وإخلاءات لتحقيقات وتوترات. هيدا تصوّر شخصي متخيّل، مش معلومات عن أحداث مؤكدة أو مخططات فعلية." data-de="Elias sieht für 2027 überraschende Sicherheitsereignisse in verschiedenen Ländern – von Warnmeldungen und Evakuierungen bis zu Ermittlungen und Spannungen. Dies ist eine persönliche, spekulative Einschätzung, keine bestätigte Information und kein Hinweis auf tatsächliche Pläne.">إلياس بشوف إنو سنة 2027 رح تحمل أحداث أمنية مفاجئة بعدد من الدول، من إنذارات وإخلاءات لتحقيقات وتوترات. هيدا تصوّر شخصي متخيّل، مش معلومات عن أحداث مؤكدة أو مخططات فعلية.</p>
+<div class="intro">
+<strong data-ar="ملف إلياس الشخصي لعام 2027" data-de="Elias’ persönliches Dossier 2027">ملف إلياس الشخصي لعام 2027</strong>
+<div data-ar="إلياس بشوف إنو سنة 2027 رح تحمل تطورات كبيرة على مستوى العالم. ملفات أمنية وسياسية واقتصادية رح ترجع للواجهة، وأحداث رح تترك أثر على دول ومجتمعات مختلفة. هيدا الملف بيجمع قراءة إلياس الشخصية للسنة." data-de="Elias sieht das Jahr 2027 als eine Zeit bedeutender weltweiter Entwicklungen. Sicherheits-, Politik- und Wirtschaftsthemen rücken erneut in den Mittelpunkt. Dieses Dossier versammelt Elias’ persönliche Einschätzungen für das Jahr.">إلياس بشوف إنو سنة 2027 رح تحمل تطورات كبيرة على مستوى العالم. ملفات أمنية وسياسية واقتصادية رح ترجع للواجهة، وأحداث رح تترك أثر على دول ومجتمعات مختلفة. هيدا الملف بيجمع قراءة إلياس الشخصية للسنة.</div>
 </div>
 
-<h2 class="section" data-ar="أوروبا" data-de="Europa">أوروبا</h2>
-<div class="card"><h3 data-ar="ألمانيا" data-de="Deutschland">ألمانيا</h3><p data-ar="إلياس بشوف حادث أمني خطير بمدرسة بإحدى المدن الألمانية. بيتم إخلاء الطلاب والمدرّسين كإجراء احترازي، وبتنتشر الشرطة بمحيط المبنى. الخبر بيرجع بيفتح ملف أمن المدارس وحماية الطلاب." data-de="Elias sieht einen ernsten Sicherheitsvorfall an einer Schule in einer deutschen Stadt. Schülerinnen, Schüler und Lehrkräfte werden vorsorglich evakuiert. Die Polizei sichert das Umfeld. Der Vorfall rückt den Schutz von Schulen erneut in den Mittelpunkt.">إلياس بشوف حادث أمني خطير بمدرسة بإحدى المدن الألمانية. بيتم إخلاء الطلاب والمدرّسين كإجراء احترازي، وبتنتشر الشرطة بمحيط المبنى. الخبر بيرجع بيفتح ملف أمن المدارس وحماية الطلاب.</p></div>
-<div class="card"><h3 data-ar="فرنسا" data-de="Frankreich">فرنسا</h3><p data-ar="بفرنسا، انفجار بمنطقة عامة بمدينة كبرى بيخلق حالة استنفار. بتتسكر طرقات قريبة وبتوصل فرق الإسعاف والشرطة، وبتبلّش التحقيقات وسط انتشار روايات متضاربة على مواقع التواصل." data-de="In Frankreich löst eine Explosion in einem öffentlichen Bereich einer Großstadt einen Großeinsatz aus. Straßen werden gesperrt, Rettungsdienste und Polizei rücken an. Während die Ermittlungen beginnen, verbreiten sich widersprüchliche Meldungen.">بفرنسا، انفجار بمنطقة عامة بمدينة كبرى بيخلق حالة استنفار. بتتسكر طرقات قريبة وبتوصل فرق الإسعاف والشرطة، وبتبلّش التحقيقات وسط انتشار روايات متضاربة على مواقع التواصل.</p></div>
-<div class="card"><h3 data-ar="بريطانيا" data-de="Großbritannien">بريطانيا</h3><p data-ar="إنذار أمني بمحطة قطارات رئيسية بيؤدي لإخلاء جزء من المحطة وتعليق حركة القطارات مؤقتا. المسافرون بيتأثروا بالتأخير، والشرطة بتأمّن المكان لحد انتهاء الفحوصات." data-de="Eine Sicherheitswarnung an einem großen Bahnhof führt zur vorsorglichen Räumung eines Bahnhofsteils und zu einer vorübergehenden Unterbrechung des Zugverkehrs.">إنذار أمني بمحطة قطارات رئيسية بيؤدي لإخلاء جزء من المحطة وتعليق حركة القطارات مؤقتا. المسافرون بيتأثروا بالتأخير، والشرطة بتأمّن المكان لحد انتهاء الفحوصات.</p></div>
-<div class="card"><h3 data-ar="إيطاليا" data-de="Italien">إيطاليا</h3><p data-ar="حادث أمني بمركز تجاري بيسبب إخلاء الزوار والعاملين وإغلاق المداخل مؤقتا. فرق الطوارئ بتوصل للمكان وبتنفتح تحقيقات حول خلفية الحادث." data-de="Ein Sicherheitsvorfall in einem Einkaufszentrum führt zur vorsorglichen Evakuierung. Die Eingänge werden vorübergehend geschlossen und Ermittlungen beginnen.">حادث أمني بمركز تجاري بيسبب إخلاء الزوار والعاملين وإغلاق المداخل مؤقتا. فرق الطوارئ بتوصل للمكان وبتنفتح تحقيقات حول خلفية الحادث.</p></div>
-<div class="card"><h3 data-ar="إسبانيا" data-de="Spanien">إسبانيا</h3><p data-ar="مدينة سياحية بإسبانيا بتشهد تهديد أمني خلال تجمّع عام. الشرطة بتتدخل لتأمين الموجودين وإخلاء المنطقة احترازيا، وبتتصدر الحادثة التغطية الإعلامية." data-de="In einer spanischen Touristenstadt kommt es während einer öffentlichen Veranstaltung zu einer Sicherheitswarnung. Die Polizei sichert den Bereich und lässt ihn vorsorglich räumen.">مدينة سياحية بإسبانيا بتشهد تهديد أمني خلال تجمّع عام. الشرطة بتتدخل لتأمين الموجودين وإخلاء المنطقة احترازيا، وبتتصدر الحادثة التغطية الإعلامية.</p></div>
-<div class="card"><h3 data-ar="بلجيكا" data-de="Belgien">بلجيكا</h3><p data-ar="إنذار أمني قرب مؤسسة رسمية بيؤدي لإغلاق شوارع محيطة وتشديد الحماية حول مبان حكومية، مع إجراءات تفتيش إضافية ببعض المواقع العامة." data-de="Eine Sicherheitswarnung nahe einer offiziellen Einrichtung führt zu Straßensperrungen und verstärktem Schutz staatlicher Gebäude.">إنذار أمني قرب مؤسسة رسمية بيؤدي لإغلاق شوارع محيطة وتشديد الحماية حول مبان حكومية، مع إجراءات تفتيش إضافية ببعض المواقع العامة.</p></div>
-<div class="card"><h3 data-ar="هولندا" data-de="Niederlande">هولندا</h3><p data-ar="اختراق إلكتروني بيستهدف مؤسسة عامة وبيعطّل عددا من الخدمات الرقمية. الأزمة بتفتح ملف حماية بيانات المواطنين وأمن المعلومات بالمؤسسات الحكومية." data-de="Ein Cyberangriff auf eine öffentliche Einrichtung legt mehrere digitale Dienste teilweise lahm. Die Krise rückt den Schutz persönlicher Daten und die IT-Sicherheit staatlicher Institutionen in den Fokus.">اختراق إلكتروني بيستهدف مؤسسة عامة وبيعطّل عددا من الخدمات الرقمية. الأزمة بتفتح ملف حماية بيانات المواطنين وأمن المعلومات بالمؤسسات الحكومية.</p></div>
-<div class="card"><h3 data-ar="اليونان" data-de="Griechenland">اليونان</h3><p data-ar="إنذار أمني بموقع سياحي باليونان بيؤدي لإخلاء المكان وتعليق الزيارات مؤقتا، والشرطة بتتدخل لتأمين الزوار." data-de="Eine Sicherheitswarnung an einer touristischen Stätte in Griechenland führt zur vorsorglichen Räumung und zur vorübergehenden Aussetzung der Besuche.">إنذار أمني بموقع سياحي باليونان بيؤدي لإخلاء المكان وتعليق الزيارات مؤقتا، والشرطة بتتدخل لتأمين الزوار.</p></div>
+<h2 data-ar="أولا: أوروبا" data-de="1. Europa">أولا: أوروبا</h2>
 
-<h2 class="section" data-ar="أميركا الشمالية" data-de="Nordamerika">أميركا الشمالية</h2>
-<div class="card"><h3 data-ar="الولايات المتحدة" data-de="Vereinigte Staaten">الولايات المتحدة</h3><p data-ar="مدينة أميركية كبرى بتشهد حادث انفجار ضمن هالتصوّر. بيتم إخلاء مبان قريبة وإغلاق شوارع رئيسية كإجراء احترازي، وبتفتح الأجهزة المختصة تحقيقا بانتظار توضيح رسمي." data-de="In einer großen US-Stadt ereignet sich in diesem Szenario eine Explosion. Nahegelegene Gebäude werden vorsorglich geräumt und wichtige Straßen gesperrt. Die zuständigen Behörden ermitteln.">مدينة أميركية كبرى بتشهد حادث انفجار ضمن هالتصوّر. بيتم إخلاء مبان قريبة وإغلاق شوارع رئيسية كإجراء احترازي، وبتفتح الأجهزة المختصة تحقيقا بانتظار توضيح رسمي.</p></div>
-<div class="card"><h3 data-ar="كندا" data-de="Kanada">كندا</h3><p data-ar="تهديد أمني خلال فعالية عامة بكندا بيؤدي لإلغاء المناسبة وإخلاء الموقع احترازيا. السلطات بتراجع ترتيبات الحماية حول التجمعات والمراكز العامة." data-de="Eine Sicherheitswarnung während einer öffentlichen Veranstaltung in Kanada führt zur Absage und vorsorglichen Räumung. Die Behörden überprüfen die Schutzmaßnahmen.">تهديد أمني خلال فعالية عامة بكندا بيؤدي لإلغاء المناسبة وإخلاء الموقع احترازيا. السلطات بتراجع ترتيبات الحماية حول التجمعات والمراكز العامة.</p></div>
+<div class="item"><h3 data-ar="ألمانيا" data-de="Deutschland">ألمانيا</h3><p data-ar="إلياس بشوف حادث أمني خطير بمدرسة بإحدى المدن الألمانية. بيتم إخلاء الطلاب والمدرّسين كإجراء احترازي، وبتنتشر الشرطة بمحيط المبنى. الخبر بيرجع بيفتح ملف أمن المدارس وحماية الطلاب." data-de="Elias sieht einen ernsten Sicherheitsvorfall an einer Schule in einer deutschen Stadt. Schülerinnen, Schüler und Lehrkräfte werden vorsorglich evakuiert. Die Polizei sichert das Umfeld. Der Vorfall rückt den Schutz von Schulen erneut in den Mittelpunkt.">إلياس بشوف حادث أمني خطير بمدرسة بإحدى المدن الألمانية. بيتم إخلاء الطلاب والمدرّسين كإجراء احترازي، وبتنتشر الشرطة بمحيط المبنى. الخبر بيرجع بيفتح ملف أمن المدارس وحماية الطلاب.</p></div>
 
-<h2 class="section" data-ar="الشرق الأوسط" data-de="Naher Osten">الشرق الأوسط</h2>
-<div class="card"><h3 data-ar="تركيا" data-de="Türkei">تركيا</h3><p data-ar="حادث أمني بمنشأة عامة بتركيا بيفرض استنفارا، وبتتأمّن المنطقة وبتبلّش التحقيقات لمعرفة خلفية الحادث." data-de="Ein Sicherheitsvorfall in einer öffentlichen Einrichtung in der Türkei löst erhöhte Alarmbereitschaft aus. Der Bereich wird gesichert und Ermittlungen beginnen.">حادث أمني بمنشأة عامة بتركيا بيفرض استنفارا، وبتتأمّن المنطقة وبتبلّش التحقيقات لمعرفة خلفية الحادث.</p></div>
-<div class="card"><h3 data-ar="مصر" data-de="Ägypten">مصر</h3><p data-ar="إنذار أمني بمنطقة مزدحمة بمصر بيؤدي لإخلاء احترازي وتشديد الإجراءات حول المرافق العامة، وبتصدر تحذيرات من تداول أخبار غير مؤكدة." data-de="Eine Sicherheitswarnung in einem belebten Gebiet Ägyptens führt zu einer vorsorglichen Räumung und verstärkten Maßnahmen rund um öffentliche Einrichtungen.">إنذار أمني بمنطقة مزدحمة بمصر بيؤدي لإخلاء احترازي وتشديد الإجراءات حول المرافق العامة، وبتصدر تحذيرات من تداول أخبار غير مؤكدة.</p></div>
-<div class="card"><h3 data-ar="العراق" data-de="Irak">العراق</h3><p data-ar="مبنى خدمي بالعراق بيشهد حادث أمني ضمن هالتصوّر، وبتتسكر المنطقة مؤقتا وبتزيد الحماية حول المؤسسات المجاورة، وبتبلّش تحقيقات موسعة." data-de="In diesem Szenario kommt es in einer öffentlichen Dienststelle im Irak zu einem Sicherheitsvorfall. Das Gebiet wird vorübergehend abgesperrt, benachbarte Einrichtungen werden stärker geschützt und Ermittlungen beginnen.">مبنى خدمي بالعراق بيشهد حادث أمني ضمن هالتصوّر، وبتتسكر المنطقة مؤقتا وبتزيد الحماية حول المؤسسات المجاورة، وبتبلّش تحقيقات موسعة.</p></div>
-<div class="card"><h3 data-ar="الأردن" data-de="Jordanien">الأردن</h3><p data-ar="تهديد أمني خلال مناسبة عامة بالأردن بيؤدي لإلغاء التجمع وإخلاء الموقع احترازيا، مع انتشار القوى الأمنية وتشديد الحماية حول مواقع حيوية." data-de="Eine Sicherheitswarnung während einer öffentlichen Veranstaltung in Jordanien führt zur Absage und vorsorglichen Räumung. Sicherheitskräfte sichern den Bereich.">تهديد أمني خلال مناسبة عامة بالأردن بيؤدي لإلغاء التجمع وإخلاء الموقع احترازيا، مع انتشار القوى الأمنية وتشديد الحماية حول مواقع حيوية.</p></div>
-<div class="card"><h3 data-ar="لبنان" data-de="Libanon">لبنان</h3><p data-ar="بلبنان، انفجار ضمن منطقة مدنية بيخلق حالة خوف واستنفار، وبتتحرك فرق الإسعاف والدفاع المدني وبتبلّش التحقيقات. وبتزيد الإجراءات حول بعض المؤسسات والمرافق العامة." data-de="Im Libanon löst eine Explosion in einem zivilen Gebiet Angst und erhöhte Alarmbereitschaft aus. Rettungsdienste und Zivilschutz rücken aus, Ermittlungen beginnen.">بلبنان، انفجار ضمن منطقة مدنية بيخلق حالة خوف واستنفار، وبتتحرك فرق الإسعاف والدفاع المدني وبتبلّش التحقيقات. وبتزيد الإجراءات حول بعض المؤسسات والمرافق العامة.</p></div>
+<div class="item"><h3 data-ar="فرنسا" data-de="Frankreich">فرنسا</h3><p data-ar="بفرنسا، انفجار بمنطقة عامة بمدينة كبرى بيخلق حالة استنفار. بتتسكر طرقات قريبة وبتوصل فرق الإسعاف والشرطة، وبتبلّش التحقيقات وسط انتشار روايات متضاربة على مواقع التواصل." data-de="In Frankreich löst eine Explosion in einem öffentlichen Bereich einer Großstadt einen Großeinsatz aus. Straßen werden gesperrt, Rettungsdienste und Polizei rücken an. Während die Ermittlungen beginnen, verbreiten sich widersprüchliche Meldungen.">بفرنسا، انفجار بمنطقة عامة بمدينة كبرى بيخلق حالة استنفار. بتتسكر طرقات قريبة وبتوصل فرق الإسعاف والشرطة، وبتبلّش التحقيقات وسط انتشار روايات متضاربة على مواقع التواصل.</p></div>
 
-<h2 class="section" data-ar="آسيا والمحيط الهادئ" data-de="Asien und Pazifik">آسيا والمحيط الهادئ</h2>
-<div class="card"><h3 data-ar="اليابان" data-de="Japan">اليابان</h3><p data-ar="حادث أمني بمحطة نقل عامة باليابان بيفرض إغلاقا مؤقتا وإخلاء المسافرين، وبتتشدد الإجراءات قبل إعادة تشغيل المرفق." data-de="Ein Sicherheitsvorfall an einem öffentlichen Verkehrsknotenpunkt in Japan führt zu einer vorübergehenden Schließung und Evakuierung.">حادث أمني بمحطة نقل عامة باليابان بيفرض إغلاقا مؤقتا وإخلاء المسافرين، وبتتشدد الإجراءات قبل إعادة تشغيل المرفق.</p></div>
-<div class="card"><h3 data-ar="كوريا الجنوبية" data-de="Südkorea">كوريا الجنوبية</h3><p data-ar="إنذار أمني بمبنى جامعي بكوريا الجنوبية بيسبب قلق بين الطلاب، وبيتم إخلاء المبنى وتعليق الأنشطة مؤقتا لحد انتهاء التحقيقات." data-de="Eine Sicherheitswarnung in einem Universitätsgebäude in Südkorea beunruhigt Studierende. Das Gebäude wird geräumt und Aktivitäten werden vorübergehend ausgesetzt.">إنذار أمني بمبنى جامعي بكوريا الجنوبية بيسبب قلق بين الطلاب، وبيتم إخلاء المبنى وتعليق الأنشطة مؤقتا لحد انتهاء التحقيقات.</p></div>
-<div class="card"><h3 data-ar="أستراليا" data-de="Australien">أستراليا</h3><p data-ar="فعالية عامة بأستراليا بتتوقف بعد تهديد أمني، وبيتم إبعاد الزوار عن الموقع وإغلاق المنطقة المحيطة، مع مراجعة إجراءات حماية التجمعات." data-de="Eine öffentliche Veranstaltung in Australien wird nach einer Sicherheitswarnung unterbrochen. Besucher werden vom Gelände weggeführt und die Schutzmaßnahmen überprüft.">فعالية عامة بأستراليا بتتوقف بعد تهديد أمني، وبيتم إبعاد الزوار عن الموقع وإغلاق المنطقة المحيطة، مع مراجعة إجراءات حماية التجمعات.</p></div>
+<div class="item"><h3 data-ar="بريطانيا" data-de="Großbritannien">بريطانيا</h3><p data-ar="إنذار أمني بمحطة قطارات رئيسية بيؤدي لإخلاء جزء من المحطة وتعليق حركة القطارات مؤقتا. المسافرون بيتأثروا بالتأخير، والشرطة بتأمّن المكان لحد انتهاء الفحوصات." data-de="Eine Sicherheitswarnung an einem großen Bahnhof führt zur vorsorglichen Räumung eines Bahnhofsteils und zu einer vorübergehenden Unterbrechung des Zugverkehrs. Reisende müssen mit Verzögerungen rechnen.">إنذار أمني بمحطة قطارات رئيسية بيؤدي لإخلاء جزء من المحطة وتعليق حركة القطارات مؤقتا. المسافرون بيتأثروا بالتأخير، والشرطة بتأمّن المكان لحد انتهاء الفحوصات.</p></div>
 
-<h2 class="section" data-ar="أفريقيا والتطورات الدولية" data-de="Afrika und internationale Entwicklungen">أفريقيا والتطورات الدولية</h2>
-<div class="card"><h3 data-ar="عدد من المدن الأفريقية" data-de="Mehrere Städte in Afrika">عدد من المدن الأفريقية</h3><p data-ar="بأفريقيا، بتظهر حوادث أمنية بتطال مرافق عامة ومبان حكومية بعدد من المدن، وبترافقها إغلاقات مؤقتة لبعض الطرق وتشديد الحماية وفتح تحقيقات." data-de="In mehreren afrikanischen Städten kommt es zu Sicherheitsvorfällen an öffentlichen Einrichtungen und Regierungsgebäuden. Zeitweise Straßensperrungen, verstärkte Schutzmaßnahmen und Ermittlungen begleiten die Ereignisse.">بأفريقيا، بتظهر حوادث أمنية بتطال مرافق عامة ومبان حكومية بعدد من المدن، وبترافقها إغلاقات مؤقتة لبعض الطرق وتشديد الحماية وفتح تحقيقات.</p></div>
-<div class="card"><h3 data-ar="تهديدات متزامنة وإنذارات" data-de="Zeitgleiche Warnungen und Fehlalarme">تهديدات متزامنة وإنذارات</h3><p data-ar="بشوف سيناريو تهديدات أمنية متزامنة بأكثر من دولة، ينتج عنها إخلاء مواقع عامة وإلغاء فعاليات ورفع التأهب بالمطارات ومحطات النقل. وبتنتشر أخبار عن توقيف مشتبه فيهم وفتح تحقيقات، من دون نسبة الأحداث لأي جماعة حقيقية أو ربطها بمعلومات فعلية. كمان بتظهر إنذارات كاذبة وبلاغات عن أجسام مشبوهة بتسبب إغلاق مؤقت لبعض الشوارع والمباني." data-de="Elias sieht ein spekulatives Szenario mit zeitgleichen Sicherheitswarnungen in mehreren Ländern. Öffentliche Orte werden geräumt, Veranstaltungen abgesagt und die Wachsamkeit an Flughäfen und Verkehrsknotenpunkten erhöht. Es gibt Meldungen über Festnahmen und Ermittlungen. Die Ereignisse werden keiner realen Gruppe zugeschrieben und beruhen nicht auf tatsächlichen Informationen. Auch Fehlalarme und Meldungen über verdächtige Gegenstände führen zu vorübergehenden Sperrungen.">بشوف سيناريو تهديدات أمنية متزامنة بأكثر من دولة، ينتج عنها إخلاء مواقع عامة وإلغاء فعاليات ورفع التأهب بالمطارات ومحطات النقل. وبتنتشر أخبار عن توقيف مشتبه فيهم وفتح تحقيقات، من دون نسبة الأحداث لأي جماعة حقيقية أو ربطها بمعلومات فعلية. كمان بتظهر إنذارات كاذبة وبلاغات عن أجسام مشبوهة بتسبب إغلاق مؤقت لبعض الشوارع والمباني.</p></div>
-<div class="card"><h3 data-ar="المستشفيات والمدارس والجامعات" data-de="Krankenhäuser, Schulen und Universitäten">المستشفيات والمدارس والجامعات</h3><p data-ar="المستشفيات بتشدد الحماية حول أقسام الطوارئ بعد حوادث عنف، وبعض المباني بتخضع لإخلاء احترازي خلال إنذارات أمنية. الجامعات والمدارس بتراجع إجراءات الدخول والخروج، والمراكز التجارية بتزيد التدقيق على المداخل." data-de="Krankenhäuser verstärken nach Gewaltereignissen den Schutz ihrer Notaufnahmen. Schulen und Universitäten überprüfen Ein- und Auslassverfahren, Einkaufszentren verschärfen ihre Eingangskontrollen.">المستشفيات بتشدد الحماية حول أقسام الطوارئ بعد حوادث عنف، وبعض المباني بتخضع لإخلاء احترازي خلال إنذارات أمنية. الجامعات والمدارس بتراجع إجراءات الدخول والخروج، والمراكز التجارية بتزيد التدقيق على المداخل.</p></div>
+<div class="item"><h3 data-ar="إيطاليا" data-de="Italien">إيطاليا</h3><p data-ar="حادث أمني بمركز تجاري بيسبب إخلاء الزوار والعاملين وإغلاق المداخل مؤقتا. فرق الطوارئ بتوصل للمكان وبتنفتح تحقيقات حول خلفية الحادث." data-de="Ein Sicherheitsvorfall in einem Einkaufszentrum führt zur vorsorglichen Evakuierung von Besuchern und Beschäftigten. Die Eingänge werden vorübergehend geschlossen und Ermittlungen beginnen.">حادث أمني بمركز تجاري بيسبب إخلاء الزوار والعاملين وإغلاق المداخل مؤقتا. فرق الطوارئ بتوصل للمكان وبتنفتح تحقيقات حول خلفية الحادث.</p></div>
 
-<div class="card">
-<h3 data-ar="كلمة إلياس الأخيرة" data-de="Elias’ Schlussgedanke">كلمة إلياس الأخيرة</h3>
-<p data-ar="عام 2027 بهالتصوّر رح يكون الأمن عنوان حاضر من المدارس والجامعات للمطارات ومحطات القطارات، ومن المراكز التجارية للسفارات والمباني الحكومية. الأحداث المتخيّلة رح تخلّي الحكومات قدام مسؤولية كبيرة لحماية الناس والمرافق العامة." data-de="In diesem Szenario wird Sicherheit 2027 ein zentrales Thema sein – von Schulen und Universitäten über Flughäfen und Bahnhöfe bis hin zu Einkaufszentren, Botschaften und Regierungsgebäuden. Die beschriebenen Ereignisse stellen Regierungen vor die große Aufgabe, Menschen und öffentliche Einrichtungen zu schützen.">عام 2027 بهالتصوّر رح يكون الأمن عنوان حاضر من المدارس والجامعات للمطارات ومحطات القطارات، ومن المراكز التجارية للسفارات والمباني الحكومية. الأحداث المتخيّلة رح تخلّي الحكومات قدام مسؤولية كبيرة لحماية الناس والمرافق العامة.</p>
+<div class="item"><h3 data-ar="إسبانيا" data-de="Spanien">إسبانيا</h3><p data-ar="مدينة سياحية بإسبانيا بتشهد تهديد أمني خلال تجمّع عام. الشرطة بتتدخل لتأمين الموجودين وإخلاء المنطقة احترازيا، وبتتصدر الحادثة التغطية الإعلامية." data-de="In einer spanischen Touristenstadt kommt es während einer öffentlichen Veranstaltung zu einer Sicherheitswarnung. Die Polizei sichert den Bereich und lässt ihn vorsorglich räumen.">مدينة سياحية بإسبانيا بتشهد تهديد أمني خلال تجمّع عام. الشرطة بتتدخل لتأمين الموجودين وإخلاء المنطقة احترازيا، وبتتصدر الحادثة التغطية الإعلامية.</p></div>
+
+<div class="item"><h3 data-ar="بلجيكا" data-de="Belgien">بلجيكا</h3><p data-ar="إنذار أمني قرب مؤسسة رسمية بيؤدي لإغلاق شوارع محيطة وتشديد الحماية حول مبان حكومية، مع إجراءات تفتيش إضافية ببعض المواقع العامة." data-de="Eine Sicherheitswarnung nahe einer offiziellen Einrichtung führt zu Straßensperrungen und verstärktem Schutz staatlicher Gebäude.">إنذار أمني قرب مؤسسة رسمية بيؤدي لإغلاق شوارع محيطة وتشديد الحماية حول مبان حكومية، مع إجراءات تفتيش إضافية ببعض المواقع العامة.</p></div>
+
+<div class="item"><h3 data-ar="هولندا" data-de="Niederlande">هولندا</h3><p data-ar="اختراق إلكتروني بيستهدف مؤسسة عامة وبيعطّل عددا من الخدمات الرقمية. الأزمة بتفتح ملف حماية بيانات المواطنين وأمن المعلومات بالمؤسسات الحكومية." data-de="Ein Cyberangriff auf eine öffentliche Einrichtung legt mehrere digitale Dienste teilweise lahm. Die Krise rückt den Schutz persönlicher Daten und die IT-Sicherheit staatlicher Institutionen in den Fokus.">اختراق إلكتروني بيستهدف مؤسسة عامة وبيعطّل عددا من الخدمات الرقمية. الأزمة بتفتح ملف حماية بيانات المواطنين وأمن المعلومات بالمؤسسات الحكومية.</p></div>
+
+<div class="item"><h3 data-ar="اليونان" data-de="Griechenland">اليونان</h3><p data-ar="إنذار أمني بموقع سياحي معروف بيؤدي لإخلاء الزوار وتعليق الزيارات لفترة. السلطات بتراجع إجراءات الحماية بالمواقع الأثرية والسياحية، وقطاع السياحة بيتأثر بالخبر." data-de="Eine Sicherheitswarnung an einer bekannten Touristenstätte führt zur vorsorglichen Räumung und zur vorübergehenden Aussetzung der Besuche. Die Schutzmaßnahmen an touristischen und historischen Orten werden überprüft.">إنذار أمني بموقع سياحي معروف بيؤدي لإخلاء الزوار وتعليق الزيارات لفترة. السلطات بتراجع إجراءات الحماية بالمواقع الأثرية والسياحية، وقطاع السياحة بيتأثر بالخبر.</p></div>
+
+<h2 data-ar="ثانيا: أميركا الشمالية" data-de="2. Nordamerika">ثانيا: أميركا الشمالية</h2>
+
+<div class="item"><h3 data-ar="الولايات المتحدة" data-de="Vereinigte Staaten">الولايات المتحدة</h3><p data-ar="مدينة أميركية كبرى بتشهد حادث انفجار ضمن هالتوقع. بيتم إخلاء مبان قريبة وإغلاق شوارع رئيسية كإجراء احترازي، وبتفتح الأجهزة المختصة تحقيقا بانتظار توضيح رسمي." data-de="In einer großen US-Stadt ereignet sich in dieser Prognose eine Explosion. Nahegelegene Gebäude werden vorsorglich geräumt und wichtige Straßen gesperrt. Die zuständigen Behörden ermitteln.">مدينة أميركية كبرى بتشهد حادث انفجار ضمن هالتوقع. بيتم إخلاء مبان قريبة وإغلاق شوارع رئيسية كإجراء احترازي، وبتفتح الأجهزة المختصة تحقيقا بانتظار توضيح رسمي.</p></div>
+
+<div class="item"><h3 data-ar="كندا" data-de="Kanada">كندا</h3><p data-ar="تهديد أمني خلال فعالية عامة بكندا بيؤدي لإلغاء المناسبة وإخلاء الموقع احترازيا. السلطات بتراجع ترتيبات الحماية حول التجمعات والمراكز العامة." data-de="Eine Sicherheitswarnung während einer öffentlichen Veranstaltung in Kanada führt zur Absage und vorsorglichen Räumung. Die Behörden überprüfen die Schutzmaßnahmen für öffentliche Veranstaltungen.">تهديد أمني خلال فعالية عامة بكندا بيؤدي لإلغاء المناسبة وإخلاء الموقع احترازيا. السلطات بتراجع ترتيبات الحماية حول التجمعات والمراكز العامة.</p></div>
+
+<h2 data-ar="ثالثا: الشرق الأوسط وشمال أفريقيا" data-de="3. Naher Osten und Nordafrika">ثالثا: الشرق الأوسط وشمال أفريقيا</h2>
+
+<div class="item"><h3 data-ar="تركيا" data-de="Türkei">تركيا</h3><p data-ar="إلياس بشوف حادث أمني بمرفق عام بتركيا، بيؤدي لاستنفار الشرطة وإجراءات حماية إضافية. الحادث بيرجع بيفتح ملف الأمن الداخلي والتوترات الإقليمية وتأثيرها على المدن التركية." data-de="Elias sieht einen Sicherheitsvorfall in einer öffentlichen Einrichtung in der Türkei. Die Polizei reagiert mit verstärkten Schutzmaßnahmen. Der Vorfall lenkt die Aufmerksamkeit erneut auf die innere Sicherheit und regionale Spannungen.">إلياس بشوف حادث أمني بمرفق عام بتركيا، بيؤدي لاستنفار الشرطة وإجراءات حماية إضافية. الحادث بيرجع بيفتح ملف الأمن الداخلي والتوترات الإقليمية وتأثيرها على المدن التركية.</p></div>
+
+<div class="item"><h3 data-ar="مصر" data-de="Ägypten">مصر</h3><p data-ar="إنذار أمني بمنطقة مزدحمة بمصر بيؤدي لإخلاء احترازي وتشديد الإجراءات حول المرافق العامة. السلطات بتعلن فتح تحقيق، وبتزيد الحماية بالمواقع اللي بتشهد حركة كبيرة." data-de="Eine Sicherheitswarnung in einem belebten Gebiet Ägyptens führt zu einer vorsorglichen Räumung und verstärkten Schutzmaßnahmen. Die Behörden leiten Ermittlungen ein und erhöhen die Sicherheit an stark besuchten Orten.">إنذار أمني بمنطقة مزدحمة بمصر بيؤدي لإخلاء احترازي وتشديد الإجراءات حول المرافق العامة. السلطات بتعلن فتح تحقيق، وبتزيد الحماية بالمواقع اللي بتشهد حركة كبيرة.</p></div>
+
+<div class="item"><h3 data-ar="الأردن" data-de="Jordanien">الأردن</h3><p data-ar="تهديد أمني خلال فعالية عامة بالأردن بيؤدي لإلغاء المناسبة وإخلاء المكان. الجهات المختصة بتشدد الإجراءات وبتصدر توضيحات رسمية، وبيصير في تركيز على حماية الفعاليات والتجمعات." data-de="Eine Sicherheitswarnung während einer öffentlichen Veranstaltung in Jordanien führt zur Absage und Räumung. Die Behörden verstärken die Schutzmaßnahmen und veröffentlichen offizielle Informationen.">تهديد أمني خلال فعالية عامة بالأردن بيؤدي لإلغاء المناسبة وإخلاء المكان. الجهات المختصة بتشدد الإجراءات وبتصدر توضيحات رسمية، وبيصير في تركيز على حماية الفعاليات والتجمعات.</p></div>
+
+<h2 data-ar="رابعا: آسيا وأستراليا وأفريقيا" data-de="4. Asien, Australien und Afrika">رابعا: آسيا وأستراليا وأفريقيا</h2>
+
+<div class="item"><h3 data-ar="اليابان" data-de="Japan">اليابان</h3><p data-ar="حادث أمني بمحطة نقل عامة باليابان بيؤدي لإغلاق مؤقت وتعليق بعض الخدمات. السلطات بتراجع إجراءات الحماية بالمحطات، وبتزيد التدقيق بالمرافق الحيوية." data-de="Ein Sicherheitsvorfall an einer öffentlichen Verkehrsstation in Japan führt zu einer vorübergehenden Schließung und Unterbrechung einzelner Dienste. Die Sicherheitsmaßnahmen an Verkehrsknotenpunkten werden überprüft.">حادث أمني بمحطة نقل عامة باليابان بيؤدي لإغلاق مؤقت وتعليق بعض الخدمات. السلطات بتراجع إجراءات الحماية بالمحطات، وبتزيد التدقيق بالمرافق الحيوية.</p></div>
+
+<div class="item"><h3 data-ar="كوريا الجنوبية" data-de="Südkorea">كوريا الجنوبية</h3><p data-ar="إنذار أمني بمبنى جامعي بكوريا الجنوبية بيؤدي لإخلاء الطلاب والعاملين لفترة قصيرة. الحادث بيعيد طرح موضوع أمن الجامعات والمرافق التعليمية." data-de="Eine Sicherheitswarnung in einem Universitätsgebäude in Südkorea führt zur vorsorglichen Evakuierung von Studierenden und Beschäftigten. Die Sicherheit an Bildungseinrichtungen wird erneut diskutiert.">إنذار أمني بمبنى جامعي بكوريا الجنوبية بيؤدي لإخلاء الطلاب والعاملين لفترة قصيرة. الحادث بيعيد طرح موضوع أمن الجامعات والمرافق التعليمية.</p></div>
+
+<div class="item"><h3 data-ar="أستراليا" data-de="Australien">أستراليا</h3><p data-ar="فعالية عامة بأستراليا بتتوقف بعد ورود تهديد أمني، وبيتم إخلاء الموقع احترازيا. السلطات بتراجع ترتيبات حماية المناسبات الكبيرة وبتشدد إجراءات الدخول." data-de="Eine öffentliche Veranstaltung in Australien wird nach einer Sicherheitswarnung unterbrochen und vorsorglich geräumt. Die Behörden überprüfen die Schutzmaßnahmen für Großveranstaltungen.">فعالية عامة بأستراليا بتتوقف بعد ورود تهديد أمني، وبيتم إخلاء الموقع احترازيا. السلطات بتراجع ترتيبات حماية المناسبات الكبيرة وبتشدد إجراءات الدخول.</p></div>
+
+<div class="item"><h3 data-ar="أفريقيا" data-de="Afrika">أفريقيا</h3><p data-ar="إلياس بشوف حوادث أمنية بعدد من المدن الأفريقية، بتطال مرافق عامة ومبان رسمية. بتشهد بعض المناطق إغلاق طرقات وتشديد أمني، وبتزيد المطالبات بتحسين حماية المؤسسات والخدمات الأساسية." data-de="Elias sieht Sicherheitsvorfälle in mehreren afrikanischen Städten, die öffentliche Einrichtungen und staatliche Gebäude betreffen. In einigen Gebieten werden Straßen gesperrt und Sicherheitsmaßnahmen verstärkt.">إلياس بشوف حوادث أمنية بعدد من المدن الأفريقية، بتطال مرافق عامة ومبان رسمية. بتشهد بعض المناطق إغلاق طرقات وتشديد أمني، وبتزيد المطالبات بتحسين حماية المؤسسات والخدمات الأساسية.</p></div>
+
+<div class="item"><h3 data-ar="إنذارات أمنية متزامنة" data-de="Zeitgleiche Sicherheitswarnungen">إنذارات أمنية متزامنة</h3><p data-ar="إلياس بشوف فترة بتشهد إنذارات أمنية بعدة دول خلال مرحلة متقاربة. مطارات ومحطات نقل ومراكز عامة بتزيد إجراءات الحماية، وبتنلغى بعض الفعاليات كإجراء احترازي. وبتعلن دول عن توقيفات وتحقيقات مرتبطة بملفات أمنية. هالتطور بيخلق حالة تأهب دولية وبيزيد التنسيق بين الأجهزة." data-de="Elias sieht eine Phase mit Sicherheitswarnungen in mehreren Ländern innerhalb eines kurzen Zeitraums. Flughäfen, Verkehrsknotenpunkte und öffentliche Einrichtungen verstärken ihre Schutzmaßnahmen. Einige Veranstaltungen werden vorsorglich abgesagt. Ermittlungen und Festnahmen sorgen für zusätzliche internationale Aufmerksamkeit.">إلياس بشوف فترة بتشهد إنذارات أمنية بعدة دول خلال مرحلة متقاربة. مطارات ومحطات نقل ومراكز عامة بتزيد إجراءات الحماية، وبتنلغى بعض الفعاليات كإجراء احترازي. وبتعلن دول عن توقيفات وتحقيقات مرتبطة بملفات أمنية. هالتطور بيخلق حالة تأهب دولية وبيزيد التنسيق بين الأجهزة.</p></div>
+
+<div class="item"><h3 data-ar="الإنذارات الكاذبة والأجسام المشبوهة" data-de="Falsche Alarme und verdächtige Gegenstände">الإنذارات الكاذبة والأجسام المشبوهة</h3><p data-ar="رح نشهد إنذارات بتطلع لاحقا غير صحيحة، وأجسام مشبوهة بتسبب إخلاء مؤقت لمبان ومحطات ومراكز عامة. هالحوادث بتخلق ضغط على فرق الطوارئ وبتفتح ملف التعامل مع البلاغات الكاذبة." data-de="Es könnte Warnmeldungen geben, die sich später als unbegründet herausstellen. Verdächtige Gegenstände könnten vorübergehende Räumungen öffentlicher Gebäude und Verkehrseinrichtungen auslösen.">رح نشهد إنذارات بتطلع لاحقا غير صحيحة، وأجسام مشبوهة بتسبب إخلاء مؤقت لمبان ومحطات ومراكز عامة. هالحوادث بتخلق ضغط على فرق الطوارئ وبتفتح ملف التعامل مع البلاغات الكاذبة.</p></div>
+
+<div class="item"><h3 data-ar="المستشفيات والمدارس والجامعات" data-de="Krankenhäuser, Schulen und Universitäten">المستشفيات والمدارس والجامعات</h3><p data-ar="بعد سلسلة حوادث أمنية، إلياس بشوف تشديد إجراءات الحماية بالمستشفيات والمدارس والجامعات. بعض المؤسسات رح تراجع مداخلها ومخارجها وخطط الإخلاء، ورح تزيد التدريبات على الاستجابة للطوارئ." data-de="Nach mehreren Sicherheitsvorfällen könnten Krankenhäuser, Schulen und Universitäten ihre Schutzmaßnahmen verstärken. Einrichtungen überprüfen Zugänge, Evakuierungspläne und Notfallübungen.">بعد سلسلة حوادث أمنية، إلياس بشوف تشديد إجراءات الحماية بالمستشفيات والمدارس والجامعات. بعض المؤسسات رح تراجع مداخلها ومخارجها وخطط الإخلاء، ورح تزيد التدريبات على الاستجابة للطوارئ.</p></div>
+
+<h2 data-ar="خامسا: العراق – سنة أمنية وسياسية حساسة" data-de="5. Irak – Ein sensibles Sicherheits- und Politikjahr">خامسا: العراق – سنة أمنية وسياسية حساسة</h2>
+
+<div class="chapter-intro" data-ar="إلياس بشوف إنو العراق رح يكون أمام سنة مليانة ملفات أمنية وسياسية واقتصادية، مع تطورات على الحدود وبغداد والمحافظات الجنوبية والشمالية." data-de="Elias sieht den Irak vor einem Jahr mit zahlreichen sicherheitspolitischen, politischen und wirtschaftlichen Herausforderungen – von den Grenzen über Bagdad bis zu den südlichen und nördlichen Provinzen.">إلياس بشوف إنو العراق رح يكون أمام سنة مليانة ملفات أمنية وسياسية واقتصادية، مع تطورات على الحدود وبغداد والمحافظات الجنوبية والشمالية.</div>
+
+<div class="item"><h3 data-ar="بغداد والمؤسسات الحكومية" data-de="Bagdad und staatliche Einrichtungen">بغداد والمؤسسات الحكومية</h3><p data-ar="إلياس بشوف حادث أمني وانفجار قريب من مؤسسة حكومية ببغداد، بيتبعه استنفار وإجراءات احترازية وإغلاق بعض الطرقات. بيصير اجتماع أمني عاجل وبيطلع تصريح رسمي، بس بتضل أسئلة أساسية بحاجة لتوضيح. وبمرحلة تانية، حادث قرب مرفق خدمي بيرجع بيفتح ملف حماية المؤسسات العامة، خصوصا بعد انتشار روايات متضاربة على مواقع التواصل." data-de="Elias sieht einen Sicherheitsvorfall mit einer Explosion in der Nähe einer staatlichen Einrichtung in Bagdad. Es folgen erhöhte Sicherheitsmaßnahmen, Straßensperrungen und eine dringende Sitzung. Eine offizielle Erklärung erscheint, doch einige Fragen bleiben offen. Ein weiterer Vorfall nahe einer öffentlichen Dienstleistungseinrichtung lenkt die Aufmerksamkeit erneut auf den Schutz staatlicher Einrichtungen.">إلياس بشوف حادث أمني وانفجار قريب من مؤسسة حكومية ببغداد، بيتبعه استنفار وإجراءات احترازية وإغلاق بعض الطرقات. بيصير اجتماع أمني عاجل وبيطلع تصريح رسمي، بس بتضل أسئلة أساسية بحاجة لتوضيح. وبمرحلة تانية، حادث قرب مرفق خدمي بيرجع بيفتح ملف حماية المؤسسات العامة، خصوصا بعد انتشار روايات متضاربة على مواقع التواصل.</p></div>
+
+<div class="item"><h3 data-ar="الغارات الجوية والسيادة العراقية" data-de="Luftangriffe und irakische Souveränität">الغارات الجوية والسيادة العراقية</h3><p data-ar="ملف الغارات الجوية رح يكون من أبرز الملفات الحساسة. إلياس بشوف ضربة بتستهدف موقع عسكري بمنطقة حدودية، وبعدها تقارير عن حادث جوي تاني بمكان مختلف. المواقف الرسمية رح تكون متباينة، والحكومة رح تحاول توازن بين حماية السيادة ومنع توسع التوتر. وبيطلع اعتراض رسمي على انتهاك الأجواء العراقية، وبيتحول الموضوع لملف دبلوماسي واجتماعات لتفادي تكرار الحوادث." data-de="Luftangriffe werden zu einem besonders sensiblen Thema. Elias sieht einen Angriff auf einen militärischen Standort in einer Grenzregion und später Berichte über einen weiteren Vorfall an einem anderen Ort. Die Regierung versucht, die Souveränität zu schützen und zugleich eine Ausweitung der Spannungen zu verhindern. Der Luftraum wird zum diplomatischen Thema.">ملف الغارات الجوية رح يكون من أبرز الملفات الحساسة. إلياس بشوف ضربة بتستهدف موقع عسكري بمنطقة حدودية، وبعدها تقارير عن حادث جوي تاني بمكان مختلف. المواقف الرسمية رح تكون متباينة، والحكومة رح تحاول توازن بين حماية السيادة ومنع توسع التوتر. وبيطلع اعتراض رسمي على انتهاك الأجواء العراقية، وبيتحول الموضوع لملف دبلوماسي واجتماعات لتفادي تكرار الحوادث.</p></div>
+
+<div class="item"><h3 data-ar="الحدود العراقية السورية" data-de="Die irakisch-syrische Grenze">الحدود العراقية السورية</h3><p data-ar="إلياس بشوف حادث أمني قرب منطقة القائم، بتتبعه إجراءات مشددة على المعابر الحدودية. وبيصير اجتماع بين مسؤولين أمنيين وعسكريين عراقيين وسوريين لتنسيق ضبط الحدود ومتابعة التحركات المسلحة. كمان بشوف زيارة وفد عسكري عراقي لدمشق، بيضم مسؤولين عن الحدود والتنسيق الاستخباراتي، وبتكون المحادثات مركزة على المخاطر الأمنية والتفاهمات المشتركة. وبعدها حادث قرب ربيعة بيرجع بيفرض مراجعة الانتشار والإجراءات الحدودية." data-de="Elias sieht einen Sicherheitsvorfall nahe al-Qaim, woraufhin die Kontrollen an den Grenzübergängen verschärft werden. Irakische und syrische Sicherheits- und Militärvertreter treffen sich zur Koordination der Grenzsicherung. Eine irakische Delegation reist nach Damaskus. Später führt ein weiterer Vorfall nahe Rabia zu einer Überprüfung der Sicherheitsmaßnahmen.">إلياس بشوف حادث أمني قرب منطقة القائم، بتتبعه إجراءات مشددة على المعابر الحدودية. وبيصير اجتماع بين مسؤولين أمنيين وعسكريين عراقيين وسوريين لتنسيق ضبط الحدود ومتابعة التحركات المسلحة. كمان بشوف زيارة وفد عسكري عراقي لدمشق، بيضم مسؤولين عن الحدود والتنسيق الاستخباراتي، وبتكون المحادثات مركزة على المخاطر الأمنية والتفاهمات المشتركة. وبعدها حادث قرب ربيعة بيرجع بيفرض مراجعة الانتشار والإجراءات الحدودية.</p></div>
+
+<div class="item"><h3 data-ar="الحدود العراقية الإيرانية وديالى" data-de="Die irakisch-iranische Grenze und Diyala">الحدود العراقية الإيرانية وديالى</h3><p data-ar="إلياس بشوف اجتماعا عسكريا رفيع المستوى بين العراق وإيران بعد حادث حدودي، وبيكون عنوانه ضبط الحدود ومنع التصعيد. بيطلع كلام رسمي عن السيادة والتنسيق، بس بتضل خلافات حول بعض الإجراءات. وبديالى بيظهر إنذار أمني قرب الحدود، وبتنطلق عمليات تفتيش، وبعدها بتنفتح قضية تهريب كبيرة بتطال شركات وواجهات تجارية، وبتتحول لفضيحة بتتجاوز حدود المحافظة." data-de="Elias sieht ein hochrangiges militärisches Treffen zwischen Irak und Iran nach einem Grenzvorfall. Im Mittelpunkt stehen Grenzsicherung und Deeskalation. In Diyala folgt eine Sicherheitswarnung nahe der Grenze. Später wird ein größerer Schmuggelfall bekannt, in den Unternehmen und kommerzielle Netzwerke verwickelt sein sollen.">إلياس بشوف اجتماعا عسكريا رفيع المستوى بين العراق وإيران بعد حادث حدودي، وبيكون عنوانه ضبط الحدود ومنع التصعيد. بيطلع كلام رسمي عن السيادة والتنسيق، بس بتضل خلافات حول بعض الإجراءات. وبديالى بيظهر إنذار أمني قرب الحدود، وبتنطلق عمليات تفتيش، وبعدها بتنفتح قضية تهريب كبيرة بتطال شركات وواجهات تجارية، وبتتحول لفضيحة بتتجاوز حدود المحافظة.</p></div>
+
+<div class="item"><h3 data-ar="الحدود العراقية التركية ودهوك" data-de="Die irakisch-türkische Grenze und Dohuk">الحدود العراقية التركية ودهوك</h3><p data-ar="إلياس بشوف اجتماعا عسكريا عراقيا تركيا رفيع المستوى، بينطرح فيه ملف الوجود العسكري والعمليات الحدودية وملف المياه. المواقف العراقية بتكون حادة، وبيصير في تصريحات سياسية متبادلة. وبعدها وفد عراقي بيزور أنقرة ضمن جدول أمني وسياسي واقتصادي. وبدهوك بيصير حادث قريب من المنطقة الحدودية بيقلق السكان، وبتتحرك مطالبات رسمية بحماية المدنيين وتعويض المتضررين." data-de="Elias sieht ein hochrangiges irakisch-türkisches Militärtreffen. Themen sind die militärische Präsenz, Grenzoperationen und Wasserfragen. Die irakischen Stellungnahmen fallen deutlich aus. Eine irakische Delegation reist anschließend nach Ankara. In Dohuk sorgt ein Vorfall nahe der Grenzregion für Besorgnis und Forderungen nach Schutz und Entschädigung.">إلياس بشوف اجتماعا عسكريا عراقيا تركيا رفيع المستوى، بينطرح فيه ملف الوجود العسكري والعمليات الحدودية وملف المياه. المواقف العراقية بتكون حادة، وبيصير في تصريحات سياسية متبادلة. وبعدها وفد عراقي بيزور أنقرة ضمن جدول أمني وسياسي واقتصادي. وبدهوك بيصير حادث قريب من المنطقة الحدودية بيقلق السكان، وبتتحرك مطالبات رسمية بحماية المدنيين وتعويض المتضررين.</p></div>
+
+<div class="item"><h3 data-ar="أربيل ومطارها" data-de="Erbil und der Flughafen">أربيل ومطارها</h3><p data-ar="إلياس بشوف إنذار أمني بمنشأة حيوية بأربيل، وبتزيد الحماية حول المواقع الدبلوماسية. كمان بيظهر تحذير أمني مرتبط بمطار أربيل، وبتتأثر بعض الرحلات وبتصدر شركات طيران تنبيهات للمسافرين. هالتطور بيرجع بيفتح ملف أمن المطارات والمرافق الحيوية بالإقليم." data-de="Elias sieht eine Sicherheitswarnung an einer wichtigen Einrichtung in Erbil. Der Schutz diplomatischer Standorte wird verstärkt. Eine weitere Warnung betrifft den Flughafen Erbil und führt zu Beeinträchtigungen einzelner Flüge sowie zu Hinweisen von Fluggesellschaften.">إلياس بشوف إنذار أمني بمنشأة حيوية بأربيل، وبتزيد الحماية حول المواقع الدبلوماسية. كمان بيظهر تحذير أمني مرتبط بمطار أربيل، وبتتأثر بعض الرحلات وبتصدر شركات طيران تنبيهات للمسافرين. هالتطور بيرجع بيفتح ملف أمن المطارات والمرافق الحيوية بالإقليم.</p></div>
+
+<div class="item"><h3 data-ar="مطار بغداد والسفارات" data-de="Flughafen Bagdad und Botschaften">مطار بغداد والسفارات</h3><p data-ar="إلياس بشوف تهديد أمني مرتبط بمطار بغداد الدولي، وبتتشدد الإجراءات وبتتأخر بعض الرحلات. وبتصدر تنبيهات سفر ومراجعات لترتيبات أمن الطيران. وعلى مستوى السفارات، سفارة بتصدر تحذيرا جديدا، وسفارة تانية بتعلّق بعض خدماتها لفترة مؤقتة. كمان بشوف تحركات دبلوماسية غربية ببغداد بزيارات غير معلنة واجتماعات بعيدة عن الإعلام." data-de="Elias sieht eine Sicherheitswarnung im Zusammenhang mit dem internationalen Flughafen Bagdad. Kontrollen werden verschärft und einige Flüge verzögert. Botschaften veröffentlichen neue Hinweise; eine Vertretung setzt einzelne Dienste vorübergehend aus. Zudem finden nicht öffentlich angekündigte diplomatische Besuche in Bagdad statt.">إلياس بشوف تهديد أمني مرتبط بمطار بغداد الدولي، وبتتشدد الإجراءات وبتتأخر بعض الرحلات. وبتصدر تنبيهات سفر ومراجعات لترتيبات أمن الطيران. وعلى مستوى السفارات، سفارة بتصدر تحذيرا جديدا، وسفارة تانية بتعلّق بعض خدماتها لفترة مؤقتة. كمان بشوف تحركات دبلوماسية غربية ببغداد بزيارات غير معلنة واجتماعات بعيدة عن الإعلام.</p></div>
+
+<div class="item"><h3 data-ar="البصرة وقطاع النفط" data-de="Basra und der Ölsektor">البصرة وقطاع النفط</h3><p data-ar="بالبصرة، إلياس بشوف حادث أمني قريب من منشأة مرتبطة بقطاع النفط، وبيصير توقف مؤقت ببعض الأعمال. بعدها بتزيد المطالبات بحماية المنشآت، وبيطلع ملف عقد أمني وإداري عليه علامات استفهام حول المصاريف وآلية التلزيم." data-de="In Basra sieht Elias einen Sicherheitsvorfall nahe einer Einrichtung des Ölsektors. Einige Arbeiten werden vorübergehend unterbrochen. Danach entstehen Forderungen nach stärkerem Schutz. Ein Sicherheits- und Verwaltungsvertrag gerät wegen seiner Kosten und Vergabe in die öffentliche Diskussion.">بالبصرة، إلياس بشوف حادث أمني قريب من منشأة مرتبطة بقطاع النفط، وبيصير توقف مؤقت ببعض الأعمال. بعدها بتزيد المطالبات بحماية المنشآت، وبيطلع ملف عقد أمني وإداري عليه علامات استفهام حول المصاريف وآلية التلزيم.</p></div>
+
+<div class="item"><h3 data-ar="ميناء أم قصر ومشروع الفاو" data-de="Hafen Umm Qasr und das Al-Faw-Projekt">ميناء أم قصر ومشروع الفاو</h3><p data-ar="إلياس بشوف إيقاف شحنة كبيرة بميناء أم قصر بسبب مخالفات جدية بالأوراق والمستندات. أسماء شركات بتظهر ضمن الملف، وبتزيد المطالبات بكشف التفاصيل. وبنفس الفترة، خلاف على عقد أو مرحلة من مشروع ميناء الفاو بيتحول لقضية سياسية وإعلامية، وبتصير الشفافية عنوان أساسي." data-de="Elias sieht die Zurückhaltung einer großen Lieferung im Hafen Umm Qasr wegen schwerwiegender Dokumentationsverstöße. Unternehmen geraten in den Fokus. Gleichzeitig entwickelt sich ein Streit um einen Vertrag oder Bauabschnitt des Al-Faw-Hafenprojekts zu einer politischen und medialen Angelegenheit.">إلياس بشوف إيقاف شحنة كبيرة بميناء أم قصر بسبب مخالفات جدية بالأوراق والمستندات. أسماء شركات بتظهر ضمن الملف، وبتزيد المطالبات بكشف التفاصيل. وبنفس الفترة، خلاف على عقد أو مرحلة من مشروع ميناء الفاو بيتحول لقضية سياسية وإعلامية، وبتصير الشفافية عنوان أساسي.</p></div>
+
+<div class="item"><h3 data-ar="كركوك ونينوى" data-de="Kirkuk und Ninive">كركوك ونينوى</h3><p data-ar="بكركوك، بشوف حادث أمني بيؤدي لاجتماعات محلية وأمنية، وبنفس الوقت بيطلع ملف مالي مرتبط بمشروع خدمي أو نفطي، مع وثائق مسرّبة ومطالبات بالمحاسبة. وبنينوى، حريق كبير بمخازن أو منشآت تجارية بيفتح تحقيق بموضوع السلامة والتراخيص. والموصل بتشهد سيولا بعد أمطار قوية، بتأثر على أحياء وطرقات، وبتزيد الأسئلة حول شبكات التصريف والخدمات." data-de="In Kirkuk sieht Elias einen Sicherheitsvorfall, gefolgt von lokalen und sicherheitspolitischen Treffen. Gleichzeitig tauchen Unterlagen zu einem Finanzfall rund um ein Dienstleistungs- oder Ölprojekt auf. In Ninive führt ein größerer Brand in Lager- oder Gewerbeanlagen zu Ermittlungen über Sicherheit und Genehmigungen. Starke Regenfälle verursachen Überschwemmungen in Mosul.">بكركوك، بشوف حادث أمني بيؤدي لاجتماعات محلية وأمنية، وبنفس الوقت بيطلع ملف مالي مرتبط بمشروع خدمي أو نفطي، مع وثائق مسرّبة ومطالبات بالمحاسبة. وبنينوى، حريق كبير بمخازن أو منشآت تجارية بيفتح تحقيق بموضوع السلامة والتراخيص. والموصل بتشهد سيولا بعد أمطار قوية، بتأثر على أحياء وطرقات، وبتزيد الأسئلة حول شبكات التصريف والخدمات.</p></div>
+
+<div class="item"><h3 data-ar="صلاح الدين والأنبار" data-de="Salah ad-Din und Anbar">صلاح الدين والأنبار</h3><p data-ar="بصلاح الدين، إلياس بشوف حادث انفجار بيتبعه استنفار أمني وتوقيفات مرتبطة بالتحقيق، مع تصريحات رسمية متلاحقة. وبالأنبار، حريق بمنطقة قريبة من منشأة تجارية حدودية بيفتح تحقيق حول أسباب الحادث ومعايير السلامة. كمان بتشهد المحافظة احتجاجات مرتبطة بالتجارة والمعابر والتهريب، وبتتحرك لجنة حكومية لبحث المطالب وفرض ضوابط إضافية على حركة الشاحنات." data-de="In Salah ad-Din sieht Elias einen Vorfall mit einer Explosion, gefolgt von Sicherheitsmaßnahmen, Festnahmen im Rahmen der Ermittlungen und mehreren offiziellen Stellungnahmen. In Anbar führt ein Brand nahe einer grenznahen Gewerbeeinrichtung zu einer Untersuchung. Proteste rund um Handel, Grenzübergänge und Schmuggel lösen Gespräche mit einer Regierungsdelegation aus.">بصلاح الدين، إلياس بشوف حادث انفجار بيتبعه استنفار أمني وتوقيفات مرتبطة بالتحقيق، مع تصريحات رسمية متلاحقة. وبالأنبار، حريق بمنطقة قريبة من منشأة تجارية حدودية بيفتح تحقيق حول أسباب الحادث ومعايير السلامة. كمان بتشهد المحافظة احتجاجات مرتبطة بالتجارة والمعابر والتهريب، وبتتحرك لجنة حكومية لبحث المطالب وفرض ضوابط إضافية على حركة الشاحنات.</p></div>
+
+<div class="item"><h3 data-ar="ديالى والحرائق الزراعية" data-de="Diyala und landwirtschaftliche Brände">ديالى والحرائق الزراعية</h3><p data-ar="إلياس بشوف حريق زراعي واسع بديالى بيمتد لمناطق إضافية، وبيسبب خسائر للمزارعين. بتطلع مطالبات بالتعويض وبتنفتح تحقيقات حول أسباب الحريق وسرعة الاستجابة." data-de="Elias sieht einen größeren landwirtschaftlichen Brand in Diyala, der weitere Gebiete erfasst und landwirtschaftliche Verluste verursacht. Betroffene fordern Entschädigung und eine Untersuchung der Ursachen sowie der Reaktionsmaßnahmen.">إلياس بشوف حريق زراعي واسع بديالى بيمتد لمناطق إضافية، وبيسبب خسائر للمزارعين. بتطلع مطالبات بالتعويض وبتنفتح تحقيقات حول أسباب الحريق وسرعة الاستجابة.</p></div>
+
+<div class="item"><h3 data-ar="النجف وميسان وذي قار" data-de="Nadschaf, Maysan und Dhi Qar">النجف وميسان وذي قار</h3><p data-ar="إلياس بشوف احتجاجات بالنجف مرتبطة بقرار حكومي أو ملف مالي، وبتصير مراجعة للقرار من دون ما ينتهي الخلاف. وبميسان بتطلع تحركات شعبية بسبب المياه والخدمات، أما بذي قار فملف قانوني وإداري بيخلق موجة اعتراضات ومطالبات بتوضيح المسؤوليات." data-de="Elias sieht Proteste in Nadschaf im Zusammenhang mit einer Regierungsentscheidung oder Finanzfrage. In Maysan führen Wasser- und Versorgungsprobleme zu öffentlichen Protesten. In Dhi Qar löst ein rechtliches und administratives Thema Forderungen nach Aufklärung aus.">إلياس بشوف احتجاجات بالنجف مرتبطة بقرار حكومي أو ملف مالي، وبتصير مراجعة للقرار من دون ما ينتهي الخلاف. وبميسان بتطلع تحركات شعبية بسبب المياه والخدمات، أما بذي قار فملف قانوني وإداري بيخلق موجة اعتراضات ومطالبات بتوضيح المسؤوليات.</p></div>
+
+<div class="item"><h3 data-ar="الحرائق والمشاريع الصناعية بالجنوب" data-de="Brände und Industrieprojekte im Süden">الحرائق والمشاريع الصناعية بالجنوب</h3><p data-ar="إلياس بشوف حريق بمنشأة تجارية أو صناعية بالجنوب، وبيفتح الموضوع ملف السلامة والتراخيص والرقابة. وبعد الحادث بتطلع مطالبات بمراجعة شروط العمل والحماية بالمرافق الصناعية." data-de="Elias sieht einen Brand in einer gewerblichen oder industriellen Anlage im Süden. Der Vorfall wirft Fragen zu Brandschutz, Genehmigungen und Aufsicht auf. Anschließend werden die Sicherheitsstandards industrieller Einrichtungen überprüft.">إلياس بشوف حريق بمنشأة تجارية أو صناعية بالجنوب، وبيفتح الموضوع ملف السلامة والتراخيص والرقابة. وبعد الحادث بتطلع مطالبات بمراجعة شروط العمل والحماية بالمرافق الصناعية.</p></div>
+
+<div class="item"><h3 data-ar="الفضائح المالية والشخصيات العامة" data-de="Finanzskandale und öffentliche Persönlichkeiten">الفضائح المالية والشخصيات العامة</h3><p data-ar="رح ينفتح ملف مالي كبير مرتبط بشخصية عراقية معروفة، بعد ظهور وثائق وتسريبات بتثير أسئلة حول عقود وأموال ومصالح. الشخصية المعنية بتصدر نفي أو توضيح، وبتدخل جهات رقابية على الخط. وبنفس السنة، قضية مقتل شخصية محلية معروفة بتعمل غضب شعبي ومطالبات بكشف الحقيقة ومحاسبة المسؤولين، من دون ما يكون في وضوح كامل حول خلفيات القضية. كمان وفاة شخصية عراقية معروفة بظروف غير واضحة بتفتح باب التساؤلات، والعائلة بتطلب توضيحات وتحقيق جدي." data-de="Ein größerer Finanzfall rund um eine bekannte irakische Persönlichkeit könnte durch Dokumente und Leaks ausgelöst werden. Die betroffene Person veröffentlicht eine Zurückweisung oder Stellungnahme; Kontrollbehörden befassen sich mit dem Fall. Der Tod einer bekannten lokalen Persönlichkeit löst öffentliche Forderungen nach Aufklärung aus. Auch der Tod einer weiteren bekannten irakischen Persönlichkeit unter ungeklärten Umständen sorgt für Fragen und Forderungen der Familie nach einer Untersuchung.">رح ينفتح ملف مالي كبير مرتبط بشخصية عراقية معروفة، بعد ظهور وثائق وتسريبات بتثير أسئلة حول عقود وأموال ومصالح. الشخصية المعنية بتصدر نفي أو توضيح، وبتدخل جهات رقابية على الخط. وبنفس السنة، قضية مقتل شخصية محلية معروفة بتعمل غضب شعبي ومطالبات بكشف الحقيقة ومحاسبة المسؤولين، من دون ما يكون في وضوح كامل حول خلفيات القضية. كمان وفاة شخصية عراقية معروفة بظروف غير واضحة بتفتح باب التساؤلات، والعائلة بتطلب توضيحات وتحقيق جدي.</p></div>
+
+<div class="item"><h3 data-ar="المظاهرات والقرارات الحكومية" data-de="Proteste und Regierungsentscheidungen">المظاهرات والقرارات الحكومية</h3><p data-ar="إلياس بشوف مظاهرات كبيرة ببغداد والبصرة والنجف بسبب ملف مالي أو قرار حكومي بيأثر على الناس. بتصير مراجعة لبعض القرارات، بس الخلاف بيضل قائم وبتستمر المطالبات بالإصلاح والمحاسبة وتحسين الخدمات." data-de="Elias sieht größere Proteste in Bagdad, Basra und Nadschaf wegen einer Finanzfrage oder einer Regierungsentscheidung. Einige Beschlüsse werden überprüft, doch die Auseinandersetzung dauert an. Forderungen nach Reformen, Rechenschaft und besseren Dienstleistungen bleiben bestehen.">إلياس بشوف مظاهرات كبيرة ببغداد والبصرة والنجف بسبب ملف مالي أو قرار حكومي بيأثر على الناس. بتصير مراجعة لبعض القرارات، بس الخلاف بيضل قائم وبتستمر المطالبات بالإصلاح والمحاسبة وتحسين الخدمات.</p></div>
+
+<div class="item"><h3 data-ar="المياه والغبار والكهرباء" data-de="Wasser, Staub und Stromversorgung">المياه والغبار والكهرباء</h3><p data-ar="إلياس بشوف موجات غبار قوية ببغداد والأنبار ومناطق من الجنوب، بتأثر على حركة الطيران والنقل. وبالشمال بتصير سيول بعد أمطار غزيرة، وبتتأثر طرقات وأحياء. وبالجنوب بتزيد أزمة شح المياه والملوحة، وبيطلع المزارعون باحتجاجات ومطالبات بحلول. كمان عطل بمحطة كهرباء أو خط نقل رئيسي بيسبب انقطاع واسع، وبتنفتح تحقيقات حول أسباب الخلل. وبيصير في جدل حول اتفاق طاقة مع جهة أجنبية بسبب الكلفة والشروط." data-de="Elias sieht starke Staubstürme in Bagdad, Anbar und Teilen des Südens, die Luftverkehr und Transport beeinträchtigen. Im Norden führen heftige Regenfälle zu Überschwemmungen. Im Süden verschärfen sich Wasserknappheit und Versalzung; Landwirte protestieren. Ein Ausfall in einem Kraftwerk oder einer wichtigen Übertragungsleitung verursacht einen größeren Stromausfall. Auch ein Energieabkommen mit einem ausländischen Partner wird wegen Kosten und Bedingungen umstritten.">إلياس بشوف موجات غبار قوية ببغداد والأنبار ومناطق من الجنوب، بتأثر على حركة الطيران والنقل. وبالشمال بتصير سيول بعد أمطار غزيرة، وبتتأثر طرقات وأحياء. وبالجنوب بتزيد أزمة شح المياه والملوحة، وبيطلع المزارعون باحتجاجات ومطالبات بحلول. كمان عطل بمحطة كهرباء أو خط نقل رئيسي بيسبب انقطاع واسع، وبتنفتح تحقيقات حول أسباب الخلل. وبيصير في جدل حول اتفاق طاقة مع جهة أجنبية بسبب الكلفة والشروط.</p></div>
+
+<div class="item"><h3 data-ar="الوفود العسكرية والاتصالات الإقليمية" data-de="Militärdelegationen und regionale Kontakte">الوفود العسكرية والاتصالات الإقليمية</h3><p data-ar="إلياس بشوف مشاركة وفد عسكري عراقي باجتماع إقليمي حول أمن الحدود وحركة القوات ومنع انتقال التوتر للعراق. وبتتبع الاجتماع زيارات واتصالات بين مسؤولين، وبيضل ملف واحد عالق وبدّه متابعة. وبنهاية السنة بيظهر تطور أمني مفاجئ بيرفع مستوى التأهب، وبتتحرك اجتماعات عسكرية وسياسية وبتصدر تحذيرات سفر، مع تركيز على بغداد والمناطق الحدودية والمطارات والسفارات." data-de="Elias sieht die Teilnahme einer irakischen Militärdelegation an einem regionalen Treffen über Grenzsicherheit, Truppenbewegungen und die Verhinderung einer Ausweitung regionaler Konflikte auf den Irak. Weitere Besuche und Gespräche folgen. Zum Jahresende sorgt eine unerwartete Sicherheitsentwicklung für erhöhte Alarmbereitschaft, militärische und politische Treffen sowie Reisehinweise.">إلياس بشوف مشاركة وفد عسكري عراقي باجتماع إقليمي حول أمن الحدود وحركة القوات ومنع انتقال التوتر للعراق. وبتتبع الاجتماع زيارات واتصالات بين مسؤولين، وبيضل ملف واحد عالق وبدّه متابعة. وبنهاية السنة بيظهر تطور أمني مفاجئ بيرفع مستوى التأهب، وبتتحرك اجتماعات عسكرية وسياسية وبتصدر تحذيرات سفر، مع تركيز على بغداد والمناطق الحدودية والمطارات والسفارات.</p></div>
+
+<h2 data-ar="سادسا: لبنان – سنة ضغط وتبدلات" data-de="6. Libanon – Ein Jahr des Drucks und der Veränderungen">سادسا: لبنان – سنة ضغط وتبدلات</h2>
+
+<div class="chapter-intro" data-ar="إلياس بشوف إنو لبنان رح يمر بمرحلة حساسة، فيها ملفات أمنية وسياسية واقتصادية وخدماتية، ورح يكون في ضغط على المؤسسات وعلى حياة الناس اليومية." data-de="Elias sieht den Libanon vor einer sensiblen Phase mit sicherheitspolitischen, politischen, wirtschaftlichen und infrastrukturellen Herausforderungen. Institutionen und Alltag der Bevölkerung stehen unter Druck.">إلياس بشوف إنو لبنان رح يمر بمرحلة حساسة، فيها ملفات أمنية وسياسية واقتصادية وخدماتية، ورح يكون في ضغط على المؤسسات وعلى حياة الناس اليومية.</div>
+
+<div class="item"><h3 data-ar="الوضع الأمني" data-de="Sicherheitslage">الوضع الأمني</h3><p data-ar="إلياس بشوف حادث أمني وانفجار بمنطقة مدنية بلبنان، بيخلق حالة استنفار وبتتحرك فرق الإسعاف والأجهزة المختصة. بتبدأ التحقيقات وبتطلع روايات مختلفة، وبيصير في تركيز على حماية المناطق السكنية والمرافق العامة. وبتزيد المخاوف من انعكاس التوتر الإقليمي على الداخل اللبناني." data-de="Elias sieht einen Sicherheitsvorfall mit einer Explosion in einem zivilen Gebiet im Libanon. Rettungsdienste und zuständige Behörden reagieren, Ermittlungen beginnen und unterschiedliche Darstellungen kursieren. Der Schutz von Wohngebieten und öffentlichen Einrichtungen rückt in den Mittelpunkt.">إلياس بشوف حادث أمني وانفجار بمنطقة مدنية بلبنان، بيخلق حالة استنفار وبتتحرك فرق الإسعاف والأجهزة المختصة. بتبدأ التحقيقات وبتطلع روايات مختلفة، وبيصير في تركيز على حماية المناطق السكنية والمرافق العامة. وبتزيد المخاوف من انعكاس التوتر الإقليمي على الداخل اللبناني.</p></div>
+
+<div class="item"><h3 data-ar="الجنوب والحدود" data-de="Der Süden und die Grenze">الجنوب والحدود</h3><p data-ar="إلياس بشوف استمرار الضغط على المناطق الجنوبية، مع توترات حدودية وتحركات دبلوماسية وأمنية. ملف حماية السكان والعودة وإعادة الإعمار بيضل حاضر بقوة، وبتزيد المطالبات بضمانات تمنع توسع المواجهات وتحمي القرى والبلدات." data-de="Elias sieht anhaltenden Druck auf die südlichen Gebiete, begleitet von Spannungen an der Grenze sowie diplomatischen und sicherheitspolitischen Aktivitäten. Der Schutz der Bevölkerung, Rückkehr und Wiederaufbau bleiben zentrale Themen.">إلياس بشوف استمرار الضغط على المناطق الجنوبية، مع توترات حدودية وتحركات دبلوماسية وأمنية. ملف حماية السكان والعودة وإعادة الإعمار بيضل حاضر بقوة، وبتزيد المطالبات بضمانات تمنع توسع المواجهات وتحمي القرى والبلدات.</p></div>
+
+<div class="item"><h3 data-ar="بيروت والسياسة" data-de="Beirut und die Politik">بيروت والسياسة</h3><p data-ar="ببيروت، إلياس بشوف خلاف سياسي كبير حول قرار حكومي أو ملف مالي، وبتظهر مواقف متناقضة بين القوى السياسية. الملف بيتحول لمواجهة إعلامية وبتزيد الضغوط على الحكومة لتقديم توضيحات، وبتصير تحركات شعبية مرتبطة بالوضع المعيشي والخدمات." data-de="In Beirut sieht Elias einen größeren politischen Streit über eine Regierungsentscheidung oder eine Finanzfrage. Unterschiedliche politische Positionen führen zu einer öffentlichen Auseinandersetzung und erhöhen den Druck auf die Regierung, Erklärungen abzugeben.">ببيروت، إلياس بشوف خلاف سياسي كبير حول قرار حكومي أو ملف مالي، وبتظهر مواقف متناقضة بين القوى السياسية. الملف بيتحول لمواجهة إعلامية وبتزيد الضغوط على الحكومة لتقديم توضيحات، وبتصير تحركات شعبية مرتبطة بالوضع المعيشي والخدمات.</p></div>
+
+<div class="item"><h3 data-ar="الاقتصاد والمصارف" data-de="Wirtschaft und Banken">الاقتصاد والمصارف</h3><p data-ar="إلياس بشوف رجعة قوية لملف الودائع والمصارف والأموال، مع مطالبات بتوضيح مصير الحقوق المالية. وبتظهر خلافات حول آلية المعالجة وتوزيع المسؤوليات، وبتصير قرارات اقتصادية بتأثر على الأسعار والقدرة الشرائية وحركة السوق." data-de="Elias sieht eine erneute starke Debatte über Bankeinlagen, Banken und Vermögenswerte. Forderungen nach Klarheit über finanzielle Ansprüche nehmen zu. Unterschiedliche Vorstellungen über Lösungen und Verantwortlichkeiten prägen die wirtschaftliche Diskussion.">إلياس بشوف رجعة قوية لملف الودائع والمصارف والأموال، مع مطالبات بتوضيح مصير الحقوق المالية. وبتظهر خلافات حول آلية المعالجة وتوزيع المسؤوليات، وبتصير قرارات اقتصادية بتأثر على الأسعار والقدرة الشرائية وحركة السوق.</p></div>
+
+<div class="item"><h3 data-ar="الطاقة والكهرباء" data-de="Energie und Stromversorgung">الطاقة والكهرباء</h3><p data-ar="ملف الكهرباء والطاقة رح يرجع بقوة، مع أعطال وخلافات حول التمويل والعقود وخطط الإنتاج. إلياس بشوف وعود جديدة بتحسين التغذية، بس التنفيذ بيضل موضع ضغط ومتابعة، وبتزيد المطالبات بحلول ثابتة بدل المعالجات المؤقتة." data-de="Die Energie- und Stromversorgung rückt erneut in den Mittelpunkt. Störungen sowie Streit über Finanzierung, Verträge und Produktionspläne sorgen für Druck. Neue Verbesserungsversprechen werden gemacht, doch ihre Umsetzung bleibt umstritten.">ملف الكهرباء والطاقة رح يرجع بقوة، مع أعطال وخلافات حول التمويل والعقود وخطط الإنتاج. إلياس بشوف وعود جديدة بتحسين التغذية، بس التنفيذ بيضل موضع ضغط ومتابعة، وبتزيد المطالبات بحلول ثابتة بدل المعالجات المؤقتة.</p></div>
+
+<div class="item"><h3 data-ar="الفضائح والملفات القضائية" data-de="Skandale und Gerichtsverfahren">الفضائح والملفات القضائية</h3><p data-ar="إلياس بشوف ملف مالي أو إداري كبير بلبنان، بتظهر فيه وثائق ومراسلات واتهامات متبادلة. بتتحرك جهات قضائية ورقابية، وبتصير القضية حديث الإعلام. وبتضل المطالبات الأساسية هي كشف المستندات وتحديد المسؤوليات ومحاسبة كل جهة يثبت تورطها." data-de="Elias sieht einen größeren Finanz- oder Verwaltungsfall im Libanon, bei dem Dokumente, Korrespondenz und gegenseitige Vorwürfe auftauchen. Justiz- und Kontrollbehörden befassen sich mit der Angelegenheit. Die Öffentlichkeit fordert Aufklärung und die Feststellung der Verantwortung.">إلياس بشوف ملف مالي أو إداري كبير بلبنان، بتظهر فيه وثائق ومراسلات واتهامات متبادلة. بتتحرك جهات قضائية ورقابية، وبتصير القضية حديث الإعلام. وبتضل المطالبات الأساسية هي كشف المستندات وتحديد المسؤوليات ومحاسبة كل جهة يثبت تورطها.</p></div>
+
+<div class="item"><h3 data-ar="المرافئ والمطار والسياحة" data-de="Häfen, Flughafen und Tourismus">المرافئ والمطار والسياحة</h3><p data-ar="إلياس بشوف تشديد بالإجراءات حول المطار والمرافئ بعد إنذارات أمنية وتطورات إقليمية. بعض الرحلات بتتأثر، وقطاع السياحة بيعيش فترة من التردد بسبب الأخبار الأمنية. وبالمقابل بتظهر محاولات لتنشيط الموسم السياحي واستعادة ثقة الزوار." data-de="Elias sieht verstärkte Sicherheitsmaßnahmen an Flughafen und Häfen nach Warnmeldungen und regionalen Entwicklungen. Einige Flüge sind betroffen, während der Tourismussektor wegen der Sicherheitslage eine Phase der Unsicherheit erlebt. Gleichzeitig gibt es Bemühungen, Besucher zurückzugewinnen.">إلياس بشوف تشديد بالإجراءات حول المطار والمرافئ بعد إنذارات أمنية وتطورات إقليمية. بعض الرحلات بتتأثر، وقطاع السياحة بيعيش فترة من التردد بسبب الأخبار الأمنية. وبالمقابل بتظهر محاولات لتنشيط الموسم السياحي واستعادة ثقة الزوار.</p></div>
+
+<div class="item"><h3 data-ar="الطقس والحرائق والخدمات" data-de="Wetter, Brände und öffentliche Dienste">الطقس والحرائق والخدمات</h3><p data-ar="إلياس بشوف موسم فيه تقلبات جوية قوية، مع أمطار غزيرة بمناطق وحرائق بمناطق تانية. وبتظهر مشاكل بالبنية التحتية وتصريف المياه والطرقات، وبتزيد المطالبات بخطط وقاية واستجابة أسرع من الجهات المعنية." data-de="Elias sieht eine Saison mit starken Wetterschwankungen, heftigen Regenfällen in einigen Regionen und Bränden in anderen. Probleme bei Infrastruktur, Entwässerung und Straßen führen zu Forderungen nach besserer Vorsorge und schnellerer Reaktion.">إلياس بشوف موسم فيه تقلبات جوية قوية، مع أمطار غزيرة بمناطق وحرائق بمناطق تانية. وبتظهر مشاكل بالبنية التحتية وتصريف المياه والطرقات، وبتزيد المطالبات بخطط وقاية واستجابة أسرع من الجهات المعنية.</p></div>
+
+<h2 data-ar="سابعا: الفضائح والصدمات والانقلابات بالموازين" data-de="7. Skandale, Schocks und Machtverschiebungen">سابعا: الفضائح والصدمات والانقلابات بالموازين</h2>
+
+<div class="chapter-intro" data-ar="إلياس بشوف إنو 2027 رح تكون سنة ملفات مفتوحة وتسريبات ومصالح مخفية وصراعات اقتصادية وتقنية، وأمور كانت بعيدة عن الضوء رح ترجع للواجهة." data-de="Elias sieht 2027 als ein Jahr offener Akten, Enthüllungen, verborgener Interessen sowie wirtschaftlicher und technologischer Konflikte. Themen, die lange im Hintergrund lagen, könnten wieder öffentlich werden.">إلياس بشوف إنو 2027 رح تكون سنة ملفات مفتوحة وتسريبات ومصالح مخفية وصراعات اقتصادية وتقنية، وأمور كانت بعيدة عن الضوء رح ترجع للواجهة.</div>
+
+<div class="item"><h3 data-ar="فضيحة دولية واتفاقات سرية" data-de="Internationaler Skandal und geheime Absprachen">فضيحة دولية واتفاقات سرية</h3><p data-ar="رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرية ومصالح مشتركة بين جهات كانت تظهر قدام العالم وكأنها على خلاف. المفاجأة إنو أطراف ما كانت ضمن دائرة الشبهات رح تنذكر بهالقضية، ورح تفتح القصة أسئلة عن العلاقات والمصالح اللي كانت مخفية." data-de="Ein schwerwiegender internationaler Skandal könnte geheime Absprachen und gemeinsame Interessen zwischen Akteuren aufdecken, die öffentlich als Gegner auftraten. Überraschend könnten auch Personen und Institutionen erwähnt werden, die bisher kaum im Fokus standen.">رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرية ومصالح مشتركة بين جهات كانت تظهر قدام العالم وكأنها على خلاف. المفاجأة إنو أطراف ما كانت ضمن دائرة الشبهات رح تنذكر بهالقضية، ورح تفتح القصة أسئلة عن العلاقات والمصالح اللي كانت مخفية.</p></div>
+
+<div class="item"><h3 data-ar="تسريبات ووثائق محرجة" data-de="Peinliche Leaks und Dokumente">تسريبات ووثائق محرجة</h3><p data-ar="رح نشهد تسريبات محرجة لشخصيات نافذة، مع تسجيلات ووثائق تعمل بلبلة إعلامية وسياسية. مش كل شي رح ينتشر رح يكون صحيح، ورح تبدأ معركة كبيرة لإثبات الحقيقة وكشف التزوير، ورح يصير التحقق من المصادر أهم من سرعة نشر الخبر." data-de="Es könnte peinliche Enthüllungen über einflussreiche Persönlichkeiten geben. Aufnahmen und Dokumente könnten politische und mediale Unruhe auslösen. Nicht alles Verbreitete muss echt sein. Die Überprüfung von Quellen und die Aufdeckung von Fälschungen werden entscheidend.">رح نشهد تسريبات محرجة لشخصيات نافذة، مع تسجيلات ووثائق تعمل بلبلة إعلامية وسياسية. مش كل شي رح ينتشر رح يكون صحيح، ورح تبدأ معركة كبيرة لإثبات الحقيقة وكشف التزوير، ورح يصير التحقق من المصادر أهم من سرعة نشر الخبر.</p></div>
+
+<div class="item"><h3 data-ar="الأموال المهرّبة والصفقات المشبوهة" data-de="Verschobene Gelder und fragwürdige Geschäfte">الأموال المهرّبة والصفقات المشبوهة</h3><p data-ar="رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. بعض الملفات رح توصل للمحاكم وتتحول لقضايا رأي عام، ورح تكون المطالبات بالشفافية والمحاسبة عالية." data-de="Die Themen verschobener Gelder und fragwürdiger Geschäfte könnten erneut in den Mittelpunkt rücken. Gegenseitige Vorwürfe zwischen einst verbundenen Akteuren könnten folgen. Einige Fälle könnten vor Gericht landen und zu öffentlichen Debatten werden.">رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. بعض الملفات رح توصل للمحاكم وتتحول لقضايا رأي عام، ورح تكون المطالبات بالشفافية والمحاسبة عالية.</p></div>
+
+<div class="item"><h3 data-ar="شركات التكنولوجيا وخصوصية الناس" data-de="Technologieunternehmen und Datenschutz">شركات التكنولوجيا وخصوصية الناس</h3><p data-ar="رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصا بعد ظهور معلومات عن أساليب جديدة لجمع بيانات الناس وتحليل نشاطهم. ورح يرجع السؤال بقوة: قديش الإنسان مكشوف رقميا من دون ما ينتبه؟" data-de="Technologieunternehmen könnten weltweit in die Kritik geraten, wenn neue Methoden zur Sammlung und Analyse persönlicher Daten bekannt werden. Eine zentrale Frage wird lauten: Wie transparent ist das digitale Leben der Menschen tatsächlich?">رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصا بعد ظهور معلومات عن أساليب جديدة لجمع بيانات الناس وتحليل نشاطهم. ورح يرجع السؤال بقوة: قديش الإنسان مكشوف رقميا من دون ما ينتبه؟</p></div>
+
+<div class="item"><h3 data-ar="أزمة ثقة بالإعلام والتسجيلات المفبركة" data-de="Vertrauenskrise der Medien und gefälschte Aufnahmen">أزمة ثقة بالإعلام والتسجيلات المفبركة</h3><p data-ar="رح نشهد أزمة ثقة بالإعلام، مع انتشار مقاطع مصورة وتسجيلات صوتية مفبركة بطريقة احترافية. بعض المواد رح تكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها، ورح يصير التمييز بين الحقيقي والمفبرك تحدي كبير." data-de="Das Vertrauen in die Medien könnte unter Druck geraten. Professionell gefälschte Videos und Tonaufnahmen könnten politische und gesellschaftliche Konflikte auslösen, bevor ihre Echtheit geklärt ist. Die Unterscheidung zwischen echten und manipulierten Inhalten wird schwieriger.">رح نشهد أزمة ثقة بالإعلام، مع انتشار مقاطع مصورة وتسجيلات صوتية مفبركة بطريقة احترافية. بعض المواد رح تكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها، ورح يصير التمييز بين الحقيقي والمفبرك تحدي كبير.</p></div>
+
+<div class="item"><h3 data-ar="الصراع على الذكاء الاصطناعي" data-de="Der Machtkampf um künstliche Intelligenz">الصراع على الذكاء الاصطناعي</h3><p data-ar="رح يكون في صراع كبير على الذكاء الاصطناعي، مش بس على مين بيطوره، بل على مين بيملك المعلومات ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر. الحكومات والشركات رح تواجه أسئلة صعبة حول المسؤولية والشفافية." data-de="Der Wettbewerb um künstliche Intelligenz könnte sich verschärfen. Es geht nicht nur um die Entwicklung der Technologie, sondern auch darum, wer Daten besitzt und Entscheidungen beeinflussen kann, die Millionen Menschen betreffen.">رح يكون في صراع كبير على الذكاء الاصطناعي، مش بس على مين بيطوره، بل على مين بيملك المعلومات ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر. الحكومات والشركات رح تواجه أسئلة صعبة حول المسؤولية والشفافية.</p></div>
+
+<div class="item"><h3 data-ar="النفط والغاز والممرات البحرية" data-de="Öl, Gas und Seehandelsrouten">النفط والغاز والممرات البحرية</h3><p data-ar="رح نشهد توتر بين دول بسبب النفط والغاز والممرات البحرية. حركة السفن والتجارة رح تتحول لورقة ضغط، وهالشي بينعكس على أسعار المحروقات والمواد الأساسية، خصوصا بالدول اللي بتعتمد على الاستيراد." data-de="Spannungen zwischen Staaten könnten sich um Öl, Gas und Seehandelsrouten drehen. Schiffsverkehr und Handel könnten als Druckmittel eingesetzt werden und sich auf Energiepreise und wichtige Grundgüter auswirken.">رح نشهد توتر بين دول بسبب النفط والغاز والممرات البحرية. حركة السفن والتجارة رح تتحول لورقة ضغط، وهالشي بينعكس على أسعار المحروقات والمواد الأساسية، خصوصا بالدول اللي بتعتمد على الاستيراد.</p></div>
+
+<div class="item"><h3 data-ar="ملف التسليح والصفقات العسكرية" data-de="Waffenhandel und militärische Verträge">ملف التسليح والصفقات العسكرية</h3><p data-ar="رح ينفتح ملف دولي حساس متعلق بالحروب والتسليح، ورح تطلع أسئلة عن صفقات ومعدات وتقنيات وصلت لجهات ما كان مفروض توصلها. هالقضية ممكن تسبب إحراج سياسي لأكتر من طرف وتدفع لمراجعة اتفاقات قديمة." data-de="Ein sensibles internationales Dossier über Kriege und Rüstung könnte neue Aufmerksamkeit erhalten. Fragen zu Verträgen, Ausrüstung und Technologietransfers könnten mehrere politische Akteure unter Druck setzen und zur Überprüfung früherer Vereinbarungen führen.">رح ينفتح ملف دولي حساس متعلق بالحروب والتسليح، ورح تطلع أسئلة عن صفقات ومعدات وتقنيات وصلت لجهات ما كان مفروض توصلها. هالقضية ممكن تسبب إحراج سياسي لأكتر من طرف وتدفع لمراجعة اتفاقات قديمة.</p></div>
+
+<div class="item"><h3 data-ar="حرية التعبير والرقابة الرقمية" data-de="Meinungsfreiheit und digitale Kontrolle">حرية التعبير والرقابة الرقمية</h3><p data-ar="رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول رح تفرض قيود جديدة على الإنترنت والمنصات الرقمية بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح مواجهة سياسية وشعبية حول الرقابة وحدود الحريات." data-de="Die Meinungsfreiheit könnte in mehreren Ländern unter Druck geraten. Neue Einschränkungen im Internet und auf digitalen Plattformen könnten mit Sicherheit und der Bekämpfung von Falschmeldungen begründet werden. Gleichzeitig könnten heftige Debatten über Zensur und Grundrechte entstehen.">رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول رح تفرض قيود جديدة على الإنترنت والمنصات الرقمية بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح مواجهة سياسية وشعبية حول الرقابة وحدود الحريات.</p></div>
+
+<div class="item"><h3 data-ar="الهجرة والهوية والحقوق" data-de="Migration, Identität und Rechte">الهجرة والهوية والحقوق</h3><p data-ar="رح يزيد الانقسام الاجتماعي حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة. المخاوف الاقتصادية والاختلافات الاجتماعية رح تزيد حدة الخلاف بين التيارات السياسية والمجتمعات." data-de="Die gesellschaftlichen Spannungen rund um Migration, Identität und Rechte könnten zunehmen. Neue politische Entscheidungen könnten Proteste und Konflikte auslösen, besonders dort, wo wirtschaftliche Sorgen und gesellschaftliche Unterschiede zusammenkommen.">رح يزيد الانقسام الاجتماعي حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة. المخاوف الاقتصادية والاختلافات الاجتماعية رح تزيد حدة الخلاف بين التيارات السياسية والمجتمعات.</p></div>
+
+<div class="item"><h3 data-ar="المياه والمعادن والثروات الطبيعية" data-de="Wasser, Rohstoffe und natürliche Ressourcen">المياه والمعادن والثروات الطبيعية</h3><p data-ar="رح ينفتح ملف حساس حول الثروات الطبيعية ومين إلو الحق يستفيد منها، خصوصا المياه والمعادن والطاقة. مشاريع استثمارية كبيرة رح تثير خلافات بين دول ومجتمعات محلية، ورح ترتفع المطالبات بتوزيع عادل للموارد." data-de="Die Verteilung natürlicher Ressourcen könnte zum Streitpunkt werden, insbesondere bei Wasser, Mineralien und Energie. Große Investitionsprojekte könnten Konflikte zwischen Staaten und lokalen Gemeinschaften auslösen.">رح ينفتح ملف حساس حول الثروات الطبيعية ومين إلو الحق يستفيد منها، خصوصا المياه والمعادن والطاقة. مشاريع استثمارية كبيرة رح تثير خلافات بين دول ومجتمعات محلية، ورح ترتفع المطالبات بتوزيع عادل للموارد.</p></div>
+
+<div class="item"><h3 data-ar="الأزمات المالية والودائع والديون" data-de="Finanzkrisen, Einlagen und Schulden">الأزمات المالية والودائع والديون</h3><p data-ar="رح يكون في أزمة مالية بتكشف ضعف مؤسسات كانت تعتبر قوية. ورح ترجع الأسئلة حول الديون والودائع والاستثمارات، مع مخاوف من تأثير أي انهيار مالي على حياة الناس ومدخراتهم." data-de="Eine Finanzkrise könnte Schwächen von Institutionen offenlegen, die lange als stabil galten. Fragen zu Schulden, Bankeinlagen und Investitionen könnten wieder in den Mittelpunkt rücken, begleitet von Sorgen um Ersparnisse und Lebensstandard.">رح يكون في أزمة مالية بتكشف ضعف مؤسسات كانت تعتبر قوية. ورح ترجع الأسئلة حول الديون والودائع والاستثمارات، مع مخاوف من تأثير أي انهيار مالي على حياة الناس ومدخراتهم.</p></div>
+
+<div class="item"><h3 data-ar="فضيحة بعالم المشاهير" data-de="Ein Skandal in der Promiwelt">فضيحة بعالم المشاهير</h3><p data-ar="رح تطلع فضيحة مرتبطة بعالم المشاهير، ومش بالضرورة تكون شخصية. رح تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. الجمهور رح ينقسم بين ناس بتطالب بالمحاسبة وناس بتعتبر إنو في استهداف إعلامي." data-de="Ein Skandal aus der Welt der Prominenten könnte für Aufsehen sorgen. Dabei könnte es nicht nur um Privates gehen, sondern auch um Finanzverträge, geschäftliche Interessen oder bezahlte Medienkampagnen. Die Öffentlichkeit könnte gespalten reagieren.">رح تطلع فضيحة مرتبطة بعالم المشاهير، ومش بالضرورة تكون شخصية. رح تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. الجمهور رح ينقسم بين ناس بتطالب بالمحاسبة وناس بتعتبر إنو في استهداف إعلامي.</p></div>
+
+<div class="item"><h3 data-ar="الشركات العملاقة والحكومات" data-de="Großkonzerne und Regierungen">الشركات العملاقة والحكومات</h3><p data-ar="رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية. السؤال الأساسي رح يكون: مين عنده سلطة أكبر، الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟" data-de="Der Konflikt zwischen großen Konzernen und Regierungen könnte über den Wettbewerb hinausgehen. Im Mittelpunkt steht die Frage, wer mehr Macht besitzt: der Staat oder ein Unternehmen, dessen Dienste Millionen Menschen nutzen.">رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية. السؤال الأساسي رح يكون: مين عنده سلطة أكبر، الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟</p></div>
+
+<div class="item"><h3 data-ar="التكنولوجيا بالمدارس والجامعات" data-de="Technologie an Schulen und Universitäten">التكنولوجيا بالمدارس والجامعات</h3><p data-ar="رح يكون في جدل حول استخدام التكنولوجيا والذكاء الاصطناعي بالتعليم. رح تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم التقليدية وبمدى موثوقية بعض النتائج الأكاديمية." data-de="Der Einsatz von Technologie und künstlicher Intelligenz im Bildungswesen könnte kontrovers diskutiert werden. Fälle von Betrug oder Manipulation bei Prüfungen, Zeugnissen und Forschungsarbeiten könnten bekannt werden.">رح يكون في جدل حول استخدام التكنولوجيا والذكاء الاصطناعي بالتعليم. رح تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم التقليدية وبمدى موثوقية بعض النتائج الأكاديمية.</p></div>
+
+<div class="item"><h3 data-ar="التلوث والأضرار البيئية" data-de="Umweltverschmutzung und Umweltschäden">التلوث والأضرار البيئية</h3><p data-ar="رح ترجع ملفات بيئية خطيرة إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. سكان بعض المناطق رح يطالبوا بتحقيقات مستقلة ومحاسبة الجهات المسؤولة عن أي أضرار بتطال بيئتهم." data-de="Umweltprobleme könnten erneut in den Fokus geraten. Vorwürfe über zurückgehaltene Informationen zu Verschmutzung oder industriellen Schäden könnten unabhängige Untersuchungen und Rechenschaftspflicht nach sich ziehen.">رح ترجع ملفات بيئية خطيرة إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. سكان بعض المناطق رح يطالبوا بتحقيقات مستقلة ومحاسبة الجهات المسؤولة عن أي أضرار بتطال بيئتهم.</p></div>
+
+<div class="item"><h3 data-ar="الأمن الغذائي وقيود التصدير" data-de="Ernährungssicherheit und Exportbeschränkungen">الأمن الغذائي وقيود التصدير</h3><p data-ar="رح يزيد التوتر حول الأمن الغذائي، ورح نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة. الدول اللي بتعتمد على الاستيراد رح تواجه ضغط إضافي، ورح ترتفع المطالبات بتأمين مخزون غذائي كافي." data-de="Die Ernährungssicherheit könnte stärker unter Druck geraten. Exportverbote oder Handelsbeschränkungen für wichtige Grundnahrungsmittel könnten Staaten treffen, die stark von Importen abhängig sind.">رح يزيد التوتر حول الأمن الغذائي، ورح نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة. الدول اللي بتعتمد على الاستيراد رح تواجه ضغط إضافي، ورح ترتفع المطالبات بتأمين مخزون غذائي كافي.</p></div>
+
+<div class="item"><h3 data-ar="الهواتف الذكية والخصوصية" data-de="Smartphones und Privatsphäre">الهواتف الذكية والخصوصية</h3><p data-ar="رح نشهد جدل كبير حول الخصوصية والهواتف الذكية، مع ظهور معلومات عن طرق جديدة لتحليل سلوك المستخدمين واهتماماتهم. ورح يرجع السؤال عن حجم البيانات اللي الناس عم تشاركها من دون ما تكون واعية لكل تفاصيلها." data-de="Smartphones und Datenschutz könnten erneut für Diskussionen sorgen. Neue Erkenntnisse über die Analyse von Nutzerverhalten und Interessen könnten die Frage aufwerfen, wie viele persönliche Daten Menschen unbewusst preisgeben.">رح نشهد جدل كبير حول الخصوصية والهواتف الذكية، مع ظهور معلومات عن طرق جديدة لتحليل سلوك المستخدمين واهتماماتهم. ورح يرجع السؤال عن حجم البيانات اللي الناس عم تشاركها من دون ما تكون واعية لكل تفاصيلها.</p></div>
+
+<div class="item"><h3 data-ar="ملف قضائي دولي" data-de="Ein internationaler Rechtsfall">ملف قضائي دولي</h3><p data-ar="رح يكون في ملف قضائي دولي يثير انقسام واسع، لأنو مصالح الدول رح تتعارض مع حقوق الأفراد. ورح نشهد مواجهة قانونية وإعلامية حول المحاسبة والعدالة وتطبيق القوانين على الجميع من دون استثناء." data-de="Ein internationaler Gerichtsfall könnte weltweit polarisieren, weil staatliche Interessen mit individuellen Rechten kollidieren. Im Mittelpunkt stehen Fragen nach Gerechtigkeit, Rechenschaftspflicht und der gleichen Anwendung des Rechts.">رح يكون في ملف قضائي دولي يثير انقسام واسع، لأنو مصالح الدول رح تتعارض مع حقوق الأفراد. ورح نشهد مواجهة قانونية وإعلامية حول المحاسبة والعدالة وتطبيق القوانين على الجميع من دون استثناء.</p></div>
+
+<div class="item"><h3 data-ar="الأموال الرقمية والتحويلات" data-de="Digitale Finanzen und Überweisungen">الأموال الرقمية والتحويلات</h3><p data-ar="رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، مع جدل حول تجميد الحسابات والرقابة على التحويلات وحدود سيطرة المؤسسات على أموال الأفراد. هالموضوع رح يفتح أسئلة عن الأمان المالي والخصوصية وحقوق أصحاب الحسابات." data-de="Das Vertrauen in digitale Finanzsysteme könnte unter Druck geraten. Diskussionen über Kontosperrungen, die Überwachung von Überweisungen und die Kontrolle über privates Vermögen könnten zunehmen.">رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، مع جدل حول تجميد الحسابات والرقابة على التحويلات وحدود سيطرة المؤسسات على أموال الأفراد. هالموضوع رح يفتح أسئلة عن الأمان المالي والخصوصية وحقوق أصحاب الحسابات.</p></div>
+
+<div class="item"><h3 data-ar="الأبحاث العلمية والجينات" data-de="Wissenschaftliche Forschung und Genetik">الأبحاث العلمية والجينات</h3><p data-ar="رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصا بمجال الجينات والبيانات البيولوجية. ورح تنطرح أسئلة عن الحدود الأخلاقية بين التقدم العلمي والتدخل بحياة الإنسان وخصوصيته." data-de="Neue wissenschaftliche Forschungen könnten weltweit Debatten auslösen, besonders in den Bereichen Genetik und biologische Daten. Dabei geht es um die ethischen Grenzen zwischen wissenschaftlichem Fortschritt und Eingriffen in das menschliche Leben.">رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصا بمجال الجينات والبيانات البيولوجية. ورح تنطرح أسئلة عن الحدود الأخلاقية بين التقدم العلمي والتدخل بحياة الإنسان وخصوصيته.</p></div>
+
+<div class="item"><h3 data-ar="الأحداث المناخية القاسية" data-de="Extreme Wetterereignisse">الأحداث المناخية القاسية</h3><p data-ar="رح نشهد أحداث مناخية قاسية بمناطق مختلفة، من فيضانات وحرائق لموجات حر غير اعتيادية. وبعد كل كارثة رح ترجع الاتهامات بالتقصير والإهمال، ورح ترتفع المطالبات بخطط حماية واستجابة أسرع." data-de="Verschiedene Regionen könnten von extremen Wetterereignissen betroffen sein, darunter Überschwemmungen, Brände und ungewöhnliche Hitzewellen. Danach könnten Forderungen nach besserer Vorsorge und schnellerer Hilfe lauter werden.">رح نشهد أحداث مناخية قاسية بمناطق مختلفة، من فيضانات وحرائق لموجات حر غير اعتيادية. وبعد كل كارثة رح ترجع الاتهامات بالتقصير والإهمال، ورح ترتفع المطالبات بخطط حماية واستجابة أسرع.</p></div>
+
+<div class="item"><h3 data-ar="مستقبل الطاقة النووية" data-de="Die Zukunft der Kernenergie">مستقبل الطاقة النووية</h3><p data-ar="رح يرجع ملف الطاقة النووية إلى الواجهة، بين جهات بتعتبرها ضرورة اقتصادية ومصدر طاقة مهم، وجهات بتخاف من مخاطرها. السلامة والتخزين والنفايات النووية رح يكونوا من أبرز عناوين الجدل." data-de="Die Zukunft der Kernenergie könnte erneut kontrovers diskutiert werden. Während einige sie als wirtschaftlich notwendige Energiequelle betrachten, warnen andere vor Risiken. Sicherheit, Lagerung und Atommüll werden zentrale Themen sein.">رح يرجع ملف الطاقة النووية إلى الواجهة، بين جهات بتعتبرها ضرورة اقتصادية ومصدر طاقة مهم، وجهات بتخاف من مخاطرها. السلامة والتخزين والنفايات النووية رح يكونوا من أبرز عناوين الجدل.</p></div>
+
+<div class="item"><h3 data-ar="مفاجآت الشركات والأسواق" data-de="Überraschungen bei Unternehmen und Märkten">مفاجآت الشركات والأسواق</h3><p data-ar="رح نشهد مفاجآت بعالم المال والأعمال، وأسماء تجارية كبيرة رح تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. ورح يصير في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات طويلة." data-de="In der Geschäftswelt könnte es Überraschungen geben. Große Marken könnten Verluste, tiefgreifende Veränderungen oder Umstrukturierungen erleben. Auch etablierte Wirtschaftsmodelle könnten infrage gestellt werden.">رح نشهد مفاجآت بعالم المال والأعمال، وأسماء تجارية كبيرة رح تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. ورح يصير في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات طويلة.</p></div>
+
+<div class="item"><h3 data-ar="الهوية الإلكترونية والخدمات الرقمية" data-de="Digitale Identität und digitale Dienstleistungen">الهوية الإلكترونية والخدمات الرقمية</h3><p data-ar="رح ينفتح ملف الهوية الإلكترونية وربط الخدمات الأساسية بالأنظمة الرقمية. ورح تظهر مخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدام هالأنظمة، ورح ترتفع المطالبات بحلول بتضمن وصول الخدمات للجميع." data-de="Die digitale Identität und die Verknüpfung wichtiger Dienstleistungen mit digitalen Systemen könnten zum Thema werden. Dabei wächst die Sorge, dass Menschen ohne geeignete Geräte oder Kenntnisse ausgeschlossen werden.">رح ينفتح ملف الهوية الإلكترونية وربط الخدمات الأساسية بالأنظمة الرقمية. ورح تظهر مخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدام هالأنظمة، ورح ترتفع المطالبات بحلول بتضمن وصول الخدمات للجميع.</p></div>
+
+<div class="item"><h3 data-ar="التلاعب بالرأي العام" data-de="Manipulation der öffentlichen Meinung">التلاعب بالرأي العام</h3><p data-ar="رح نشهد قضية عالمية مرتبطة بالتلاعب بالرأي العام، مع اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات والانتخابات والقرارات العامة. وهالشي رح يفتح مواجهة حول مصداقية المنصات الرقمية." data-de="Ein internationaler Fall könnte sich um die Manipulation der öffentlichen Meinung drehen. Vorwürfe über koordinierte Kampagnen und gefälschte Konten könnten Debatten, Wahlen und öffentliche Entscheidungen beeinflussen.">رح نشهد قضية عالمية مرتبطة بالتلاعب بالرأي العام، مع اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات والانتخابات والقرارات العامة. وهالشي رح يفتح مواجهة حول مصداقية المنصات الرقمية.</p></div>
+
+<div class="chapter-intro">
+<h3 data-ar="السؤال اللي رح يرافق العالم" data-de="Die Frage, die die Welt begleiten wird">السؤال اللي رح يرافق العالم</h3>
+<p data-ar="مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 رح تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل." data-de="Wer sagt die Wahrheit? Wer hält Informationen zurück? Und wer profitiert davon, dass Menschen einer bestimmten Darstellung glauben? Elias sieht 2027 als ein Jahr der Enthüllungen: Nicht unbedingt einzelne Personen fallen, sondern das öffentliche Bild von Institutionen, Unternehmen und Systemen könnte Risse bekommen.">مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 رح تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل.</p>
 </div>
 
-<footer data-ar="توقعات إلياس شخصية" data-de="Elias’ persönliche Prognosen">توقعات إلياس شخصية</footer>
 </main>
 
+<footer>
+<div data-ar="التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل" data-de="Dies sind Elias’ persönliche Prognosen und keine Garantie dafür, dass diese Ereignisse eintreten werden.">التوقعات الياس الشخصية و هذا الشي لا يتضمن انه سوف يحصل</div>
+<div style="margin-top:8px;font-size:12px;opacity:.7">ELIAS SPIRIT · 2027</div>
+</footer>
+
 <script>
-let currentLang='ar',timer=null,seconds=25,userName='';
-const $=id=>document.getElementById(id);
-function setLang(lang){
- currentLang=lang;
+function language(lang){
  document.documentElement.lang=lang;
- document.documentElement.dir=lang==='ar'?'rtl':'ltr';
- document.querySelectorAll('[data-ar][data-de]').forEach(el=>el.textContent=el.dataset[lang]);
- $('arBtn').classList.toggle('active',lang==='ar');
- $('deBtn').classList.toggle('active',lang==='de');
- $('nickname').placeholder=lang==='ar'?'اكتب اسمك المستعار':'Deinen Spitznamen eingeben';
- updateClock();
-}
-function updateClock(){
- const now=new Date(),hour=now.getHours();
- $('clock').textContent=now.toLocaleTimeString(currentLang==='ar'?'ar-LB':'de-DE');
- let period,hello;
- if(hour>=5&&hour<9){period='morning';hello=currentLang==='ar'?'صباح الخير! بعدك صاحي من الفجر؟ إلياس سبقك اليوم.':'Guten Morgen! Schon seit dem Morgengrauen wach? Elias war heute früher dran.'}
- else if(hour>=9&&hour<12){period='morning';hello=currentLang==='ar'?'صباح النور! القهوة جاهزة؟ الملف ناطر.':'Guten Morgen! Ist der Kaffee bereit? Das Dossier wartet.'}
- else if(hour>=12&&hour<15){period='noon';hello=currentLang==='ar'?'يعطيك العافية! وقت الظهر... خفّف سرعة، الملف مش رح يهرب.':'Guten Tag! Mittagszeit – keine Eile, das Dossier läuft nicht weg.'}
- else if(hour>=15&&hour<18){period='noon';hello=currentLang==='ar'?'مسا؟ بعد بكير! هيدا وقت العصر... شدّ الهمة.':'Noch kein Abend! Es ist Nachmittag – los geht’s.'}
- else if(hour>=18&&hour<22){period='evening';hello=currentLang==='ar'?'مسا الخير! سهرة توقعات؟ بس ما تلوم إلياس إذا طولت السهرة.':'Guten Abend! Ein Prognose-Abend? Elias ist nicht schuld, wenn es spät wird.'}
- else{period='night';hello=currentLang==='ar'?'يا عيني! داخل بهالليل؟ حتى النجوم بدها تعرف شو مكتوب بالملف!':'So spät noch wach? Sogar die Sterne wollen wissen, was in diesem Dossier steht!'}
- document.body.classList.remove('morning','noon','evening','night');
- document.body.classList.add(period);
- $('greeting').textContent=hello;
- $('zone').textContent=(currentLang==='ar'?'المنطقة الزمنية: ':'Zeitzone: ')+Intl.DateTimeFormat().resolvedOptions().timeZone;
-}
-setInterval(updateClock,1000);updateClock();
-function startEntry(){
- userName=$('nickname').value.trim();
- if(!userName){$('nickname').focus();$('nickname').placeholder=currentLang==='ar'?'اكتب اسم مستعار بالأول':'Bitte zuerst einen Spitznamen eingeben';return}
- $('welcome').classList.add('hidden');
- $('waiting').classList.remove('hidden');
- $('welcomeName').textContent=currentLang==='ar'?'أهلا '+userName+'، إليكاس عم يجهّز الملفات إلك.':'Willkommen '+userName+'! Elias bereitet dein Dossier vor.';
- getLocation();
- const lines=currentLang==='ar'?[
- 'إلياس عم يجهّز الملفات... بس هي مجرد توقعات شخصية!',
- 'عم نرتّب الأوراق... ممنوع تفتّش قبل الإذن!',
- 'إلياس عم يراجع آخر صفحة... شكلها ضاعت تحت فنجان القهوة!',
- 'بعد شوي بتفتح الملفات. ما في امتحان، ارتاح!',
- 'آخر لمسة... إلياس عم يتأكد إنو ما نسي اسمه!'
- ]:[
- 'Elias bereitet die Dateien vor – es sind aber nur persönliche Prognosen!',
- 'Die Unterlagen werden sortiert ... Spicken ist noch nicht erlaubt!',
- 'Elias prüft die letzte Seite. Sie liegt wohl unter der Kaffeetasse!',
- 'Gleich geht es los. Keine Prüfung – entspann dich!',
- 'Der letzte Schliff ... Elias prüft, ob er seinen Namen vergessen hat!'
- ];
- let elapsed=0;
- $('count').textContent='25';
- $('bar').style.width='0%';
- $('loadingText').textContent=lines[0];
- timer=setInterval(()=>{
- elapsed++;
- let left=25-elapsed;
- $('count').textContent=left;
- $('bar').style.width=(elapsed/25*100)+'%';
- if(elapsed%5===0)$('loadingText').textContent=lines[Math.min(elapsed/5,4)];
- if(elapsed>=25){
- clearInterval(timer);
- $('waiting').classList.add('hidden');
- $('ready').classList.remove('hidden');
- }
- },1000);
-}
-function getLocation(){
- if(!navigator.geolocation){
- $('zone').textContent=currentLang==='ar'?'الموقع غير متاح؛ المنطقة الزمنية ظاهرة فوق.':'Standort nicht verfügbar; die Zeitzone wird oben angezeigt.';
- return;
- }
- navigator.geolocation.getCurrentPosition(pos=>{
- const lat=pos.coords.latitude.toFixed(2),lon=pos.coords.longitude.toFixed(2);
- $('zone').textContent=currentLang==='ar'?'تم تحديد موقعك التقريبي: '+lat+', '+lon:'Ungefährer Standort: '+lat+', '+lon;
- },()=>{
- $('zone').textContent=currentLang==='ar'?'ما تم السماح بتحديد الموقع؛ المنطقة الزمنية ظاهرة فوق.':'Standortfreigabe nicht erteilt; die Zeitzone wird oben angezeigt.';
- },{timeout:7000});
-}
-function openFile(){
- $('ready').classList.add('hidden');
- $('content').style.display='block';
- window.scrollTo({top:0,behavior:'smooth'});
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-ar][data-de]").forEach(el=>{
+  el.textContent=el.getAttribute("data-"+lang);
+ });
+ document.getElementById("ar").classList.toggle("active",lang==="ar");
+ document.getElementById("de").classList.toggle("active",lang==="de");
 }
 </script>
 </body>
 </html>
-```
-```html
-<style>
-#elias-scandals-2027{direction:rtl;text-align:right;margin:45px auto 30px;max-width:950px;padding:20px;color:#f1eee7;font-family:Arial,Tahoma,sans-serif}
-#elias-scandals-2027 .sc-head{text-align:center;padding:35px 18px;margin-bottom:28px;border:1px solid #c5a45d88;border-radius:18px;background:radial-gradient(ellipse at top,#34415b,#111827 65%,#080d18);box-shadow:0 15px 45px #0008}
-#elias-scandals-2027 .sc-kicker{color:#d9bd7a;letter-spacing:3px;font-size:12px}
-#elias-scandals-2027 h2{color:#e8c879;font-size:clamp(25px,5vw,38px);line-height:1.5;margin:12px 0}
-#elias-scandals-2027 .sc-intro{color:#d8dce4;font-size:16px}
-#elias-scandals-2027 .sc-item{background:linear-gradient(125deg,#1b293e,#101725);border:1px solid #ffffff20;border-right:3px solid #b99853;border-radius:12px;padding:17px 19px;margin:14px 0;box-shadow:0 8px 25px #0003}
-#elias-scandals-2027 .sc-item h3{color:#f0d99e;margin:0 0 7px;font-size:18px}
-#elias-scandals-2027 .sc-item p{margin:0;color:#e0e3e9;line-height:2;font-size:15px}
-#elias-scandals-2027 .sc-end{margin-top:25px;padding:22px;border:1px solid #c5a45d77;border-radius:13px;background:#172238;text-align:center;color:#e8d39e}
-html[dir="ltr"] #elias-scandals-2027{direction:ltr;text-align:left}
-html[dir="ltr"] #elias-scandals-2027 .sc-item{border-right:1px solid #ffffff20;border-left:3px solid #b99853}
-@media(max-width:600px){#elias-scandals-2027{padding:12px}#elias-scandals-2027 .sc-item{padding:14px}}
-</style>
-
-<section id="elias-scandals-2027">
-
-<div class="sc-head">
-<div class="sc-kicker">ELIAS SPIRIT · 2027</div>
-<h2 data-ar="توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين" data-de="Prognosen 2027 – Das Jahr der Skandale, Schocks und Machtverschiebungen">توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
-<p class="sc-intro" data-ar="ملفات سرية، تسريبات، صراعات اقتصادية، وأسرار رح ترجع إلى الواجهة." data-de="Geheime Akten, Enthüllungen, wirtschaftliche Konflikte und Geheimnisse, die wieder an die Öffentlichkeit gelangen.">ملفات سرية، تسريبات، صراعات اقتصادية، وأسرار رح ترجع إلى الواجهة.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="سنة المفاجآت وكشف الملفات" data-de="Ein Jahr der Überraschungen und Enthüllungen">سنة المفاجآت وكشف الملفات</h3>
-<p data-ar="إلياس بشوف إنو سنة 2027 رح تكون مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة. أمور كان صعب ينحكى فيها رح تصير حديث الناس، ورح نشوف أسئلة أكبر من الأجوبة، وملفات قديمة ترجع بقوة إلى الواجهة." data-de="Elias sieht 2027 als ein Jahr voller Überraschungen. Einige Akten könnten auf eine Weise geöffnet werden, die große Aufmerksamkeit auslöst. Themen, über die bisher kaum gesprochen wurde, werden öffentlich diskutiert. Alte Fälle kehren zurück und werfen mehr Fragen als Antworten auf.">إلياس بشوف إنو سنة 2027 رح تكون مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة. أمور كان صعب ينحكى فيها رح تصير حديث الناس، ورح نشوف أسئلة أكبر من الأجوبة، وملفات قديمة ترجع بقوة إلى الواجهة.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="فضيحة دولية واتفاقات سرية" data-de="Internationaler Skandal und geheime Absprachen">فضيحة دولية واتفاقات سرية</h3>
-<p data-ar="رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرية ومصالح مشتركة بين جهات كانت تظهر قدام العالم وكأنها على خلاف. المفاجأة إنو أطراف ما كانت ضمن دائرة الشبهات رح تنذكر بهالقضية، ورح تفتح القصة أسئلة عن العلاقات والمصالح اللي كانت مخفية." data-de="Ein schwerwiegender internationaler Skandal könnte geheime Absprachen und gemeinsame Interessen zwischen Akteuren aufdecken, die öffentlich als Gegner auftraten. Überraschend könnten auch Personen und Institutionen erwähnt werden, die bisher kaum im Fokus standen.">رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرية ومصالح مشتركة بين جهات كانت تظهر قدام العالم وكأنها على خلاف. المفاجأة إنو أطراف ما كانت ضمن دائرة الشبهات رح تنذكر بهالقضية، ورح تفتح القصة أسئلة عن العلاقات والمصالح اللي كانت مخفية.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="تسريبات ووثائق محرجة" data-de="Peinliche Leaks und Dokumente">تسريبات ووثائق محرجة</h3>
-<p data-ar="رح نشهد تسريبات محرجة لشخصيات نافذة، مع تسجيلات ووثائق تعمل بلبلة إعلامية وسياسية. بس مش كل شي رح ينتشر رح يكون صحيح، ورح تبدأ معركة كبيرة لإثبات الحقيقة وكشف التزوير، ورح يصير التحقق من المصادر أهم من سرعة نشر الخبر." data-de="Es könnte peinliche Enthüllungen über einflussreiche Persönlichkeiten geben. Aufnahmen und Dokumente könnten politische und mediale Unruhe auslösen. Doch nicht alles, was verbreitet wird, muss echt sein. Die Überprüfung von Quellen und die Aufdeckung von Fälschungen werden entscheidend.">رح نشهد تسريبات محرجة لشخصيات نافذة، مع تسجيلات ووثائق تعمل بلبلة إعلامية وسياسية. بس مش كل شي رح ينتشر رح يكون صحيح، ورح تبدأ معركة كبيرة لإثبات الحقيقة وكشف التزوير، ورح يصير التحقق من المصادر أهم من سرعة نشر الخبر.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="ضغط اقتصادي واحتجاجات" data-de="Wirtschaftlicher Druck und Proteste">ضغط اقتصادي واحتجاجات</h3>
-<p data-ar="دولة رح تتعرض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة تقلب حسابات الناس. الغلاء وتراجع القدرة الشرائية رح يكونوا من أبرز أسباب الاحتجاجات، ورح ترتفع المطالبات بتغييرات اقتصادية ومحاسبة المسؤولين." data-de="Ein Staat könnte unter erheblichen wirtschaftlichen und politischen Druck geraten. Unerwartete Entscheidungen könnten die Erwartungen der Bevölkerung verändern. Steigende Lebenshaltungskosten und sinkende Kaufkraft könnten Proteste und Forderungen nach politischen Veränderungen auslösen.">دولة رح تتعرض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة تقلب حسابات الناس. الغلاء وتراجع القدرة الشرائية رح يكونوا من أبرز أسباب الاحتجاجات، ورح ترتفع المطالبات بتغييرات اقتصادية ومحاسبة المسؤولين.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأموال المهرّبة والصفقات المشبوهة" data-de="Verschobene Gelder und fragwürdige Geschäfte">الأموال المهرّبة والصفقات المشبوهة</h3>
-<p data-ar="رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. بعض الملفات رح توصل للمحاكم وتتحول لقضايا رأي عام، ورح تكون المطالبات بالشفافية والمحاسبة عالية." data-de="Die Themen verschobener Gelder und fragwürdiger Geschäfte könnten erneut in den Mittelpunkt rücken. Gegenseitige Vorwürfe zwischen einst verbundenen Akteuren könnten folgen. Einige Fälle könnten vor Gericht landen und zu öffentlichen Debatten werden.">رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. بعض الملفات رح توصل للمحاكم وتتحول لقضايا رأي عام، ورح تكون المطالبات بالشفافية والمحاسبة عالية.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="شركات التكنولوجيا وخصوصية الناس" data-de="Technologieunternehmen und Datenschutz">شركات التكنولوجيا وخصوصية الناس</h3>
-<p data-ar="رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصا بعد ظهور معلومات عن أساليب جديدة لجمع بيانات الناس وتحليل نشاطهم. ورح يرجع السؤال بقوة: قديش الإنسان مكشوف رقميا من دون ما ينتبه؟" data-de="Technologieunternehmen könnten weltweit in die Kritik geraten, wenn neue Methoden zur Sammlung und Analyse persönlicher Daten bekannt werden. Eine zentrale Frage wird lauten: Wie transparent ist das digitale Leben der Menschen tatsächlich?">رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصا بعد ظهور معلومات عن أساليب جديدة لجمع بيانات الناس وتحليل نشاطهم. ورح يرجع السؤال بقوة: قديش الإنسان مكشوف رقميا من دون ما ينتبه؟</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="أزمة ثقة بالإعلام والتسجيلات المفبركة" data-de="Vertrauenskrise der Medien und gefälschte Aufnahmen">أزمة ثقة بالإعلام والتسجيلات المفبركة</h3>
-<p data-ar="رح نشهد أزمة ثقة بالإعلام، مع انتشار مقاطع مصورة وتسجيلات صوتية مفبركة بطريقة احترافية. بعض المواد رح تكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها، ورح يصير التمييز بين الحقيقي والمفبرك تحدي كبير." data-de="Das Vertrauen in die Medien könnte unter Druck geraten. Professionell gefälschte Videos und Tonaufnahmen könnten politische und gesellschaftliche Konflikte auslösen, bevor ihre Echtheit geklärt ist. Die Unterscheidung zwischen echten und manipulierten Inhalten wird schwieriger.">رح نشهد أزمة ثقة بالإعلام، مع انتشار مقاطع مصورة وتسجيلات صوتية مفبركة بطريقة احترافية. بعض المواد رح تكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها، ورح يصير التمييز بين الحقيقي والمفبرك تحدي كبير.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الصراع على الذكاء الاصطناعي" data-de="Der Machtkampf um künstliche Intelligenz">الصراع على الذكاء الاصطناعي</h3>
-<p data-ar="رح يكون في صراع كبير على الذكاء الاصطناعي، مش بس على مين بيطوره، بل على مين بيملك المعلومات ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر. الحكومات والشركات رح تواجه أسئلة صعبة حول المسؤولية والشفافية." data-de="Der Wettbewerb um künstliche Intelligenz könnte sich verschärfen. Es geht nicht nur um die Entwicklung der Technologie, sondern auch darum, wer Daten besitzt und Entscheidungen beeinflussen kann, die Millionen Menschen betreffen. Regierungen und Unternehmen werden mit Fragen zu Verantwortung und Transparenz konfrontiert.">رح يكون في صراع كبير على الذكاء الاصطناعي، مش بس على مين بيطوره، بل على مين بيملك المعلومات ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر. الحكومات والشركات رح تواجه أسئلة صعبة حول المسؤولية والشفافية.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="النفط والغاز والممرات البحرية" data-de="Öl, Gas und Seehandelsrouten">النفط والغاز والممرات البحرية</h3>
-<p data-ar="رح نشهد توتر بين دول بسبب النفط والغاز والممرات البحرية. حركة السفن والتجارة ممكن تتحول إلى ورقة ضغط، وهالشي ينعكس على أسعار المحروقات والمواد الأساسية، خصوصا بالدول اللي بتعتمد على الاستيراد." data-de="Spannungen zwischen Staaten könnten sich um Öl, Gas und Seehandelsrouten drehen. Schiffsverkehr und Handel könnten als Druckmittel eingesetzt werden und sich auf Energiepreise und wichtige Grundgüter auswirken.">رح نشهد توتر بين دول بسبب النفط والغاز والممرات البحرية. حركة السفن والتجارة ممكن تتحول إلى ورقة ضغط، وهالشي ينعكس على أسعار المحروقات والمواد الأساسية، خصوصا بالدول اللي بتعتمد على الاستيراد.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="ملف التسليح والصفقات العسكرية" data-de="Waffenhandel und militärische Verträge">ملف التسليح والصفقات العسكرية</h3>
-<p data-ar="رح ينفتح ملف دولي حساس متعلق بالحروب والتسليح، ورح تطلع أسئلة عن صفقات ومعدات وتقنيات وصلت لجهات ما كان مفروض توصلها. هالقضية ممكن تسبب إحراج سياسي لأكتر من طرف وتدفع لمراجعة اتفاقات قديمة." data-de="Ein sensibles internationales Dossier über Kriege und Rüstung könnte neue Aufmerksamkeit erhalten. Fragen zu Verträgen, Ausrüstung und Technologietransfers könnten mehrere politische Akteure unter Druck setzen und zur Überprüfung früherer Vereinbarungen führen.">رح ينفتح ملف دولي حساس متعلق بالحروب والتسليح، ورح تطلع أسئلة عن صفقات ومعدات وتقنيات وصلت لجهات ما كان مفروض توصلها. هالقضية ممكن تسبب إحراج سياسي لأكتر من طرف وتدفع لمراجعة اتفاقات قديمة.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="حرية التعبير والرقابة الرقمية" data-de="Meinungsfreiheit und digitale Kontrolle">حرية التعبير والرقابة الرقمية</h3>
-<p data-ar="رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح مواجهة سياسية وشعبية حول الرقابة وحدود الحريات." data-de="Die Meinungsfreiheit könnte in mehreren Ländern unter Druck geraten. Neue Einschränkungen im Internet und auf digitalen Plattformen könnten mit Sicherheit und der Bekämpfung von Falschmeldungen begründet werden. Gleichzeitig könnten heftige Debatten über Zensur und Grundrechte entstehen.">رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح مواجهة سياسية وشعبية حول الرقابة وحدود الحريات.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الهجرة والهوية والحقوق" data-de="Migration, Identität und Rechte">الهجرة والهوية والحقوق</h3>
-<p data-ar="رح يزيد الانقسام الاجتماعي حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة. المخاوف الاقتصادية والاختلافات الاجتماعية رح تزيد حدة الخلاف بين التيارات السياسية والمجتمعات." data-de="Die gesellschaftlichen Spannungen rund um Migration, Identität und Rechte könnten zunehmen. Neue politische Entscheidungen könnten Proteste und Konflikte auslösen, besonders dort, wo wirtschaftliche Sorgen und gesellschaftliche Unterschiede zusammenkommen.">رح يزيد الانقسام الاجتماعي حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة. المخاوف الاقتصادية والاختلافات الاجتماعية رح تزيد حدة الخلاف بين التيارات السياسية والمجتمعات.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="المياه والمعادن والثروات الطبيعية" data-de="Wasser, Rohstoffe und natürliche Ressourcen">المياه والمعادن والثروات الطبيعية</h3>
-<p data-ar="رح ينفتح جدل حساس حول الثروات الطبيعية ومين إلو الحق يستفيد منها، خصوصا المياه والمعادن والطاقة. مشاريع استثمارية كبيرة رح تثير خلافات بين دول ومجتمعات محلية، ورح ترتفع المطالبات بتوزيع عادل للموارد." data-de="Die Verteilung natürlicher Ressourcen könnte zum Streitpunkt werden, insbesondere bei Wasser, Mineralien und Energie. Große Investitionsprojekte könnten Konflikte zwischen Staaten und lokalen Gemeinschaften auslösen.">رح ينفتح جدل حساس حول الثروات الطبيعية ومين إلو الحق يستفيد منها، خصوصا المياه والمعادن والطاقة. مشاريع استثمارية كبيرة رح تثير خلافات بين دول ومجتمعات محلية، ورح ترتفع المطالبات بتوزيع عادل للموارد.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأزمات المالية والودائع والديون" data-de="Finanzkrisen, Einlagen und Schulden">الأزمات المالية والودائع والديون</h3>
-<p data-ar="رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تعتبر قوية. ورح ترجع الأسئلة حول الديون والودائع والاستثمارات، مع مخاوف من تأثير أي انهيار مالي على حياة الناس ومدخراتهم." data-de="Eine Finanzkrise könnte Schwächen von Institutionen offenlegen, die lange als stabil galten. Fragen zu Schulden, Bankeinlagen und Investitionen könnten wieder in den Mittelpunkt rücken, begleitet von Sorgen um Ersparnisse und Lebensstandard.">رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تعتبر قوية. ورح ترجع الأسئلة حول الديون والودائع والاستثمارات، مع مخاوف من تأثير أي انهيار مالي على حياة الناس ومدخراتهم.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="فضيحة بعالم المشاهير" data-de="Ein Skandal in der Promiwelt">فضيحة بعالم المشاهير</h3>
-<p data-ar="رح تطلع فضيحة مرتبطة بعالم المشاهير، ومش بالضرورة تكون شخصية. ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. الجمهور رح ينقسم بين ناس بتطالب بالمحاسبة وناس بتعتبر إنو في استهداف إعلامي." data-de="Ein Skandal aus der Welt der Prominenten könnte für Aufsehen sorgen. Dabei könnte es nicht nur um Privates gehen, sondern auch um Finanzverträge, geschäftliche Interessen oder bezahlte Medienkampagnen. Die Öffentlichkeit könnte gespalten reagieren.">رح تطلع فضيحة مرتبطة بعالم المشاهير، ومش بالضرورة تكون شخصية. ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. الجمهور رح ينقسم بين ناس بتطالب بالمحاسبة وناس بتعتبر إنو في استهداف إعلامي.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الشركات العملاقة والحكومات" data-de="Großkonzerne und Regierungen">الشركات العملاقة والحكومات</h3>
-<p data-ar="رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية. السؤال الأساسي رح يكون: مين عنده سلطة أكبر، الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟" data-de="Der Konflikt zwischen großen Konzernen und Regierungen könnte über den Wettbewerb hinausgehen. Im Mittelpunkt steht die Frage, wer mehr Macht besitzt: der Staat oder ein Unternehmen, dessen Dienste Millionen Menschen nutzen.">رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية. السؤال الأساسي رح يكون: مين عنده سلطة أكبر، الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="التكنولوجيا بالمدارس والجامعات" data-de="Technologie an Schulen und Universitäten">التكنولوجيا بالمدارس والجامعات</h3>
-<p data-ar="رح يكون في جدل حول استخدام التكنولوجيا والذكاء الاصطناعي بالتعليم. ممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم التقليدية وبمدى موثوقية بعض النتائج الأكاديمية." data-de="Der Einsatz von Technologie und künstlicher Intelligenz im Bildungswesen könnte kontrovers diskutiert werden. Fälle von Betrug oder Manipulation bei Prüfungen, Zeugnissen und Forschungsarbeiten könnten bekannt werden und traditionelle Bewertungsmethoden infrage stellen.">رح يكون في جدل حول استخدام التكنولوجيا والذكاء الاصطناعي بالتعليم. ممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم التقليدية وبمدى موثوقية بعض النتائج الأكاديمية.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="التلوث والأضرار البيئية" data-de="Umweltverschmutzung und Umweltschäden">التلوث والأضرار البيئية</h3>
-<p data-ar="رح ترجع ملفات بيئية خطيرة إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. سكان بعض المناطق رح يطالبوا بتحقيقات مستقلة ومحاسبة الجهات المسؤولة عن أي أضرار بتطال صحتهم وبيئتهم." data-de="Umweltprobleme könnten erneut in den Fokus geraten. Vorwürfe über zurückgehaltene Informationen zu Verschmutzung oder industriellen Schäden könnten unabhängige Untersuchungen und Rechenschaftspflicht nach sich ziehen.">رح ترجع ملفات بيئية خطيرة إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. سكان بعض المناطق رح يطالبوا بتحقيقات مستقلة ومحاسبة الجهات المسؤولة عن أي أضرار بتطال صحتهم وبيئتهم.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأمن الغذائي وقيود التصدير" data-de="Ernährungssicherheit und Exportbeschränkungen">الأمن الغذائي وقيود التصدير</h3>
-<p data-ar="رح يزيد التوتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة. الدول اللي بتعتمد على الاستيراد رح تواجه ضغط إضافي، ورح ترتفع المطالبات بتأمين مخزون غذائي كافي." data-de="Die Ernährungssicherheit könnte stärker unter Druck geraten. Exportverbote oder Handelsbeschränkungen für wichtige Grundnahrungsmittel könnten Staaten treffen, die stark von Importen abhängig sind.">رح يزيد التوتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة. الدول اللي بتعتمد على الاستيراد رح تواجه ضغط إضافي، ورح ترتفع المطالبات بتأمين مخزون غذائي كافي.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الهواتف الذكية والخصوصية" data-de="Smartphones und Privatsphäre">الهواتف الذكية والخصوصية</h3>
-<p data-ar="رح نشهد جدل كبير حول الخصوصية والهواتف الذكية، مع ظهور معلومات عن طرق جديدة لتحليل سلوك المستخدمين واهتماماتهم. ورح يرجع السؤال عن حجم البيانات اللي الناس عم تشاركها من دون ما تكون واعية لكل تفاصيلها." data-de="Smartphones und Datenschutz könnten erneut für Diskussionen sorgen. Neue Erkenntnisse über die Analyse von Nutzerverhalten und Interessen könnten die Frage aufwerfen, wie viele persönliche Daten Menschen unbewusst preisgeben.">رح نشهد جدل كبير حول الخصوصية والهواتف الذكية، مع ظهور معلومات عن طرق جديدة لتحليل سلوك المستخدمين واهتماماتهم. ورح يرجع السؤال عن حجم البيانات اللي الناس عم تشاركها من دون ما تكون واعية لكل تفاصيلها.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="ملف قضائي دولي" data-de="Ein internationaler Rechtsfall">ملف قضائي دولي</h3>
-<p data-ar="رح يكون في ملف قضائي دولي يثير انقسام واسع، لأنو مصالح الدول رح تتعارض مع حقوق الأفراد. ورح نشهد مواجهة قانونية وإعلامية حول المحاسبة والعدالة وتطبيق القوانين على الجميع من دون استثناء." data-de="Ein internationaler Gerichtsfall könnte weltweit polarisieren, weil staatliche Interessen mit individuellen Rechten kollidieren. Im Mittelpunkt stehen Fragen nach Gerechtigkeit, Rechenschaftspflicht und der gleichen Anwendung des Rechts.">رح يكون في ملف قضائي دولي يثير انقسام واسع، لأنو مصالح الدول رح تتعارض مع حقوق الأفراد. ورح نشهد مواجهة قانونية وإعلامية حول المحاسبة والعدالة وتطبيق القوانين على الجميع من دون استثناء.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأموال الرقمية والتحويلات" data-de="Digitale Finanzen und Überweisungen">الأموال الرقمية والتحويلات</h3>
-<p data-ar="رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، مع جدل حول تجميد الحسابات والرقابة على التحويلات وحدود سيطرة المؤسسات على أموال الأفراد. هالموضوع رح يفتح أسئلة عن الأمان المالي والخصوصية وحقوق أصحاب الحسابات." data-de="Das Vertrauen in digitale Finanzsysteme könnte unter Druck geraten. Diskussionen über Kontosperrungen, die Überwachung von Überweisungen und die Kontrolle über privates Vermögen könnten zunehmen.">رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، مع جدل حول تجميد الحسابات والرقابة على التحويلات وحدود سيطرة المؤسسات على أموال الأفراد. هالموضوع رح يفتح أسئلة عن الأمان المالي والخصوصية وحقوق أصحاب الحسابات.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأبحاث العلمية والجينات" data-de="Wissenschaftliche Forschung und Genetik">الأبحاث العلمية والجينات</h3>
-<p data-ar="رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصا بمجال الجينات والبيانات البيولوجية. ورح تنطرح أسئلة عن الحدود الأخلاقية بين التقدم العلمي والتدخل بحياة الإنسان وخصوصيته." data-de="Neue wissenschaftliche Forschungen könnten weltweit Debatten auslösen, besonders in den Bereichen Genetik und biologische Daten. Dabei geht es um die ethischen Grenzen zwischen wissenschaftlichem Fortschritt und Eingriffen in das menschliche Leben.">رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصا بمجال الجينات والبيانات البيولوجية. ورح تنطرح أسئلة عن الحدود الأخلاقية بين التقدم العلمي والتدخل بحياة الإنسان وخصوصيته.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الأحداث المناخية القاسية" data-de="Extreme Wetterereignisse">الأحداث المناخية القاسية</h3>
-<p data-ar="رح نشهد أحداث مناخية قاسية بمناطق مختلفة، من فيضانات وحرائق لموجات حر غير اعتيادية. وبعد كل كارثة رح ترجع الاتهامات بالتقصير والإهمال، ورح ترتفع المطالبات بخطط حماية واستجابة أسرع." data-de="Verschiedene Regionen könnten von extremen Wetterereignissen betroffen sein, darunter Überschwemmungen, Brände und ungewöhnliche Hitzewellen. Nach solchen Ereignissen könnten Forderungen nach besserer Vorsorge und schnellerer Hilfe lauter werden.">رح نشهد أحداث مناخية قاسية بمناطق مختلفة، من فيضانات وحرائق لموجات حر غير اعتيادية. وبعد كل كارثة رح ترجع الاتهامات بالتقصير والإهمال، ورح ترتفع المطالبات بخطط حماية واستجابة أسرع.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="مستقبل الطاقة النووية" data-de="Die Zukunft der Kernenergie">مستقبل الطاقة النووية</h3>
-<p data-ar="رح يرجع ملف الطاقة النووية إلى الواجهة، بين جهات بتعتبرها ضرورة اقتصادية ومصدر طاقة مهم، وجهات بتخاف من مخاطرها. السلامة والتخزين والنفايات النووية رح يكونوا من أبرز عناوين الجدل." data-de="Die Zukunft der Kernenergie könnte erneut kontrovers diskutiert werden. Während einige sie als wirtschaftlich notwendige Energiequelle betrachten, warnen andere vor Risiken. Sicherheit, Lagerung und Atommüll werden zentrale Themen sein.">رح يرجع ملف الطاقة النووية إلى الواجهة، بين جهات بتعتبرها ضرورة اقتصادية ومصدر طاقة مهم، وجهات بتخاف من مخاطرها. السلامة والتخزين والنفايات النووية رح يكونوا من أبرز عناوين الجدل.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="مفاجآت الشركات والأسواق" data-de="Überraschungen bei Unternehmen und Märkten">مفاجآت الشركات والأسواق</h3>
-<p data-ar="رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. ورح يصير في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات طويلة." data-de="In der Geschäftswelt könnte es Überraschungen geben. Große Marken könnten Verluste, tiefgreifende Veränderungen oder Umstrukturierungen erleben. Auch etablierte Wirtschaftsmodelle könnten infrage gestellt werden.">رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه خسائر أو تغييرات جذرية أو إعادة هيكلة. ورح يصير في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات طويلة.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="الهجرة الرقمية والهوية الإلكترونية" data-de="Digitale Identität und digitale Teilhabe">الهجرة الرقمية والهوية الإلكترونية</h3>
-<p data-ar="رح ينفتح ملف الهوية الإلكترونية وربط الخدمات الأساسية بالأنظمة الرقمية. ورح تظهر مخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدام هالأنظمة، ورح ترتفع المطالبات بحلول بتضمن وصول الخدمات للجميع." data-de="Die digitale Identität und die Verknüpfung wichtiger Dienstleistungen mit digitalen Systemen könnten zum Thema werden. Dabei wächst möglicherweise die Sorge, dass Menschen ohne geeignete Geräte oder Kenntnisse ausgeschlossen werden.">رح ينفتح ملف الهوية الإلكترونية وربط الخدمات الأساسية بالأنظمة الرقمية. ورح تظهر مخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدام هالأنظمة، ورح ترتفع المطالبات بحلول بتضمن وصول الخدمات للجميع.</p>
-</div>
-
-<div class="sc-item">
-<h3 data-ar="التلاعب بالرأي العام" data-de="Manipulation der öffentlichen Meinung">التلاعب بالرأي العام</h3>
-<p data-ar="رح نشهد قضية عالمية مرتبطة بالتلاعب بالرأي العام، مع اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات والانتخابات والقرارات العامة. وهالشي رح يفتح مواجهة حول مصداقية المنصات الرقمية." data-de="Ein internationaler Fall könnte sich um die Manipulation der öffentlichen Meinung drehen. Vorwürfe über koordinierte Kampagnen und gefälschte Konten könnten Debatten, Wahlen und öffentliche Entscheidungen beeinflussen. Die Glaubwürdigkeit digitaler Plattformen gerät dadurch unter Druck.">رح نشهد قضية عالمية مرتبطة بالتلاعب بالرأي العام، مع اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات والانتخابات والقرارات العامة. وهالشي رح يفتح مواجهة حول مصداقية المنصات الرقمية.</p>
-</div>
-
-<div class="sc-end">
-<h3 data-ar="السؤال اللي رح يرافق العالم" data-de="Die Frage, die die Welt begleiten wird">السؤال اللي رح يرافق العالم</h3>
-<p data-ar="مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل." data-de="Wer sagt die Wahrheit? Wer hält Informationen zurück? Und wer profitiert davon, dass Menschen einer bestimmten Darstellung glauben? Elias sieht 2027 als ein mögliches Jahr der Enthüllungen: Nicht unbedingt einzelne Personen fallen, sondern das öffentliche Bild von Institutionen, Unternehmen und Systemen könnte Risse bekommen.">مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟ إلياس بشوف إنو 2027 ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل.</p>
-</div>
-
-</section>
 ```
