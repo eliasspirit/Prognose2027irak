@@ -1,490 +1,448 @@
-```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>توقعات العراق 2027</title>
+<meta name="theme-color" content="#080d18">
+<title>العراق 2027 | توقعات إلياس الشخصية</title>
 <style>
 :root{
- --bg:#080d16;--panel:#111d2d;--gold:#d8b66a;
- --white:#f4f0e7;--muted:#aab5c5;--line:#344157;
+ --bg:#080d18;
+ --panel:#111d30;
+ --gold:#d8b46a;
+ --gold-light:#f3d99b;
+ --text:#f4f0e7;
+ --muted:#a9b1bf;
+ --line:rgba(216,180,106,.24);
 }
-*{box-sizing:border-box;scroll-behavior:smooth}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
- margin:0;background:var(--bg);color:var(--white);
- font-family:Tahoma,Arial,sans-serif;line-height:1.9;
-}
-body.de{direction:ltr;font-family:Arial,Helvetica,sans-serif}
-button{font:inherit;cursor:pointer}
-.hidden{display:none!important}
-#language{
- position:fixed;top:15px;left:15px;z-index:100;
- background:#101a29;color:var(--gold);
- border:1px solid var(--gold);border-radius:25px;
- padding:8px 17px;
-}
-body.de #language{left:auto;right:15px}
-#intro{
- min-height:100vh;position:relative;overflow:hidden;
- display:flex;align-items:center;justify-content:center;
- padding:75px 18px 35px;
+ margin:0;
+ color:var(--text);
  background:
- radial-gradient(ellipse at 50% 20%,#66502b44,transparent 55%),
- linear-gradient(180deg,#101d30,#080d16 85%);
+ radial-gradient(ellipse at 50% 0%,rgba(38,63,100,.32),transparent 55%),
+ linear-gradient(180deg,#080d18,#0b1220 55%,#080d18);
+ font-family:Tahoma,Arial,sans-serif;
+ line-height:2;
 }
-.stars{
- position:absolute;inset:0;pointer-events:none;
+body:before{
+ content:"";
+ position:fixed;inset:0;pointer-events:none;z-index:-1;
  background-image:
- radial-gradient(2px 2px at 10% 20%,#fff9,transparent),
- radial-gradient(2px 2px at 70% 15%,#d8b66aaa,transparent),
- radial-gradient(1px 1px at 40% 60%,#fff9,transparent),
- radial-gradient(2px 2px at 85% 75%,#fff8,transparent),
- radial-gradient(1px 1px at 20% 85%,#d8b66a99,transparent);
- background-size:230px 190px;
- animation:stars 18s linear infinite;
+ radial-gradient(1px 1px at 10% 20%,#fff8 99%,transparent),
+ radial-gradient(1px 1px at 70% 30%,#e9c77c99 99%,transparent),
+ radial-gradient(2px 2px at 40% 75%,#fff6 99%,transparent),
+ radial-gradient(1px 1px at 90% 80%,#fff8 99%,transparent);
+ background-size:240px 240px,310px 310px,370px 370px,280px 280px;
+ animation:stars 30s linear infinite;
 }
-@keyframes stars{to{background-position:230px 190px}}
-.intro-inner{
- position:relative;z-index:1;width:100%;max-width:900px;
- text-align:center;
+@keyframes stars{
+ to{background-position:240px 480px,310px 620px,370px 740px,280px 560px}
 }
+.hidden{display:none!important}
+#intro{
+ position:fixed;inset:0;z-index:1000;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:24px;
+ background:
+ radial-gradient(ellipse at center,rgba(37,56,83,.75),transparent 65%),
+ #080d18;
+}
+.intro-content{max-width:740px;width:100%}
 .flag{
- width:112px;height:68px;margin:0 auto 20px;
+ width:150px;height:95px;margin:0 auto 24px;
  border-radius:5px;overflow:hidden;
- box-shadow:0 8px 30px #0008;
+ box-shadow:0 12px 40px #0008;
  display:flex;flex-direction:column;
 }
-.flag span{height:33.333%}
-.flag .red{background:#ce292e}
-.flag .white{background:#fff;display:flex;align-items:center;justify-content:center;color:#16834b;font-weight:bold}
+.flag span{height:33.333%;display:flex;align-items:center;justify-content:center}
+.flag .red{background:#ce293d}
+.flag .white{background:#fff;color:#16834c;font-weight:bold}
 .flag .black{background:#111}
-.kicker{color:var(--gold);letter-spacing:4px;font-size:13px}
-h1{
- color:var(--gold);font-size:clamp(35px,7vw,65px);
- line-height:1.3;margin:10px 0;
- text-shadow:0 0 30px #d8b66a33;
+.ornament{color:var(--gold);font-size:30px;letter-spacing:12px}
+#intro h1{
+ font-size:clamp(34px,6vw,60px);
+ color:var(--gold-light);margin:8px 0;
 }
-.intro-sub{color:#d5d9df;font-size:17px}
-.clock-card{
- margin:25px auto;width:min(100%,390px);
- padding:17px;border:1px solid #d8b66a66;
- border-radius:17px;background:#0d1728cc;
+#intro .description{color:var(--muted);font-size:17px}
+.notice{
+ border:1px solid rgba(216,180,106,.55);
+ background:rgba(216,180,106,.09);
+ color:var(--gold-light);
+ border-radius:13px;
+ padding:13px 18px;
+ margin:22px auto;
+ max-width:560px;
+ font-size:17px;
+ font-weight:bold;
 }
-.clock-label{color:var(--muted);font-size:13px}
-#clock{font-size:34px;color:var(--gold);font-weight:bold;direction:ltr}
-#date{font-size:14px;color:#e5e1d8}
-.heritage{
- display:grid;grid-template-columns:repeat(4,1fr);
- gap:12px;margin:30px 0 24px;
+.intro-clock{font-size:17px;color:var(--gold-light);margin:18px 0}
+.progress-wrap{
+ height:5px;background:#ffffff18;border-radius:20px;
+ overflow:hidden;margin:28px auto 12px;max-width:440px;
 }
-.heritage-card{
- border:1px solid #ffffff20;border-radius:14px;
- padding:17px 8px;background:#ffffff09;
- backdrop-filter:blur(8px);
- transition:.3s;
+#progress{
+ height:100%;width:0;
+ background:linear-gradient(90deg,#98743b,#f3d99b);
+ transition:width 1s linear;
 }
-.heritage-card:hover{transform:translateY(-5px);border-color:var(--gold)}
-.heritage-card .symbol{font-size:34px;display:block;margin-bottom:5px}
-.heritage-card strong{color:var(--gold);font-size:14px}
-.heritage-card small{display:block;color:var(--muted);font-size:12px}
-.quote{
- max-width:700px;margin:20px auto;color:#e9e4d8;
- font-size:16px;
-}
-.progress-wrap{max-width:390px;margin:25px auto 10px}
-.progress-info{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
-.progress{
- height:6px;border-radius:20px;background:#26344a;overflow:hidden;margin-top:8px;
-}
-#bar{height:100%;width:0;background:linear-gradient(90deg,#98743b,var(--gold));transition:width .15s}
-#countdown{color:var(--gold);font-size:13px;margin-top:8px}
-#predictions{display:none;min-height:100vh;background:
- radial-gradient(ellipse at top,#17243a 0%,#080d16 65%)}
-.page-header{
- text-align:center;padding:65px 18px 35px;
+#countdown{color:var(--gold);font-size:14px}
+header{
+ padding:55px 20px 35px;text-align:center;
  border-bottom:1px solid var(--line);
+ background:linear-gradient(180deg,#111d30aa,transparent);
 }
-.page-header h1{font-size:clamp(34px,6vw,55px)}
-.page-header p{color:var(--muted)}
-nav{
- position:sticky;top:0;z-index:20;display:flex;
- justify-content:center;flex-wrap:wrap;gap:8px;
- padding:12px;background:#080d16ed;
- border-bottom:1px solid var(--line);backdrop-filter:blur(12px);
+.kicker{color:var(--gold);letter-spacing:3px;font-size:12px}
+header h1{
+ font-size:clamp(34px,6vw,65px);
+ margin:8px 0;color:var(--gold-light);
 }
-nav a{
- color:var(--white);text-decoration:none;
- border:1px solid var(--line);border-radius:20px;
- padding:6px 12px;font-size:13px;
+header p{color:var(--muted);margin:5px}
+.header-clock{color:var(--gold);font-size:14px;margin-top:12px}
+.notice-main{
+ max-width:850px;margin:25px auto 0;
+ padding:13px 18px;
+ border:1px solid rgba(216,180,106,.5);
+ border-radius:12px;
+ background:rgba(216,180,106,.08);
+ color:var(--gold-light);
+ font-weight:bold;
 }
-nav a:hover{color:var(--gold);border-color:var(--gold)}
-main{max-width:950px;margin:auto;padding:20px 16px 55px}
-.intro-box,.section{
- background:linear-gradient(145deg,#142137,#0e1726);
- border:1px solid var(--line);border-radius:17px;
- padding:23px;margin:20px 0;box-shadow:0 12px 35px #0003;
+.controls{
+ position:sticky;top:0;z-index:50;
+ display:flex;justify-content:center;align-items:center;gap:10px;
+ flex-wrap:wrap;padding:12px;
+ background:rgba(8,13,24,.94);
+ border-bottom:1px solid var(--line);
+ backdrop-filter:blur(14px);
 }
-.intro-box{border-inline-start:3px solid var(--gold)}
-.section h2{color:var(--gold);font-size:23px;margin:0 0 15px}
-.section p{margin:0 0 17px;color:#e3e7ed}
-.section p:last-child{margin-bottom:0}
-.number{color:var(--gold);font-size:13px;letter-spacing:1px}
+.controls a,.controls button{
+ color:var(--text);text-decoration:none;
+ background:#142138;border:1px solid var(--line);
+ padding:8px 14px;border-radius:30px;
+ font-size:13px;cursor:pointer;
+}
+.controls a:hover,.controls button:hover{
+ background:#263751;color:var(--gold-light);
+}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.intro-note{
+ text-align:center;padding:22px;margin-bottom:28px;
+ border:1px solid var(--line);border-radius:16px;
+ background:linear-gradient(135deg,#17243a,#0d1524);
+}
+.intro-note h2{color:var(--gold-light);margin:0 0 8px}
+.intro-note p{color:var(--muted);margin:0}
+.section-title{
+ color:var(--gold-light);font-size:23px;
+ border-bottom:1px solid var(--line);
+ padding-bottom:12px;margin:38px 0 20px;
+}
+.prediction{
+ position:relative;
+ background:linear-gradient(145deg,rgba(20,32,51,.96),rgba(12,20,34,.96));
+ border:1px solid var(--line);
+ border-radius:14px;padding:22px 24px;
+ margin:15px 0;
+ box-shadow:0 12px 35px #0002;
+ transition:transform .25s,border-color .25s;
+}
+.prediction:hover{transform:translateY(-3px);border-color:#d8b46a88}
+.prediction:before{
+ content:"";position:absolute;right:0;top:18px;bottom:18px;
+ width:3px;border-radius:5px;background:var(--gold);
+}
+.prediction h3{margin:0 0 8px;color:var(--gold-light);font-size:18px}
+.prediction p{margin:0;color:#e3e5e9;font-size:15px}
 footer{
- text-align:center;padding:25px;color:var(--gold);
- border-top:1px solid var(--line);font-size:13px
+ text-align:center;padding:35px 15px;
+ border-top:1px solid var(--line);
+ color:var(--gold);margin-top:60px;font-size:14px;
 }
-.top{
- position:fixed;bottom:18px;left:18px;width:43px;height:43px;
- border-radius:50%;border:1px solid var(--gold);
- background:#111b2c;color:var(--gold);font-size:20px;
+#topButton{
+ position:fixed;bottom:20px;left:20px;
+ width:45px;height:45px;border-radius:50%;
+ border:1px solid var(--line);background:#17243a;
+ color:var(--gold-light);font-size:20px;cursor:pointer;
 }
-body.de .top{left:auto;right:18px}
 @media(max-width:600px){
- .heritage{grid-template-columns:repeat(2,1fr);gap:9px}
- .heritage-card{padding:13px 6px}
- .section,.intro-box{padding:17px}
- .section h2{font-size:20px}
- nav{gap:5px}
- nav a{font-size:11px;padding:5px 8px}
+ header{padding:38px 15px 25px}
+ .controls{gap:7px}
+ .controls a,.controls button{padding:7px 10px;font-size:12px}
+ .prediction{padding:18px 19px}
+ .prediction p{font-size:14px}
+ .notice{font-size:15px}
 }
 </style>
 </head>
 <body>
 
-<button id="language" onclick="toggleLanguage()">Deutsch</button>
-
-<!-- مقدمة الانتظار -->
-<section id="intro">
- <div class="stars"></div>
- <div class="intro-inner">
-  <div class="flag">
+<div id="intro">
+ <div class="intro-content">
+  <div class="ornament">✦ ✧ ✦</div>
+  <div class="flag" aria-label="علم العراق">
    <span class="red"></span>
    <span class="white">الله أكبر</span>
    <span class="black"></span>
   </div>
-  <div class="kicker" id="introKicker">رحلة إلى بلاد الرافدين</div>
-  <h1 id="introTitle">العراق 2027</h1>
-  <div class="intro-sub" id="introSubtitle">أرض الحضارة والتاريخ والمستقبل</div>
+  <div class="kicker">ملف خاص | العراق</div>
+  <h1>العراق 2027</h1>
+  <p class="description">قراءة شخصية في أبرز الملفات والأحداث المنتظرة</p>
 
-  <div class="clock-card">
-   <div class="clock-label" id="clockLabel">الوقت والتاريخ في بغداد – العراق</div>
-   <div id="clock">00:00:00</div>
-   <div id="date"></div>
-  </div>
+  <div class="notice">كل ما يلي توقعات فقط — توقعات إلياس الشخصية</div>
 
-  <div class="heritage">
-   <div class="heritage-card">
-    <span class="symbol">🏛️</span>
-    <strong id="babylon">بابل</strong>
-    <small id="babylonSub">حضارة عريقة</small>
-   </div>
-   <div class="heritage-card">
-    <span class="symbol">🌊</span>
-    <strong id="rivers">دجلة والفرات</strong>
-    <small id="riversSub">شريان بلاد الرافدين</small>
-   </div>
-   <div class="heritage-card">
-    <span class="symbol">🌴</span>
-    <strong id="marshes">الأهوار</strong>
-    <small id="marshesSub">جمال الطبيعة العراقية</small>
-   </div>
-   <div class="heritage-card">
-    <span class="symbol">🕌</span>
-    <strong id="heritage">تراث العراق</strong>
-    <small id="heritageSub">تاريخ وهوية</small>
-   </div>
-  </div>
-
-  <p class="quote" id="introQuote">
-   من أرض الحضارات، تبدأ حكاية سنة جديدة... العراق بتاريخه وشعبه وتحدياته.
-  </p>
-
-  <div class="progress-wrap">
-   <div class="progress-info">
-    <span id="loadingText">تحضير صفحة العراق...</span>
-    <span id="percent">0%</span>
-   </div>
-   <div class="progress"><div id="bar"></div></div>
-   <div id="countdown">20 ثانية</div>
+  <div class="intro-clock" id="introClock">توقيت بغداد</div>
+  <div class="progress-wrap"><div id="progress"></div></div>
+  <div id="countdown">سيبدأ العرض بعد 20 ثانية</div>
+  <div style="margin-top:25px;color:#8e9bad;font-size:12px">
+   بغداد • دجلة والفرات • تاريخ وحضارة
   </div>
  </div>
-</section>
+</div>
 
-<!-- صفحة التوقعات -->
-<section id="predictions">
- <header class="page-header">
-  <div class="kicker" id="pageKicker">ملف خاص • بلاد الرافدين</div>
-  <h1 id="pageTitle">توقعات العراق 2027</h1>
-  <p id="pageSubtitle">السياسة • الأمن • الاقتصاد • المجتمع • المستقبل</p>
+<div id="site" class="hidden">
+ <header>
+  <div class="kicker">ملف خاص • قراءة شخصية</div>
+  <h1>العراق 2027</h1>
+  <p>أبرز الملفات والتطورات المنتظرة خلال العام</p>
+  <div class="header-clock" id="baghdadClock"></div>
+  <div class="notice-main">كل ما يلي توقعات فقط — توقعات إلياس الشخصية</div>
  </header>
- <nav id="navigation"></nav>
- <main id="content"></main>
- <footer id="footer">توقعات إلياس الشخصية</footer>
-</section>
 
-<button class="top hidden" id="topButton"
- onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+ <nav class="controls">
+  <a href="#security">الأمن والحدود</a>
+  <a href="#cities">المحافظات والمدن</a>
+  <a href="#public">الشارع والملفات العامة</a>
+  <a href="#weather">الطقس والخدمات</a>
+ </nav>
+
+ <main>
+  <div class="intro-note">
+   <h2>العراق خلال عام 2027</h2>
+   <p>توقعات إلياس الشخصية حول أبرز الملفات الأمنية والسياسية والخدمية والاجتماعية التي رح تشغل المشهد العراقي خلال السنة.</p>
+  </div>
+
+  <h2 class="section-title" id="security">الأمن والحدود</h2>
+  <div id="securityContent"></div>
+
+  <h2 class="section-title" id="cities">المحافظات والمدن العراقية</h2>
+  <div id="citiesContent"></div>
+
+  <h2 class="section-title" id="public">الشارع والملفات العامة</h2>
+  <div id="publicContent"></div>
+
+  <h2 class="section-title" id="weather">الطقس والخدمات والطاقة</h2>
+  <div id="weatherContent"></div>
+ </main>
+
+ <footer>توقعات إلياس الشخصية</footer>
+ <button id="topButton" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">↑</button>
+</div>
 
 <script>
-const translations={
-ar:{
- button:"Deutsch",
- introKicker:"رحلة إلى بلاد الرافدين",
- introTitle:"العراق 2027",
- introSubtitle:"أرض الحضارة والتاريخ والمستقبل",
- clockLabel:"الوقت والتاريخ في بغداد – العراق",
- babylon:"بابل",babylonSub:"حضارة عريقة",
- rivers:"دجلة والفرات",riversSub:"شريان بلاد الرافدين",
- marshes:"الأهوار",marshesSub:"جمال الطبيعة العراقية",
- heritage:"تراث العراق",heritageSub:"تاريخ وهوية",
- introQuote:"من أرض الحضارات، تبدأ حكاية سنة جديدة... العراق بتاريخه وشعبه وتحدياته.",
- loadingText:"تحضير صفحة العراق...",
- seconds:"ثانية",
- pageKicker:"ملف خاص • بلاد الرافدين",
- pageTitle:"توقعات العراق 2027",
- pageSubtitle:"السياسة • الأمن • الاقتصاد • المجتمع • المستقبل",
- footer:"توقعات إلياس الشخصية",
- nav:[
- ["security","الأمن والحدود"],["baghdad","بغداد والحكومة"],
- ["regions","المحافظات"],["economy","الاقتصاد والنفط"],
- ["society","الشارع والمجتمع"],["weather","الطقس والخدمات"],
- ["ending","نهاية السنة"]
- ],
- introText:"بشوف إنّ العراق بسنة 2027 رح يدخل بمرحلة دقيقة، عنوانها الأساسي الأمن والسيادة والاقتصاد. رح تكون الملفات الحدودية والعلاقات الإقليمية والفساد والخدمات حاضرة بقوة، ورح تواجه الحكومة اختبارات صعبة أمام الرأي العام. وفي قضايا رح تتجاوز حدود محافظة واحدة وتتحول إلى نقاش وطني واسع.",
- sections:[
- {id:"security",num:"01 • الملف الأمني",title:"الأمن والحدود والتوترات الإقليمية",p:[
- "بشوف إنّ الملف الأمني رح يكون من أثقل ملفات العراق خلال 2027. رح ترتفع أهمية حماية المؤسسات الحكومية والمنشآت الحيوية، ورح نشوف نقاشاً واسعاً حول جاهزية الأجهزة الأمنية وقدرتها على التعامل مع التهديدات. وأي حادث أمني كبير رح يفتح أسئلة حول المسؤوليات والتنسيق والتحقيقات والشفافية.",
- "ملف الضربات الجوية وانتهاك الأجواء رح يكون من أكثر الملفات حساسية. رح تواجه الحكومة ضغوطاً سياسية وشعبية للمحافظة على سيادة العراق ومنع تحويل أراضيه إلى ساحة لتصفية الحسابات. وبشوف إنّ الاتصالات العسكرية والدبلوماسية رح تتكثف، مع خلافات حول طريقة التعامل مع التطورات الإقليمية.",
- "الحدود العراقية السورية رح تبقى تحت اهتمام كبير، وخصوصاً المناطق القريبة من القائم وربيعة. رح تتصدر قضايا ضبط الحدود ومكافحة التهريب وتحركات الجماعات المسلحة النقاشات الأمنية. وبشوف إنّ التنسيق بين بغداد ودمشق رح يأخذ مساحة أكبر، مع اجتماعات ولقاءات رسمية تبحث تبادل المعلومات وإدارة المعابر.",
- "رح يكون للزيارات العسكرية العراقية إلى دمشق أهمية خاصة، ورح تشمل النقاشات ملفات الاستخبارات والتنسيق الحدودي ومواجهة نشاط الجماعات المتطرفة. وبشوف إنّ بعض التفاهمات رح تبقى بعيدة عن التفاصيل الإعلامية، بينما تظهر نتائجها في تصريحات رسمية وإجراءات تعاون جديدة.",
- "وعلى الحدود مع إيران، رح يبرز موضوع أمن المناطق الحدودية ومنع التصعيد والتهريب. رح تستمر اللقاءات بين المسؤولين العسكريين، وبنفس الوقت رح تظهر اختلافات حول بعض الإجراءات وطريقة إدارة الملفات المشتركة. وديالى رح تكون من المحافظات التي تحظى باهتمام أمني ورقابي واضح.",
- "أما الحدود مع تركيا، فبشوف إنّها رح تجمع بين الملفات الأمنية والسياسية والمائية. رح تتجدد النقاشات حول الوجود العسكري والتطورات الحدودية، ورح تكون هناك زيارات ولقاءات بين بغداد وأنقرة. ودهوك رح تبقى حاضرة في النقاش المتعلق بأوضاع القرى الحدودية وحماية السكان وتعويض المتضررين.",
- "ملف الجماعات المتطرفة وخلايا داعش رح يظل من الملفات التي تحتاج متابعة مستمرة، خصوصاً في المناطق التي تتطلب تنسيقاً بين أكثر من جهاز أمني. وبشوف إنّ التركيز رح يكون على منع عودة النشاط المسلح، وملاحقة شبكات التمويل والتهريب، وتعزيز الاستقرار في المناطق التي عانت سابقاً من الاضطرابات."
- ]},
- {id:"baghdad",num:"02 • العاصمة والقرار السياسي",title:"بغداد والحكومة والمؤسسات",p:[
- "بغداد رح تكون مركز الأحداث السياسية خلال 2027. بشوف إنّ الحكومة رح تواجه ضغوطاً متزايدة بسبب ملفات الأمن والمال والخدمات والعلاقة بين القوى السياسية. ورح تظهر خلافات حول بعض القرارات الحكومية، مع مطالبات بتوضيح المسؤوليات ومحاسبة المقصرين.",
- "المؤسسات الحكومية رح تواجه نقاشاً حول مستوى الحماية والإدارة والرقابة. وأي خلل أمني أو إداري في مؤسسة عامة رح يتحول إلى قضية رأي عام، خصوصاً عندما يتعلق الأمر بأموال الدولة أو سلامة المواطنين. ورح تكون التحقيقات الرسمية تحت متابعة الإعلام والشارع.",
- "مطار بغداد الدولي رح يبقى ضمن الملفات الحساسة بسبب ارتباطه بحركة السفر والبعثات الدبلوماسية. بشوف إنّ إجراءات أمن المطارات والمنشآت الجوية رح تخضع لمراجعات وتحديثات، ورح تبرز أهمية التنسيق بين الجهات المسؤولة عن الطيران والأمن والنقل.",
- "وعلى المستوى الدبلوماسي، رح تصدر مواقف وتحذيرات سفر مرتبطة بتقييم الأوضاع الأمنية. ورح تكون حركة البعثات الأجنبية والاجتماعات الرسمية موضع اهتمام، مع زيارات دبلوماسية تبحث الاستقرار والعلاقات الاقتصادية والأمنية.",
- "بشوف إنّ بغداد رح تشهد نقاشات واسعة حول إدارة المؤسسات ومكافحة الفساد. ورح تكون التقارير الرقابية والوثائق والعقود الحكومية موضع متابعة، خصوصاً عندما تتعلق بمشاريع متعثرة أو أموال عامة. والملف القضائي رح يكون أساسياً في تحديد المسؤوليات."
- ]},
- {id:"regions",num:"03 • المحافظات العراقية",title:"أربيل ودهوك وكركوك ونينوى والأنبار وديالى",p:[
- "بأربيل، بشوف إنّ حماية المنشآت الحيوية والمرافق العامة رح تكون من الأولويات. ورح تتزايد النقاشات حول التنسيق الأمني بين المؤسسات الاتحادية وإقليم كردستان، إضافة إلى الملفات الاقتصادية والسياسية العالقة.",
- "بدهوك، رح يستمر الاهتمام بأوضاع السكان في المناطق الحدودية وتأثير التوترات على الحياة اليومية. ورح تكون مطالب التعويضات وتحسين الخدمات وحماية القرى حاضرة في اللقاءات الرسمية والنقاشات المحلية.",
- "بكركوك، بشوف إنّ ملفات الإدارة المحلية والنفط والعقود والخدمات رح تثير جدلاً واسعاً. ورح تظهر مطالبات بالكشف عن تفاصيل المشاريع والمبالغ المصروفة، مع اهتمام أكبر بالشفافية ومراقبة الأداء الإداري.",
- "بنينوى والموصل، رح يكون ملف إعادة تأهيل المناطق المتضررة والخدمات والبنية التحتية أساسياً. وبشوف إنّ الحرائق في المنشآت التجارية والمخازن والتحقيقات المتعلقة بالسلامة رح تثير اهتمام السكان، إلى جانب تحديات تصريف مياه الأمطار وحماية الأحياء.",
- "بصلاح الدين، رح يبقى الاستقرار الأمني وملاحقة الشبكات الإجرامية والتهريب من الملفات المهمة. ورح تكون هناك مطالبات بتحسين الخدمات وفرص العمل ودعم المناطق التي تحتاج إلى إعادة تأهيل.",
- "بالأنبار، رح يتصدر ملف المعابر والتجارة وحركة الشاحنات النقاشات المحلية. وبشوف إنّ الإجراءات الحدودية رح تؤثر على النشاط التجاري ومعيشة السكان، ورح تكون هناك مطالبات بتحقيق توازن بين الرقابة الأمنية وتسهيل حركة التجارة.",
- "بديالى، رح يجتمع الملف الأمني مع قضايا المياه والزراعة والتهريب. ورح تبرز أهمية التحقيقات في المخالفات المالية والتجارية، ومراقبة الشبكات التي تستغل المعابر والطرق التجارية.",
- "وبالبصرة، رح تكون المطالب الخدمية والاقتصادية حاضرة بقوة، خصوصاً ما يتعلق بفرص العمل والمياه وحماية المنشآت. ورح تستمر المطالبات بتحسين الخدمات وتوفير فرص حقيقية للشباب."
- ]},
- {id:"economy",num:"04 • المال والطاقة",title:"الاقتصاد والنفط والفساد والموانئ",p:[
- "بشوف إنّ الفساد المالي والإداري رح يكون من أكثر الملفات إثارة للجدل. رح تظهر نقاشات حول العقود الحكومية والمشاريع المتعثرة وأوجه صرف الأموال. ورح تتجه الأنظار إلى دور الجهات الرقابية والقضائية في فحص الوثائق ومراجعة الصفقات.",
- "ورح يكون ملف المصارف والتحويلات والودائع والإصلاح المالي حاضراً بقوة. المواطن رح يراقب أي تغيير يطال الأسعار والرواتب والقوة الشرائية، ورح ترتفع المطالبات بإصلاحات واضحة تعيد الثقة بالمؤسسات المالية.",
- "بالبصرة، قطاع النفط رح يبقى محوراً أساسياً في الاقتصاد العراقي. بشوف إنّ حماية المنشآت النفطية واستمرار الإنتاج والاستثمار رح تكون من الأولويات، ورح تظهر نقاشات حول العقود والتكاليف والرقابة الإدارية والأمنية.",
- "بميناء أم قصر، رح يستمر الاهتمام بملفات الاستيراد والتخليص الجمركي ومكافحة التهريب. ورح تكون الشفافية في المستندات التجارية ومسؤولية الشركات والجهات الرقابية موضوعاً مهماً في النقاش العام.",
- "أما مشروع ميناء الفاو، فبشوف إنّه رح يبقى من أبرز الملفات الاقتصادية والاستراتيجية. رح تتواصل النقاشات حول العقود والاستثمارات والجداول التنفيذية، ورح تظهر خلافات سياسية وإدارية حول الأولويات والتكاليف والنتائج المنتظرة من المشروع.",
- "وبشوف إنّ أي فضيحة مالية كبيرة مرتبطة بمؤسسة أو عقد حكومي رح تتحول إلى قضية وطنية، خصوصاً إذا دخلت الوثائق والتقارير الرقابية على الخط. رح تكون المطالب الأساسية هي التحقيق المستقل ونشر النتائج ومحاسبة كل من تثبت مسؤوليته.",
- "ورح يكون ملف الكهرباء والطاقة والاستثمار محور نقاش اقتصادي مهم. رح تظهر مطالبات بتطوير المحطات وشبكات النقل وتقليل الهدر، ورح تخضع الاتفاقات الجديدة للنقاش حول تكلفتها وجدواها والنتائج التي تقدمها للمواطن."
- ]},
- {id:"society",num:"05 • المجتمع والرأي العام",title:"الاحتجاجات والقضاء والحياة اليومية",p:[
- "بشوف إنّ الشارع العراقي رح يكون أكثر حساسية تجاه القرارات التي تمس الرواتب والأسعار والخدمات وفرص العمل. ورح تتجدد الاحتجاجات في بغداد والبصرة والنجف ومحافظات الجنوب عند تصاعد الخلاف حول ملفات معيشية مهمة.",
- "بالمحافظات الجنوبية، رح تكون المياه والكهرباء والتوظيف والخدمات من أبرز أسباب الاعتراض. وبميسان، رح يستمر الضغط الشعبي لتحسين الخدمات وإيجاد حلول لأزمة المياه. وبذي قار، رح تبرز قضايا إدارية وقضائية ومطالبات بكشف الحقائق وتعزيز المحاسبة.",
- "وبشوف إنّ قضايا الاغتيالات والاعتداءات على الشخصيات العامة رح تثير اهتماماً واسعاً كلما ظهرت قضية جديدة. ورح تكون المطالب واضحة: تحقيقات مهنية، حماية الشهود، وكشف النتائج أمام الرأي العام من دون اتهامات غير مثبتة.",
- "وعلى مواقع التواصل، رح تنتشر أخبار وشائعات بسرعة كبيرة، خصوصاً في القضايا المتعلقة بالشخصيات المعروفة والوفاة والملفات القضائية. ورح تظهر أهمية انتظار المعلومات الرسمية والتقارير الموثوقة قبل تداول الروايات غير المؤكدة.",
- "ورح يكون للشباب دور بارز في النقاش العام، خصوصاً حول فرص العمل والتعليم والخدمات الرقمية. وبشوف إنّ المطالب بتطوير المؤسسات وتوفير فرص اقتصادية رح تستمر، ورح تتزايد أهمية المشاريع الصغيرة والاستثمار المحلي."
- ]},
- {id:"weather",num:"06 • الطقس والبنية التحتية",title:"المياه والكهرباء والحرارة والعواصف",p:[
- "الطقس رح يضيف تحديات مهمة خلال 2027. بشوف إنّ الأمطار الغزيرة والسيول رح تضع البنية التحتية وشبكات التصريف أمام اختبار، خصوصاً في المناطق التي تعاني من ضعف الخدمات. ورح تكون نينوى وصلاح الدين ضمن المناطق التي تحتاج استعداداً جيداً لمواسم الأمطار.",
- "وموجات الغبار رح تظل تحدياً للمواصلات والصحة وحركة الطيران. بغداد والأنبار ومناطق الجنوب رح تحتاج إلى خطط أفضل للتعامل مع العواصف الترابية وتقليل تأثيرها على الحياة اليومية.",
- "أما أزمة المياه، فبشوف إنّها رح تكون من أخطر التحديات طويلة الأمد، خصوصاً في الجنوب. ارتفاع الملوحة وتراجع الموارد المائية رح يضغطان على الزراعة ومصادر الشرب ومعيشة السكان، ورح تتزايد المطالبات بحلول حكومية واتفاقات مائية أكثر فاعلية.",
- "وبالكهرباء، رح يبقى استقرار التجهيز من أهم مطالب المواطنين. ورح تظهر نقاشات حول المحطات وخطوط النقل والصيانة والوقود، مع مطالبات بتحقيقات فنية شفافة عند حصول أعطال واسعة. وملف الطاقة والاستثمار رح يثير نقاشاً حول كلفة الاتفاقات وشروطها ومدى فائدتها للمواطن.",
- "وبالزراعة، رح تكون حماية الأراضي ومواجهة الجفاف والملوحة ودعم المزارعين من الملفات الضرورية. وبشوف إنّ أي تراجع في الإنتاج الزراعي رح ينعكس على الأسعار والأمن الغذائي وحركة الأسواق المحلية."
- ]},
- {id:"ending",num:"07 • الخلاصة",title:"كيف تنتهي سنة 2027 في العراق؟",p:[
- "بشوف إنّ العراق رح يصل إلى نهاية 2027 وهو أمام مجموعة ملفات مترابطة: الأمن والسيادة، العلاقات مع دول الجوار، الاقتصاد والفساد، والمياه والخدمات. رح تكون بغداد مركز القرار السياسي، بينما تبقى المحافظات أمام تحديات تختلف من منطقة إلى أخرى.",
- "السنة رح تضع المؤسسات الحكومية والرقابية والأمنية أمام اختبار مهم: القدرة على حماية الاستقرار، إدارة الخلافات، وتحقيق نتائج ملموسة يشعر بها المواطن. وأبرز عنوان رح يرافق العراق هو البحث عن الاستقرار وسط ضغوط سياسية واقتصادية وأمنية متداخلة."
- ]}
- ]
+const entries = [
+{
+section:"security",
+title:"بغداد والملف الأمني",
+text:`العراق بسنة 2027 رح يدخل بمرحلة أمنية حساسة، وفي أحداث رح تكون أكبر من مجرد أخبار عابرة. منشوف انفجار يهزّ محيط مؤسسة حكومية في بغداد، وبتنتشر الأخبار بسرعة، وبتصير حالة استنفار وإغلاق لبعض الطرق، وبتتجه الأنظار إلى طبيعة المؤسسة والجهة اللي كانت مسؤولة عن حمايتها. وبعد ساعات، منشوف اجتماعاً أمنياً طارئاً وبياناً رسمياً ما رح يجاوب عن كل الأسئلة.`
 },
-de:{
- button:"العربية",
- introKicker:"Eine Reise ins Zweistromland",
- introTitle:"Irak 2027",
- introSubtitle:"Ein Land voller Geschichte, Kultur und Zukunft",
- clockLabel:"Uhrzeit und Datum in Bagdad – Irak",
- babylon:"Babylon",babylonSub:"Eine antike Hochkultur",
- rivers:"Tigris und Euphrat",riversSub:"Die Lebensadern Mesopotamiens",
- marshes:"Die Marschen",marshesSub:"Die Natur des Irak",
- heritage:"Irakisches Erbe",heritageSub:"Geschichte und Identität",
- introQuote:"Im Land der Zivilisationen beginnt ein neues Kapitel: der Irak mit seiner Geschichte, seinen Menschen und seinen Herausforderungen.",
- loadingText:"Die Irak-Seite wird vorbereitet...",
- seconds:"Sekunden",
- pageKicker:"Sonderausgabe • Mesopotamien",
- pageTitle:"Irak-Prognosen 2027",
- pageSubtitle:"Politik • Sicherheit • Wirtschaft • Gesellschaft • Zukunft",
- footer:"Elias' persönliche Vorhersagen",
- nav:[
- ["security","Sicherheit und Grenzen"],["baghdad","Bagdad und Regierung"],
- ["regions","Regionen"],["economy","Wirtschaft und Öl"],
- ["society","Gesellschaft"],["weather","Wetter und Infrastruktur"],
- ["ending","Jahresausblick"]
- ],
- introText:"Ich sehe, dass der Irak 2027 in eine sensible Phase eintritt. Im Mittelpunkt stehen Sicherheit, staatliche Souveränität und Wirtschaft. Grenzfragen, regionale Beziehungen, Korruption und öffentliche Dienstleistungen werden stark in den Vordergrund rücken. Die Regierung wird vor schwierigen Aufgaben stehen, die landesweit diskutiert werden.",
- sections:[
- {id:"security",num:"01 • Sicherheitslage",title:"Sicherheit, Grenzen und regionale Spannungen",p:[
- "Ich sehe, dass die Sicherheitslage 2027 zu den wichtigsten Herausforderungen des Irak gehören wird. Der Schutz staatlicher Einrichtungen und wichtiger Infrastruktur wird stärker in den Mittelpunkt rücken. Die Einsatzbereitschaft der Sicherheitskräfte, die Zusammenarbeit der Behörden und die Transparenz von Untersuchungen werden intensiv diskutiert.",
- "Das Thema Luftangriffe und Verletzungen des irakischen Luftraums wird besonders sensibel bleiben. Die Regierung wird politisch und gesellschaftlich unter Druck stehen, die Souveränität des Landes zu schützen und eine Ausweitung regionaler Konflikte auf irakisches Gebiet zu verhindern. Militärische und diplomatische Kontakte werden an Bedeutung gewinnen.",
- "Die irakisch-syrische Grenze, insbesondere die Gebiete nahe al-Qa'im und Rabia, wird weiterhin große Aufmerksamkeit erhalten. Grenzkontrollen, Schmuggelbekämpfung und die Aktivitäten bewaffneter Gruppen werden wichtige Themen bleiben. Ich sehe eine intensivere Abstimmung zwischen Bagdad und Damaskus sowie weitere Gespräche über Grenzübergänge und Informationsaustausch.",
- "Irakische Militärbesuche in Damaskus werden eine besondere Bedeutung haben. Im Mittelpunkt stehen Nachrichtendienste, Grenzkoordination und die Bekämpfung extremistischer Aktivitäten. Einige Vereinbarungen werden nicht vollständig öffentlich erläutert, während ihre Ergebnisse in offiziellen Erklärungen und neuen Kooperationsmaßnahmen sichtbar werden.",
- "An der Grenze zum Iran werden Grenzsicherheit, Deeskalation und die Bekämpfung des Schmuggels wichtige Themen sein. Treffen zwischen militärischen Verantwortlichen werden fortgesetzt. Gleichzeitig werden unterschiedliche Auffassungen über einzelne Maßnahmen und die Verwaltung gemeinsamer Fragen sichtbar. Diyala wird dabei sicherheitspolitisch besonders beachtet.",
- "An der türkischen Grenze werden Sicherheits-, Politik- und Wasserfragen miteinander verbunden sein. Die Diskussion über militärische Präsenz und Entwicklungen im Grenzgebiet wird erneut an Bedeutung gewinnen. Gespräche zwischen Bagdad und Ankara werden fortgesetzt. Dohuk bleibt im Zusammenhang mit der Lage der Grenzdörfer und dem Schutz der Bevölkerung ein wichtiges Thema.",
- "Die Aktivitäten extremistischer Gruppen und verbliebener IS-Zellen werden weiterhin Aufmerksamkeit erfordern. Besonders wichtig bleibt die Zusammenarbeit verschiedener Sicherheitsbehörden. Im Mittelpunkt stehen die Verhinderung neuer bewaffneter Aktivitäten, die Bekämpfung von Finanzierungs- und Schmuggelnetzwerken sowie die Stabilisierung betroffener Gebiete."
- ]},
- {id:"baghdad",num:"02 • Hauptstadt und Politik",title:"Bagdad, Regierung und staatliche Institutionen",p:[
- "Bagdad wird 2027 das politische Zentrum des Landes bleiben. Ich sehe wachsenden Druck auf die Regierung in den Bereichen Sicherheit, Finanzen, öffentliche Dienstleistungen und Beziehungen zwischen politischen Kräften. Umstrittene Regierungsentscheidungen werden Debatten auslösen, begleitet von Forderungen nach klaren Zuständigkeiten und Rechenschaft.",
- "Der Schutz, die Verwaltung und die Kontrolle staatlicher Einrichtungen werden stärker diskutiert. Sicherheitsbezogene oder administrative Mängel in öffentlichen Institutionen werden schnell zu Themen der öffentlichen Debatte, besonders wenn staatliche Gelder oder die Sicherheit der Bevölkerung betroffen sind. Offizielle Untersuchungen werden genau verfolgt.",
- "Der internationale Flughafen Bagdad wird wegen des Reiseverkehrs und der diplomatischen Vertretungen ein sensibles Thema bleiben. Ich sehe Überprüfungen und Aktualisierungen der Sicherheitsverfahren an Flughäfen und wichtigen Luftverkehrseinrichtungen. Die Zusammenarbeit zwischen Luftfahrt-, Sicherheits- und Verkehrsbehörden wird wichtiger.",
- "Auf diplomatischer Ebene werden Reisehinweise und Stellungnahmen zur Sicherheitslage Aufmerksamkeit erhalten. Die Aktivitäten ausländischer Vertretungen und offizielle Treffen werden beobachtet. Diplomatische Besuche werden sich mit Stabilität sowie wirtschaftlichen und sicherheitspolitischen Beziehungen befassen.",
- "Ich sehe in Bagdad intensive Diskussionen über institutionelle Reformen und Korruptionsbekämpfung. Berichte von Kontrollbehörden, Dokumente und öffentliche Aufträge werden besonders bei stockenden Projekten oder der Verwendung staatlicher Gelder im Mittelpunkt stehen. Die Justiz wird bei der Klärung von Verantwortlichkeiten eine zentrale Rolle spielen."
- ]},
- {id:"regions",num:"03 • Irakische Regionen",title:"Erbil, Dohuk, Kirkuk, Ninive, Anbar und Diyala",p:[
- "In Erbil wird der Schutz wichtiger Einrichtungen und öffentlicher Infrastruktur zu den Prioritäten gehören. Die Sicherheitskoordination zwischen den Bundesinstitutionen und der Autonomieregion Kurdistan wird ebenso diskutiert wie offene politische und wirtschaftliche Fragen.",
- "In Dohuk wird die Lage der Bevölkerung in den Grenzgebieten weiterhin Aufmerksamkeit erhalten. Die Auswirkungen regionaler Spannungen auf den Alltag, Entschädigungen, öffentliche Dienstleistungen und der Schutz der Dörfer werden bei offiziellen Gesprächen eine wichtige Rolle spielen.",
- "In Kirkuk werden lokale Verwaltung, Ölverträge und öffentliche Dienstleistungen intensive Debatten auslösen. Forderungen nach Offenlegung von Projektinformationen und Ausgaben werden lauter. Transparenz und administrative Kontrolle gewinnen an Bedeutung.",
- "In Ninive und Mossul werden der Wiederaufbau beschädigter Gebiete, öffentliche Dienstleistungen und Infrastruktur zentrale Themen bleiben. Brände in gewerblichen Anlagen und Lagern sowie Untersuchungen zu Sicherheitsstandards werden Aufmerksamkeit erhalten. Auch die Entwässerung bei starkem Regen bleibt eine Herausforderung.",
- "In Salah ad-Din bleiben Stabilität, die Bekämpfung krimineller Netzwerke und Schmuggel wichtige Themen. Gleichzeitig werden bessere Dienstleistungen, Arbeitsplätze und Unterstützung für Gebiete mit Wiederaufbaubedarf gefordert.",
- "In Anbar werden Grenzübergänge, Handel und Lastwagenverkehr die lokale Diskussion prägen. Ich sehe, dass Grenzmaßnahmen den Handel und den Alltag der Bevölkerung beeinflussen. Gefordert wird ein Gleichgewicht zwischen Sicherheitskontrollen und einem reibungslosen Warenverkehr.",
- "In Diyala treffen Sicherheitsfragen auf Herausforderungen bei Wasser, Landwirtschaft und Schmuggel. Untersuchungen zu finanziellen und wirtschaftlichen Unregelmäßigkeiten sowie die Kontrolle grenzüberschreitender Handelsnetzwerke werden wichtiger.",
- "In Basra werden wirtschaftliche und soziale Forderungen stark präsent sein, insbesondere bei Arbeitsplätzen, Wasser und dem Schutz wichtiger Anlagen. Forderungen nach besseren Dienstleistungen und echten Perspektiven für junge Menschen werden anhalten."
- ]},
- {id:"economy",num:"04 • Finanzen und Energie",title:"Wirtschaft, Öl, Korruption und Häfen",p:[
- "Ich sehe, dass finanzielle und administrative Korruption zu den umstrittensten Themen gehören wird. Öffentliche Aufträge, verzögerte Projekte und die Verwendung staatlicher Mittel werden intensiv diskutiert. Die Rolle der Kontroll- und Justizbehörden bei der Prüfung von Dokumenten und Verträgen wird stärker beachtet.",
- "Banken, Überweisungen, Einlagen und Finanzreformen werden wichtige Themen bleiben. Die Bevölkerung wird Preisentwicklung, Gehälter und Kaufkraft genau beobachten. Der Druck auf die Regierung, klare Reformen umzusetzen und Vertrauen in das Finanzsystem zurückzugewinnen, wird wachsen.",
- "In Basra bleibt die Ölindustrie ein zentraler Bestandteil der irakischen Wirtschaft. Der Schutz der Ölanlagen, die Aufrechterhaltung der Produktion und Investitionen werden Priorität haben. Verträge, Kosten sowie administrative und sicherheitsbezogene Kontrollen werden diskutiert.",
- "Im Hafen Umm Qasr bleiben Einfuhr, Zollabfertigung und Schmuggelbekämpfung wichtige Themen. Transparenz bei Handelsdokumenten und die Verantwortung von Unternehmen und Kontrollbehörden werden in der öffentlichen Debatte eine größere Rolle spielen.",
- "Das Projekt des Hafens al-Faw wird eines der wichtigsten strategischen Wirtschaftsprojekte bleiben. Verträge, Investitionen und Baufortschritte werden weiter diskutiert. Politische und administrative Meinungsverschiedenheiten über Prioritäten, Kosten und erwartete Ergebnisse werden sichtbar bleiben.",
- "Ich sehe, dass ein größerer Finanzskandal im Zusammenhang mit einer staatlichen Institution oder einem öffentlichen Auftrag landesweite Aufmerksamkeit erhalten wird. Besonders wichtig werden unabhängige Untersuchungen, die Veröffentlichung von Ergebnissen und die Rechenschaftspflicht bei nachgewiesener Verantwortung sein.",
- "Stromversorgung, Energie und Investitionen werden zentrale wirtschaftliche Themen bleiben. Forderungen nach besseren Kraftwerken, Übertragungsnetzen und weniger Verlusten werden lauter. Neue Energievereinbarungen werden hinsichtlich Kosten, Bedingungen und Nutzen für die Bevölkerung geprüft."
- ]},
- {id:"society",num:"05 • Gesellschaft und öffentliche Meinung",title:"Proteste, Justiz und Alltag",p:[
- "Ich sehe, dass die Bevölkerung empfindlicher auf Entscheidungen reagieren wird, die Gehälter, Preise, Dienstleistungen und Arbeitsplätze betreffen. In Bagdad, Basra, Nadschaf und anderen südlichen Provinzen werden Proteste bei wichtigen sozialen und wirtschaftlichen Streitfragen erneut eine Rolle spielen.",
- "In den südlichen Provinzen werden Wasser, Strom, Beschäftigung und öffentliche Dienstleistungen zu den wichtigsten Gründen für Unzufriedenheit gehören. In Maysan wird der Druck für bessere Dienstleistungen und Lösungen der Wasserkrise anhalten. In Dhi Qar werden Verwaltungs- und Justizfälle sowie Forderungen nach Transparenz Aufmerksamkeit erhalten.",
- "Fälle von Attentaten und Angriffen auf öffentliche Persönlichkeiten werden große Aufmerksamkeit auslösen, wenn neue Fälle bekannt werden. Im Mittelpunkt stehen professionelle Ermittlungen, der Schutz von Zeugen und die Veröffentlichung verlässlicher Ergebnisse, ohne unbelegte Anschuldigungen gegen Einzelpersonen zu erheben.",
- "In sozialen Medien werden Nachrichten und Gerüchte schnell verbreitet, besonders bei Themen rund um bekannte Persönlichkeiten, Todesfälle und Gerichtsverfahren. Die Bedeutung offizieller Informationen und verlässlicher Berichte wird deshalb zunehmen.",
- "Junge Menschen werden eine wichtige Rolle in der öffentlichen Debatte spielen, insbesondere bei Arbeitsplätzen, Bildung und digitalen Dienstleistungen. Forderungen nach institutioneller Modernisierung und wirtschaftlichen Chancen werden anhalten. Kleine Unternehmen und lokale Investitionen gewinnen an Bedeutung."
- ]},
- {id:"weather",num:"06 • Wetter und Infrastruktur",title:"Wasser, Strom, Hitze und Unwetter",p:[
- "Das Wetter wird 2027 zusätzliche Herausforderungen mit sich bringen. Ich sehe, dass starke Regenfälle und Überschwemmungen die Infrastruktur und Entwässerungssysteme auf die Probe stellen werden, besonders in Gebieten mit schwachen Dienstleistungen. Ninive und Salah ad-Din benötigen eine gute Vorbereitung auf die Regenzeit.",
- "Staubstürme bleiben eine Herausforderung für Verkehr, Gesundheit und Luftfahrt. Bagdad, Anbar und die südlichen Regionen benötigen bessere Pläne, um die Auswirkungen von Staub und Sand auf den Alltag zu verringern.",
- "Die Wasserkrise wird zu den größten langfristigen Herausforderungen gehören, besonders im Süden. Steigende Versalzung und knappe Wasserressourcen belasten Landwirtschaft, Trinkwasserversorgung und den Alltag der Bevölkerung. Forderungen nach wirksamen staatlichen Lösungen und besseren Wasservereinbarungen werden zunehmen.",
- "Eine stabile Stromversorgung bleibt eine der wichtigsten Forderungen der Bevölkerung. Kraftwerke, Übertragungsleitungen, Wartung und Brennstoffversorgung werden intensiv diskutiert. Bei größeren Ausfällen werden transparente technische Untersuchungen gefordert. Energieabkommen werden hinsichtlich ihrer Kosten und ihres Nutzens geprüft.",
- "In der Landwirtschaft werden der Schutz von Anbauflächen, die Bekämpfung von Dürre und Versalzung sowie die Unterstützung der Landwirte entscheidend sein. Ein Rückgang der landwirtschaftlichen Produktion wird sich auf Preise, Ernährungssicherheit und lokale Märkte auswirken."
- ]},
- {id:"ending",num:"07 • Jahresausblick",title:"Wie endet das Jahr 2027 im Irak?",p:[
- "Ich sehe, dass der Irak Ende 2027 vor mehreren miteinander verbundenen Herausforderungen stehen wird: Sicherheit und Souveränität, Beziehungen zu den Nachbarstaaten, Wirtschaft und Korruption sowie Wasser und öffentliche Dienstleistungen. Bagdad bleibt das politische Entscheidungszentrum, während die Provinzen mit unterschiedlichen regionalen Herausforderungen konfrontiert sind.",
- "Das Jahr wird staatliche, kontrollierende und sicherheitsrelevante Institutionen auf die Probe stellen. Entscheidend wird sein, Stabilität zu schützen, Konflikte zu bewältigen und spürbare Verbesserungen für die Bevölkerung zu erreichen. Das wichtigste Thema bleibt die Suche nach Stabilität unter gleichzeitigem politischen, wirtschaftlichen und sicherheitspolitischen Druck."
- ]}
- ]
+{
+section:"security",
+title:"ملف الضربات الجوية",
+text:`وبشوف إن ملف الضربات الجوية رح يكون من أخطر ملفات السنة. منشوف ضربة تستهدف موقعاً عسكرياً في منطقة حدودية، وبعدها بساعات بتطلع معلومات عن ضربة ثانية بمكان مختلف. رح يصير في تضارب بالمواقف، وجهات بتطالب بتوضيحات، والحكومة العراقية رح تكون أمام موقف صعب بين حماية سيادة البلد ومنع توسّع المواجهة.`
+},
+{
+section:"security",
+title:"الحدود العراقية السورية والقائم",
+text:`الحدود العراقية السورية رح تكون من أكثر المناطق اللي رح تنذكر بالإعلام. منشوف حادثاً أمنياً خطيراً بالقرب من القائم، وبعده تشديداً واسعاً على حركة العبور. معبر القائم رح يشهد إجراءات استثنائية، ورح يكون في اجتماع بين قيادات أمنية عراقية ومسؤولين عن الجانب السوري لبحث ضبط الحدود والتنسيق بين الطرفين. واللافت إن الاجتماع رح يضم شخصيات عسكرية وأمنية رفيعة، ورح تتبعه قرارات جديدة تتعلق بالمراقبة والتعاون الحدودي.`
+},
+{
+section:"security",
+title:"الوفد العسكري العراقي إلى دمشق",
+text:`ومنشوف وفداً عسكرياً عراقياً يتوجه إلى دمشق، وبيكون معه مسؤولون عن ملفات الحدود والاستخبارات والتنسيق الأمني. الزيارة رح تجي بعد تطورات مقلقة، ورح تنطرح خلالها معلومات عن تحركات مسلحة ومخاطر تهدد المناطق الحدودية. وبعد عودة الوفد، منشوف تصريحات عن تفاهمات أمنية جديدة، لكن رح يبقى في ملف حساس ما رح يتم الإعلان عن كل تفاصيله.`
+},
+{
+section:"security",
+title:"ربيعة والأنبار",
+text:`أما على الحدود مع سوريا، فبشوف حادثة ثانية بمنطقة قريبة من ربيعة، وبتتحول إلى محور اهتمام بعد ورود أخبار عن نشاط أمني غير اعتيادي. رح يتم تشديد الإجراءات، وبتصير مراجعة للانتشار الأمني على طول الشريط الحدودي. وفي الأنبار، منشوف حريقاً كبيراً في منشأة قريبة من منطقة تجارية حدودية، وبتبدأ التحقيقات لمعرفة إذا كان الحادث عرضياً أو مرتبطاً بخلل أمني.`
+},
+{
+section:"security",
+title:"الحدود العراقية الإيرانية",
+text:`على الحدود العراقية الإيرانية، منشوف لقاء عسكري رفيع المستوى بين مسؤولين من البلدين، والموضوع الأساسي رح يكون أمن الحدود ومنع التصعيد. اللقاء رح يجي بعد حادث أمني يثير القلق في المناطق الحدودية، وبتطلع بعده تصريحات عن احترام السيادة والتنسيق المشترك. لكن منشوف خلافاً حول بعض الإجراءات، وبتصير اتصالات سياسية لاحتواء الموضوع.`
+},
+{
+section:"security",
+title:"ديالى وملف التهريب",
+text:`وبمحافظة ديالى، رح يكون في خبر أمني مفاجئ يسلّط الضوء على المناطق القريبة من الحدود الإيرانية. منشوف استنفاراً أمنياً وعمليات تفتيش واسعة، وبعدها بتظهر قضية تهريب كبيرة مرتبطة بشبكة عابرة للحدود. التحقيق رح يكشف أسماء شركات وواجهات تجارية، وبتصير القضية فضيحة تتجاوز المحافظة.`
+},
+{
+section:"security",
+title:"الحدود مع تركيا",
+text:`أما الحدود مع تركيا، فالتطورات رح تكون مختلفة. منشوف اجتماعاً عسكرياً عراقياً تركياً على مستوى رفيع، وبيكون ملف الوجود العسكري والعمليات الحدودية والمياه حاضراً بقوة. رح يترافق اللقاء مع اعتراضات عراقية على بعض التطورات الميدانية، وبتطلع تصريحات حادة من شخصيات سياسية. وبعدها منشوف وفداً عراقياً يزور أنقرة، والزيارة رح تحمل طابعاً أمنياً وسياسياً واقتصادياً بنفس الوقت.`
+},
+{
+section:"security",
+title:"دهوك والقرى الحدودية",
+text:`وفي دهوك، منشوف حادثاً أمنياً يثير قلق السكان بالمناطق الحدودية، وبتتجه الأنظار إلى القرى القريبة من مناطق التوتر. رح يكون في تحرك رسمي لزيارة المنطقة والاستماع إلى الأهالي، وبتطلع مطالبات بتعويض المتضررين وضمان عدم تأثر حياتهم اليومية بالتطورات العسكرية.`
+},
+{
+section:"security",
+title:"أربيل والمنشآت الحيوية",
+text:`وبأربيل، منشوف إنذاراً أمنياً يتعلق بمنشأة حيوية، وبتتخذ إجراءات احترازية واسعة. وبعدها رح ينتشر خبر عن رصد تهديدات مرتبطة بمحيط منشآت دبلوماسية، وبتزيد الحماية حول بعض المواقع. اسم مطار أربيل رح يرجع إلى الواجهة بعد تنبيه أمني يؤثر على حركة الرحلات، وبتصدر شركات طيران إشعارات للمسافرين عن تغييرات وتأخيرات.`
+},
+{
+section:"security",
+title:"مطار بغداد الدولي",
+text:`مطار بغداد الدولي رح يشهد حدثاً لافتاً بعد تلقي تهديد أمني، وبتتخذ السلطات إجراءات مشددة حول المطار. منشوف رحلات تتأخر، ومسافرين ينتظرون توضيحات، وسفارات تطلب من رعاياها متابعة تعليمات السفر. وبعدها رح تنفتح قضية حول أمن المرافق الجوية، وبتصير مراجعة للإجراءات المعتمدة بالمطار.`
+},
+{
+section:"security",
+title:"السفارات والتطورات الدبلوماسية",
+text:`أما السفارات، فبشوف إن سنة 2027 رح تحمل أكثر من تطور دبلوماسي حساس. منشوف سفارة أجنبية تصدر تحذيراً جديداً لمواطنيها، وسفارة ثانية تعلّق بعض خدماتها لفترة قصيرة بعد تقييم أمني. ورح يكون في حديث عن تقليص حركة الموظفين الدبلوماسيين خارج المنطقة الخضراء. وفي تطور آخر، منشوف وفداً دبلوماسياً غربياً يصل إلى بغداد بزيارة غير معلنة مسبقاً، وبتكون الاجتماعات بعيدة عن الإعلام.`
+},
+{
+section:"security",
+title:"بغداد والمنشآت الخدمية",
+text:`وببغداد، منشوف انفجاراً في محيط منشأة خدمية، وبتنتشر مقاطع وصور للحادث على مواقع التواصل قبل صدور الرواية الرسمية. رح يكون في تضارب كبير بالمعلومات، وبعدها بتعلن الجهات المختصة عن فتح تحقيق موسع. هالحدث رح يفتح نقاشاً حول حماية المؤسسات العامة، وبيصير في استدعاء مسؤولين لمراجعة إجراءات الأمن.`
+},
+{
+section:"security",
+title:"التطورات الجوية في غرب العراق",
+text:`ومنشوف ضربة جوية ثانية في منطقة غرب العراق، وبتترافق مع حالة استنفار وبيانات سياسية متلاحقة. رح يكون في اعتراض رسمي على انتهاك الأجواء، وبتتحول القضية إلى ملف دبلوماسي. وفي اليوم التالي منشوف لقاء بين مسؤولين عسكريين وسياسيين لبحث الرد المناسب ومنع تكرار الحادث.`
+},
+{
+section:"cities",
+title:"البصرة وقطاع النفط",
+text:`وبالبصرة، منشوف حادثاً أمنياً قرب منشأة مرتبطة بقطاع النفط، وبتتوقف بعض الأعمال لفترة قصيرة. رح تكون الأنظار على الشركات العاملة بالموقع، وبتطلع مطالبات بتشديد حماية المنشآت النفطية. وبعدها بتظهر فضيحة تتعلق بعقد أمني أو إداري خاص بإحدى المنشآت، وبتبدأ التحقيقات حول الأموال المصروفة والجهات المسؤولة.`
+},
+{
+section:"cities",
+title:"أم قصر وميناء الفاو",
+text:`وفي ميناء أم قصر، منشوف قضية شحنة كبيرة يتم توقيفها بعد اكتشاف مخالفات خطيرة بالأوراق والمستندات. الموضوع رح يكبر، وبتظهر أسماء شركات تجارية، وبتصير مطالبات بكشف طريقة دخول الشحنة والجهات اللي سهّلت مرورها. واسم ميناء الفاو رح يكون حاضراً أيضاً بعد خلاف حول عقد أو مشروع استثماري كبير، وبتتحول القضية إلى سجال سياسي وإعلامي.`
+},
+{
+section:"cities",
+title:"كركوك والملفات المالية",
+text:`كركوك رح تشهد حادثاً أمنياً يرفع مستوى التأهب، وبعده منشوف اجتماعات بين مسؤولين محليين وقيادات أمنية. وبنفس الوقت، رح تنفجر فضيحة مالية مرتبطة بمشروع خدمي أو نفطي، وبتظهر وثائق تفتح باب الأسئلة حول العقود والمبالغ المصروفة. رح يكون في اعتراضات من السكان ومطالبات بكشف الحقيقة ومحاسبة المسؤولين.`
+},
+{
+section:"cities",
+title:"نينوى والموصل",
+text:`وفي نينوى، منشوف حريقاً كبيراً بمنطقة مخازن أو منشآت تجارية، وبتكون ألسنة النيران واضحة من مسافة بعيدة. الحادث رح يثير خوف السكان، وبعده منشوف تحقيقاً حول إجراءات السلامة والتراخيص. وبالموصل، منشوف سيولاً مفاجئة بعد أمطار قوية، وبتتأثر أحياء وطرق، وبتتحول الأزمة إلى ملف خدمات ومحاسبة للمسؤولين عن تصريف المياه.`
+},
+{
+section:"cities",
+title:"صلاح الدين وديالى",
+text:`أما في صلاح الدين، منشوف حادث انفجار يثير حالة استنفار، وبتبدأ عمليات أمنية واسعة بالمنطقة المحيطة. وبعدها منشوف معلومات عن توقيف أشخاص على صلة بملف أمني، ورح تكون هناك بيانات متتالية من الجهات المختصة. وفي ديالى، منشوف حريقاً بأراضٍ زراعية يمتد إلى مناطق واسعة، وبتطلع مطالبات بتعويض أصحاب الأراضي والتحقيق بأسباب الحادث.`
+},
+{
+section:"cities",
+title:"الأنبار والحدود والتجارة",
+text:`وبالأنبار، منشوف احتجاجات على ملف الحدود والتجارة والتهريب، وبتكون المطالب مرتبطة بحركة المعابر وتأثير الإجراءات على حياة السكان. ورح يكون في وفد حكومي يزور المحافظة، وبعد الزيارة منشوف قرارات جديدة تخص الرقابة على الشاحنات والطرق التجارية.`
+},
+{
+section:"public",
+title:"الفضيحة المالية المرتبطة بشخصية بارزة",
+text:`ومن أخطر الملفات اللي رح تثير الجدل، فضيحة مالية مرتبطة بشخصية عراقية بارزة، وبتبدأ القصة بتسريب مستندات على الإنترنت. بعدها منشوف تصريحات ونفي واعتراضات، وبتدخل جهات رقابية على الخط. رح تكون القضية حديث الشارع، وبتنقسم الآراء حولها، خصوصاً إذا ظهرت أسماء شركات أو مسؤولين ضمن التحقيقات.`
+},
+{
+section:"public",
+title:"ملف اغتيال شخصية محلية",
+text:`وبشوف كمان إن ملف اغتيال شخصية محلية معروفة رح يهزّ الرأي العام خلال السنة، ورح تكون هناك مطالبات بكشف الجهة المسؤولة ومحاسبة المتورطين. القضية رح تتطور مع ظهور معلومات جديدة، وبتتحول إلى اختبار كبير للأجهزة الأمنية والقضائية. ورح يكون في خوف واسع من تكرار حوادث استهداف الشخصيات العامة.`
+},
+{
+section:"public",
+title:"وفاة شخصية عراقية معروفة",
+text:`وعلى السوشيل ميديا، منشوف وفاة شخصية عراقية معروفة بحالة غامضة، والخبر رح ينتشر بسرعة كبيرة، وبتظهر روايات متناقضة حول ظروف الوفاة. العائلة رح تطالب بتوضيحات، والناس رح تنتظر نتائج التحقيق، وبتتحول القضية إلى واحدة من أكثر المواضيع تداولاً.`
+},
+{
+section:"public",
+title:"المظاهرات والقرارات الحكومية",
+text:`أما الشارع العراقي، فرح يشهد مظاهرات كبيرة بسبب ملف مالي أو قرار حكومي يمسّ حياة المواطنين. منشوف تجمعات في بغداد، واعتراضات بالبصرة والنجف، ومطالبات بإلغاء القرار أو تعديله. وفي تطور مفاجئ، منشوف إعلاناً عن مراجعة القرار بعد اتساع الاعتراضات، لكن الخلاف رح يستمر حول الجهة المسؤولة عن الأزمة.`
+},
+{
+section:"cities",
+title:"الجنوب وميسان وذي قار",
+text:`وبالجنوب، رح يكون في حريق كبير بموقع تجاري أو صناعي، وبعده منشوف أزمة تتعلق بتعويض المتضررين. وفي محافظة ميسان، منشوف احتجاجات مرتبطة بالمياه والخدمات، وبتطلع مطالبات بتدخل حكومي عاجل. أما ذي قار، فبشوف فيها ملفاً قضائياً أو إدارياً يثير غضب السكان، وبتصير تجمعات للمطالبة بكشف تفاصيله.`
+},
+{
+section:"weather",
+title:"الطقس والسيول والغبار",
+text:`الطقس رح يضيف أحداثاً قوية على المشهد. منشوف سيولاً في مناطق من نينوى وصلاح الدين بعد أمطار غزيرة، وبتتأثر الطرق بين المحافظات. وبفترة ثانية، منشوف موجة غبار كثيفة تضرب بغداد والأنبار والجنوب، وبتتأثر حركة الطيران والمواصلات. وفي الجنوب، رح تكون أزمة المياه والملوحة من أخطر الملفات على المزارعين، وبتصير احتجاجات بسبب تراجع الأراضي الصالحة للزراعة.`
+},
+{
+section:"weather",
+title:"الكهرباء والطاقة",
+text:`وبالكهرباء، منشوف عطلاً كبيراً بمحطة أو خط نقل رئيسي، وبتنقطع الكهرباء عن مناطق واسعة. رح تنتشر الاتهامات والتوضيحات، وبتطلع مطالبات بتحقيق فني مستقل. وفي ملف الطاقة، منشوف اتفاقاً جديداً مع جهة أجنبية، لكن رح تظهر اعتراضات حول كلفته وشروطه، وبتتحول الصفقة إلى قضية سياسية.`
+},
+{
+section:"security",
+title:"الاجتماع العسكري الإقليمي",
+text:`ومنشوف وفداً عسكرياً عراقياً يشارك باجتماع إقليمي يضم مسؤولين من أكثر من دولة مجاورة، والموضوع رح يكون أمن الحدود ومراقبة التحركات العسكرية ومنع انتقال المواجهات إلى الأراضي العراقية. الاجتماع رح يحمل أهمية كبيرة، وبتتبعه زيارات واتصالات بين القيادات العسكرية. لكن في ملف رح يضل عالقاً، ورح تظهر خلافات حول طريقة تنفيذه.`
+},
+{
+section:"public",
+title:"نهاية عام 2027",
+text:`وبآخر السنة، منشوف العراق أمام تطور أمني مفاجئ يجمع أكثر من ملف بنفس الوقت: إنذار أمني، اجتماع عسكري، تحذيرات سفر، وبيانات سياسية متلاحقة. رح تكون بغداد محط الأنظار، والحدود رح تبقى تحت المراقبة، والمطارات والسفارات رح تتعامل بحذر مع المستجدات. سنة 2027 رح تكون سنة أحداث ثقيلة ومفاجآت كبيرة بالعراق، وفي قضايا رح تترك أثرها لفترة طويلة بعد انتهائها.`
 }
-};
+];
 
-let language="ar";
-let started=false;
-let remaining=20;
-let timer=null;
-
-function toggleLanguage(){
- language=language==="ar"?"de":"ar";
- renderLanguage();
+function renderEntries(){
+ const sections=["security","cities","public","weather"];
+ sections.forEach(section=>{
+  const target=document.getElementById(section+"Content");
+  target.replaceChildren();
+  entries.filter(item=>item.section===section).forEach(item=>{
+   const article=document.createElement("article");
+   article.className="prediction";
+   const heading=document.createElement("h3");
+   const paragraph=document.createElement("p");
+   heading.textContent=item.title;
+   paragraph.textContent=item.text;
+   article.append(heading,paragraph);
+   target.appendChild(article);
+  });
+ }
+ );
 }
-
-function renderLanguage(){
- const t=translations[language];
- document.documentElement.lang=language;
- document.documentElement.dir=language==="ar"?"rtl":"ltr";
- document.body.classList.toggle("de",language==="de");
- document.getElementById("language").textContent=t.button;
- document.getElementById("introKicker").textContent=t.introKicker;
- document.getElementById("introTitle").textContent=t.introTitle;
- document.getElementById("introSubtitle").textContent=t.introSubtitle;
- document.getElementById("clockLabel").textContent=t.clockLabel;
- document.getElementById("babylon").textContent=t.babylon;
- document.getElementById("babylonSub").textContent=t.babylonSub;
- document.getElementById("rivers").textContent=t.rivers;
- document.getElementById("riversSub").textContent=t.riversSub;
- document.getElementById("marshes").textContent=t.marshes;
- document.getElementById("marshesSub").textContent=t.marshesSub;
- document.getElementById("heritage").textContent=t.heritage;
- document.getElementById("heritageSub").textContent=t.heritageSub;
- document.getElementById("introQuote").textContent=t.introQuote;
- document.getElementById("loadingText").textContent=t.loadingText;
- document.getElementById("countdown").textContent=remaining+" "+t.seconds;
- document.getElementById("pageKicker").textContent=t.pageKicker;
- document.getElementById("pageTitle").textContent=t.pageTitle;
- document.getElementById("pageSubtitle").textContent=t.pageSubtitle;
- document.getElementById("footer").textContent=t.footer;
-
- document.getElementById("navigation").innerHTML=t.nav.map(item=>
-  `<a href="#${item[0]}">${item[1]}</a>`
- ).join("");
-
- let html=`<div class="intro-box"><p>${t.introText}</p></div>`;
- t.sections.forEach(section=>{
-  html+=`<section class="section" id="${section.id}">
-   <div class="number">${section.num}</div>
-   <h2>${section.title}</h2>
-   ${section.p.map(p=>`<p>${p}</p>`).join("")}
-  </section>`;
- });
- document.getElementById("content").innerHTML=html;
-}
+renderEntries();
 
 function updateClock(){
  const now=new Date();
- const time=new Intl.DateTimeFormat(language==="ar"?"ar-IQ":"de-DE",{
-  timeZone:"Asia/Baghdad",hour:"2-digit",minute:"2-digit",second:"2-digit",
-  hour12:false
+ const formatted=new Intl.DateTimeFormat("ar-IQ",{
+  timeZone:"Asia/Baghdad",
+  weekday:"long",
+  year:"numeric",
+  month:"long",
+  day:"numeric",
+  hour:"2-digit",
+  minute:"2-digit",
+  second:"2-digit"
  }).format(now);
- const date=new Intl.DateTimeFormat(language==="ar"?"ar-IQ":"de-DE",{
-  timeZone:"Asia/Baghdad",weekday:"long",year:"numeric",
-  month:"long",day:"numeric"
- }).format(now);
- document.getElementById("clock").textContent=time;
- document.getElementById("date").textContent=date;
+ document.getElementById("introClock").textContent="توقيت بغداد • "+formatted;
+ document.getElementById("baghdadClock").textContent="توقيت بغداد: "+formatted;
 }
-setInterval(updateClock,1000);
 updateClock();
+setInterval(updateClock,1000);
 
-function updateProgress(){
- const elapsed=20-remaining;
- const percent=Math.min(100,elapsed*5);
- document.getElementById("bar").style.width=percent+"%";
- document.getElementById("percent").textContent=percent+"%";
- document.getElementById("countdown").textContent=
-  remaining+" "+translations[language].seconds;
-}
+let remaining=20;
+const progress=document.getElementById("progress");
+const countdown=document.getElementById("countdown");
 
-function finishIntro(){
- document.getElementById("intro").classList.add("hidden");
- document.getElementById("predictions").style.display="block";
- document.getElementById("topButton").classList.remove("hidden");
- window.scrollTo(0,0);
-}
-
-renderLanguage();
-updateProgress();
-
-timer=setInterval(()=>{
+const timer=setInterval(()=>{
  remaining--;
- updateProgress();
+ progress.style.width=((20-remaining)/20*100)+"%";
+ countdown.textContent="سيبدأ العرض بعد "+remaining+" ثانية";
+
  if(remaining<=0){
   clearInterval(timer);
-  finishIntro();
+  document.getElementById("intro").classList.add("hidden");
+  document.getElementById("site").classList.remove("hidden");
+  window.scrollTo(0,0);
  }
 },1000);
 </script>
 </body>
 </html>
-```
